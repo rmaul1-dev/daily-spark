@@ -1,0 +1,236 @@
+{
+  "id": "tech-transistors-kid",
+  "topic": "tech",
+  "subject": "transistors",
+  "level": "kid",
+  "title": "The Tiny Switch Inside Everything",
+  "emoji": "🔌",
+  "summary": "A transistor is a tiny switch with no moving parts. Billions of them make a computer work.",
+  "minutes": 6,
+  "date_added": "2026-11-22",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What does a transistor do?",
+      "answer": "It is a tiny switch. It turns the flow of electricity on or off, and it can make a small signal bigger.",
+      "options": [
+        {
+          "text": "It turns electricity on and off, like a tiny switch",
+          "correct": true
+        },
+        {
+          "text": "It stores power, like a battery",
+          "correct": false
+        },
+        {
+          "text": "It makes light, like a bulb",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "How do on and off help a computer think?",
+      "answer": "On can stand for 1 and off for 0. Groups of switches work together to do math with 1s and 0s.",
+      "options": [
+        {
+          "text": "On can mean 1 and off can mean 0, so switches can do math",
+          "correct": true
+        },
+        {
+          "text": "The switches spin to make the screen move",
+          "correct": false
+        },
+        {
+          "text": "Each switch holds one whole word",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "What did transistors replace?",
+      "answer": "They replaced vacuum tubes, which were big glass parts that got hot, used lots of power and broke easily.",
+      "options": [
+        {
+          "text": "Big, hot glass vacuum tubes",
+          "correct": true
+        },
+        {
+          "text": "Wooden gears",
+          "correct": false
+        },
+        {
+          "text": "Light bulbs in lamps",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "💡",
+      "title": "Flip a light switch",
+      "text": "Flip a light switch. Click, on. Click, off. Now imagine a switch so small you could never see it. It has no moving parts, and it can flip on and off super fast. Your phone and your laptop are full of them."
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "A big computer chip is smaller than a cookie. How many of these tiny switches do you think can fit on one?",
+      "options": [
+        {
+          "text": "About 100"
+        },
+        {
+          "text": "About a million"
+        },
+        {
+          "text": "Billions",
+          "correct": true
+        }
+      ],
+      "reveal": "Billions! In 2023, one big chip could hold as many as 92 billion transistors.",
+      "reveal_after": 3
+    },
+    {
+      "type": "idea",
+      "emoji": "🚦",
+      "title": "A switch for electricity",
+      "text": "A transistor is a tiny switch made from a special material, often very pure silicon. A small signal tells it what to do. It can let electricity flow, stop it, or turn a small signal into a bigger one.",
+      "example": "Think of a garden hose with a tap. A tiny turn of the tap controls a big flow of water.",
+      "why": {
+        "q": "Why is it handy that a small signal can control a big one?",
+        "a": "One weak signal can boss around a stronger one. That is how a quiet sound gets made louder, and how one switch can control the next."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🔢",
+      "title": "On means 1, off means 0",
+      "text": "Computers do everything with just two choices. On can stand for 1, and off can stand for 0. Groups of transistors team up into little circuits called logic gates. A logic gate uses up to about 20 transistors. Gates work together to add numbers and much more.",
+      "example": "Every game, photo and song on a tablet is stored and worked on as 1s and 0s."
+    },
+    {
+      "type": "idea",
+      "emoji": "🔬",
+      "title": "Billions on one chip",
+      "text": "Transistors are made so small that billions fit on one chip. In 2023, a big chip could hold as many as 92 billion. People have made more of them than any other thing in history. By 2018, more than 13 sextillion had been made. That is 13 with 21 zeros!",
+      "example": "Phones, tablets and game consoles are all packed with them."
+    },
+    {
+      "type": "idea",
+      "emoji": "🎄",
+      "title": "A Christmas present in 1947",
+      "text": "Long ago, machines used vacuum tubes. These were glass parts that got hot, used lots of power and broke easily. In December 1947, John Bardeen and Walter Brattain at Bell Labs made the first transistor work. William Shockley, who helped build their team, called it \"a magnificent Christmas present.\"",
+      "example": "In 1956, the three of them won the Nobel Prize in Physics for it.",
+      "why": {
+        "q": "Why did people want something better than vacuum tubes?",
+        "a": "Tubes were big, got hot, used lots of power and broke easily. A small, tough switch could do the same job better."
+      }
+    },
+    {
+      "type": "think",
+      "question": "Transistors made computers small enough to carry in a pocket. What is one thing you do every day that would be hard without tiny switches?",
+      "nudges": [
+        "Think about games, music or messages.",
+        "What about at school or in the car?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "What is a transistor most like?",
+          "options": [
+            {
+              "text": "A tiny switch for electricity",
+              "correct": true,
+              "why": "Yes! It turns the flow of electricity on and off."
+            },
+            {
+              "text": "A tiny battery",
+              "correct": false,
+              "why": "Close guess, but a battery stores power. A transistor controls the flow."
+            },
+            {
+              "text": "A tiny speaker",
+              "correct": false,
+              "why": "A speaker makes sound. A transistor is a switch, though it can help make sounds louder."
+            }
+          ]
+        },
+        {
+          "q": "How does a computer use on and off?",
+          "options": [
+            {
+              "text": "On can mean 1 and off can mean 0",
+              "correct": true,
+              "why": "Right! With 1s and 0s, switches can do math."
+            },
+            {
+              "text": "On makes the screen bright, off makes it dark",
+              "correct": false,
+              "why": "Not quite. On and off stand for the numbers 1 and 0."
+            },
+            {
+              "text": "On makes it hot, off makes it cold",
+              "correct": false,
+              "why": "Nope. On and off stand for 1 and 0, which the computer uses to do math."
+            }
+          ]
+        },
+        {
+          "q": "What did transistors replace?",
+          "options": [
+            {
+              "text": "Vacuum tubes",
+              "correct": true,
+              "why": "Yes! Tubes were big, hot and broke easily."
+            },
+            {
+              "text": "Batteries",
+              "correct": false,
+              "why": "Devices still use batteries. Transistors replaced vacuum tubes."
+            },
+            {
+              "text": "Wires",
+              "correct": false,
+              "why": "Chips still use wires. Transistors replaced vacuum tubes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "A transistor is a tiny switch that…",
+        "Computers use on and off to…",
+        "Before transistors, machines used…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "Hi-zwyBjQwo",
+    "title": "What is a transistor?",
+    "channel": "Intel Newsroom",
+    "duration_sec": 121,
+    "why": "A 2-minute look at how tiny transistors switch on and off to turn 1s and 0s into everything on your computer."
+  },
+  "sources": [
+    {
+      "title": "Transistor",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Transistor",
+      "supports": "A transistor is a semiconductor device that can amplify or switch signals; most are made of very pure silicon; a small signal controls a larger one; used as on/off switches in logic gates; a logic gate has up to about 20 transistors; as many as 92 billion transistors on a die as of 2023; more than 13 sextillion MOSFETs made by 2018, the most produced artificial objects; vacuum tubes needed heaters, were bigger, used more power and could break; Bardeen, Brattain and Shockley shared the 1956 Nobel Prize in Physics."
+    },
+    {
+      "title": "1947: Invention of the Point-Contact Transistor",
+      "publisher": "Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
+      "supports": "Bell Labs wanted to replace unreliable vacuum tubes; Bardeen and Brattain's device first worked in December 1947; Shockley called it \"a magnificent Christmas present.\""
+    }
+  ]
+}

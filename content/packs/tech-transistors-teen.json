@@ -1,0 +1,208 @@
+{
+  "id": "tech-transistors-teen",
+  "topic": "tech",
+  "subject": "transistors",
+  "level": "teen",
+  "title": "Transistors: The Switch That Built the Digital World",
+  "emoji": "🔌",
+  "summary": "How a tiny voltage-controlled switch, copied billions of times, became the engine of every computer.",
+  "minutes": 7,
+  "date_added": "2026-11-22",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "How does a field-effect transistor switch current on and off?",
+      "answer": "A voltage on the gate controls whether current flows between the source and the drain. No moving parts are involved."
+    },
+    {
+      "id": "k2",
+      "prompt": "How do on/off switches turn into computing?",
+      "answer": "On and off stand for 1 and 0. Transistors combine into logic gates, and gates combine into circuits that do arithmetic."
+    },
+    {
+      "id": "k3",
+      "prompt": "What is Moore's law, and why is it not a law of nature?",
+      "answer": "Moore's 1975 forecast that transistors per chip would double about every two years. It is an observed trend the industry worked to keep true."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🧮",
+      "title": "2,300 to billions",
+      "text": "In 1971, Intel squeezed a computer's whole processor onto one chip, the 4004. It held about 2,300 transistors. Today a single chip can hold tens of billions. How did the count grow that fast, and what made it possible?"
+    },
+    {
+      "type": "predict",
+      "mode": "estimate",
+      "question": "Start at 2,300 transistors in 1971. If the count doubled every two years for 50 years, about how many transistors would one chip hold?",
+      "estimate": {
+        "min": 0,
+        "max": 200,
+        "step": 1,
+        "unit": "billion",
+        "answer": 77
+      },
+      "reveal": "About 77 billion (2,300 × 2²⁵ ≈ 77.2 billion). Real chips came close: as many as 92 billion on one die by 2023.",
+      "reveal_after": 4
+    },
+    {
+      "type": "idea",
+      "emoji": "🚰",
+      "title": "A switch with no moving parts",
+      "text": "A transistor is a semiconductor device that can switch or amplify electrical signals. The most common kind, the field-effect transistor, has three terminals: gate, source and drain. A voltage on the gate controls the current flowing between source and drain. A small signal controls a big one. That property is called gain.",
+      "example": "Like a faucet: a small twist of the handle (gate) controls a big flow of water (current).",
+      "why": {
+        "q": "Why does it matter that the control signal is smaller than the current it controls?",
+        "a": "A weak signal can then control or boost a strong one. A faint input becomes a bigger output, and a tiny control current can switch a much larger one."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🔢",
+      "title": "From switches to math",
+      "text": "In digital circuits, a transistor acts as an on/off switch, and on and off stand for 1 and 0. Transistors are grouped into logic gates, which use up to about 20 transistors each. Gates combine into circuits that do arithmetic. Everything a computer does breaks down into these tiny steps.",
+      "example": "Say a gate outputs 1 only when both of its inputs are 1, like a door that opens only when two keys turn at once. Chain enough simple gates and you can add two numbers."
+    },
+    {
+      "type": "idea",
+      "emoji": "📻",
+      "title": "Beating the vacuum tube",
+      "text": "Before transistors, electronics ran on vacuum tubes: glass bulbs with a heater inside. They were bulky, power-hungry and fragile. Transistors are smaller, need less power and survive bumps. In 1954, the Regency TR-1, an almost pocket-sized radio, ran on just four transistors.",
+      "example": "Sony's TR-63 radio of 1957 sold seven million units by the mid-1960s, helping transistors take over from tubes."
+    },
+    {
+      "type": "idea",
+      "emoji": "📈",
+      "title": "Moore's law: a forecast that steered an industry",
+      "text": "In 1965, Gordon Moore predicted that the number of components per chip would double every year. In 1975 he slowed that to every two years. Engineers then raced to keep his forecast true, so it became a self-fulfilling prophecy. By 1995, an Intel Pentium held nearly 5 million transistors. By 2023, one die could hold as many as 92 billion.",
+      "example": "Say a startup sets a goal of doubling its users every year. The goal shapes everyone's plans, just as Moore's forecast shaped chipmakers' road maps.",
+      "examples_by_interest": {
+        "business": "Say your business sets a goal of doubling sales every two years. Plans, hiring and spending all get built around hitting it. Moore's forecast worked the same way for chipmakers: the target shaped the work."
+      },
+      "why": {
+        "q": "How can a prediction make itself come true?",
+        "a": "Companies planned research and products around hitting the doubling. The forecast set the target that the whole industry worked toward."
+      }
+    },
+    {
+      "type": "think",
+      "question": "Moore's law was an observation, not a law of physics. What could make it stop, and would that mean progress in computing stops too?",
+      "nudges": [
+        "What happens as parts get close to the size of atoms?",
+        "Are there ways to make computers better without adding transistors?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "In a field-effect transistor, what controls the current between source and drain?",
+          "options": [
+            {
+              "text": "A voltage on the gate",
+              "correct": true,
+              "why": "Right. The gate voltage acts like the faucet handle."
+            },
+            {
+              "text": "A tiny moving lever",
+              "correct": false,
+              "why": "Transistors have no moving parts. The gate voltage does the switching."
+            },
+            {
+              "text": "The temperature of the chip",
+              "correct": false,
+              "why": "Heat matters for chip design, but the gate voltage is what switches the current."
+            },
+            {
+              "text": "The color of the silicon",
+              "correct": false,
+              "why": "Color has nothing to do with it. The gate voltage controls the flow."
+            }
+          ]
+        },
+        {
+          "q": "Start at 1,000 transistors. If the count doubles every two years, how many after 10 years?",
+          "options": [
+            {
+              "text": "32,000",
+              "correct": true,
+              "why": "Yes. 10 years is 5 doublings: 1,000 × 2⁵ = 32,000."
+            },
+            {
+              "text": "10,000",
+              "correct": false,
+              "why": "That adds 1,000 each year. Doubling multiplies: 1,000 × 2⁵ = 32,000."
+            },
+            {
+              "text": "5,000",
+              "correct": false,
+              "why": "That counts doublings but adds instead of multiplying. 1,000 × 2 × 2 × 2 × 2 × 2 = 32,000."
+            },
+            {
+              "text": "1,024,000",
+              "correct": false,
+              "why": "That is 10 doublings, one per year. At one every two years it is 5: 32,000."
+            }
+          ]
+        },
+        {
+          "q": "Why did transistors replace vacuum tubes in most electronics?",
+          "options": [
+            {
+              "text": "They are smaller, use less power and are tougher",
+              "correct": true,
+              "why": "Exactly. Tubes needed heaters, were bulky and broke easily."
+            },
+            {
+              "text": "They are made of glass, which conducts better",
+              "correct": false,
+              "why": "Tubes were the glass ones. Transistors are made from semiconductors like silicon."
+            },
+            {
+              "text": "Tubes could not switch on and off",
+              "correct": false,
+              "why": "Tubes could switch and amplify. Transistors just did it smaller, cooler and more reliably."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "A transistor is a switch that…",
+        "Computers turn on/off into math by…",
+        "Moore's law says…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "IcrBqCFLHIY",
+    "title": "How Does a Transistor Work?",
+    "channel": "Veritasium",
+    "duration_sec": 360,
+    "why": "A 6-minute walk through doping, the depletion layer and how a gate voltage opens a channel. (The \"22 nm today\" line is from when it was made; chips have shrunk since.)"
+  },
+  "sources": [
+    {
+      "title": "Transistor",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Transistor",
+      "supports": "Transistor can amplify or switch; FET terminals gate, source, drain, with gate voltage controlling current; gain; on/off switches in logic gates; logic gate up to about 20 transistors; up to 92 billion transistors on a die as of 2023; advantages over vacuum tubes (no heater, smaller, less power, rugged); Regency TR-1 in October 1954 with four transistors; Sony TR-63 in 1957 with seven million sold by the mid-1960s."
+    },
+    {
+      "title": "1965: \"Moore's Law\" Predicts the Future of Integrated Circuits",
+      "publisher": "Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/moores-law-predicts-the-future-of-integrated-circuits/",
+      "supports": "Moore's 1965 prediction of doubling every year; 1975 revision to doubling every two years; self-fulfilling prophecy that drove the industry; Intel Pentium with nearly 5 million transistors in 1995."
+    },
+    {
+      "title": "1971: Microprocessor Integrates CPU Function onto a Single Chip",
+      "publisher": "Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/microprocessor-integrates-cpu-function-onto-a-single-chip/",
+      "supports": "Intel's 4004 single-chip CPU of 1971 held 2,300 transistors."
+    }
+  ]
+}

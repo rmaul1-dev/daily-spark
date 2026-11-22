@@ -1,0 +1,219 @@
+{
+  "id": "tech-transistors-adult",
+  "topic": "tech",
+  "subject": "transistors",
+  "level": "adult",
+  "title": "The Transistor: Gain, Scale and the Economics of Shrinking",
+  "emoji": "🔌",
+  "summary": "Why a voltage-controlled switch became the most-made object in history, and what happens as Moore's law slows.",
+  "minutes": 8,
+  "date_added": "2026-11-22",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What property of a transistor makes it the building block of both amplifiers and digital logic?",
+      "answer": "Gain: a small input signal controls a much larger one, so the same device can amplify a signal or act as an electrically controlled switch."
+    },
+    {
+      "id": "k2",
+      "prompt": "Why is Moore's law better described as an economic target than a physical law?",
+      "answer": "It is an observed trend in transistors per chip at low cost. The industry set R&D targets to hit it, and rising fab costs now weigh on it."
+    },
+    {
+      "id": "k3",
+      "prompt": "Where do vacuum tubes still beat transistors?",
+      "answer": "In some very high-power, high-frequency uses, like certain broadcast transmitters and satellite amplifiers. Transistors are also more easily damaged by brief electrical surges and by radiation."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🏭",
+      "title": "The most-made thing ever",
+      "text": "Not bricks, nails or paper clips. The most numerously produced artificial object in history is a device almost no one has seen: the MOSFET, a type of transistor. A modern chip carries tens of billions of them, each switching on and off without a single moving part."
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "Roughly how many MOSFETs had been manufactured worldwide by 2018?",
+      "options": [
+        {
+          "text": "About 13 billion"
+        },
+        {
+          "text": "About 13 trillion"
+        },
+        {
+          "text": "About 13 quadrillion"
+        },
+        {
+          "text": "More than 13 sextillion",
+          "correct": true
+        }
+      ],
+      "reveal": "More than 13 sextillion (13 × 10²¹), the most of any artificial object.",
+      "reveal_after": 3
+    },
+    {
+      "type": "idea",
+      "emoji": "🎚️",
+      "title": "Gain is the whole trick",
+      "text": "A transistor uses a small signal on one pair of terminals to control a much larger one on another, a property called gain. In a field-effect transistor, a voltage on the gate controls current between source and drain. Run it in a linear range and it is an amplifier; drive it fully off or fully on and it is a switch. In digital logic, on and off encode 1 and 0, and logic gates use up to about 20 transistors each.",
+      "example": "In an amplifier, a weak input becomes a stronger copy at the output. In a switch, a small control current turns a much larger current, like one lighting a bulb, fully on or off.",
+      "why": {
+        "q": "Why is it useful that the control signal is smaller than what it controls?",
+        "a": "A weak signal can then command a strong one: a faint input becomes a bigger output, or a small control current switches a large load."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🎄",
+      "title": "A failed idea, then a breakthrough",
+      "text": "At Bell Labs, a solid-state group set out to replace unreliable vacuum tubes and mechanical switches in the phone system. William Shockley's 1945 field-effect design failed. John Bardeen suggested electrons on the semiconductor surface might be blocking it. On December 16, 1947, he and Walter Brattain pressed two gold contacts onto germanium and amplified a signal up to 100 times.",
+      "example": "Shockley called the December 23 demonstration \"a magnificent Christmas present.\" The field-effect idea Shockley wanted came later: the MOSFET was developed at Bell Labs between 1955 and 1960."
+    },
+    {
+      "type": "idea",
+      "emoji": "🏭",
+      "title": "Why it won: integration",
+      "text": "Transistors beat tubes on size, power and physical toughness. They need no heater and run on battery-level voltages. For computing, the key edge was integration: tiny MOSFETs can be built by the billions on one chip, as many as 92 billion on a single die (2023). More than 13 sextillion had been made by 2018.",
+      "example": "The trade-off is not total: tubes still win in some high-power, high-frequency jobs like certain TV transmitters and satellite amplifiers. Transistors are also more easily damaged by static and radiation, which is why spacecraft use radiation-hardened chips."
+    },
+    {
+      "type": "idea",
+      "emoji": "📉",
+      "title": "Moore's law: target, not physics",
+      "text": "In 1965 Gordon Moore saw components per chip doubling yearly; in 1975 he revised it to every two years, about 41% a year compounded. It is an empirical trend, not a law of nature. The industry used it to set R&D targets. Since around 2010, progress has run slightly below that pace. Dennard scaling, which kept power density flat as transistors shrank, ended in the 2000s.",
+      "example": "Rock's law is the cost side: the capital cost of a chip fab also rises exponentially. As each doubling costs more, the economics, not just the physics, set the pace.",
+      "why": {
+        "q": "Why would rising fab costs slow a physical trend?",
+        "a": "Each shrink needs new, costlier plants and tools. When the cost of the next step climbs exponentially, money, not just physics, limits how fast it comes."
+      }
+    },
+    {
+      "type": "think",
+      "question": "In 2022, Nvidia's CEO called Moore's law dead while Intel's CEO argued it wasn't. Both run chip companies. How would you judge which claim to trust, and what would count as evidence either way?",
+      "nudges": [
+        "What does each company sell, and how does the claim help it?",
+        "Would you measure transistor counts, cost per transistor, or performance per dollar?",
+        "Can computing keep improving if transistor density stalls?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "A small signal into a transistor controls a much larger one. What is this property called?",
+          "options": [
+            {
+              "text": "Gain",
+              "correct": true,
+              "why": "Yes. A small input controls a larger output."
+            },
+            {
+              "text": "Resistance",
+              "correct": false,
+              "why": "Resistors only reduce a signal. Gain is what lets a transistor boost it."
+            },
+            {
+              "text": "Capacitance",
+              "correct": false,
+              "why": "Capacitance stores charge but does not amplify. Gain is the key property."
+            },
+            {
+              "text": "Insulation",
+              "correct": false,
+              "why": "The gate is insulated, but insulation alone doesn't amplify. Gain does."
+            }
+          ]
+        },
+        {
+          "q": "Doubling every two years is about 41% compound growth a year. Starting at 1 billion transistors, roughly how many after 10 years?",
+          "options": [
+            {
+              "text": "About 32 billion",
+              "correct": true,
+              "why": "Right. 10 years is 5 doublings: 2⁵ = 32, and 1.41¹⁰ ≈ 31, about the same."
+            },
+            {
+              "text": "About 5.1 billion",
+              "correct": false,
+              "why": "That is 41% simple growth (1 + 10 × 0.41). Compounding gives about 32 billion."
+            },
+            {
+              "text": "About 11 billion",
+              "correct": false,
+              "why": "That adds 1 billion a year. Growth compounds: 5 doublings make 2⁵ = 32 billion."
+            },
+            {
+              "text": "About 1,000 billion",
+              "correct": false,
+              "why": "That would be 10 doublings (2¹⁰ ≈ 1,000), one a year. At one every two years it's 5."
+            }
+          ]
+        },
+        {
+          "q": "Which statement best describes Moore's law?",
+          "options": [
+            {
+              "text": "An empirical trend the industry used as an R&D target",
+              "correct": true,
+              "why": "Exactly. It describes and then helped drive progress, which is why it can slow."
+            },
+            {
+              "text": "A law of physics like conservation of energy",
+              "correct": false,
+              "why": "Despite the name, it is an observation, not a physical law."
+            },
+            {
+              "text": "A rule that chip prices fall by half every year",
+              "correct": false,
+              "why": "It is about transistor counts per chip at low cost, not a price rule."
+            },
+            {
+              "text": "A government standard for chip makers",
+              "correct": false,
+              "why": "No regulator set it. It began as Moore's 1965 forecast in Electronics magazine."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "A transistor matters because…",
+        "Transistors beat vacuum tubes mostly because…",
+        "Moore's law is slowing because…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "WhNyURBiJcU",
+    "title": "How transistors work - Gokul J. Krishnan",
+    "channel": "TED-Ed",
+    "duration_sec": 293,
+    "why": "Five clear minutes from Boolean logic and vacuum-tube triodes to the p-n junction, a good mechanical picture to pair with the economics here."
+  },
+  "sources": [
+    {
+      "title": "Transistor",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Transistor",
+      "supports": "Gain and the amplifier/switch roles; FET gate/source/drain; logic gates of up to about 20 transistors; MOSFETs the most numerously produced artificial objects, more than 13 sextillion by 2018; up to 92 billion transistors on a die (2023); MOSFET invented at Bell Labs 1955–1960; advantages over tubes (no heater, size, low voltage, ruggedness, integration); tube advantages at high power/frequency (TV transmitters, satellite traveling-wave tubes); transistor sensitivity to electrostatic discharge and radiation, radiation-hardened chips for spacecraft."
+    },
+    {
+      "title": "1947: Invention of the Point-Contact Transistor",
+      "publisher": "Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
+      "supports": "Bell Labs solid-state group aimed to replace unreliable tubes and electromechanical switches; Shockley's 1945 field-effect device failed; Bardeen's surface-states idea; December 16, 1947 amplifier with two gold contacts on germanium, gain up to 100; December 23 demonstration and Shockley's quote."
+    },
+    {
+      "title": "Moore's law",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Moore%27s_law",
+      "supports": "1965 yearly doubling and 1975 revision to two years (41% CAGR); empirical relationship, not a scientific law; used to set R&D targets; slowed slightly below the pace since around 2010; Dennard scaling ended in the 2000s; Rock's law of exponentially rising fab capital cost; 2022 Huang vs Gelsinger views; 1965 Electronics article."
+    }
+  ]
+}
