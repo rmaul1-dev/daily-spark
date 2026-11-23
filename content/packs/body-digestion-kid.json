@@ -1,0 +1,233 @@
+{
+  "id": "body-digestion-kid",
+  "topic": "body",
+  "subject": "digestion",
+  "level": "kid",
+  "title": "The Amazing Food Tube",
+  "emoji": "🍎",
+  "summary": "Follow your lunch on its trip from your mouth to your stomach and through your intestines.",
+  "minutes": 6,
+  "date_added": "2026-11-23",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "How does food move along your food tube?",
+      "answer": "Muscles in the walls squeeze in waves. The muscle behind the food squeezes, and the muscle in front relaxes.",
+      "options": [
+        {
+          "text": "Muscles squeeze it along in waves",
+          "correct": true
+        },
+        {
+          "text": "It just falls down because of gravity"
+        },
+        {
+          "text": "Your teeth push it all the way down"
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "What do the tiny fingers called villi in your small intestine do?",
+      "answer": "They soak up the tiny food parts your body needs. Then your blood carries them all over your body.",
+      "options": [
+        {
+          "text": "They soak up food parts into your blood",
+          "correct": true
+        },
+        {
+          "text": "They chew food into small bits"
+        },
+        {
+          "text": "They make spit"
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "What is the big job of your large intestine?",
+      "answer": "It takes water out of the leftovers. What is left becomes poop.",
+      "options": [
+        {
+          "text": "It takes water out of the leftovers",
+          "correct": true
+        },
+        {
+          "text": "It makes stomach acid"
+        },
+        {
+          "text": "It sends food back up to the mouth"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🥧",
+      "title": "Try this",
+      "text": "Close your eyes. Think about a warm slice of your favorite pie, or a pizza fresh from the oven. Is your mouth getting wet? Just thinking about food makes spit. Your body is getting ready to eat before you take a bite!"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "Your food travels through one long tube. In a grown-up, how long do you think that tube is?",
+      "options": [
+        {
+          "text": "About 3 feet"
+        },
+        {
+          "text": "About 30 feet",
+          "correct": true
+        },
+        {
+          "text": "About 300 feet"
+        }
+      ],
+      "reveal": "About 30 feet (9 meters) in a grown-up. That's much longer than you are tall!",
+      "reveal_after": 2
+    },
+    {
+      "type": "idea",
+      "emoji": "😋",
+      "title": "It starts in your mouth",
+      "text": "Your teeth tear and chop your food. Spit makes the food wet so it is easy to swallow. Spit also has a helper inside called an enzyme. It starts to break down starch, like the starch in bread.",
+      "example": "When you bite a sandwich, your teeth and your spit are both at work before you swallow."
+    },
+    {
+      "type": "idea",
+      "emoji": "🌊",
+      "title": "Squeeze waves",
+      "text": "Your food tube is about 30 feet long in a grown-up! When you swallow, a tiny flap covers your windpipe so you don't choke. Then muscles take over. The muscle behind the food squeezes. The muscle in front relaxes. Wave after wave, the food moves along.",
+      "example": "It's like squeezing toothpaste up a tube from the bottom. You don't even have to think about it.",
+      "why": {
+        "q": "Why does the muscle in front of the food relax?",
+        "a": "It opens the way, so the squeeze from behind can push the food forward."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🧪",
+      "title": "The stomach mixer",
+      "text": "Your stomach is a strong bag of muscle. It churns and mixes food with juices that have acid in them. The food turns into a thick liquid. Your stomach has a tough lining, so the acid does not hurt it.",
+      "example": "Think of a blender with special juice in it. Your lunch goes in lumpy and comes out like a thick soup."
+    },
+    {
+      "type": "idea",
+      "emoji": "🔬",
+      "title": "Tiny fingers soak it up",
+      "text": "Next is the small intestine. It is called small because it is thin, but it is much longer than the large intestine! Juices from the liver and pancreas help break food down. Millions of tiny fingers called villi soak up the food parts. Your blood takes them all over your body.",
+      "example": "The food you ate at lunch helps give your legs energy at soccer practice."
+    },
+    {
+      "type": "idea",
+      "emoji": "🦠",
+      "title": "The last stop",
+      "text": "Leftovers move into the large intestine. Its big job is to take water out. Lots of tiny helpful bacteria live there too. They help break down the last bits of food. What your body can't use becomes poop.",
+      "example": "Bacteria in your large intestine even make vitamin K, something your body needs."
+    },
+    {
+      "type": "think",
+      "question": "Your body does all of this without you thinking about it. Why do you think it's helpful that you don't have to tell your stomach what to do?",
+      "nudges": [
+        "What would happen if you forgot?",
+        "What else does your body do on its own?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "What does spit do?",
+          "options": [
+            {
+              "text": "It makes food wet and starts to break down starch",
+              "correct": true,
+              "why": "Yes! Spit helps you swallow, and its enzyme gets to work on starch."
+            },
+            {
+              "text": "It soaks up food into your blood",
+              "correct": false,
+              "why": "That job happens later, in the small intestine."
+            },
+            {
+              "text": "It turns food into poop",
+              "correct": false,
+              "why": "That happens at the very end, in the large intestine."
+            }
+          ]
+        },
+        {
+          "q": "Why is the small intestine called small?",
+          "options": [
+            {
+              "text": "Because it is thin",
+              "correct": true,
+              "why": "Right. It is thin, but it is much longer than the large intestine."
+            },
+            {
+              "text": "Because it is short",
+              "correct": false,
+              "why": "It's actually much longer than the large intestine. It's just thin."
+            },
+            {
+              "text": "Because it only takes small foods",
+              "correct": false,
+              "why": "It handles all your food. The name is about how thin it is."
+            }
+          ]
+        },
+        {
+          "q": "What does the stomach do?",
+          "options": [
+            {
+              "text": "It churns food with juices that have acid",
+              "correct": true,
+              "why": "Yes. It mixes food into a thick liquid."
+            },
+            {
+              "text": "It chews food with teeth",
+              "correct": false,
+              "why": "Your teeth are in your mouth. Your stomach mixes and churns."
+            },
+            {
+              "text": "It takes water out of leftovers",
+              "correct": false,
+              "why": "That's the large intestine's job."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "My food goes on a long trip through…",
+        "Muscles move food by…",
+        "The small intestine soaks up food with…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "VwrsL-lCZYo",
+    "title": "How the Digestive System Works",
+    "channel": "Nemours KidsHealth",
+    "duration_sec": 308,
+    "why": "Chloe and Nurb take a silly ride from the mouth to the stomach and intestines, showing spit, stomach juices, bile and the large intestine's job."
+  },
+  "sources": [
+    {
+      "title": "Digestive System",
+      "publisher": "Nemours KidsHealth",
+      "url": "https://kidshealth.org/en/parents/digestive-system.html",
+      "supports": "Smelling or thinking about food starts saliva; teeth tear and chop and saliva moistens food; amylase in saliva starts breaking down starches; the epiglottis closes over the windpipe to prevent choking; peristalsis moves food; adult digestive tract about 30 feet (9 meters); stomach churns food with acid and enzymes into thick liquid (chyme) and has a tough lining; small intestine is called small because of width, not length, and is much longer than the large intestine; millions of villi absorb nutrients into the blood; liver makes bile, pancreas makes enzymes; large intestine's main job is removing water to form poop; bacteria help digest remaining food."
+    },
+    {
+      "title": "Your Digestive System & How it Works",
+      "publisher": "NIDDK (National Institutes of Health)",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+      "supports": "Muscle behind the food squeezes it forward while muscle in front relaxes; swallowing becomes automatic; bile and pancreatic juice help break down food; nutrients carried by the blood to the body; bacteria in the large intestine help break down remaining nutrients and make vitamin K; waste becomes stool."
+    }
+  ]
+}

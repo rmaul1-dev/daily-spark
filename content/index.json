@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-22",
+ "updated": "2026-11-23",
  "topics": [
   {
    "id": "history",
@@ -634,6 +634,17 @@
     "kid": "tech-transistors-kid"
    },
    "dinner_question": "Billions of tiny switches, each only able to say on or off, add up to games, music and video calls. What is something big in our family that is really made of lots of small, simple things done over and over?"
+  },
+  {
+   "date": "2026-12-01",
+   "topic": "body",
+   "title": "Digestion: your food's long trip",
+   "packs": {
+    "adult": "body-digestion-adult",
+    "teen": "body-digestion-teen",
+    "kid": "body-digestion-kid"
+   },
+   "dinner_question": "Your body digests dinner without you ever thinking about it. If you could watch just one stop on your food's trip, from mouth to stomach to intestines, which would you pick and what do you think you'd see?"
   }
  ],
  "series": [
@@ -3060,6 +3071,45 @@
    "summary": "From sliding filaments to ATP-driven cross-bridges: how muscle turns chemistry into force and heat, and why the field took years to believe it.",
    "minutes": 8,
    "date_added": "2026-11-15",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "body-digestion-kid",
+   "topic": "body",
+   "level": "kid",
+   "title": "The Amazing Food Tube",
+   "emoji": "🍎",
+   "subject": "digestion",
+   "summary": "Follow your lunch on its trip from your mouth to your stomach and through your intestines.",
+   "minutes": 6,
+   "date_added": "2026-11-23",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "body-digestion-teen",
+   "topic": "body",
+   "level": "teen",
+   "title": "The Disassembly Line in Your Gut",
+   "emoji": "🏭",
+   "subject": "digestion",
+   "summary": "How your body takes food apart into molecules small enough to use, and how a tube packs a surface the size of half a badminton court.",
+   "minutes": 7,
+   "date_added": "2026-11-23",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "body-digestion-adult",
+   "topic": "body",
+   "level": "adult",
+   "title": "Digestion: A 32-Square-Meter Border Run by a Second Brain",
+   "emoji": "🧬",
+   "subject": "digestion",
+   "summary": "Digestion as engineering: chemical disassembly, propulsion, absorption geometry, an immune frontier, and a gut nervous system that can run on its own.",
+   "minutes": 8,
+   "date_added": "2026-11-23",
    "cards": 10,
    "keys_count": 3
   },

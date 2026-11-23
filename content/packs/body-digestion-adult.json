@@ -1,0 +1,214 @@
+{
+  "id": "body-digestion-adult",
+  "topic": "body",
+  "subject": "digestion",
+  "level": "adult",
+  "title": "Digestion: A 32-Square-Meter Border Run by a Second Brain",
+  "emoji": "🧬",
+  "summary": "Digestion as engineering: chemical disassembly, propulsion, absorption geometry, an immune frontier, and a gut nervous system that can run on its own.",
+  "minutes": 8,
+  "date_added": "2026-11-23",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What is digestion ultimately optimizing for, and how does it get there?",
+      "answer": "Reducing food to absorbable units (amino acids, fatty acids and glycerol, simple sugars) using motion plus chemistry: acid, bile and enzymes."
+    },
+    {
+      "id": "k2",
+      "prompt": "What trade-off comes with the gut's huge absorptive surface?",
+      "answer": "About 32 m² (15× the skin) maximizes absorption but is a vast exposure to pathogens, so it needs a mucosal barrier and extensive gut immune tissue."
+    },
+    {
+      "id": "k3",
+      "prompt": "What is the enteric nervous system and why does it matter?",
+      "answer": "About 500 million neurons in the gut wall that control motility and secretion locally and can operate independently of the brain."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🗺️",
+      "title": "Your largest border is inside you",
+      "text": "The lining of your digestive tract is estimated at about 32 square meters, roughly half a badminton court and more than fifteen times the exposed surface of your skin. Your biggest interface with the outside world isn't your skin; it's your gut. And the neural network that runs it day to day sits in the gut wall itself."
+    },
+    {
+      "type": "predict",
+      "mode": "estimate",
+      "question": "The enteric nervous system, the mesh of neurons in your gut wall, is about how many million neurons?",
+      "estimate": {
+        "min": 0,
+        "max": 1000,
+        "step": 10,
+        "unit": "million",
+        "answer": 500
+      },
+      "reveal": "About 500 million: roughly five times the neurons in the spinal cord, though only about 0.5% of the brain's.",
+      "reveal_after": 5
+    },
+    {
+      "type": "idea",
+      "emoji": "🧩",
+      "title": "The objective: absorbable units",
+      "text": "Every part of the system either moves food, breaks it down, or both. The target is molecules small enough to absorb: proteins into amino acids, fats into fatty acids and glycerol, carbohydrates into simple sugars. Labor is divided: saliva's enzyme starts on starch, the stomach's acid and enzymes on protein, bile on fats. The pancreas supplies enzymes for all three, and the small intestine's own juice completes the job.",
+      "example": "Bile is made by the liver but stored in the gallbladder between meals, then squeezed into the small intestine when you eat: a buffer matching supply to bursty demand.",
+      "why": {
+        "q": "Why would the system route so much through the pancreas?",
+        "a": "Its juice carries enzymes for carbohydrates, fats and proteins, so one delivery into the small intestine covers all three macronutrients."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🌊",
+      "title": "Propulsion and one-way valves",
+      "text": "Food moves by peristalsis: the muscle behind the bolus contracts while the muscle ahead relaxes. You start a swallow; then the process becomes automatic. Ring-shaped sphincters act as valves: the lower esophageal sphincter relaxes to admit food and usually stays closed to prevent backflow. The stomach meters out its contents, chyme, slowly rather than dumping it.",
+      "example": "Next, muscles of the small intestine mix chyme with juices from the pancreas, liver and intestine and push the mixture forward."
+    },
+    {
+      "type": "idea",
+      "emoji": "📐",
+      "title": "Absorption geometry and routing",
+      "text": "The small intestine, about 6–7 m long, absorbs most nutrients; folds and villi multiply its surface. Then routing differs: simple sugars, amino acids, glycerol and some vitamins and salts go by blood to the liver, which stores, processes and releases them as needed. Fatty acids and some vitamins are absorbed by the lymph system instead.",
+      "example": "The liver functions like a receiving dock: absorbed sugars and amino acids are stored or processed before the rest of the body gets them."
+    },
+    {
+      "type": "idea",
+      "emoji": "🛡️",
+      "title": "The trade-off: exposure",
+      "text": "More surface means more absorption, but also more exposure. With an area over fifteen times the skin's, the gut relies on an intestinal mucosal barrier and extensive gut-associated lymphoid tissue to keep pathogens out of blood and lymph. It also outsources work: microbes in the large intestine break down molecules we can't digest alone, and some make vitamin K.",
+      "example": "Same design tension as any open network: maximizing throughput at the edge raises the security burden at the edge."
+    },
+    {
+      "type": "idea",
+      "emoji": "🧠",
+      "title": "A second brain, locally in charge",
+      "text": "Hormones from stomach and intestinal cells trigger digestive juices and send hunger and fullness signals to the brain. The enteric nervous system, about 500 million neurons in the gut wall, releases substances when food stretches the wall to speed up or delay movement and secretion. It can operate independently of the brain and spinal cord; studies show it still works with the vagus nerve cut.",
+      "example": "The brain still sets the stage: seeing or smelling food signals your salivary glands to make your mouth water."
+    },
+    {
+      "type": "think",
+      "question": "The gut handles much of its operations locally and talks to the brain about only some of them. Where in your work or investing does decentralized control beat central control, and what does it cost you in visibility?",
+      "nudges": [
+        "What decisions need fast local feedback?",
+        "What would the brain gain or lose by micromanaging digestion?",
+        "When should a local system escalate?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Someone has their gallbladder removed. What most directly changes, given what the gallbladder does?",
+          "options": [
+            {
+              "text": "Bile can no longer be stored between meals and released in a burst",
+              "correct": true,
+              "why": "Right. The liver still makes bile; the gallbladder's job is storage and timed release."
+            },
+            {
+              "text": "The body can no longer make bile",
+              "correct": false,
+              "why": "The liver makes bile; the gallbladder only stores it."
+            },
+            {
+              "text": "Protein digestion stops",
+              "correct": false,
+              "why": "Protein is handled by stomach acid and enzymes and by pancreatic enzymes."
+            },
+            {
+              "text": "Peristalsis stops",
+              "correct": false,
+              "why": "Peristalsis comes from the gut's muscle layers, not the gallbladder."
+            }
+          ]
+        },
+        {
+          "q": "Why is the gut's large surface area both an asset and a liability?",
+          "options": [
+            {
+              "text": "It maximizes absorption but creates a huge exposure that needs immune defense",
+              "correct": true,
+              "why": "Exactly. About 32 m² of interface needs a barrier and gut immune tissue."
+            },
+            {
+              "text": "It speeds digestion but makes food move backward",
+              "correct": false,
+              "why": "Sphincters and peristalsis handle direction; area isn't the issue."
+            },
+            {
+              "text": "It stores bile but uses too much energy",
+              "correct": false,
+              "why": "Surface area is about absorption, not bile storage."
+            },
+            {
+              "text": "It's only an asset; there's no downside",
+              "correct": false,
+              "why": "The source points to the exposure: more surface means more contact with pathogens."
+            }
+          ]
+        },
+        {
+          "q": "Which evidence best supports calling the enteric nervous system a 'second brain'?",
+          "options": [
+            {
+              "text": "It can still operate with the vagus nerve cut",
+              "correct": true,
+              "why": "Yes. Working without a key nerve link to the brain shows real local control."
+            },
+            {
+              "text": "It has more neurons than the brain",
+              "correct": false,
+              "why": "About 500 million is roughly 0.5% of the brain's count."
+            },
+            {
+              "text": "It produces bile",
+              "correct": false,
+              "why": "The liver produces bile."
+            },
+            {
+              "text": "It is located in the skull",
+              "correct": false,
+              "why": "It's embedded in the gut wall, from esophagus to anus."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Digestion is really about turning food into…",
+        "The gut's huge surface is a trade-off because…",
+        "The gut has its own nervous system that…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "yIoTRGfcMqM",
+    "title": "Digestive System, Part 1: Crash Course Anatomy & Physiology #33",
+    "channel": "CrashCourse",
+    "duration_sec": 665,
+    "why": "Crash Course frames digestion as a disassembly line: polymers to monomers, the tract's tissue layers, peristalsis, and mechanical versus chemical breakdown."
+  },
+  "sources": [
+    {
+      "title": "Your Digestive System & How it Works",
+      "publisher": "NIDDK (National Institutes of Health)",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+      "supports": "Organs move food, break it down, or both; nutrients broken into amino acids, fatty acids and glycerol, simple sugars; saliva enzyme on starches; stomach acid and enzymes; pancreatic enzymes for carbohydrates, fats and proteins; liver makes bile, gallbladder stores it between meals and squeezes it into the small intestine; small intestine juice completes breakdown; peristalsis mechanism; swallowing becomes automatic; lower esophageal sphincter relaxes for food and usually stays closed; stomach slowly empties chyme; small intestine absorbs most nutrients; blood carries simple sugars, amino acids, glycerol, some vitamins and salts to the liver, which stores, processes and delivers them; lymph absorbs fatty acids and vitamins; large-intestine bacteria make vitamin K; hormones trigger juices and signal hunger/fullness; seeing or smelling food makes salivary glands work; enteric nervous system releases substances when food stretches the wall to speed up or delay movement and juice production."
+    },
+    {
+      "title": "Gastrointestinal tract",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gastrointestinal_tract",
+      "supports": "Small intestine about 6 to 7 m long; jejunum circular folds and villi increase surface area; digestive tract surface area about 32 square meters, half a badminton court, more than fifteen times the skin's exposed surface; intestinal mucosal barrier and gut-associated lymphoid tissue keep pathogens out of blood and lymph; large-intestine microbes break down molecules the body can't process alone."
+    },
+    {
+      "title": "Enteric nervous system",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Enteric_nervous_system",
+      "supports": "ENS is a mesh of neurons governing gut motility and secretion, often called the 'second brain'; can operate independently of brain and spinal cord; operable with a severed vagus nerve; about 500 million neurons, 0.5% of the brain's, five times the spinal cord's 100 million; embedded in the gut lining from esophagus to anus."
+    }
+  ]
+}

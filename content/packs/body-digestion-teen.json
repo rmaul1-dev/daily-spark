@@ -1,0 +1,222 @@
+{
+  "id": "body-digestion-teen",
+  "topic": "body",
+  "subject": "digestion",
+  "level": "teen",
+  "title": "The Disassembly Line in Your Gut",
+  "emoji": "🏭",
+  "summary": "How your body takes food apart into molecules small enough to use, and how a tube packs a surface the size of half a badminton court.",
+  "minutes": 7,
+  "date_added": "2026-11-23",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "Why does your body have to break food down before it can use it?",
+      "answer": "Only small parts can be absorbed: proteins into amino acids, fats into fatty acids and glycerol, carbohydrates into simple sugars."
+    },
+    {
+      "id": "k2",
+      "prompt": "How does peristalsis move food through the GI tract?",
+      "answer": "The muscle behind the food contracts and squeezes it forward while the muscle in front relaxes to let it move."
+    },
+    {
+      "id": "k3",
+      "prompt": "Why do the folds and villi of the small intestine matter?",
+      "answer": "They hugely increase the surface area for absorbing nutrients, which is where most nutrients enter the blood."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🏸",
+      "title": "Half a court inside you",
+      "text": "The inner surface of your digestive tract is estimated at about 32 square meters, roughly half a badminton court. That's more than fifteen times the exposed surface of your skin. Yet all of it fits inside your torso. How do you pack that much surface into a space that small?"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "How do you think the gut fits about 32 square meters of surface inside your body?",
+      "options": [
+        {
+          "text": "It's mostly one long, smooth, straight pipe"
+        },
+        {
+          "text": "Folds covered in millions of tiny finger-like villi",
+          "correct": true
+        },
+        {
+          "text": "It inflates like a balloon after each meal"
+        }
+      ],
+      "reveal": "Folds plus millions of microscopic, finger-like villi. Wrinkling a surface multiplies its area without taking more space.",
+      "reveal_after": 4
+    },
+    {
+      "type": "idea",
+      "emoji": "🧱",
+      "title": "Take it apart to rebuild",
+      "text": "Your cells can't absorb a chunk of chicken or a slice of bread. Digestion breaks nutrients into parts small enough to absorb: proteins into amino acids, fats into fatty acids and glycerol, and carbohydrates into simple sugars. Your body then uses those parts for energy, growth and cell repair.",
+      "example": "Think of a LEGO set: you can't turn someone else's spaceship into your own castle until you break it back into bricks.",
+      "why": {
+        "q": "Why not just absorb proteins whole?",
+        "a": "They're too large to absorb. Broken into amino acids, they can be absorbed and used to build what your body needs."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "⚙️",
+      "title": "Two tools: motion and chemistry",
+      "text": "The gut breaks food down two ways. Motion: chewing, squeezing and mixing. Chemistry: digestive juices. An enzyme in saliva starts on starches. Stomach acid and enzymes go after proteins. The pancreas sends enzymes for carbs, fats and proteins, and bile from the liver helps digest fats.",
+      "example": "Bile is made in the liver and stored in the gallbladder between meals. When you eat, the gallbladder squeezes it into the small intestine."
+    },
+    {
+      "type": "idea",
+      "emoji": "🌊",
+      "title": "Peristalsis: the squeeze wave",
+      "text": "The hollow organs of your GI tract have muscle in their walls. In peristalsis, the muscle behind the food contracts and pushes it forward while the muscle in front relaxes. Swallowing starts on purpose, then becomes automatic. A ring of muscle at the bottom of the esophagus, a sphincter, usually stays shut so stomach contents don't flow back up.",
+      "example": "The stomach doesn't dump everything at once; it slowly empties a thick liquid called chyme into the small intestine."
+    },
+    {
+      "type": "idea",
+      "emoji": "🔬",
+      "title": "Surface area wins",
+      "text": "The small intestine absorbs most of the nutrients in your food. It's called small for its width, not its length; it's much longer than the large intestine. Folds and millions of microscopic villi on its inner wall multiply its surface. In all, the tract's lining is about 32 square meters. The trade-off: that much exposure needs strong immune defenses.",
+      "example": "A crumpled sheet of paper and a flat one have the same area, but the crumpled one takes up far less space.",
+      "examples_by_interest": {
+        "business": "Say two shops rent the same floor space. One lines its walls with shelves from floor to ceiling. It has far more display area in the same footprint. Villi do the same for absorption."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🦠",
+      "title": "The support crew",
+      "text": "Digestion isn't only organs. Hormones from cells lining your stomach and small intestine tell your body when to make digestive juices and signal your brain that you're hungry or full. Bacteria in your large intestine break down leftover nutrients and make vitamin K. Meanwhile the large intestine pulls water out, turning waste into stool.",
+      "example": "When you smell food, your brain makes your mouth water to get ready to eat. That's the nervous system joining in."
+    },
+    {
+      "type": "think",
+      "question": "Your gut runs on teamwork among organs, nerves, hormones and microbes living inside you. If you were designing a system like this from scratch, which job would you most want a backup for, and why?",
+      "nudges": [
+        "Which step would cause the most trouble if it stopped?",
+        "Is it better to have one organ do a lot, or many organs share the work?",
+        "How do microbes help even though they aren't 'you'?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "A meal is mostly fat. Which two digestive juices matter most for breaking it down?",
+          "options": [
+            {
+              "text": "Bile and pancreatic juice",
+              "correct": true,
+              "why": "Yes. Bile helps digest fats, and pancreatic enzymes break fats down too."
+            },
+            {
+              "text": "Saliva and stomach acid",
+              "correct": false,
+              "why": "Saliva works on starches and stomach acid helps with proteins."
+            },
+            {
+              "text": "Saliva and bile",
+              "correct": false,
+              "why": "Bile is right, but saliva's enzyme works on starches, not fats."
+            },
+            {
+              "text": "Stomach acid only",
+              "correct": false,
+              "why": "The stomach's acid and enzymes mainly target proteins."
+            }
+          ]
+        },
+        {
+          "q": "Peristalsis can push food along because…",
+          "options": [
+            {
+              "text": "Muscle behind the food contracts while muscle in front relaxes",
+              "correct": true,
+              "why": "Right. That coordinated squeeze-and-open moves food forward."
+            },
+            {
+              "text": "Gravity pulls food down",
+              "correct": false,
+              "why": "Gravity isn't the mechanism; muscles in the walls do the pushing."
+            },
+            {
+              "text": "The stomach sucks food in",
+              "correct": false,
+              "why": "The stomach mixes food; it's the wave of contractions that moves it."
+            },
+            {
+              "text": "Bacteria push it",
+              "correct": false,
+              "why": "Bacteria help break down food, but muscles move it."
+            }
+          ]
+        },
+        {
+          "q": "Why does the small intestine have villi?",
+          "options": [
+            {
+              "text": "To massively increase the surface area for absorption",
+              "correct": true,
+              "why": "Exactly. More surface means more nutrients absorbed into the blood."
+            },
+            {
+              "text": "To chew food into smaller pieces",
+              "correct": false,
+              "why": "Chewing happens in the mouth. Villi absorb."
+            },
+            {
+              "text": "To store bile",
+              "correct": false,
+              "why": "The gallbladder stores bile."
+            },
+            {
+              "text": "To make the intestine shorter",
+              "correct": false,
+              "why": "Villi add surface area; they don't change the intestine's length."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Digestion breaks food into…",
+        "Food moves through the gut by…",
+        "The small intestine absorbs so much because…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "Og5xAdC8EUI",
+    "title": "How your digestive system works - Emma Bryce",
+    "channel": "TED-Ed",
+    "duration_sec": 297,
+    "why": "A five-minute TED-Ed tour of the whole journey: saliva, peristalsis, stomach acid, bile, villi and the half-a-badminton-court surface area."
+  },
+  "sources": [
+    {
+      "title": "Your Digestive System & How it Works",
+      "publisher": "NIDDK (National Institutes of Health)",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+      "supports": "Nutrients broken into amino acids, fatty acids and glycerol, and simple sugars, used for energy, growth and cell repair; digestion by motion (chewing, squeezing, mixing) and juices; saliva enzyme starts on starches; stomach acid and enzymes, proteins; pancreatic enzymes for carbohydrates, fats and proteins; bile helps digest fats, stored in the gallbladder and squeezed into the small intestine; peristalsis mechanism; swallowing becomes automatic; lower esophageal sphincter usually stays closed to prevent backflow; stomach slowly empties chyme; small intestine absorbs most nutrients; hormones control juices and signal hunger/fullness; smelling food makes the mouth water; large-intestine bacteria break down remaining nutrients and make vitamin K; large intestine absorbs water and waste becomes stool."
+    },
+    {
+      "title": "Digestive System",
+      "publisher": "Nemours KidsHealth",
+      "url": "https://kidshealth.org/en/parents/digestive-system.html",
+      "supports": "Small intestine is called small because of its width, not its length, and is much longer than the large intestine; its inner wall is covered with millions of microscopic finger-like villi that absorb nutrients into the blood."
+    },
+    {
+      "title": "Gastrointestinal tract",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gastrointestinal_tract",
+      "supports": "Surface area of the digestive tract estimated at about 32 square meters, about half a badminton court, more than fifteen times the exposed surface of the skin, with immune components protecting against pathogens."
+    }
+  ]
+}
