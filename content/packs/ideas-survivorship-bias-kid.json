@@ -1,0 +1,225 @@
+{
+  "topic": "ideas",
+  "subject": "survivorship-bias",
+  "date_added": "2026-11-24",
+  "id": "ideas-survivorship-bias-kid",
+  "level": "kid",
+  "title": "The Planes That Didn't Come Back",
+  "emoji": "✈️",
+  "summary": "Why looking only at the winners can fool you, and how to spot what is missing.",
+  "minutes": 6,
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What is survivorship bias?",
+      "answer": "It is a mistake. You look only at the ones that made it, and forget the ones that did not.",
+      "options": [
+        {
+          "text": "Looking only at the ones that made it and forgetting the rest",
+          "correct": true
+        },
+        {
+          "text": "Counting every single one, winners and losers"
+        },
+        {
+          "text": "Guessing without looking at any facts"
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "Why did Abraham Wald say to protect the parts of the planes with few holes?",
+      "answer": "Planes hit in those spots often did not make it back. So those holes were missing from the count.",
+      "options": [
+        {
+          "text": "Planes hit there often did not make it back to be counted",
+          "correct": true
+        },
+        {
+          "text": "Those parts were the lightest"
+        },
+        {
+          "text": "Holes in those parts were easy to fix"
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "What is a good question to ask about a success story?",
+      "answer": "Who tried the same thing and did not make it? We often never hear about them.",
+      "options": [
+        {
+          "text": "Who tried the same thing and did not make it?",
+          "correct": true
+        },
+        {
+          "text": "How famous is the winner now?"
+        },
+        {
+          "text": "Did the winner like the color blue?"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🖼️",
+      "title": "The missing pictures",
+      "text": "Long ago, a thinker named Diagoras was shown some paintings. Each one showed people saved from a shipwreck. People said this proved the gods kept them safe. Diagoras asked a simple question. Where are the pictures of all the people who were not saved?"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "A 2013 study looked at music artists on social media. How many out of 100 do you think were still undiscovered?",
+      "options": [
+        {
+          "text": "About 10 out of 100"
+        },
+        {
+          "text": "About 50 out of 100"
+        },
+        {
+          "text": "About 91 out of 100",
+          "correct": true
+        }
+      ],
+      "reveal": "About 91 out of 100 were undiscovered. Only about 1 in 100 was a big star.",
+      "reveal_after": 3
+    },
+    {
+      "type": "idea",
+      "emoji": "🔍",
+      "title": "Only seeing the winners",
+      "text": "Survivorship bias is a thinking mistake. It happens when you look only at the ones that made it through. The ones that did not make it are hidden, so you forget them. Then you can get the wrong idea.",
+      "example": "Diagoras saw only pictures of people who were saved. The people who were not saved had no pictures. He said there were many more of them.",
+      "why": {
+        "q": "Why could the paintings fool people?",
+        "a": "Only the saved people got pictures. The lost people were missing, and Diagoras said they were the bigger group."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🛩️",
+      "title": "Holes in the planes",
+      "text": "In World War II, planes came back from battle with holes. Military leaders wanted to add armor where they saw the most holes. A math expert named Abraham Wald saw a problem. Planes hit in the weakest spots often did not make it back, so those holes were never counted!",
+      "why": {
+        "q": "Why were there so few holes in the weak spots of the planes that came back?",
+        "a": "Planes hit in those spots often did not make it back. So the weak spots looked safe, but they were not."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🎤",
+      "title": "The stars you never hear about",
+      "text": "We hear a lot about famous singers. But a 2013 study found that about 91 out of 100 music artists on social media were undiscovered. Only about 1 in 100 were big stars. Most people who try are never seen. So the stars alone don't tell the whole story."
+    },
+    {
+      "type": "idea",
+      "emoji": "❓",
+      "title": "Ask: who is missing?",
+      "text": "Here is a good habit. When you hear a success story, ask who tried the same thing and did not make it. You often won't hear from them, but they still count. Asking helps you see the whole picture.",
+      "example": "Say you ask only the kids who stayed on the swim team if practice is fun. They will mostly say yes! The kids who quit are not there to answer.",
+      "examples_by_interest": {
+        "soccer": "Say you ask only the kids who stayed on the soccer team if drills are fun. They will mostly say yes! The kids who quit are not there to answer.",
+        "gaming": "Say you read reviews only from players who finished a very hard game. They loved it! The players who gave up early may never have written a review."
+      }
+    },
+    {
+      "type": "think",
+      "question": "Think of a time someone said, \"I did it, so you can too!\" Who might have tried the same thing and not made it? How could you find out?",
+      "nudges": [
+        "Think about sports, music, games or business.",
+        "Where could you find the people who did not make it?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "What is survivorship bias?",
+          "options": [
+            {
+              "text": "Looking only at the ones that made it",
+              "correct": true,
+              "why": "Yes! The ones that didn't make it get forgotten."
+            },
+            {
+              "text": "Counting everyone who tried",
+              "correct": false,
+              "why": "Not quite. Counting everyone is how you avoid it."
+            },
+            {
+              "text": "Asking lots of questions",
+              "correct": false,
+              "why": "Not quite. Asking questions helps you avoid it."
+            }
+          ]
+        },
+        {
+          "q": "Planes came back with few holes in some spots. What did Abraham Wald figure out?",
+          "options": [
+            {
+              "text": "Planes hit in those spots often did not make it back",
+              "correct": true,
+              "why": "Right! The missing planes were hiding the real danger."
+            },
+            {
+              "text": "Those spots never got hit",
+              "correct": false,
+              "why": "Not quite. Wald figured hits landed all over, but some planes did not return to be counted."
+            },
+            {
+              "text": "Those spots had extra armor already",
+              "correct": false,
+              "why": "Not quite. The few holes came from the missing planes, not from armor."
+            }
+          ]
+        },
+        {
+          "q": "Your friend says, \"Every kid on the team loves practice!\" What is a smart question to ask?",
+          "options": [
+            {
+              "text": "What about the kids who quit the team?",
+              "correct": true,
+              "why": "Yes! Kids who quit might feel very different."
+            },
+            {
+              "text": "What color are the team shirts?",
+              "correct": false,
+              "why": "That won't tell you if kids like practice."
+            },
+            {
+              "text": "How long is practice?",
+              "correct": false,
+              "why": "Good to know, but it won't show you who is missing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Survivorship bias is when…",
+        "In World War II, Abraham Wald…",
+        "When I hear a success story, I can ask…"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Survivorship bias",
+      "publisher": "Wikipedia (encyclopedia article with cited research)",
+      "url": "https://en.wikipedia.org/wiki/Survivorship_bias",
+      "supports": "Definition: an error from concentrating on things that passed a selection process and overlooking those that did not, leading to wrong conclusions; Diagoras of Melos and the paintings of people who escaped shipwreck (\"their pictures are not here who were cast away, who are by much the greater number\"); the 2013 study finding 91% of music artists undiscovered on social media and just 1.1% mainstream or mega-sized; Abraham Wald's World War II work on aircraft vulnerability using damage on surviving planes."
+    },
+    {
+      "title": "The Legend of Abraham Wald",
+      "publisher": "American Mathematical Society Feature Column (Bill Casselman, University of British Columbia)",
+      "url": "https://www.ams.org/publicoutreach/feature-column/fc-2016-06",
+      "supports": "Abraham Wald, a mathematician at Columbia University, was a member of the Statistical Research Group in World War II. W. Allen Wallis's account: the military was inclined to protect the parts that showed the most hits on returning planes; Wald assumed hits were spread evenly over the planes, so hits on the more vulnerable parts were less likely to be found on returning planes, since planes hit there were less likely to return."
+    }
+  ]
+}

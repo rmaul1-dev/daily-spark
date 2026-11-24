@@ -1,0 +1,217 @@
+{
+  "topic": "ideas",
+  "subject": "survivorship-bias",
+  "date_added": "2026-11-24",
+  "id": "ideas-survivorship-bias-teen",
+  "level": "teen",
+  "title": "Survivorship Bias: Armor Where the Holes Aren't",
+  "emoji": "🛩️",
+  "summary": "Why data that only includes the winners lies, from WWII bombers to startup advice to science journals.",
+  "minutes": 7,
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What is survivorship bias, and why does it mislead?",
+      "answer": "Studying only what passed a selection filter. The failures are missing, so results look too good or success looks special when luck played a part."
+    },
+    {
+      "id": "k2",
+      "prompt": "What was the reasoning behind Abraham Wald's work on bomber damage?",
+      "answer": "Assume hits land evenly. Planes hit in vulnerable spots return less often, so those spots show few hits on survivors, and few holes signal danger."
+    },
+    {
+      "id": "k3",
+      "prompt": "How does survivorship bias affect published science?",
+      "answer": "Experiments that find something get published; ones that find nothing often don't. So chance results can look like real discoveries."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🎯",
+      "title": "Where would you put the armor?",
+      "text": "It's World War II. Bombers return from missions covered in bullet holes. Armor protects a plane, but it is heavy, so you can only add a little. You have a chart of where the holes are on every plane that came back. It looks like an obvious call. It isn't."
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "Your chart shows lots of hits on some parts of the returning planes and very few on others. Where does the smarter analysis say the armor should go?",
+      "options": [
+        {
+          "text": "On the parts with the most hits"
+        },
+        {
+          "text": "On the parts with the fewest hits",
+          "correct": true
+        },
+        {
+          "text": "Spread evenly over the whole plane"
+        }
+      ],
+      "reveal": "The parts with the fewest hits. Planes hit there were less likely to come back and be counted.",
+      "reveal_after": 2
+    },
+    {
+      "type": "idea",
+      "emoji": "🧲",
+      "title": "A filter you can't see",
+      "text": "Survivorship bias means drawing conclusions only from things that passed a selection process, while the ones that didn't are invisible. It makes results look too optimistic, or makes winners seem to share some special trait when luck mattered. The writer Nassim Taleb calls the missing data \"silent evidence.\"",
+      "example": "A company's list of funds today only includes funds that are still open. Many losing funds were closed or merged, so the list looks better than the real track record."
+    },
+    {
+      "type": "idea",
+      "emoji": "🛩️",
+      "title": "Abraham Wald's insight",
+      "text": "In WWII, mathematician Abraham Wald worked in the Statistical Research Group at Columbia University. His colleague W. Allen Wallis later wrote that the military leaned toward protecting the parts that showed the most hits. Wald assumed hits landed evenly over the planes. Then planes hit in vulnerable parts would return less often, so those parts show few hits.",
+      "why": {
+        "q": "Why does a part with few holes on returning planes signal danger?",
+        "a": "If hits land evenly, the holes there are missing because those planes didn't make it back to be counted."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "📜",
+      "title": "Legend vs. record",
+      "text": "The internet tells this as a dramatic showdown, but mathematician Bill Casselman notes there is very little evidence for the best bits. The solid record is Wald's own eight memos, which are highly technical, plus short notes by Wallis. Good habit: separate the core finding, which is well supported, from details that just make a better story."
+    },
+    {
+      "type": "idea",
+      "emoji": "🚀",
+      "title": "Startup stories",
+      "text": "Advice about success often comes from people who made it, like founders who dropped out of college. That ignores the many businesses and dropouts that failed. Author David McRaney put it this way: the \"advice business is a monopoly run by survivors.\" One 2013 study found 91% of music artists were undiscovered on social media.",
+      "examples_by_interest": {
+        "business": "Say 100 people quit school to start an app company and 3 get rich. You'll read about the 3. The other 97 rarely get interviewed, so quitting looks much safer than it is.",
+        "music": "Say you study only the top streaming artists to find the secret to fame. Thousands of artists with the same habits never broke out, so their \"secret\" may be partly luck."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🔬",
+      "title": "It happens in science too",
+      "text": "Researcher J. B. Rhine thought he'd found a few people with ESP by testing hundreds. Critics said he ignored everyone who failed early. Martin Gardner imagined 100 professors running ESP tests: after the failures quit, one lucky result remains and gets published. Today some journal editors ask for \"negative\" results to fix this.",
+      "why": {
+        "q": "Why can a fair coin-flip-style test still produce an impressive \"winner\"?",
+        "a": "With enough people tested, a few will score high by chance. If you drop everyone else, the lucky few look special."
+      }
+    },
+    {
+      "type": "think",
+      "question": "Pick a piece of advice you've heard from someone successful (a coach, a pro athlete, a founder). Who else followed the same advice and didn't make it? How could you find them?",
+      "nudges": [
+        "Where do the people who failed end up, and are they easy to find?",
+        "Is there a list of everyone who started, not just who finished?",
+        "Argue the other side: when is a survivor's advice still worth taking?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Wald assumed hits landed evenly. Returning planes show very few hits on one part. What does that suggest?",
+          "options": [
+            {
+              "text": "Hits on that part often stopped planes from returning",
+              "correct": true,
+              "why": "Right. The missing hits belong to the missing planes."
+            },
+            {
+              "text": "Enemy gunners never aimed at that part",
+              "correct": false,
+              "why": "Under Wald's assumption hits land evenly, so aim isn't the explanation."
+            },
+            {
+              "text": "That part is naturally bulletproof",
+              "correct": false,
+              "why": "Nothing in the data shows that; missing planes explain the gap."
+            },
+            {
+              "text": "The data was recorded wrong",
+              "correct": false,
+              "why": "No sign of that. The pattern is exactly what the filter would produce."
+            }
+          ]
+        },
+        {
+          "q": "A podcast interviews 20 successful founders who all wake up at 5 a.m. What's the biggest flaw in concluding that waking at 5 a.m. causes success?",
+          "options": [
+            {
+              "text": "It ignores founders who woke at 5 a.m. and failed",
+              "correct": true,
+              "why": "Yes. Without the failures, you can't tell if the habit made any difference."
+            },
+            {
+              "text": "20 is an even number",
+              "correct": false,
+              "why": "The number being even doesn't matter."
+            },
+            {
+              "text": "Podcasts are always wrong",
+              "correct": false,
+              "why": "Not necessarily; the problem is who got interviewed."
+            },
+            {
+              "text": "It proves waking early is bad",
+              "correct": false,
+              "why": "It proves nothing either way without the full group."
+            }
+          ]
+        },
+        {
+          "q": "Why do some journal editors now ask for \"negative\" results?",
+          "options": [
+            {
+              "text": "So studies that found nothing aren't silently left out",
+              "correct": true,
+              "why": "Right. Including them shows the full set of experiments, not just the lucky ones."
+            },
+            {
+              "text": "To make journals shorter",
+              "correct": false,
+              "why": "Not the goal; it adds papers, if anything."
+            },
+            {
+              "text": "Because negative results are always right",
+              "correct": false,
+              "why": "Not always right, but leaving them out biases the record."
+            },
+            {
+              "text": "To hide chance findings",
+              "correct": false,
+              "why": "The opposite: it helps expose chance findings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Survivorship bias happens when…",
+        "Abraham Wald reasoned that…",
+        "Before trusting a success story, ask…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "P9WFpVsRtQg",
+    "title": "Survivorship Bias",
+    "channel": "Eddie Woo",
+    "duration_sec": 369,
+    "why": "Teacher Eddie Woo walks his class through the bomber-damage chart, lets students argue where the armor goes, then shows how online reviews have a similar gap."
+  },
+  "sources": [
+    {
+      "title": "Survivorship bias",
+      "publisher": "Wikipedia (encyclopedia article with cited research)",
+      "url": "https://en.wikipedia.org/wiki/Survivorship_bias",
+      "supports": "Definition and effects (overly optimistic results; winners seem to have a special property); mutual fund lists include only current funds, losing funds closed or merged; Taleb's \"silent evidence\"; advice about success ignores failed businesses and dropouts; David McRaney quote; 2013 study: 91% of music artists undiscovered on social media; J. B. Rhine's ESP subjects and the criticism about rejected subjects; Martin Gardner's 100-professors thought experiment; positive results bias and editors calling for negative findings; Wald and the Statistical Research Group at Columbia; eight memoranda."
+    },
+    {
+      "title": "The Legend of Abraham Wald",
+      "publisher": "American Mathematical Society Feature Column (Bill Casselman, University of British Columbia)",
+      "url": "https://www.ams.org/publicoutreach/feature-column/fc-2016-06",
+      "supports": "Wald was on the Columbia faculty and an early member of the Statistical Research Group; the popular story has \"very little evidence for the best bits\"; the reliable record is Wald's own technical memoranda (eight items) plus Wallis's brief mentions; Wallis's rejoinder: the military was inclined to protect the parts with the most hits on returning planes, Wald assumed hits were uniformly distributed, so hits on vulnerable parts were less likely to be found on returning planes."
+    }
+  ]
+}
