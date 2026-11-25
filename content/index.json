@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-24",
+ "updated": "2026-11-25",
  "topics": [
   {
    "id": "history",
@@ -656,6 +656,17 @@
     "kid": "ideas-survivorship-bias-kid"
    },
    "dinner_question": "What's a success story you've heard where we never hear about the people who tried the same thing and didn't make it?"
+  },
+  {
+   "date": "2026-12-03",
+   "topic": "history",
+   "title": "The Chicago River: making a river run backward",
+   "packs": {
+    "adult": "history-chicago-river-reversal-adult",
+    "teen": "history-chicago-river-reversal-teen",
+    "kid": "history-chicago-river-reversal-kid"
+   },
+   "dinner_question": "Chicago fixed its dirty-water problem by sending the water downstream to other towns. When we solve a problem at home, how can we make sure we aren't just handing it to someone else?"
   }
  ],
  "series": [
@@ -1153,6 +1164,45 @@
    "summary": "Per-mile subsidies, self-dealing builders, a labor strike in the Sierra, and who paid for the line: what the first transcontinental railroad teaches about incentive design.",
    "minutes": 8,
    "date_added": "2026-11-17",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "history-chicago-river-reversal-kid",
+   "topic": "history",
+   "level": "kid",
+   "title": "The River That Runs Backward",
+   "emoji": "🔄",
+   "subject": "chicago-river-reversal",
+   "summary": "How Chicago dug a giant ditch to make its river flow away from the lake, and who it helped and hurt.",
+   "minutes": 6,
+   "date_added": "2026-11-25",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "history-chicago-river-reversal-teen",
+   "topic": "history",
+   "level": "teen",
+   "title": "Digging Through the Divide",
+   "emoji": "⛏️",
+   "subject": "chicago-river-reversal",
+   "summary": "How Chicago used gravity, dynamite and a political deal to make its river flow backward, and who got the bill.",
+   "minutes": 7,
+   "date_added": "2026-11-25",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "history-chicago-river-reversal-adult",
+   "topic": "history",
+   "level": "adult",
+   "title": "Dilution Was the Solution",
+   "emoji": "🔄",
+   "subject": "chicago-river-reversal",
+   "summary": "Chicago's river reversal as engineering, coalition politics and an early fight over who pays for pollution downstream.",
+   "minutes": 8,
+   "date_added": "2026-11-25",
    "cards": 10,
    "keys_count": 3
   },

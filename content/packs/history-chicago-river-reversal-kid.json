@@ -1,0 +1,242 @@
+{
+ "topic": "history",
+ "subject": "chicago-river-reversal",
+ "date_added": "2026-11-25",
+ "id": "history-chicago-river-reversal-kid",
+ "level": "kid",
+ "title": "The River That Runs Backward",
+ "emoji": "🔄",
+ "summary": "How Chicago dug a giant ditch to make its river flow away from the lake, and who it helped and hurt.",
+ "minutes": 6,
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "Why did Chicago want its river to flow the other way?",
+   "answer": "The river carried the city's dirty water into Lake Michigan. The lake was where people got their drinking water.",
+   "options": [
+    {
+     "text": "It carried dirty water into the lake people drank from",
+     "correct": true
+    },
+    {
+     "text": "It was too cold for boats in winter"
+    },
+    {
+     "text": "It was too small for fishing"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "prompt": "How did the new canal make the river flow away from the lake?",
+   "answer": "Workers dug a deep canal through a low ridge. Water flows downhill, so the river now ran away from the lake.",
+   "options": [
+    {
+     "text": "It gave the water a downhill path away from the lake",
+     "correct": true
+    },
+    {
+     "text": "Giant pumps pushed the water uphill"
+    },
+    {
+     "text": "A dam made the lake bigger"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "prompt": "Who had new problems after the river was turned around?",
+   "answer": "Towns and fish downstream. The dirty water now flowed toward them.",
+   "options": [
+    {
+     "text": "Towns and fish downstream",
+     "correct": true
+    },
+    {
+     "text": "Only the people in Chicago"
+    },
+    {
+     "text": "Nobody at all"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🤔",
+   "title": "A river that turned around",
+   "text": "Rivers flow downhill. The Chicago River used to flow into Lake Michigan. Today it flows the other way, away from the lake. People made it turn around! How do you think they did it?"
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "In 1900, one last dirt wall held the river back from a new canal. What finally broke it open?",
+   "options": [
+    {
+     "text": "One big blast of dynamite"
+    },
+    {
+     "text": "A digging machine called a dredge",
+     "correct": true
+    },
+    {
+     "text": "A huge rainstorm"
+    }
+   ],
+   "reveal": "A dredge! The ground was frozen solid, and even dynamite did not work.",
+   "reveal_after": 4
+  },
+  {
+   "type": "idea",
+   "emoji": "🚰",
+   "title": "The big problem",
+   "text": "Chicago grew very fast. By the 1890s, about 1 million people lived there. The city's dirty water went into the river. The river flowed into Lake Michigan. But that lake was where the city got its drinking water!",
+   "example": "Many people got very sick from germs in the water. The city had to find a fix.",
+   "why": {
+    "q": "Why was it a problem that the river flowed into the lake?",
+    "a": "The river carried the city's dirty water, and the lake was where people got water to drink."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "⛰️",
+   "title": "A hill you can't see",
+   "text": "West of Chicago is a very low ridge. You can barely notice it. Rain on one side flows to Lake Michigan. Rain on the other side flows toward the Mississippi River. So here was the plan: dig a deep ditch through the ridge. Then the river could run downhill the other way.",
+   "example": "Tip a tray of water just a tiny bit. The water runs to the low side. The deep canal made a new low side, away from the lake.",
+   "why": {
+    "q": "Why did the ditch have to be so deep?",
+    "a": "Water only flows downhill. The canal had to be lower than the lake so the water would run away from it."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "⛏️",
+   "title": "The big dig",
+   "text": "Work began in 1892. The canal was 28 miles long. Workers used steam shovels and dynamite. They dug out 42 million cubic yards of rock and soil. It took eight years!",
+   "example": "A cubic yard is a box 3 feet long, 3 feet wide and 3 feet tall. That is about as tall as a kitchen counter. Now picture 42 million of those boxes!"
+  },
+  {
+   "type": "idea",
+   "emoji": "🧊",
+   "title": "The big day",
+   "text": "On January 2, 1900, a few leaders went to the last dirt wall, called a dam. The ground was frozen solid. Even dynamite did not work! At last, a worker broke through with a dredge. The river poured into the canal. It was flowing the other way."
+  },
+  {
+   "type": "idea",
+   "emoji": "🌊",
+   "title": "Good news and new problems",
+   "text": "Chicago's water got cleaner, and fewer people got sick. But the dirty water now flowed to towns downstream. The city of St. Louis took Chicago to court. The court sided with Chicago. Downstream, many fish died or swam away."
+  },
+  {
+   "type": "think",
+   "question": "Chicago fixed its own problem, but sent dirty water to other places. Was that fair? What could Chicago have done to help the people downstream?",
+   "nudges": [
+    "How would you feel if you lived downstream?",
+    "Could Chicago clean the water before sending it away?",
+    "Is it OK to fix your problem if it makes a new one for someone else?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "Where did Chicago get its drinking water?",
+     "options": [
+      {
+       "text": "Lake Michigan",
+       "correct": true,
+       "why": "Yes! That's why dirty river water flowing into the lake was a big problem."
+      },
+      {
+       "text": "The Mississippi River",
+       "correct": false,
+       "why": "That river is far away, to the south and west."
+      },
+      {
+       "text": "Rain barrels",
+       "correct": false,
+       "why": "Not for a whole big city."
+      }
+     ]
+    },
+    {
+     "q": "What made the river flow away from the lake?",
+     "options": [
+      {
+       "text": "A deep canal that gave it a downhill path",
+       "correct": true,
+       "why": "Right. Water flows downhill, and the canal was dug low enough."
+      },
+      {
+       "text": "Giant fans blowing on the water",
+       "correct": false,
+       "why": "Wind can't turn a whole river around."
+      },
+      {
+       "text": "Workers carrying water in buckets",
+       "correct": false,
+       "why": "That would take forever! Gravity did the work."
+      }
+     ]
+    },
+    {
+     "q": "Why was the last dam so hard to break?",
+     "options": [
+      {
+       "text": "The ground was frozen solid",
+       "correct": true,
+       "why": "Yes. It was January, and even dynamite did not work."
+      },
+      {
+       "text": "It was made of steel",
+       "correct": false,
+       "why": "It was a dirt wall, not steel."
+      },
+      {
+       "text": "Nobody had any tools",
+       "correct": false,
+       "why": "They had dynamite and a dredge. The ice was the problem."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "Chicago's river used to flow…",
+    "Workers dug a deep canal so…",
+    "It helped Chicago, but…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "kSsrrKMwPzQ",
+  "title": "How Chicago Reversed Its River: An Animated History",
+  "channel": "WTTW",
+  "duration_sec": 301,
+  "why": "A fun cartoon from Chicago's PBS station shows the hidden ridge, the big dig and the frozen dam."
+ },
+ "sources": [
+  {
+   "title": "A Remarkable Feat of Engineering: When Chicago Reversed Its River",
+   "publisher": "WTTW (PBS Chicago), Chicago Stories",
+   "url": "https://www.wttw.com/chicago-stories/race-to-reverse-the-river/remarkable-feat-of-engineering-when-chicago-reversed-its-river",
+   "supports": "Chicago reached 1 million people by the 1890s; sewage went into the river, which flowed into Lake Michigan, the drinking water source; waterborne disease; the subcontinental divide (water on one side to Lake Michigan, the other toward the Mississippi); gravity idea; work began 1892 (Shovel Day); 28-mile canal; steam shovels and dynamite; 42 million cubic yards; eight years; January 2, 1900 earthen dam, frozen ground, dynamite failed, a worker broke through with a dredge; cleaner water; St. Louis sued and the court sided with Chicago; downstream 'dead zone' where fish died or swam away."
+  },
+  {
+   "title": "Chicago Sanitary and Ship Canal",
+   "publisher": "Wikipedia (encyclopedia article with cited sources)",
+   "url": "https://en.wikipedia.org/wiki/Chicago_Sanitary_and_Ship_Canal",
+   "supports": "A low ridge about 12 miles from the lakeshore divides the Mississippi drainage from the Great Lakes drainage; the canal opened January 2, 1900 and the river now flows out of Lake Michigan."
+  },
+  {
+   "title": "A History of Protecting Our Water Environment",
+   "publisher": "Metropolitan Water Reclamation District of Greater Chicago (formerly the Sanitary District of Chicago)",
+   "url": "https://mwrd.org/what-we-do/history-protecting-our-water-environment",
+   "supports": "The Sanitary District (now MWRD) reversed the Chicago River in 1900 with the Sanitary and Ship Canal to send wastewater away from Lake Michigan and protect the drinking water."
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "topic": "history",
+ "subject": "chicago-river-reversal",
+ "date_added": "2026-11-25",
+ "id": "history-chicago-river-reversal-teen",
+ "level": "teen",
+ "title": "Digging Through the Divide",
+ "emoji": "⛏️",
+ "summary": "How Chicago used gravity, dynamite and a political deal to make its river flow backward, and who got the bill.",
+ "minutes": 7,
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "What physical feature made reversing the Chicago River possible?",
+   "answer": "A low subcontinental divide west of the city. A canal dug deep enough through it let gravity pull the river away from Lake Michigan."
+  },
+  {
+   "id": "k2",
+   "prompt": "How did Chicago win downstate support to create the Sanitary District?",
+   "answer": "It proposed a canal wide enough for steamboats, linking the Great Lakes toward the Gulf, which appealed to downstate economic interests."
+  },
+  {
+   "id": "k3",
+   "prompt": "What was the main trade-off of the reversal?",
+   "answer": "Chicago's drinking water got safer, but sewage went downstream, causing a dead zone, flooding and lawsuits."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🔄",
+   "title": "Make the river run backward",
+   "text": "In the 1800s, Chicago's river carried the city's sewage straight into Lake Michigan, the city's drinking water. The fix sounded impossible: make the river flow the other way. In 1900 it worked, and not with giant pumps. The key was a ridge so low you'd barely notice it."
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "In 1889, voters decided whether to create a new Sanitary District to fix the river. 70,958 voted yes. How many do you think voted no?",
+   "options": [
+    {
+     "text": "242",
+     "correct": true
+    },
+    {
+     "text": "About 5,000"
+    },
+    {
+     "text": "About 20,000"
+    },
+    {
+     "text": "About 60,000"
+    }
+   ],
+   "reveal": "Just 242. Demand for the district was overwhelming.",
+   "reveal_after": 2
+  },
+  {
+   "type": "idea",
+   "emoji": "🚰",
+   "title": "A city drinking its own waste",
+   "text": "Chicago grew from about 300 people in 1833 to 1 million by the 1890s. Engineer Ellis Sylvester Chesbrough built America's first planned sewer system, but it drained into the river, and the river drained into the lake. A two-mile tunnel to an offshore \"water crib,\" finished in 1866, helped. Then a bad storm in 1885 carried waste toward the crib.",
+   "why": {
+    "q": "Why did each fix only buy time?",
+    "a": "The city kept growing, so it kept making more sewage, and all of it still flowed toward the lake it drank from."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🗳️",
+   "title": "The political deal",
+   "text": "Earlier bills to create a sanitary district stalled because downstate lawmakers worried about getting Chicago's wastewater. The fix: propose a canal wide enough for steamboats, linking the Great Lakes toward the Gulf of Mexico. That economic upside won the state over. In 1889 the Sanitary District of Chicago was created, and local voters approved it 70,958 to 242.",
+   "examples_by_interest": {
+    "business": "Say you need your neighbors to approve a noisy new warehouse. Offering them something they want, like jobs or a new road, can turn a no into a yes. Chicago bundled sewage with shipping."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "⛰️",
+   "title": "Let gravity do it",
+   "text": "Chicago sits near a subcontinental divide: water east of it flowed to Lake Michigan, water west of it toward the Mississippi. An older canal crossed it but was too shallow. The new canal would run 28 miles to the Des Plaines River near Joliet, 40 feet below Lake Michigan. As one historian put it, \"If you could dig deep enough, gravity would then pull it all away.\"",
+   "why": {
+    "q": "Why did the canal have to be deeper than the old one?",
+    "a": "The old canal wasn't deep enough to carry the load. A deeper channel gave the river a steady downhill path away from the lake."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🧨",
+   "title": "The dig and the race",
+   "text": "Digging began on \"Shovel Day,\" September 3, 1892. Steam shovels and dynamite moved 42 million cubic yards of rock and soil over eight years, at $33.5 million, more than $1 billion today. St. Louis sued in 1899 to stop it, so the district rushed. On January 2, 1900, officials broke a frozen dam at Kedzie Avenue with a dredge, and the river flowed in."
+  },
+  {
+   "type": "idea",
+   "emoji": "⚖️",
+   "title": "Who got the bill",
+   "text": "Chicago's water got cleaner, with far smaller disease outbreaks. Downstream, sewage created a \"dead zone,\" and flooding nearly doubled the size of the Illinois River. Farmers filed hundreds of lawsuits. In 1906 the Supreme Court sided with Chicago against St. Louis, since experts couldn't prove the bacteria came from Chicago."
+  },
+  {
+   "type": "think",
+   "question": "Chicago's fix worked for Chicago but pushed costs downstream. If you ran the Sanitary District in 1900, what would you owe the towns downstream, if anything?",
+   "nudges": [
+    "Argue it from St. Louis's side, then from Chicago's.",
+    "Should the city that causes a problem have to prove it's harmless, or should the victims have to prove harm?",
+    "What would cleaning the water first have cost, and who would pay?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "Why could a canal make the river flow away from the lake without pumps?",
+     "options": [
+      {
+       "text": "It was dug deep enough through the divide that gravity pulled the water west",
+       "correct": true,
+       "why": "Right. Downhill wins: the canal gave water a lower path away from the lake."
+      },
+      {
+       "text": "Engineers raised the level of Lake Michigan",
+       "correct": false,
+       "why": "They didn't change the lake. They changed the path out of it."
+      },
+      {
+       "text": "Wind pushed the water through the canal",
+       "correct": false,
+       "why": "Wind can't keep a river flowing one way year-round."
+      },
+      {
+       "text": "Steamboats dragged the water along",
+       "correct": false,
+       "why": "Boats used the canal, but they didn't power its flow."
+      }
+     ]
+    },
+    {
+     "q": "Why did the plan include a canal wide enough for steamboats?",
+     "options": [
+      {
+       "text": "To win over downstate lawmakers with trade benefits",
+       "correct": true,
+       "why": "Yes. The shipping link made the deal worth it to the rest of the state."
+      },
+      {
+       "text": "Because sewage needs a wide channel to move",
+       "correct": false,
+       "why": "Depth and slope mattered for flow; the width was about boats."
+      },
+      {
+       "text": "Because the Supreme Court required it",
+       "correct": false,
+       "why": "The 1906 case came years later."
+      },
+      {
+       "text": "To give tourists boat rides",
+       "correct": false,
+       "why": "Tourists did come to watch the dig, but that wasn't the reason."
+      }
+     ]
+    },
+    {
+     "q": "Why did St. Louis lose its 1906 Supreme Court case?",
+     "options": [
+      {
+       "text": "Its experts couldn't prove the bacteria in its water came from Chicago",
+       "correct": true,
+       "why": "Right. The burden of proof was on St. Louis, and it couldn't meet it."
+      },
+      {
+       "text": "The canal was already finished, so it was too late",
+       "correct": false,
+       "why": "Being finished wasn't the reason the court gave."
+      },
+      {
+       "text": "St. Louis didn't collect any water samples",
+       "correct": false,
+       "why": "They did collect samples. Proving the source was the hard part."
+      },
+      {
+       "text": "The court said cities can dump anything downstream",
+       "correct": false,
+       "why": "The ruling was about evidence, not a blanket permission."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "Chicago's sewage was flowing into…",
+    "They dug a canal through a low divide so gravity…",
+    "It saved Chicago's water, but downstream…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "-OP20CnNFus",
+  "title": "The Race to Reverse the River — A Chicago Stories Documentary",
+  "channel": "WTTW",
+  "duration_sec": 3283,
+  "start": 1520,
+  "end": 1761,
+  "why": "A four-minute clip from WTTW's documentary: why the canal had to drop 40 feet below the lake, Shovel Day, and how the dig was done."
+ },
+ "sources": [
+  {
+   "title": "A Remarkable Feat of Engineering: When Chicago Reversed Its River",
+   "publisher": "WTTW (PBS Chicago), Chicago Stories",
+   "url": "https://www.wttw.com/chicago-stories/race-to-reverse-the-river/remarkable-feat-of-engineering-when-chicago-reversed-its-river",
+   "supports": "Population from about 300 (1833) to 1 million by the 1890s; Chesbrough and America's first planned sewer system draining to the river and lake; two-mile tunnel to a water crib finished 1866; 1885 storm; subcontinental divide; I&M Canal too shallow; 28-mile canal to the Des Plaines near Joliet, 40 feet below Lake Michigan; the gravity quote (Michael Williams); Shovel Day September 3, 1892; steam shovels and dynamite; 42 million cubic yards; eight years; $33.5 million (more than $1 billion today); St. Louis sued in 1899 and the district sped up; January 2, 1900 frozen dam at Kedzie Avenue broken by a dredge; smaller disease outbreaks; dead zone; Illinois River nearly doubled; hundreds of farmer lawsuits; 1906 Supreme Court ruling for Chicago because experts couldn't prove the bacteria came from Chicago."
+  },
+  {
+   "title": "A History of Protecting Our Water Environment",
+   "publisher": "Metropolitan Water Reclamation District of Greater Chicago (formerly the Sanitary District of Chicago)",
+   "url": "https://mwrd.org/what-we-do/history-protecting-our-water-environment",
+   "supports": "Earlier legislation stalled over downstate concerns about wastewater; the commission proposed a canal wide enough for steamboats; economic development linking the Great Lakes to the Gulf persuaded the state; Sanitary District created 1889; vote of 70,958 to 242."
+  },
+  {
+   "title": "Chicago Sanitary and Ship Canal",
+   "publisher": "Wikipedia (encyclopedia article with cited sources)",
+   "url": "https://en.wikipedia.org/wiki/Chicago_Sanitary_and_Ship_Canal",
+   "supports": "The canal opened on January 2, 1900, reversing the Chicago River so it flows out of Lake Michigan; it links the South Branch of the Chicago River to the Des Plaines River."
+  }
+ ]
+}

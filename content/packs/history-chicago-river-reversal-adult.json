@@ -1,0 +1,226 @@
+{
+ "topic": "history",
+ "subject": "chicago-river-reversal",
+ "date_added": "2026-11-25",
+ "id": "history-chicago-river-reversal-adult",
+ "level": "adult",
+ "title": "Dilution Was the Solution",
+ "emoji": "🔄",
+ "summary": "Chicago's river reversal as engineering, coalition politics and an early fight over who pays for pollution downstream.",
+ "minutes": 8,
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "What did the 1900 reversal actually do to Chicago's sewage?",
+   "answer": "Nothing to clean it. It sent it away from Lake Michigan to be diluted downstream; the district's first treatment plant came in 1922."
+  },
+  {
+   "id": "k2",
+   "prompt": "How did the Sanitary District's backers get past downstate opposition?",
+   "answer": "They bundled sanitation with navigation: a canal wide enough for steamboats, linking the Great Lakes toward the Gulf, won the rest of the state over."
+  },
+  {
+   "id": "k3",
+   "prompt": "Why did Chicago win St. Louis's 1906 Supreme Court challenge?",
+   "answer": "St. Louis's experts couldn't prove the bacteria in its water came from Chicago. The burden of proof fell on the downstream side."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🏗️",
+   "title": "A wonder that cleaned nothing",
+   "text": "In 1955 the American Society of Civil Engineers named the Chicago Sanitary and Ship Canal one of the \"Seven Wonders of American Engineering.\" It reversed a river and protected the drinking water of a city of over a million people. Yet the canal didn't clean a drop of sewage. It moved it."
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "The river was reversed in 1900. When did the Sanitary District finish its first sewage treatment plant?",
+   "options": [
+    {
+     "text": "1900, alongside the canal"
+    },
+    {
+     "text": "1922",
+     "correct": true
+    },
+    {
+     "text": "1955"
+    },
+    {
+     "text": "1972"
+    }
+   ],
+   "reveal": "1922, the same year the Cal-Sag Channel opened. For 22 years, dilution downstream was the treatment.",
+   "reveal_after": 4
+  },
+  {
+   "type": "idea",
+   "emoji": "📈",
+   "title": "Growth outran every fix",
+   "text": "Chicago went from about 300 people in 1833 to 1 million by the 1890s. About 700 died of cholera in the summer of 1849 alone. Chesbrough's sewers, America's first planned system, emptied into the river and so into Lake Michigan, the water supply. An 1866 tunnel to a crib two miles out bought time, until an 1885 storm carried waste toward the intake.",
+   "why": {
+    "q": "Why did a two-mile offshore intake only buy time?",
+    "a": "Growth and industry kept adding sewage that still flowed toward the lake, so a big enough storm could push it out to the crib."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🗳️",
+   "title": "Building the coalition",
+   "text": "Earlier bills stalled over downstate fears of receiving Chicago's wastewater. A commission's answer: make the canal wide enough for steamboats, so a sanitary project became a Great Lakes-to-Gulf trade link. The Act passed on May 29, 1889, and district voters approved it 70,958 to 242. The benefits were local and concentrated; the costs would flow downstream.",
+   "examples_by_interest": {
+    "business": "Say a project is a cost center for everyone but you. Bundling it with a revenue story others share, as Chicago bundled sewage with shipping, is how it clears the board."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "⛰️",
+   "title": "Gravity as infrastructure",
+   "text": "Chicago sits near a subcontinental divide. The 1848 Illinois and Michigan Canal already crossed it but was too shallow to carry the load. The new 28-mile channel ran to the Des Plaines near Joliet, 40 feet below the lake. Mostly immigrant crews, living in camps state inspectors condemned, moved 42 million cubic yards over eight years for $33.5 million, more than $1 billion today."
+  },
+  {
+   "type": "idea",
+   "emoji": "💧",
+   "title": "Dilution as treatment",
+   "text": "The design sent wastewater to the Des Plaines, where it could be diluted on its way to the Illinois and Mississippi. St. Louis sued in 1899, so the district rushed: on January 2, 1900, officials broke a frozen dam at Kedzie Avenue with a dredge before a court could halt them. In 1906 the Supreme Court sided with Chicago, because St. Louis's experts couldn't prove the bacteria came from Chicago.",
+   "why": {
+    "q": "Why did the burden of proof decide the 1906 case?",
+    "a": "The court needed evidence the bacteria came from Chicago, and St. Louis's experts, though they collected water samples, couldn't supply it."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🐟",
+   "title": "Costs that kept arriving",
+   "text": "Downstream, sewage created a dead zone and flooding nearly doubled the Illinois River; farmers filed hundreds of suits. In 1930 the Supreme Court sided with Great Lakes states over lake withdrawals, and the district built a lock that still operates, even reversing the flow into the lake in a 2020 flood. Now the link is a route for invasive carp, and electric barriers in the canal aim to stop them."
+  },
+  {
+   "type": "think",
+   "question": "Was the reversal a triumph of public health or a cost shift onto people with no vote in it? What would a fair 1900 deal with downstream communities have looked like?",
+   "nudges": [
+    "Steelman both: Chicago's cut in deaths versus downstate's dead river and floods.",
+    "Who should bear the burden of proof for pollution: the emitter or the harmed?",
+    "Where do you see 'move it, don't fix it' solutions today, at work or in markets?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "Which best describes how the 1900 system protected Chicago's water?",
+     "options": [
+      {
+       "text": "It diverted untreated wastewater away from the lake to be diluted downstream",
+       "correct": true,
+       "why": "Right. Diversion plus dilution; the first treatment plant came in 1922."
+      },
+      {
+       "text": "It filtered sewage at a plant before releasing it",
+       "correct": false,
+       "why": "Not until 1922. In 1900 the plan was dilution."
+      },
+      {
+       "text": "It pumped sewage uphill into the Mississippi",
+       "correct": false,
+       "why": "Gravity did the work, toward land about 40 feet below the lake."
+      },
+      {
+       "text": "It stored sewage in reservoirs until it was safe",
+       "correct": false,
+       "why": "Storage came much later; 1900 was diversion."
+      }
+     ]
+    },
+    {
+     "q": "What made the 1889 legislation finally pass?",
+     "options": [
+      {
+       "text": "Bundling sanitation with a steamboat-scale canal linking the Great Lakes toward the Gulf",
+       "correct": true,
+       "why": "Yes. The navigation upside turned downstate opposition."
+      },
+      {
+       "text": "A federal mandate from Congress",
+       "correct": false,
+       "why": "The sources describe a state deal, not a federal mandate."
+      },
+      {
+       "text": "A Supreme Court order",
+       "correct": false,
+       "why": "The court cases came in 1906 and 1930."
+      },
+      {
+       "text": "Downstate cities agreeing to take sewage for free",
+       "correct": false,
+       "why": "Downstate's worry was exactly that sewage. Trade benefits won them over."
+      }
+     ]
+    },
+    {
+     "q": "What does the 1906 ruling suggest about pollution disputes of that era?",
+     "options": [
+      {
+       "text": "When the source of harm is hard to trace, the burden of proof can protect the polluter",
+       "correct": true,
+       "why": "Right. St. Louis collected samples but couldn't tie the bacteria to Chicago."
+      },
+      {
+       "text": "Downstream cities could easily stop upstream dumping",
+       "correct": false,
+       "why": "St. Louis couldn't, even at the Supreme Court."
+      },
+      {
+       "text": "Courts required treatment before discharge",
+       "correct": false,
+       "why": "The court ruled on proof, not on requiring treatment."
+      },
+      {
+       "text": "Scientific sampling settled the question clearly",
+       "correct": false,
+       "why": "St. Louis collected samples, but they couldn't prove the source."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "Chicago didn't clean its sewage in 1900; it…",
+    "The deal got through Springfield because…",
+    "The bill came due downstream when…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "-OP20CnNFus",
+  "title": "The Race to Reverse the River — A Chicago Stories Documentary",
+  "channel": "WTTW",
+  "duration_sec": 3283,
+  "start": 1926,
+  "end": 2606,
+  "why": "An 11-minute clip of WTTW's documentary: the race to open the canal, Missouri's Supreme Court fight, and the downstream costs, told from both sides."
+ },
+ "sources": [
+  {
+   "title": "A Remarkable Feat of Engineering: When Chicago Reversed Its River",
+   "publisher": "WTTW (PBS Chicago), Chicago Stories",
+   "url": "https://www.wttw.com/chicago-stories/race-to-reverse-the-river/remarkable-feat-of-engineering-when-chicago-reversed-its-river",
+   "supports": "Population growth (about 300 in 1833, 1 million by the 1890s); about 700 cholera deaths in summer 1849; Chesbrough and the first planned sewer system emptying into the river and lake; 1866 tunnel and water crib; 1885 storm; subcontinental divide; I&M Canal (1848) not deep enough; 28-mile canal to the Des Plaines near Joliet, 40 feet below the lake; mostly European immigrant laborers in camps criticized by state inspectors; 42 million cubic yards, eight years, $33.5 million (more than $1 billion today); St. Louis suit in 1899; January 2, 1900 frozen dam at Kedzie Avenue broken by a dredge; 1906 Supreme Court ruling; dead zone; Illinois River nearly doubled; hundreds of farmer suits; 1930 Supreme Court ruling and the lock still in operation; 2020 reversal of flow into the lake; Asian carp and electric barriers."
+  },
+  {
+   "title": "A History of Protecting Our Water Environment",
+   "publisher": "Metropolitan Water Reclamation District of Greater Chicago (formerly the Sanitary District of Chicago)",
+   "url": "https://mwrd.org/what-we-do/history-protecting-our-water-environment",
+   "supports": "Sanitary District formed 1889; earlier bills stalled over downstream wastewater; steamboat-width canal and Great Lakes-to-Gulf trade link persuaded the state; Act approved May 29, 1889; vote 70,958 to 242; wastewater sent to the Des Plaines to be diluted on its way to the Illinois and Mississippi; ASCE 'Seven Wonders of American Engineering' in 1955; first treatment plant finished in 1922, the year the Cal-Sag Channel opened."
+  },
+  {
+   "title": "Chicago Sanitary and Ship Canal",
+   "publisher": "Wikipedia (encyclopedia article with cited sources)",
+   "url": "https://en.wikipedia.org/wiki/Chicago_Sanitary_and_Ship_Canal",
+   "supports": "Canal opened January 2, 1900, reversing the Chicago River; Chicago's water intake cribs are about two miles offshore; electric barrier against Asian carp in the canal."
+  }
+ ]
+}
