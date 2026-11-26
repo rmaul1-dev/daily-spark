@@ -1,0 +1,199 @@
+{
+ "id": "civics-supreme-court-cases-teen",
+ "topic": "civics",
+ "subject": "supreme-court-cases",
+ "level": "teen",
+ "title": "Getting a Case to the Supreme Court",
+ "emoji": "⚖️",
+ "summary": "Certiorari, the rule of four and the long odds: how the Supreme Court chooses about 80 cases out of thousands.",
+ "minutes": 7,
+ "date_added": "2026-11-26",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "What is a petition for a writ of certiorari?",
+   "answer": "A request asking the Supreme Court to order a lower court to send up a case's record for review. The Court usually doesn't have to grant it."
+  },
+  {
+   "id": "k2",
+   "prompt": "What is the rule of four, and why does it exist?",
+   "answer": "Four of nine Justices can agree to hear a case. It keeps a majority from fully controlling which cases get heard."
+  },
+  {
+   "id": "k3",
+   "prompt": "Why do conflicting appeals-court decisions make the Court more likely to take a case?",
+   "answer": "When federal circuits disagree, the same law means different things in different places. The Court can harmonize them with one answer."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🎟️",
+   "title": "The last shot",
+   "text": "You lose at trial. You lose again on appeal. One option is left: the U.S. Supreme Court. But the Court usually doesn't have to hear you, and most of the time it won't. Getting there is less like a right and more like a tryout."
+  },
+  {
+   "type": "predict",
+   "mode": "estimate",
+   "question": "In the 1950 Term, 1,195 new cases were filed at the Supreme Court. How many were filed in the 1975 Term?",
+   "estimate": {
+    "min": 0,
+    "max": 6000,
+    "step": 20,
+    "unit": "cases",
+    "answer": 3940
+   },
+   "reveal": "3,940, more than triple 1950. Today it's 5,000 to 7,000 a Term.",
+   "reveal_after": 1
+  },
+  {
+   "type": "idea",
+   "emoji": "📈",
+   "title": "A crowded front door",
+   "text": "The Court's Term starts by law on the first Monday in October. Each Term, 5,000 to 7,000 new cases are filed, up from 1,195 in 1950 and 3,940 in 1975. The Court grants plenary review (full briefs plus oral argument) in only about 80. It handles about 100 more without that full review.",
+   "example": "80 out of 6,000 is about 1.3%, or roughly 1 case in 75."
+  },
+  {
+   "type": "idea",
+   "emoji": "📜",
+   "title": "Certiorari: send us the record",
+   "text": "A few cases, like disputes between states, start at the Supreme Court. Most arrive by a petition for a writ of certiorari, or \"cert.\" It asks the Court to order a lower court to send up the case record. Cases usually come from a federal court of appeals or a state's highest court."
+  },
+  {
+   "type": "idea",
+   "emoji": "🗳️",
+   "title": "The rule of four",
+   "text": "Granting cert takes four of the nine Justices, not a majority of five. It's a long-standing custom; the Constitution doesn't require it. Justice Felix Frankfurter explained the logic: if four Justices see a legal question of general importance, \"that is ample proof\" it matters.",
+   "why": {
+    "q": "Why would a court let a minority choose what it hears?",
+    "a": "So a majority can't fully control the docket. Four votes count as proof the question is important enough."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🔀",
+   "title": "What makes a case cert-worthy",
+   "text": "The Court usually grants cert when a case has national significance, could set precedent, or could harmonize conflicting decisions in the federal circuit courts. A conflict means the same federal law is read one way in one region and another way elsewhere.",
+   "example": "Say one circuit rules that a federal law covers e-scooters, and another rules it doesn't. Riders in different states now live under different versions of one law until the Supreme Court decides."
+  },
+  {
+   "type": "idea",
+   "emoji": "🧑‍⚖️",
+   "title": "Once you're in",
+   "text": "Each side files a brief of up to 50 pages. At oral argument, each side gets about 30 minutes, mostly spent answering the Justices' questions. In conference, the Chief Justice speaks and votes first, then the others by seniority. A tie leaves the lower court's ruling in place."
+  },
+  {
+   "type": "think",
+   "question": "Should the Supreme Court have to hear more cases, or is choosing a small number better? Argue both sides.",
+   "nudges": [
+    "What does each case cost in time and attention?",
+    "What happens to people whose cases are turned away?",
+    "Does picking few cases give each decision more weight?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "Five Justices think a case isn't worth hearing; four want to hear it. What happens?",
+     "options": [
+      {
+       "text": "The Court takes the case",
+       "correct": true,
+       "why": "Right. Under the rule of four, four votes are enough to grant cert."
+      },
+      {
+       "text": "The Court turns it down, 5 to 4",
+       "correct": false,
+       "why": "Majority rules for decisions, but granting cert takes only four."
+      },
+      {
+       "text": "The Chief Justice breaks the tie",
+       "correct": false,
+       "why": "It isn't a tie, and four votes already grant cert."
+      },
+      {
+       "text": "The case goes back to trial",
+       "correct": false,
+       "why": "No. Four votes put it on the Supreme Court's docket."
+      }
+     ]
+    },
+    {
+     "q": "A Term has 6,400 new filings and about 80 get full review. What percent is that?",
+     "options": [
+      {
+       "text": "1.25%",
+       "correct": true,
+       "why": "Yes: 80 ÷ 6,400 = 0.0125, or 1.25%."
+      },
+      {
+       "text": "12.5%",
+       "correct": false,
+       "why": "Check the decimal: 80 ÷ 6,400 = 0.0125, which is 1.25%."
+      },
+      {
+       "text": "0.8%",
+       "correct": false,
+       "why": "Close, but 80 ÷ 6,400 = 0.0125, or 1.25%."
+      },
+      {
+       "text": "8%",
+       "correct": false,
+       "why": "Too high. 8% of 6,400 would be 512 cases."
+      }
+     ]
+    },
+    {
+     "q": "Why are conflicting appeals-court decisions a strong reason to grant cert?",
+     "options": [
+      {
+       "text": "One federal law shouldn't mean different things in different regions",
+       "correct": true,
+       "why": "Right. The Court can harmonize the conflict with one answer."
+      },
+      {
+       "text": "The Court must hear every case where judges disagree",
+       "correct": false,
+       "why": "No. Cert is usually up to the Court; a conflict just makes a grant more likely."
+      },
+      {
+       "text": "Appeals courts can't decide federal questions",
+       "correct": false,
+       "why": "They can and do. The problem is when they decide them differently."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "To reach the Supreme Court, you usually file…",
+    "It takes four Justices to…",
+    "The Court is most likely to step in when…"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "The Supreme Court at Work",
+   "publisher": "Supreme Court of the United States",
+   "url": "https://www.supremecourt.gov/about/courtatwork.aspx",
+   "supports": "The Term begins by law on the first Monday in October; 5,000-7,000 new cases are filed each Term, versus 1,195 in the 1950 Term and 3,940 in the 1975 Term; plenary review with oral argument is granted in about 80 cases, and about 100 or more are disposed of without plenary review; original jurisdiction covers cases in which a state is a party."
+  },
+  {
+   "title": "Supreme Court Procedures",
+   "publisher": "Administrative Office of the U.S. Courts (uscourts.gov)",
+   "url": "https://www.uscourts.gov/about-federal-courts/educational-resources/about-educational-outreach/activity-resources/supreme-court-procedures",
+   "supports": "Certiorari asks the Court to order a lower court to send up the case record; the Court usually doesn't have to hear cases and picks those with national significance, precedential value, or conflicting federal circuit decisions; cases usually come from a U.S. Court of Appeals or a state's highest court; four Justices must vote to accept; briefs up to 50 pages; about 30 minutes per side at oral argument, mostly questions; conference speaking and voting by seniority, Chief Justice first; a tie leaves the lower court's decision in place."
+  },
+  {
+   "title": "Rule of four",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rule_of_four",
+   "supports": "The rule of four is a custom not required by the Constitution; its purpose is to prevent a majority from controlling the docket; Justice Frankfurter's quote that four Justices finding an important question \"is ample proof\"."
+  }
+ ]
+}

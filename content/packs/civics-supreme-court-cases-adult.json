@@ -1,0 +1,218 @@
+{
+ "id": "civics-supreme-court-cases-adult",
+ "topic": "civics",
+ "subject": "supreme-court-cases",
+ "level": "adult",
+ "title": "Certiorari: How the Supreme Court Rations Its Attention",
+ "emoji": "⚖️",
+ "summary": "The discretionary docket: how the Court got the power to choose, the rule of four, cert-worthiness, and the cert pool's efficiency-versus-judgment trade-off.",
+ "minutes": 8,
+ "date_added": "2026-11-26",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "What did the Judiciary Act of 1925 change about the Supreme Court's workload?",
+   "answer": "It made most of the Court's docket discretionary by removing many direct appeals, so most cases now arrive by petition for certiorari."
+  },
+  {
+   "id": "k2",
+   "prompt": "Which features make a petition more likely to be granted?",
+   "answer": "National significance, precedential value, and a chance to harmonize conflicting decisions among the federal circuit courts."
+  },
+  {
+   "id": "k3",
+   "prompt": "What trade-off does the cert pool make?",
+   "answer": "One shared clerk memo per petition saves duplicated work, but critics argue it concentrates influence and tilts toward denial."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🔍",
+   "title": "The power not to decide",
+   "text": "The Supreme Court is asked to review more than 7,000 cases a year and accepts 100 to 150. It usually has no obligation to take any particular one. So one of its most important powers is quiet: choosing which legal questions the country's highest court will answer, and which it will leave to lower courts."
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "Of the more than 7,000 cases the Court is asked to review each year, roughly what share does it accept?",
+   "options": [
+    {
+     "text": "About 2% or less",
+     "correct": true
+    },
+    {
+     "text": "About 10%"
+    },
+    {
+     "text": "About 25%"
+    },
+    {
+     "text": "About half"
+    }
+   ],
+   "reveal": "About 2% or less: 100–150 of more than 7,000. Since 1925 the docket has been mostly discretionary.",
+   "reveal_after": 1
+  },
+  {
+   "type": "idea",
+   "emoji": "📜",
+   "title": "From obligation to discretion",
+   "text": "The Court once had to rule on the merits of nearly every case appealed to it. The Judiciary Act of 1891 created the federal courts of appeals and made a small part of its docket discretionary. Filings kept climbing, so Chief Justice Taft pushed the 1925 \"Judges' Bill,\" which made most of the workload discretionary by removing many direct appeals.",
+   "example": "Today the Court accepts 100–150 of the more than 7,000 cases it is asked to review each year, at most about 2%.",
+   "why": {
+    "q": "Why did the Justices themselves lobby to lose mandatory jurisdiction?",
+    "a": "Mandatory appeals only ratcheted upward. They argued the only lasting fix was to handle nearly all business by certiorari."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🗳️",
+   "title": "Four to hear, five to stay",
+   "text": "A petition for a writ of certiorari asks the Court to order a lower court to send up the record. Four of nine Justices must vote to grant it, so a minority can put a case on the docket. Five votes are needed for a stay (for example, of an execution), though one Justice may grant a stay pending review by the full Court.",
+   "example": "The asymmetry is deliberate: four votes can force the Court to hear a question, but deciding it, and writing the opinion of the Court, still takes a majority."
+  },
+  {
+   "type": "idea",
+   "emoji": "🔀",
+   "title": "What makes a case cert-worthy",
+   "text": "The Court usually grants review when a case could have national significance, could harmonize conflicting decisions among the federal circuits, or could have precedential value. Cases typically come from a U.S. Court of Appeals or a state's highest court on a constitutional question. Everything else, including many cases decided wrongly, stays where it is.",
+   "example": "Say the Fifth Circuit reads a federal tax provision one way and another circuit reads it the opposite way. Identical taxpayers owe different amounts by region, a classic reason to grant."
+  },
+  {
+   "type": "idea",
+   "emoji": "📝",
+   "title": "The cert pool trade-off",
+   "text": "Since 1973 (a Burger reform suggested by Justice Powell), participating Justices pool their clerks. Each petition goes to one randomly assigned clerk, whose memo and recommendation go to every Justice in the pool. Alito left in 2008; Gorsuch has stayed out since 2017. Ken Starr, a former Burger clerk, warned of \"a hydraulic pressure to say no.\"",
+   "example": "Critics note a petition's fate may hinge on which chambers' clerk writes the memo, and SCOTUSblog's Lyle Denniston argued the pool partly explains the Court's shrunken docket.",
+   "why": {
+    "q": "Why might one shared memo tilt toward denial?",
+    "a": "Starr argued clerks saw more benefit in recommending denials, and one memo now stands in for separate reviews in each chambers."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "⚖️",
+   "title": "After the grant",
+   "text": "Each party files a brief (50-page limit), outsiders may file amicus briefs with permission, and each side gets about 30 minutes of oral argument, mostly answering questions. In conference the Chief Justice speaks and votes first, then by seniority. If the Chief is in dissent, the senior Justice in the majority assigns the opinion. A tie leaves the lower ruling standing."
+  },
+  {
+   "type": "think",
+   "question": "By declining cases, the Court shapes the law without explaining itself. Should it hear more cases, or give reasons for denials? Make the strongest case for today's system and against it.",
+   "nudges": [
+    "What would explaining thousands of denials cost?",
+    "Is leaving a circuit conflict unresolved itself a decision?",
+    "Who gains when an issue stays in the lower courts longer?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "Four Justices vote to grant cert; five think the case unworthy. What happens?",
+     "options": [
+      {
+       "text": "The case is granted and goes on the docket",
+       "correct": true,
+       "why": "Right. Four votes suffice to grant certiorari."
+      },
+      {
+       "text": "Cert is denied 5–4",
+       "correct": false,
+       "why": "Deciding cases takes a majority, but granting review takes only four."
+      },
+      {
+       "text": "The Chief Justice decides whether to hear it",
+       "correct": false,
+       "why": "No single Justice controls the grant; four votes do."
+      },
+      {
+       "text": "The case is held until a fifth vote appears",
+       "correct": false,
+       "why": "Not needed. Four votes grant review."
+      }
+     ]
+    },
+    {
+     "q": "Which petition is the strongest candidate for review?",
+     "options": [
+      {
+       "text": "Two circuits have read the same federal statute in opposite ways",
+       "correct": true,
+       "why": "Right. Harmonizing conflicting circuit decisions is a core reason to grant."
+      },
+      {
+       "text": "The lower court plainly erred in a one-off contract dispute",
+       "correct": false,
+       "why": "Error alone usually isn't enough; the Court looks for national significance or precedential value."
+      },
+      {
+       "text": "The petitioner has lost at every level and wants a final say",
+       "correct": false,
+       "why": "Losing below is required, but it doesn't make a case cert-worthy."
+      },
+      {
+       "text": "The dispute involves a very large dollar amount",
+       "correct": false,
+       "why": "Size alone isn't a listed criterion; significance and conflicts matter more."
+      }
+     ]
+    },
+    {
+     "q": "With one seat vacant, the eight sitting Justices split 4–4 on the merits. Result?",
+     "options": [
+      {
+       "text": "The lower court's decision stands",
+       "correct": true,
+       "why": "Right. A tie leaves the decision below in place."
+      },
+      {
+       "text": "The Chief Justice casts a tiebreaking second vote",
+       "correct": false,
+       "why": "No such rule. The tie leaves the lower ruling standing."
+      },
+      {
+       "text": "The case is automatically reargued",
+       "correct": false,
+       "why": "No. A tie by itself leaves the lower ruling in place."
+      },
+      {
+       "text": "The petitioner wins by default",
+       "correct": false,
+       "why": "The reverse: the petitioner needed a majority to overturn the ruling below."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "Since 1925, the Supreme Court mostly chooses…",
+    "It takes four Justices to…",
+    "The trade-off of the cert pool is…"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Supreme Court Procedures",
+   "publisher": "Administrative Office of the U.S. Courts (uscourts.gov)",
+   "url": "https://www.uscourts.gov/about-federal-courts/educational-resources/about-educational-outreach/activity-resources/supreme-court-procedures",
+   "supports": "The Court accepts 100-150 of the more than 7,000 cases it is asked to review each year and usually has no obligation to hear them; criteria: national significance, harmonizing conflicting federal circuit decisions, precedential value; cases usually from a U.S. Court of Appeals or a state's highest court on a constitutional issue; certiorari asks a lower court to send up the record; four Justices to accept, five to grant a stay, one Justice may grant a stay pending full-Court review; 50-page briefs, amicus briefs with permission; about 30 minutes per side; conference by seniority and opinion assignment; ties leave the lower decision standing."
+  },
+  {
+   "title": "Judiciary Act of 1925",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Judiciary_Act_of_1925",
+   "supports": "Before 1925 the Court had to rule on the merits of all cases appealed to it; the 1891 Act created the courts of appeals and made a small part of the docket discretionary; appeals were a one-way upward ratchet and the Justices argued the fix was to work by certiorari; Chief Justice Taft pushed the \"Judges' Bill,\" which made most of the workload discretionary by removing direct appeal."
+  },
+  {
+   "title": "Cert pool",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cert_pool",
+   "supports": "The cert pool began in 1973 as a Burger reform on Justice Powell's suggestion; each petition goes to a random pool clerk whose memo circulates to participating Justices; Alito withdrew in 2008 and Gorsuch has declined since 2017; criticism that a petition's fate may depend on which chambers' clerk writes the memo; Ken Starr's \"hydraulic pressure to say no\" and his view that recommending denials had more benefits; Lyle Denniston's view that the pool is partly responsible for the shrunken docket."
+  }
+ ]
+}

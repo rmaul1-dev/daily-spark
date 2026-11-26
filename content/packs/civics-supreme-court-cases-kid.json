@@ -1,0 +1,230 @@
+{
+ "id": "civics-supreme-court-cases-kid",
+ "topic": "civics",
+ "subject": "supreme-court-cases",
+ "level": "kid",
+ "title": "How a Case Gets to the Top Court",
+ "emoji": "⚖️",
+ "summary": "Thousands of cases ask the Supreme Court for a turn each year. Here is how it picks a few.",
+ "minutes": 6,
+ "date_added": "2026-11-26",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "How many Justices must vote yes for the Supreme Court to take a case?",
+   "answer": "At least four of the nine Justices.",
+   "options": [
+    {
+     "text": "At least four",
+     "correct": true
+    },
+    {
+     "text": "All nine",
+     "correct": false
+    },
+    {
+     "text": "Just one",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "prompt": "What kind of case is the Court more likely to take?",
+   "answer": "One that matters to the whole country, or one where lower courts disagree.",
+   "options": [
+    {
+     "text": "One where lower courts disagree",
+     "correct": true
+    },
+    {
+     "text": "Any case that asks first",
+     "correct": false
+    },
+    {
+     "text": "Only cases about one small town",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "prompt": "What happens if the Justices' vote ends in a tie?",
+   "answer": "The lower court's decision stays the same.",
+   "options": [
+    {
+     "text": "The lower court's decision stays",
+     "correct": true
+    },
+    {
+     "text": "The Chief Justice picks the winner",
+     "correct": false
+    },
+    {
+     "text": "They start the case over",
+     "correct": false
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🏀",
+   "title": "One more look",
+   "text": "Say you lose a big game, and you think the ref got a rule wrong. You might ask someone higher up to look again. Courts work a bit like that. The highest court in the country is the Supreme Court. And it gets to choose which cases it hears."
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "Each year, thousands of cases ask the Supreme Court for a turn. About how many get a full hearing with lawyers?",
+   "options": [
+    {
+     "text": "About 8"
+    },
+    {
+     "text": "About 80",
+     "correct": true
+    },
+    {
+     "text": "About 800"
+    }
+   ],
+   "reveal": "About 80. That is a tiny slice of the thousands of cases that ask.",
+   "reveal_after": 1
+  },
+  {
+   "type": "idea",
+   "emoji": "🏛️",
+   "title": "Thousands ask, few get in",
+   "text": "The Supreme Court has nine judges. They are called Justices. Each year, 5,000 to 7,000 new cases ask them for a turn. Only about 80 get a full hearing where lawyers come to speak.",
+   "example": "Picture a tryout with 5,000 kids where only 80 make the team."
+  },
+  {
+   "type": "idea",
+   "emoji": "🙋",
+   "title": "Four votes to say yes",
+   "text": "A person who lost in a lower court can send the Court a request. It asks the Justices to look at the case. At least four of the nine Justices must vote yes to take it. Four is enough. It does not take five.",
+   "why": {
+    "q": "Why might the Court let just four Justices pick a case?",
+    "a": "So a smaller group can still bring a big question to the whole Court. Four votes show the question matters."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🧭",
+   "title": "Which cases get picked",
+   "text": "The Court likes cases that matter to the whole country. It also likes cases where lower courts disagree. Then one answer can settle the question.",
+   "example": "Say one court says a rule is fine. A court in another part of the country says the same rule is not. The Supreme Court can decide who is right."
+  },
+  {
+   "type": "idea",
+   "emoji": "🎤",
+   "title": "The big day",
+   "text": "Each side gets about 30 minutes to talk. The Justices ask lots of questions, so lawyers must think fast. Later the Justices meet alone and vote. If the vote is a tie, the lower court's decision stays."
+  },
+  {
+   "type": "think",
+   "question": "The Court says no to most cases. Is that fair? Why or why not?",
+   "nudges": [
+    "Think about how much time each case takes.",
+    "How would you feel if your case was not picked?",
+    "What if the Court tried to hear every case?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "How many Justices must vote yes to take a case?",
+     "options": [
+      {
+       "text": "At least four",
+       "correct": true,
+       "why": "Yes! Four of the nine is enough."
+      },
+      {
+       "text": "All nine",
+       "correct": false,
+       "why": "Not quite. It only takes four."
+      },
+      {
+       "text": "Just one",
+       "correct": false,
+       "why": "Not quite. One Justice is not enough. It takes four."
+      }
+     ]
+    },
+    {
+     "q": "Two lower courts gave different answers about the same rule. What might the Supreme Court do?",
+     "options": [
+      {
+       "text": "Take the case and settle it",
+       "correct": true,
+       "why": "Right. Fixing disagreements like this is a big reason it picks a case."
+      },
+      {
+       "text": "Ignore it, because it is too hard",
+       "correct": false,
+       "why": "Not quite. Disagreements are just the kind of case it likes."
+      },
+      {
+       "text": "Let each court flip a coin",
+       "correct": false,
+       "why": "No. The Court can give one answer instead."
+      }
+     ]
+    },
+    {
+     "q": "The Justices' vote ends in a tie. What happens?",
+     "options": [
+      {
+       "text": "The lower court's decision stays",
+       "correct": true,
+       "why": "Yes! A tie means nothing changes."
+      },
+      {
+       "text": "The Chief Justice picks the winner",
+       "correct": false,
+       "why": "Not quite. A tie leaves the lower court's choice in place."
+      },
+      {
+       "text": "The case starts over",
+       "correct": false,
+       "why": "Good guess, but no. The lower court's choice stays."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "Thousands of cases ask the Supreme Court…",
+    "To take a case, at least four Justices…",
+    "If the vote is a tie…"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "The Supreme Court at Work",
+   "publisher": "Supreme Court of the United States",
+   "url": "https://www.supremecourt.gov/about/courtatwork.aspx",
+   "supports": "5,000-7,000 new cases are filed each Term, and full review with oral arguments by lawyers is granted in about 80."
+  },
+  {
+   "title": "Supreme Court Procedures",
+   "publisher": "Administrative Office of the U.S. Courts (uscourts.gov)",
+   "url": "https://www.uscourts.gov/about-federal-courts/educational-resources/about-educational-outreach/activity-resources/supreme-court-procedures",
+   "supports": "Nine Justices; losing parties petition the Court to hear their case; four of nine Justices must vote to accept a case; the Court picks cases of national significance or ones that harmonize conflicting lower-court decisions; each side gets about 30 minutes and most of it is spent answering questions; Justices vote alone in conference; a tie leaves the lower court's decision in place."
+  },
+  {
+   "title": "Rule of four",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rule_of_four",
+   "supports": "Four of the nine Justices can grant review; the practice exists to keep a majority from controlling which cases are heard, and four votes are taken as proof a question is important."
+  }
+ ]
+}

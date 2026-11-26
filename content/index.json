@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-25",
+ "updated": "2026-11-26",
  "topics": [
   {
    "id": "history",
@@ -667,6 +667,17 @@
     "kid": "history-chicago-river-reversal-kid"
    },
    "dinner_question": "Chicago fixed its dirty-water problem by sending the water downstream to other towns. When we solve a problem at home, how can we make sure we aren't just handing it to someone else?"
+  },
+  {
+   "date": "2026-12-04",
+   "topic": "civics",
+   "title": "How a case gets to the Supreme Court",
+   "packs": {
+    "adult": "civics-supreme-court-cases-adult",
+    "teen": "civics-supreme-court-cases-teen",
+    "kid": "civics-supreme-court-cases-kid"
+   },
+   "dinner_question": "If you could ask the Supreme Court to settle one question, what would you pick, and why does it matter to everyone?"
   }
  ],
  "series": [
@@ -2190,6 +2201,45 @@
    "summary": "The constitutional count behind House seats: the apportionment math, razor-thin margins, a fixed House, and the confidentiality bargain.",
    "minutes": 8,
    "date_added": "2026-11-18",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "civics-supreme-court-cases-kid",
+   "topic": "civics",
+   "level": "kid",
+   "title": "How a Case Gets to the Top Court",
+   "emoji": "⚖️",
+   "subject": "supreme-court-cases",
+   "summary": "Thousands of cases ask the Supreme Court for a turn each year. Here is how it picks a few.",
+   "minutes": 6,
+   "date_added": "2026-11-26",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "civics-supreme-court-cases-teen",
+   "topic": "civics",
+   "level": "teen",
+   "title": "Getting a Case to the Supreme Court",
+   "emoji": "⚖️",
+   "subject": "supreme-court-cases",
+   "summary": "Certiorari, the rule of four and the long odds: how the Supreme Court chooses about 80 cases out of thousands.",
+   "minutes": 7,
+   "date_added": "2026-11-26",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "civics-supreme-court-cases-adult",
+   "topic": "civics",
+   "level": "adult",
+   "title": "Certiorari: How the Supreme Court Rations Its Attention",
+   "emoji": "⚖️",
+   "subject": "supreme-court-cases",
+   "summary": "The discretionary docket: how the Court got the power to choose, the rule of four, cert-worthiness, and the cert pool's efficiency-versus-judgment trade-off.",
+   "minutes": 8,
+   "date_added": "2026-11-26",
    "cards": 10,
    "keys_count": 3
   },
