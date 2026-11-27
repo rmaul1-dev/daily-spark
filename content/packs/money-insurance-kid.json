@@ -1,0 +1,237 @@
+{
+ "id": "money-insurance-kid",
+ "topic": "money",
+ "subject": "insurance",
+ "level": "kid",
+ "title": "Sharing the Risk",
+ "emoji": "☂️",
+ "summary": "How lots of people chipping in a little can cover one big loss.",
+ "minutes": 6,
+ "date_added": "2026-11-27",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "How does insurance help when something bad happens?",
+   "answer": "Many people pay a little into a shared pot. The pot pays for the few who have a big loss.",
+   "options": [
+    {
+     "text": "Many people chip in, and the pot pays for the few who need it",
+     "correct": true
+    },
+    {
+     "text": "The company pays with its own money and asks for nothing",
+     "correct": false
+    },
+    {
+     "text": "Everyone gets back exactly what they paid",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "prompt": "What is a premium?",
+   "answer": "A premium is the money you pay to the insurance company to be covered.",
+   "options": [
+    {
+     "text": "The money you pay to be covered",
+     "correct": true
+    },
+    {
+     "text": "The money insurance pays you after a loss",
+     "correct": false
+    },
+    {
+     "text": "A prize for not having a loss",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "prompt": "Why do many plans make you pay the first part of a loss (a deductible)?",
+   "answer": "When you pay part of the cost, you have a reason to stay careful.",
+   "options": [
+    {
+     "text": "So people stay careful",
+     "correct": true
+    },
+    {
+     "text": "So the bills are easier to read",
+     "correct": false
+    },
+    {
+     "text": "So insurance never has to pay",
+     "correct": false
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🧺",
+   "title": "Don't put it all in one boat",
+   "text": "Imagine you have to carry all your stuff across a wild river. You have lots of small boats. Would you put everything in one boat? Traders faced this exact puzzle long ago."
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "Long ago, Chinese traders sent their goods down rough, rocky rivers. How did they keep from losing it all?",
+   "options": [
+    {
+     "text": "They put it all on the biggest boat"
+    },
+    {
+     "text": "They spread it across many boats",
+     "correct": true
+    },
+    {
+     "text": "They sent just one boat at a time"
+    }
+   ],
+   "reveal": "They spread their goods across many boats. If one boat tipped over, they lost only a little.",
+   "reveal_after": 1
+  },
+  {
+   "type": "idea",
+   "emoji": "⛵",
+   "title": "Spread it out",
+   "text": "Thousands of years ago, Chinese traders had to pass rough rapids on the river. So they split their goods across many boats. If one boat flipped, they lost only a small part. That trick, spreading out the risk, is the big idea behind insurance.",
+   "why": {
+    "q": "Why is it safer to use many boats instead of one?",
+    "a": "One flipped boat then costs you only a little, instead of everything."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🫙",
+   "title": "Share a pot",
+   "text": "Insurance works like a shared pot. Lots of people each pay a little money, called a premium. Most of them will never have a big loss. The few who do get paid from the pot.",
+   "example": "Say 20 kids each put $1 in a class pot. That makes $20. This year, 2 kids lose a $10 calculator. The pot buys both new ones. Each kid paid just $1, not $10.",
+   "examples_by_interest": {
+    "soccer": "Say 20 players on a soccer team each put $1 in a pot. That makes $20. This season, 2 players lose a $10 ball. The pot buys both new balls. Each player paid just $1, not $10."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🔥",
+   "title": "A fire starts a business",
+   "text": "In 1666, a huge fire in London burned more than 13,000 houses. After that, people wanted protection. In 1681, a man named Nicholas Barbon and 11 partners started the first fire insurance company. At first, it covered 5,000 homes."
+  },
+  {
+   "type": "idea",
+   "emoji": "🧾",
+   "title": "You pay the first part",
+   "text": "Many plans make you pay the first part of a loss. This is called a deductible. Then insurance pays the rest. When you pay a part, you have a reason to stay careful. Experts have found that people with insurance sometimes take more risks.",
+   "example": "Say fixing a dent in your family's car costs $1,500. The deductible is $500. Your family pays $500, and insurance pays the other $1,000.",
+   "why": {
+    "q": "Why would paying a little bit make people more careful?",
+    "a": "If a loss costs you something, you have a reason to avoid it. If it costs you nothing, it's easy to stop worrying."
+   }
+  },
+  {
+   "type": "think",
+   "question": "What could your family or class share the cost of? That way, no one pays for a big loss alone.",
+   "nudges": [
+    "Think about things that break or get lost, like balls or headphones.",
+    "Would it be fair if one person lost things much more often than everyone else?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "Why did the old Chinese traders use many boats?",
+     "options": [
+      {
+       "text": "So one flipped boat would not sink everything",
+       "correct": true,
+       "why": "Yes! Spreading out the goods kept each loss small."
+      },
+      {
+       "text": "Because big boats were against the rules",
+       "correct": false,
+       "why": "The point was safety. Losing one small boat hurt much less than losing one big boat."
+      },
+      {
+       "text": "So they could race each other",
+       "correct": false,
+       "why": "Fun idea, but they did it to keep from losing all their goods at once."
+      }
+     ]
+    },
+    {
+     "q": "Say 20 kids each put $1 in a pot. How much is in the pot?",
+     "options": [
+      {
+       "text": "$20",
+       "correct": true,
+       "why": "Right! 20 kids times $1 is $20."
+      },
+      {
+       "text": "$1",
+       "correct": false,
+       "why": "Each kid put in $1, but there are 20 kids. Add them all up."
+      },
+      {
+       "text": "$10",
+       "correct": false,
+       "why": "Not quite. Count again: 20 kids times $1 makes $20."
+      }
+     ]
+    },
+    {
+     "q": "What is a deductible?",
+     "options": [
+      {
+       "text": "The first part of a loss that you pay",
+       "correct": true,
+       "why": "Yes! Then insurance pays the rest."
+      },
+      {
+       "text": "The money you pay each month",
+       "correct": false,
+       "why": "That's the premium. The deductible is the part of a loss you pay first."
+      },
+      {
+       "text": "A coupon for free repairs",
+       "correct": false,
+       "why": "Not quite. It's the part of the bill you pay before insurance helps."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "Insurance is like a shared pot where…",
+    "A premium is…",
+    "A deductible helps because…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "IbhuV9xS8vc",
+  "title": "Basic principles of insurance",
+  "channel": "CII Group",
+  "duration_sec": 113,
+  "why": "A short cartoon from a group that trains insurance workers: lots of people pay a premium into one pool, and the pool pays for the few who have a loss."
+ },
+ "sources": [
+  {
+   "title": "Insurance",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Insurance",
+   "supports": "Chinese merchants spread their wares across many boats on dangerous river rapids, thousands of years ago; the Great Fire of London in 1666 destroyed more than 13,000 houses; in 1681 Nicholas Barbon and eleven associates set up the first fire insurance company, which first insured 5,000 homes; a premium is what the policyholder pays; a deductible is paid out of pocket before the insurer pays."
+  },
+  {
+   "title": "16.2 Insurance and Imperfect Information (Principles of Economics 3e)",
+   "publisher": "OpenStax, Rice University",
+   "url": "https://openstax.org/books/principles-economics-3e/pages/16-2-insurance-and-imperfect-information",
+   "supports": "Insurance pools payments from many people to pay for the losses of a few; deductibles (e.g. auto insurance paying losses above $500) make people pay part of the cost, which discourages moral hazard, the tendency to take more risks when insured."
+  }
+ ]
+}

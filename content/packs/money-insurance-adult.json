@@ -1,0 +1,211 @@
+{
+ "id": "money-insurance-adult",
+ "topic": "money",
+ "subject": "insurance",
+ "level": "adult",
+ "title": "Insurance: Paying to Lose a Little, So You Can't Lose a Lot",
+ "emoji": "🛡️",
+ "summary": "Risk pooling, why correlated losses break it, and how moral hazard and adverse selection shape every policy you buy.",
+ "minutes": 8,
+ "date_added": "2026-11-27",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "Why can an insurer predict its total losses when it can't predict any one customer's?",
+   "answer": "The law of large numbers: across many similar, independent exposures, actual losses come close to predicted ones."
+  },
+  {
+   "id": "k2",
+   "prompt": "Why do correlated, catastrophic risks strain private insurance?",
+   "answer": "Pooling works best when losses don't all hit at once. A single quake or hurricane can exceed an insurer's capital, so it limits cover or passes risk to reinsurers."
+  },
+  {
+   "id": "k3",
+   "prompt": "What is the adverse selection spiral, and what are the two main ways to stop it?",
+   "answer": "At an average price, low-risk buyers leave, raising the pool's cost and price until the market can fail. Fixes: price by risk group, or require low-risk people to buy."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🎲",
+   "title": "A bet you expect to lose",
+   "text": "Across all customers, premiums must cover claims, the insurer's running costs and its profit. So on average, policyholders pay in more than they get back. Wikipedia's definition makes the trade explicit: you accept a guaranteed, known, relatively small loss, the premium, in exchange for a promise to cover an uncertain large one. When is that a good trade?"
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "Among 100 drivers, 60 cause $100 of damage a year, 30 cause $1,000 and 10 cause $15,000. Only the drivers know their type. The insurer charges everyone the $1,860 average. Who keeps buying?",
+   "options": [
+    {
+     "text": "Everyone; $1,860 is the fair average"
+    },
+    {
+     "text": "Mostly the 60 low-risk drivers"
+    },
+    {
+     "text": "The 30 medium- and 10 high-risk drivers"
+    },
+    {
+     "text": "Only the 10 high-risk drivers",
+     "correct": true
+    }
+   ],
+   "reveal": "Only the 10 high-risk drivers. The insurer collects $18,600 against $150,000 in claims, and raising the price only drives more buyers away.",
+   "reveal_after": 4
+  },
+  {
+   "type": "idea",
+   "emoji": "📊",
+   "title": "Pooling and the law of large numbers",
+   "text": "Insurers can't know who will crash, but with many similar exposures the law of large numbers makes predicted losses close to actual ones. OpenStax's 100 drivers cause $186,000 of damage, so a $1,860 premium covers it. Insurers also earn returns on reserves held in safe, liquid assets. The trade-off: overhead can be several times the expected loss on small risks, so insure the large losses.",
+   "example": "That's the logic behind self-insuring small losses with savings or a higher deductible, which Wikipedia notes is an option, while insuring losses you couldn't absorb."
+  },
+  {
+   "type": "idea",
+   "emoji": "🌪️",
+   "title": "When everyone loses at once",
+   "text": "Pooling works best when losses are independent. The Great Fire of London in 1666 destroyed more than 13,000 houses at once, and fire insurance followed: Nicholas Barbon's office opened in 1681. Correlated catastrophes still bite. Capital limits how much earthquake and hurricane-zone wind cover insurers sell; in the U.S. the federal government insures flood risk in identified areas, and insurers pass big risks to reinsurers.",
+   "why": {
+    "q": "Why does correlation matter more than the size of any single loss?",
+    "a": "If losses are independent, the pool averages them out. If one event hits many policies at once, total claims can exceed the insurer's capital."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🎢",
+   "title": "Moral hazard",
+   "text": "Moral hazard is taking more risk because you're insured: an insured business may install only minimal sprinklers. Insurers can't watch everyone, so they share costs through deductibles, copays and coinsurance, and they discount for verified precautions. One prominent study found people facing moderate deductibles and copays used about one-third less medical care, with no apparent difference in health status."
+  },
+  {
+   "type": "idea",
+   "emoji": "🌀",
+   "title": "Adverse selection and the spiral",
+   "text": "Buyers often know their risk better than the insurer. Price at the pool average and low-risk buyers exit; the remaining pool costs more, prices rise, more exit, until the insurer may leave the market. The two remedies each carry a trade-off: classify buyers into risk groups (more accurate, but contested, and in practice it can mean not selling to high-risk people) or require low-risk people to buy in, often above their actuarially fair price.",
+   "why": {
+    "q": "Why can't the insurer just raise the price to cover the high-risk drivers?",
+    "a": "Each price rise pushes out the lowest-risk remaining buyers, so average claims rise again. The pool keeps getting riskier."
+   }
+  },
+  {
+   "type": "think",
+   "question": "Look at the policies you hold. Which ones protect against losses you truly couldn't absorb, and which cover small losses you might self-insure with savings or a higher deductible?",
+   "nudges": [
+    "Premiums must cover claims plus overhead and profit, and on small losses the overhead can be several times the expected claim.",
+    "Argue the other side: when is paying extra for low-deductible cover worth it?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "Why do private insurers limit earthquake cover in a single region?",
+     "options": [
+      {
+       "text": "One quake can hit many policies at once and exceed the insurer's capital",
+       "correct": true,
+       "why": "Right. The losses are correlated, so pooling doesn't average them out."
+      },
+      {
+       "text": "Earthquake losses are too small to matter",
+       "correct": false,
+       "why": "The opposite: they can be catastrophically large and arrive all at once."
+      },
+      {
+       "text": "Quake damage can't be measured in money",
+       "correct": false,
+       "why": "It can be. The problem is that many claims arrive together."
+      },
+      {
+       "text": "Moral hazard makes people cause earthquakes",
+       "correct": false,
+       "why": "Nobody causes a quake. The issue is correlation, not behavior."
+      }
+     ]
+    },
+    {
+     "q": "An insurer offers a lower property rate if a business installs top-level sprinklers and has them inspected yearly. What is it targeting?",
+     "options": [
+      {
+       "text": "Moral hazard",
+       "correct": true,
+       "why": "Yes. It rewards precautions an insured business might otherwise skip."
+      },
+      {
+       "text": "Adverse selection",
+       "correct": false,
+       "why": "Adverse selection is about who buys. This targets what the insured does after buying."
+      },
+      {
+       "text": "Reinsurance",
+       "correct": false,
+       "why": "Reinsurance shifts risk to another insurer. This changes the customer's behavior."
+      },
+      {
+       "text": "The law of large numbers",
+       "correct": false,
+       "why": "That's why pooling works, not a tool for changing behavior."
+      }
+     ]
+    },
+    {
+     "q": "Low-risk buyers drop a health plan when its price rises. What happens next if the insurer keeps pricing at the average cost of those who remain?",
+     "options": [
+      {
+       "text": "Average cost rises again, pushing out the next-healthiest buyers",
+       "correct": true,
+       "why": "Exactly. That's the spiral: each price rise selects a riskier pool."
+      },
+      {
+       "text": "Prices fall as the pool shrinks",
+       "correct": false,
+       "why": "A smaller, riskier pool costs more per person, not less."
+      },
+      {
+       "text": "The pool stabilizes at the original price",
+       "correct": false,
+       "why": "It can't, because the people who left were the cheapest to cover."
+      },
+      {
+       "text": "Moral hazard disappears",
+       "correct": false,
+       "why": "Moral hazard is a separate behavior problem; this question is about who stays in the pool."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "Insurance makes sense when…",
+    "Pooling breaks down when…",
+    "Adverse selection means…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "pUkRo9COd38",
+  "title": "Asymmetric Information and Health Insurance",
+  "channel": "Marginal Revolution University",
+  "duration_sec": 451,
+  "start": 0,
+  "end": 397,
+  "why": "The adverse selection death spiral with numbers, then the twists: 'propitious selection,' checkups and group plans. Clipped before a closing aside on one law."
+ },
+ "sources": [
+  {
+   "title": "16.2 Insurance and Imperfect Information (Principles of Economics 3e)",
+   "publisher": "OpenStax, Rice University",
+   "url": "https://openstax.org/books/principles-economics-3e/pages/16-2-insurance-and-imperfect-information",
+   "supports": "Fundamental law: average payments must cover claims, running costs and profit; the 100-driver example ($186,000, $1,860); investment income on reserves held in safe, liquid investments; moral hazard, the sprinkler example, discounts for inspected systems, deductibles/copays/coinsurance; the study finding about one-third less medical care with no difference in health status; adverse selection, the $1,860 example where only high-risk drivers buy, insurers possibly leaving the market, and the two remedies (risk groups, or requiring low-risk people to buy, even above the actuarially fair amount)."
+  },
+  {
+   "title": "Insurance",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Insurance",
+   "supports": "Definition: policyholder accepts a guaranteed, known, relatively small loss (premium) for the insurer's promise to compensate; law of large numbers; overhead can be several times expected losses on small risks; self-insurance through savings; independence and capital limits on earthquake and hurricane-zone wind cover; U.S. federal flood insurance in identified areas; reinsurance; the 1666 Great Fire (more than 13,000 houses) and Nicholas Barbon's 1681 fire insurance office."
+  }
+ ]
+}

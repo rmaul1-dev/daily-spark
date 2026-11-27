@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-26",
+ "updated": "2026-11-27",
  "topics": [
   {
    "id": "history",
@@ -678,6 +678,17 @@
     "kid": "civics-supreme-court-cases-kid"
    },
    "dinner_question": "If you could ask the Supreme Court to settle one question, what would you pick, and why does it matter to everyone?"
+  },
+  {
+   "date": "2026-12-05",
+   "topic": "money",
+   "title": "How insurance works",
+   "packs": {
+    "adult": "money-insurance-adult",
+    "teen": "money-insurance-teen",
+    "kid": "money-insurance-kid"
+   },
+   "dinner_question": "Insurance works because many people chip in a little so no one faces a big loss alone. What does our family share, in money or in work, so no one person has to carry it all?"
   }
  ],
  "series": [
@@ -2583,6 +2594,45 @@
    "minutes": 8,
    "date_added": "2026-11-19",
    "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "money-insurance-kid",
+   "topic": "money",
+   "level": "kid",
+   "title": "Sharing the Risk",
+   "emoji": "☂️",
+   "subject": "insurance",
+   "summary": "How lots of people chipping in a little can cover one big loss.",
+   "minutes": 6,
+   "date_added": "2026-11-27",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "money-insurance-teen",
+   "topic": "money",
+   "level": "teen",
+   "title": "Insurance: The Math of Sharing Risk",
+   "emoji": "🛡️",
+   "subject": "insurance",
+   "summary": "How pooling works, how premiums get set, and the two problems that can break an insurance market.",
+   "minutes": 7,
+   "date_added": "2026-11-27",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "money-insurance-adult",
+   "topic": "money",
+   "level": "adult",
+   "title": "Insurance: Paying to Lose a Little, So You Can't Lose a Lot",
+   "emoji": "🛡️",
+   "subject": "insurance",
+   "summary": "Risk pooling, why correlated losses break it, and how moral hazard and adverse selection shape every policy you buy.",
+   "minutes": 8,
+   "date_added": "2026-11-27",
+   "cards": 9,
    "keys_count": 3
   },
   {

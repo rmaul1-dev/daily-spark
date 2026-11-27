@@ -1,0 +1,206 @@
+{
+ "id": "money-insurance-teen",
+ "topic": "money",
+ "subject": "insurance",
+ "level": "teen",
+ "title": "Insurance: The Math of Sharing Risk",
+ "emoji": "🛡️",
+ "summary": "How pooling works, how premiums get set, and the two problems that can break an insurance market.",
+ "minutes": 7,
+ "date_added": "2026-11-27",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "How does an insurer set a basic premium for a pool of drivers?",
+   "answer": "Add up the expected losses for the whole group and divide by the number of people. Real premiums also cover running costs and profit."
+  },
+  {
+   "id": "k2",
+   "prompt": "What is moral hazard, and how do deductibles fight it?",
+   "answer": "Moral hazard is taking more risks because you're insured. Deductibles make you pay part of each loss, so you still have a reason to be careful."
+  },
+  {
+   "id": "k3",
+   "prompt": "What is adverse selection, and how can it sink an insurance market?",
+   "answer": "Buyers know their own risk better than the insurer. At an average price, low-risk people quit, leaving mostly high-risk buyers, so the insurer loses money."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🚣",
+   "title": "The rapids problem",
+   "text": "Thousands of years ago, Chinese merchants had to steer cargo through dangerous river rapids. Lose the boat, lose everything. Their fix: split every shipment across many boats, so one wreck only cost a slice. That's still the core idea of insurance today: spread the risk around."
+  },
+  {
+   "type": "predict",
+   "mode": "estimate",
+   "question": "100 drivers: 60 will have $100 dings, 30 will have $1,000 accidents, and 10 will have $15,000 crashes. If all pay the same, what yearly premium covers the total?",
+   "estimate": {
+    "min": 0,
+    "max": 4000,
+    "step": 20,
+    "unit": "$",
+    "answer": 1860
+   },
+   "reveal": "$1,860 each. Total damage is $6,000 + $30,000 + $150,000 = $186,000, split 100 ways.",
+   "reveal_after": 1
+  },
+  {
+   "type": "idea",
+   "emoji": "🧮",
+   "title": "Pool the risk",
+   "text": "No one knows which drivers will crash, but across a big group the total is predictable. That's the law of large numbers: with many similar customers, actual losses land close to predicted ones. In OpenStax's example, 100 drivers cause $186,000 in damage, so each pays a $1,860 premium. Real premiums must also cover running costs and leave room for profit.",
+   "examples_by_interest": {
+    "golf": "Say 100 golfers each could lose a $300 rangefinder, and about 5 do each year. That's $1,500 in losses, so each golfer pays $15 into the pool.",
+    "soccer": "Say 40 club players each could wreck a $120 pair of cleats, and about 4 do each season. That's $480 in losses, so each player pays $12 into the pool."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🏷️",
+   "title": "Risk groups",
+   "text": "In that example, the safe drivers pay $1,860 to cover $100 of damage. They're paying for the risky drivers. So insurers sort people into risk groups and charge each group its expected losses: $100, $1,000 or $15,000. A price that matches your group's average claims is called actuarially fair.",
+   "why": {
+    "q": "Why is sorting drivers into risk groups controversial?",
+    "a": "After one big crash, is a driver risky or just unlucky? The driver says unlucky; the insurer treats the crash as a sign of high risk."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🎢",
+   "title": "Moral hazard",
+   "text": "Moral hazard means taking more risks because you're insured. A business with fire insurance might skimp on sprinklers. The fix is cost sharing: a deductible (you pay, say, the first $500), a copay ($20 a doctor visit) or coinsurance (insurance pays 80%, you pay 20%). One major study found people with moderate deductibles and copays used about a third less medical care, with no clear difference in health."
+  },
+  {
+   "type": "idea",
+   "emoji": "🌀",
+   "title": "Adverse selection",
+   "text": "Buyers usually know their own risk better than the insurer. If the insurer can't tell drivers apart and charges everyone $1,860, the $100 and $1,000 drivers walk away. Only the 10 high-risk drivers buy, paying $18,600 against $150,000 in claims. Raise the price and even more people quit. Fixes: sort buyers into risk groups, or require low-risk people to buy in."
+  },
+  {
+   "type": "idea",
+   "emoji": "☕",
+   "title": "From coffee house to industry",
+   "text": "Modern insurance grew out of disaster and trade. After the Great Fire of London in 1666 burned more than 13,000 houses, Nicholas Barbon co-founded the first fire insurance company in 1681. In the late 1680s, ship owners and backers met at Edward Lloyd's coffee house to insure cargo, the start of Lloyd's of London."
+  },
+  {
+   "type": "think",
+   "question": "Should an insurer be allowed to charge a driver more after one big accident? Make the best case for each side.",
+   "nudges": [
+    "Think like the driver: one crash might just be bad luck.",
+    "Think like the insurer and the other customers: who pays if risky drivers are charged too little?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "A pool of 50 people expects $25,000 in total claims. Ignoring costs and profit, what's the even-split premium?",
+     "options": [
+      {
+       "text": "$500",
+       "correct": true,
+       "why": "Right: $25,000 ÷ 50 = $500."
+      },
+      {
+       "text": "$50",
+       "correct": false,
+       "why": "That divides by 500 people. With 50 people it's $25,000 ÷ 50 = $500."
+      },
+      {
+       "text": "$1,250",
+       "correct": false,
+       "why": "Check the division: $25,000 ÷ 50 is $500, not $1,250."
+      },
+      {
+       "text": "$25,000",
+       "correct": false,
+       "why": "That's the whole pool's claims. Each person pays a share of it."
+      }
+     ]
+    },
+    {
+     "q": "After buying phone insurance, Sam stops using a case. Which problem is this?",
+     "options": [
+      {
+       "text": "Moral hazard",
+       "correct": true,
+       "why": "Yes. Being insured made Sam less careful."
+      },
+      {
+       "text": "Adverse selection",
+       "correct": false,
+       "why": "Adverse selection is about who chooses to buy. Here, Sam's behavior changed after buying."
+      },
+      {
+       "text": "Actuarial fairness",
+       "correct": false,
+       "why": "That's a price matching expected claims, not a change in behavior."
+      },
+      {
+       "text": "Risk pooling",
+       "correct": false,
+       "why": "Pooling is how insurance works. The careless behavior is a separate problem."
+      }
+     ]
+    },
+    {
+     "q": "Why can charging everyone the average price cause an insurance market to fail?",
+     "options": [
+      {
+       "text": "Low-risk buyers quit, leaving mostly high-risk ones",
+       "correct": true,
+       "why": "Exactly. The pool gets riskier, so the insurer loses money or raises prices further."
+      },
+      {
+       "text": "Everyone buys extra insurance",
+       "correct": false,
+       "why": "The opposite happens for low-risk people: the price is too high for them, so they leave."
+      },
+      {
+       "text": "High-risk buyers refuse to pay",
+       "correct": false,
+       "why": "High-risk buyers get a bargain at the average price, so they stay."
+      },
+      {
+       "text": "The law of large numbers stops working",
+       "correct": false,
+       "why": "The math still works. The problem is who stays in the pool."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "Insurance works because…",
+    "Moral hazard is when…",
+    "Adverse selection can wreck a market because…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "hcMDaMhJanM",
+  "title": "How insurance premiums and deductibles work",
+  "channel": "CNBC Television",
+  "duration_sec": 152,
+  "why": "A quick walk through premiums and deductibles with real numbers: a $1,000 deductible, then insurance paying 80% of a $5,000 bill."
+ },
+ "sources": [
+  {
+   "title": "16.2 Insurance and Imperfect Information (Principles of Economics 3e)",
+   "publisher": "OpenStax, Rice University",
+   "url": "https://openstax.org/books/principles-economics-3e/pages/16-2-insurance-and-imperfect-information",
+   "supports": "The 100-driver example ($186,000 total damage, $1,860 premium); premiums must cover claims, running costs and profit; risk groups and actuarially fair premiums ($100/$1,000/$15,000); the unlucky-vs-risky driver controversy; moral hazard, the sprinkler example, deductibles ($500), copayments ($20), coinsurance (80/20) and the study finding about one-third less care with no difference in health; adverse selection, low- and medium-risk drivers leaving at $1,860, and the two fixes."
+  },
+  {
+   "title": "Insurance",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Insurance",
+   "supports": "Chinese merchants spread wares across many vessels to cross river rapids; the law of large numbers lets insurers predict losses; the 1666 Great Fire of London destroyed more than 13,000 houses; Nicholas Barbon and associates founded the first fire insurance company in 1681; Edward Lloyd's coffee house in the late 1680s led to Lloyd's of London."
+  }
+ ]
+}
