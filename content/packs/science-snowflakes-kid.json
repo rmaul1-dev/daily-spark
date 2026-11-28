@@ -1,0 +1,242 @@
+{
+  "id": "science-snowflakes-kid",
+  "topic": "science",
+  "subject": "snowflakes",
+  "level": "kid",
+  "title": "Snowflakes: Six Arms, One Trip",
+  "emoji": "❄️",
+  "summary": "Snow grows from water in the air, its six arms match because they share one trip, and clear ice looks white in a pile.",
+  "minutes": 6,
+  "date_added": "2026-11-28",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "How does a snow crystal start to grow?",
+      "answer": "Water vapor in the air turns straight into ice. It never becomes a raindrop first.",
+      "options": [
+        {
+          "text": "Water vapor in the air turns straight into ice",
+          "correct": true
+        },
+        {
+          "text": "Raindrops freeze as they fall",
+          "correct": false
+        },
+        {
+          "text": "Ice breaks off the edge of a cloud",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "Why do the six arms of a snow crystal match?",
+      "answer": "Each arm grows on its own, but all six go through the same changes in the cloud at the same time.",
+      "options": [
+        {
+          "text": "All six go through the same changes at the same time",
+          "correct": true
+        },
+        {
+          "text": "The arms send signals to each other",
+          "correct": false
+        },
+        {
+          "text": "The cloud presses them into a mold",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "Ice is clear. So why does a pile of snow look white?",
+      "answer": "Light bounces off the sides of so many tiny crystals that almost all of it comes back to your eyes.",
+      "options": [
+        {
+          "text": "Light bounces off lots of tiny ice surfaces",
+          "correct": true
+        },
+        {
+          "text": "Snow has white dust mixed in",
+          "correct": false
+        },
+        {
+          "text": "Cold air turns ice white",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🧤",
+      "title": "Catch one on your mitten",
+      "text": "Next time it snows, catch a few flakes on a dark mitten. Look close, fast. Some are tiny stars with six arms. Some are just lumps. How does a cloud build a perfect little star?"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "Snow is made of ice. Under a microscope, what color is one single snow crystal?",
+      "options": [
+        {
+          "text": "White"
+        },
+        {
+          "text": "Clear, like glass",
+          "correct": true
+        },
+        {
+          "text": "Light blue"
+        }
+      ],
+      "reveal": "It is clear, like a tiny piece of glass! Snow only looks white when lots of crystals pile up.",
+      "reveal_after": 5
+    },
+    {
+      "type": "idea",
+      "emoji": "☁️",
+      "title": "Made from air, not rain",
+      "text": "A snow crystal is not a frozen raindrop. High in a cold cloud, water vapor in the air turns right into ice. It never becomes a drop of water first. More vapor sticks on, and the crystal grows.",
+      "example": "A frozen raindrop has a name too. It is called sleet, and it looks like a tiny ice ball, not a star."
+    },
+    {
+      "type": "idea",
+      "emoji": "⬡",
+      "title": "Why six?",
+      "text": "In ice, tiny bits of water called molecules line up in a pattern of six-sided shapes. So a new snow crystal starts as a tiny flat shape with six sides. As it grows, an arm sprouts from each of the six corners.",
+      "example": "Count the arms on any paper snowflake you cut. If it looks like real snow, it should have six.",
+      "why": {
+        "q": "Why does a snow crystal have six arms and not five or eight?",
+        "a": "The water molecules in ice line up in six-sided shapes, so the crystal starts with six corners, and one arm grows from each."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "☂️",
+      "title": "Six arms, one trip",
+      "text": "The six arms do not talk to each other. Each one grows on its own. But they all fall through the same cloud together. When it gets colder or wetter, all six change the same way at the same time. So they end up matching.",
+      "example": "It is like a rainy day. Everyone on your street grabs an umbrella. No one planned it. They all just saw the same rain.",
+      "why": {
+        "q": "How can six arms match if they never talk to each other?",
+        "a": "They all feel the same changes in the cloud at the same moment, so each one grows the same way."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🔍",
+      "title": "No two alike",
+      "text": "Every crystal takes its own path down through the cloud. No two paths are exactly the same, so no two crystals look exactly the same. And most snow is not neat stars at all. Lumpy, uneven crystals are the most common kind.",
+      "example": "A farm boy named Wilson Bentley got a microscope when he was 15. In 1885 he took his first close-up photo of a snowflake. He took more than 5,000 in all!"
+    },
+    {
+      "type": "idea",
+      "emoji": "🤍",
+      "title": "Clear ice, white snow",
+      "text": "One snow crystal is clear, like glass. But a snowbank holds a huge number of them. Light bounces off one crystal, then the next, and the next. Almost all the light comes back out, and that makes the pile look white.",
+      "example": "Sugar and salt work the same way. Each grain is clear, but a pile of them looks white."
+    },
+    {
+      "type": "think",
+      "question": "A snow crystal's shape shows the path it took through the cloud. What is something about you that shows where you have been or what you have done?",
+      "nudges": [
+        "Think about a scar, a skill, or a favorite thing.",
+        "What would someone guess about your day from your shoes or your backpack?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "What is a frozen raindrop called?",
+          "options": [
+            {
+              "text": "Sleet",
+              "correct": true,
+              "why": "Yes! Sleet is frozen rain. Snow grows straight from water vapor."
+            },
+            {
+              "text": "A snow crystal",
+              "correct": false,
+              "why": "Close, but snow crystals grow from vapor, not from raindrops."
+            },
+            {
+              "text": "Frost",
+              "correct": false,
+              "why": "Good guess, but frozen rain has its own name. It is called sleet."
+            }
+          ]
+        },
+        {
+          "q": "Two snow crystals look different. What is the best reason?",
+          "options": [
+            {
+              "text": "They took different paths through the cloud",
+              "correct": true,
+              "why": "Right! Each path has its own changes, so each crystal grows its own way."
+            },
+            {
+              "text": "One is older than the other",
+              "correct": false,
+              "why": "Age is not the main thing. The path through the cloud shapes them."
+            },
+            {
+              "text": "One was made of a different kind of water",
+              "correct": false,
+              "why": "Both are made of plain water. Their trips were different."
+            }
+          ]
+        },
+        {
+          "q": "Why does a pile of snow look white?",
+          "options": [
+            {
+              "text": "Light bounces off lots of clear crystals and comes back out",
+              "correct": true,
+              "why": "Yes! Lots of bouncing sends almost all the light back to your eyes."
+            },
+            {
+              "text": "Each crystal is white inside",
+              "correct": false,
+              "why": "One crystal alone is clear, like glass."
+            },
+            {
+              "text": "Snow is painted by the cold",
+              "correct": false,
+              "why": "Cold doesn't add color. The white comes from light bouncing around."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "A snow crystal starts when…",
+        "The six arms match because…",
+        "Snow looks white even though…"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Snowflake Science",
+      "publisher": "SnowCrystals.com (Kenneth G. Libbrecht, Caltech)",
+      "url": "https://www.snowcrystals.com/science/science.html",
+      "supports": "Snow crystals are single ice crystals with water molecules in a hexagonal array; a snowflake can also be many crystals stuck together; snow crystals are not frozen raindrops (that is sleet) and form when water vapor turns directly into ice; a crystal starts as a small hexagonal plate and branches sprout from the six corners; the six arms grow independently but share the same changing conditions, so they grow alike (the umbrella analogy); no two crystals follow the same path, so no two look exactly alike; irregular crystals are by far the most common type."
+    },
+    {
+      "title": "White Snow?",
+      "publisher": "SnowCrystals.com (Kenneth G. Libbrecht, Caltech)",
+      "url": "https://www.snowcrystals.com/white/white.html",
+      "supports": "Ice is clear like glass and a single snow crystal under a microscope looks clear; a snowbank looks white because light reflects off countless crystal surfaces so nearly all the light is reflected; piles of salt and sugar look white for the same reason."
+    },
+    {
+      "title": "Wilson Bentley",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Wilson_Bentley",
+      "supports": "Bentley grew up on a farm in Jericho, Vermont, got an old microscope from his mother at fifteen, photographed his first snowflake on January 15, 1885, and captured more than 5,000 images of snow crystals."
+    }
+  ]
+}

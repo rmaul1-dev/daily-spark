@@ -1,0 +1,226 @@
+{
+  "id": "science-snowflakes-adult",
+  "topic": "science",
+  "subject": "snowflakes",
+  "level": "adult",
+  "title": "Snowflakes: Symmetry Without a Blueprint",
+  "emoji": "❄️",
+  "summary": "How a dust speck, a vapor tug-of-war and a shared path through the cloud produce six matching arms, and why the textbook snowflake is rare.",
+  "minutes": 8,
+  "date_added": "2026-11-28",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "In a cloud of supercooled droplets, why do the few ice crystals grow large while the droplets shrink?",
+      "answer": "Vapor deposits onto the ice while the droplets evaporate to replace it (the Wegener–Bergeron–Findeisen process), so the crystals grow at the droplets' expense."
+    },
+    {
+      "id": "k2",
+      "prompt": "How can a snow crystal's six arms be symmetric with no coordination between them?",
+      "answer": "Each arm grows independently but shares the same changing microenvironment, so all six respond in sync. The symmetry is shared history, not a plan."
+    },
+    {
+      "id": "k3",
+      "prompt": "What do temperature and humidity each control in a snow crystal's shape?",
+      "answer": "Temperature largely sets plate vs column (plates near −2°C and −15°C, columns near −6°C); humidity sets complexity, since faster growth drives branching."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🧩",
+      "title": "A rare ideal",
+      "text": "A snow crystal has no blueprint and no genetic code, and its six arms never exchange information. Yet it can grow into near-perfect six-fold symmetry. Here is the twist: the image on every winter sweater is an outlier. Most of what falls is lopsided and irregular. Both facts come from the same mechanism."
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "Of all the snowflakes that fall, roughly what share show the ideal six-fold symmetric shape?",
+      "options": [
+        {
+          "text": "About half"
+        },
+        {
+          "text": "About 10%"
+        },
+        {
+          "text": "About 1%"
+        },
+        {
+          "text": "Less than 0.1%",
+          "correct": true
+        }
+      ],
+      "reveal": "Less than 0.1%, according to empirical studies. The textbook snowflake is a rare, cherry-picked specimen.",
+      "reveal_after": 4
+    },
+    {
+      "type": "idea",
+      "emoji": "🌫️",
+      "title": "It starts with a speck",
+      "text": "Pure cloud droplets resist freezing: experiments show they freeze on their own only below about −35°C (−31°F). In warmer clouds, a droplet needs an ice nucleus, a particle such as clay, desert dust or biological material. Particles that work as ice nuclei are far rarer than those that seed ordinary droplets, and why some work so well is still not understood.",
+      "example": "Cloud seeding exploits this bottleneck: silver iodide particles or dry ice supply artificial nuclei to stimulate precipitation."
+    },
+    {
+      "type": "idea",
+      "emoji": "⚖️",
+      "title": "A vapor tug-of-war",
+      "text": "A snow crystal is not frozen rain (that is sleet); it grows as vapor deposits directly into ice. In a mixed cloud, liquid droplets and ice coexist in supersaturated air, so molecules leave the droplets and pile onto the crystals. Droplets far outnumber crystals, so the crystals grow to hundreds of micrometers or millimeters while the droplets evaporate.",
+      "example": "Falling crystals often collide and stick into aggregates, which are usually what reaches the ground. Documented aggregates run 3 to 4 inches wide; the oft-cited 15-inch flakes of Fort Keogh, Montana, in 1887 are a claim well outside that range.",
+      "why": {
+        "q": "Why does a mixed cloud favor a few large ice crystals over many small droplets?",
+        "a": "Liquid and ice coexist past ice's equilibrium point, so vapor keeps depositing on the ice while droplets evaporate. With droplets far more numerous, a few crystals harvest the water of many."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🌡️",
+      "title": "Temperature sets the habit, humidity the detail",
+      "text": "Ukichiro Nakaya mapped this in the 1930s: thin plates near −2°C, slender columns near −6°C, large plates and stars near −15°C. Humidity sets complexity. Slow growth gives faceted hexagonal prisms (order); fast growth triggers branching (chaos). Why ice flips between plates and columns with temperature is still not fully explained.",
+      "example": "A capped column, a column with plates on both ends, is a two-stage record: it began near −6°C, then wind carried it into colder air. Nakaya likened snowflakes to hieroglyphs from the clouds."
+    },
+    {
+      "type": "idea",
+      "emoji": "☂️",
+      "title": "Symmetry as shared history",
+      "text": "A crystal begins as a tiny hexagonal plate, reflecting the hexagonal lattice of ice, and arms sprout from its six corners. Each arm grows independently, but all six ride the same path, so every shift in temperature and humidity hits them at once. Yet a shared environment doesn't guarantee identical growth, and fewer than 0.1% achieve the ideal form.",
+      "example": "Caltech physicist Kenneth Libbrecht's analogy: on a rainy morning everyone on the street carries an umbrella without consulting anyone. Synchrony without coordination.",
+      "why": {
+        "q": "If the arms share conditions, why is near-perfect symmetry still so rare?",
+        "a": "Growth mechanics also shape each surface, and fast branching adds randomness, so the shared environment only approximately aligns the arms."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🎲",
+      "title": "\"No two alike\" is about paths",
+      "text": "A typical snowflake holds an estimated 10^19 water molecules, and its form records a unique trajectory through shifting temperature and humidity. That makes exact repeats vanishingly unlikely in nature. In the lab, nearly identical twins have been grown side by side under controlled conditions, though they may still differ at the molecular level.",
+      "example": "The photo galleries are a selection effect: Libbrecht warns readers not to be fooled by the pictures, since irregular crystals are by far the most common type."
+    },
+    {
+      "type": "think",
+      "question": "Snowflakes show that striking order can come from many independent parts reacting to the same signals, with no plan. Where in a market, company or team does apparent coordination really come from shared conditions, and when does that 'synchrony' become a risk?",
+      "nudges": [
+        "Think of investors or competitors responding to the same data release at the same moment.",
+        "When is a shared environment a substitute for central planning, and when does it amplify a crowd error?",
+        "Like the snowflake galleries, which success stories you see are a selected sample?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "A cloud at −10°C is full of liquid droplets but has almost no ice. What is most likely missing?",
+          "options": [
+            {
+              "text": "Effective ice nuclei, such as certain dust or biological particles",
+              "correct": true,
+              "why": "Right. Above about −35°C droplets need a nucleus to freeze, and good ice nuclei are rare."
+            },
+            {
+              "text": "Enough cold: water cannot freeze above −35°C",
+              "correct": false,
+              "why": "It can, with a nucleus. −35°C is the threshold for freezing without one."
+            },
+            {
+              "text": "Humidity: the air must be below saturation for ice to form",
+              "correct": false,
+              "why": "The reverse: crystals grow in a supersaturated environment."
+            },
+            {
+              "text": "Sunlight to trigger the freezing",
+              "correct": false,
+              "why": "Freezing is triggered by nucleation, not light."
+            }
+          ]
+        },
+        {
+          "q": "Why does the Wegener–Bergeron–Findeisen process produce precipitation efficiently?",
+          "options": [
+            {
+              "text": "Ice crystals grow at the droplets' expense until they are heavy enough to fall",
+              "correct": true,
+              "why": "Yes. A few crystals harvest vapor from many droplets and grow large enough to fall."
+            },
+            {
+              "text": "Droplets merge into crystals by colliding head-on",
+              "correct": false,
+              "why": "Aggregation happens later; the core mechanism is vapor moving from droplets to ice."
+            },
+            {
+              "text": "It cools the cloud below −35°C so everything freezes at once",
+              "correct": false,
+              "why": "It works in warmer mixed clouds, using rare nuclei, not mass freezing."
+            },
+            {
+              "text": "It removes dust so droplets can freeze",
+              "correct": false,
+              "why": "Dust and other particles help freezing; they act as ice nuclei."
+            }
+          ]
+        },
+        {
+          "q": "A crystal shows a stout column with thin plates on each end. What does that tell you?",
+          "options": [
+            {
+              "text": "It grew near −6°C, then moved into colder air",
+              "correct": true,
+              "why": "Correct. Columns form near −6°C; the plates on the ends grew after wind carried it into colder air."
+            },
+            {
+              "text": "It grew entirely near −15°C in very humid air",
+              "correct": false,
+              "why": "That favors large plates and stars, not a column core."
+            },
+            {
+              "text": "It partly melted and refroze",
+              "correct": false,
+              "why": "Melting and refreezing makes sleet-like ice, not a faceted capped column."
+            },
+            {
+              "text": "Its arms coordinated to form a new shape",
+              "correct": false,
+              "why": "No coordination is involved; the shape records changing conditions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "A snow crystal needs a seed because…",
+        "Its six arms match without any plan because…",
+        "The perfect snowflake is rare because…"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Snowflake",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Snowflake",
+      "supports": "Ice nuclei (clays, desert dust, biological particles) are needed in warmer clouds, are much rarer than droplet nuclei, and why they are efficient is not understood; homogeneous freezing only below −35°C (−31°F); silver iodide and dry ice in cloud seeding; crystals grow by vapor deposition in a supersaturated environment at the droplets' expense (Wegener–Bergeron–Findeisen process) to hundreds of micrometers or millimeters; aggregates usually reach the ground; normal aggregates 7.5–10 cm (3–4 in), Guinness lists Fort Keogh, Montana, January 1887 flakes claimed at 38 cm (15 in); about 10^19 water molecules in a typical snowflake; arms grow independently, same microenvironment does not guarantee identical growth; empirical studies suggest less than 0.1% show ideal six-fold symmetry; near-identical snowflakes grown in labs may differ at molecular level; Nakaya's morphology diagram."
+    },
+    {
+      "title": "Snowflake Science",
+      "publisher": "SnowCrystals.com (Kenneth G. Libbrecht, Caltech)",
+      "url": "https://www.snowcrystals.com/science/science.html",
+      "supports": "Snow crystals are not frozen raindrops (that is sleet) and grow as vapor converts directly to ice; no blueprint or genetic code; hexagonal lattice, crystals start as small hexagonal plates and branches sprout from the six corners; arms grow independently and nothing synchronizes them (umbrella analogy); faceting creates order, branching brings chaos, slow growth gives simple prisms; 'Don't be fooled by the pictures' — irregular crystals are by far the most common type; Nakaya diagram from the 1930s."
+    },
+    {
+      "title": "Snow Crystal Morphology Diagram",
+      "publisher": "SnowCrystals.com (Kenneth G. Libbrecht, Caltech)",
+      "url": "https://www.snowcrystals.com/morphology/morphology.html",
+      "supports": "Thin plates near −2°C, slender columns near −6°C, large thin plates near −15°C; simpler forms at low humidity/slow growth, branched forms at high humidity/fast growth; capped columns begin near −6°C and get plates on the ends after wind carries them to colder temperatures; Nakaya likened snowflakes to hieroglyphs from the clouds; science still cannot explain why crystals grow as plates or columns depending on temperature."
+    }
+  ],
+  "video": {
+    "youtube_id": "PpZgfLEcsHw",
+    "title": "Kenneth Libbrecht: How to grow a perfect snow crystal",
+    "channel": "New Scientist",
+    "duration_sec": 733,
+    "why": "Caltech physicist Kenneth Libbrecht on how one crystal drains vapor from many droplets, how he grows 'designer' snowflakes, and why he doubts giant-flake records."
+  }
+}

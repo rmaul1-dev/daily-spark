@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "topics": [
   {
    "id": "history",
@@ -689,6 +689,17 @@
     "kid": "money-insurance-kid"
    },
    "dinner_question": "Insurance works because many people chip in a little so no one faces a big loss alone. What does our family share, in money or in work, so no one person has to carry it all?"
+  },
+  {
+   "date": "2026-12-06",
+   "topic": "science",
+   "title": "Snowflakes: six arms, one trip",
+   "packs": {
+    "adult": "science-snowflakes-adult",
+    "teen": "science-snowflakes-teen",
+    "kid": "science-snowflakes-kid"
+   },
+   "dinner_question": "A snowflake's shape is a record of the path it took through the cloud. If someone could read the shape of your day today, what would it show about where you went and what changed along the way?"
   }
  ],
  "series": [
@@ -1567,6 +1578,45 @@
    "summary": "Where magnetism comes from, why heat and cooling set the engineering limits, and why the best magnets became a supply-chain question.",
    "minutes": 8,
    "date_added": "2026-11-20",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "science-snowflakes-kid",
+   "topic": "science",
+   "level": "kid",
+   "title": "Snowflakes: Six Arms, One Trip",
+   "emoji": "❄️",
+   "subject": "snowflakes",
+   "summary": "Snow grows from water in the air, its six arms match because they share one trip, and clear ice looks white in a pile.",
+   "minutes": 6,
+   "date_added": "2026-11-28",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "science-snowflakes-teen",
+   "topic": "science",
+   "level": "teen",
+   "title": "Snowflakes: Letters from the Clouds",
+   "emoji": "❄️",
+   "subject": "snowflakes",
+   "summary": "Temperature picks a snow crystal's shape, humidity picks how fancy it gets, and its six arms match without any blueprint.",
+   "minutes": 7,
+   "date_added": "2026-11-28",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "science-snowflakes-adult",
+   "topic": "science",
+   "level": "adult",
+   "title": "Snowflakes: Symmetry Without a Blueprint",
+   "emoji": "❄️",
+   "subject": "snowflakes",
+   "summary": "How a dust speck, a vapor tug-of-war and a shared path through the cloud produce six matching arms, and why the textbook snowflake is rare.",
+   "minutes": 8,
+   "date_added": "2026-11-28",
    "cards": 10,
    "keys_count": 3
   },

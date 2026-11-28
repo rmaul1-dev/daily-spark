@@ -1,0 +1,213 @@
+{
+  "id": "science-snowflakes-teen",
+  "topic": "science",
+  "subject": "snowflakes",
+  "level": "teen",
+  "title": "Snowflakes: Letters from the Clouds",
+  "emoji": "❄️",
+  "summary": "Temperature picks a snow crystal's shape, humidity picks how fancy it gets, and its six arms match without any blueprint.",
+  "minutes": 7,
+  "date_added": "2026-11-28",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What decides whether a snow crystal grows as a flat plate or a long column?",
+      "answer": "Mostly the temperature in the cloud: plates near 28°F and 5°F, columns near 21°F. This is Nakaya's morphology diagram."
+    },
+    {
+      "id": "k2",
+      "prompt": "How can a snow crystal's six arms match when nothing connects them?",
+      "answer": "Each arm grows on its own, but all six feel the same changing temperature and humidity at the same time, so they respond alike."
+    },
+    {
+      "id": "k3",
+      "prompt": "Why do high-humidity clouds make fancier, more branched snow crystals?",
+      "answer": "High humidity means fast growth, and fast growth makes branches sprout. Slow growth in drier air gives simple six-sided prisms."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🐇",
+      "title": "Three years and a rabbit hair",
+      "text": "In 1930, physicist Ukichiro Nakaya joined Hokkaido University in Japan, where the physics department had little equipment and few research funds. What he did have was unlimited snow. He set out to grow a snow crystal in the lab. His first tries failed for years. The breakthrough came from a rabbit-fur coat."
+    },
+    {
+      "type": "predict",
+      "mode": "estimate",
+      "question": "Nakaya found that a crystal's shape depends on the temperature where it grows. At about what cloud temperature do the biggest, classic star-shaped snow crystals grow?",
+      "estimate": {
+        "min": -20,
+        "max": 32,
+        "step": 1,
+        "unit": "°F",
+        "answer": 5
+      },
+      "reveal": "Around 5°F (−15°C). The big, photogenic stars grow only in a narrow range near that temperature.",
+      "reveal_after": 2
+    },
+    {
+      "type": "idea",
+      "emoji": "⬡",
+      "title": "Vapor straight to ice",
+      "text": "A snow crystal is not frozen rain (that's sleet). It forms when water vapor turns directly into ice, skipping the liquid stage. The water molecules lock into a hexagonal (six-sided) lattice, so a young crystal is a tiny hexagonal prism: anything from a thin flat plate to a slender column.",
+      "example": "On March 12, 1936, Nakaya finally grew the first artificial snow crystal, perched on the tip of a single rabbit hair. Cotton string hadn't worked; the crystals grew like caterpillars instead.",
+      "why": {
+        "q": "Why do snow crystals come out six-sided instead of square or round?",
+        "a": "The shape reflects how water molecules are arranged in ice: a hexagonal lattice. The crystal's outside follows its molecular pattern."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🌡️",
+      "title": "Temperature picks the shape",
+      "text": "By growing crystals at different temperatures and humidities, Nakaya mapped which shapes appear where. Thin plates grow near 28°F (−2°C), slender columns near 21°F (−6°C), and large thin plates and stars near 5°F (−15°C). Those are cloud temperatures; the ground is often much warmer.",
+      "example": "A capped column looks like a tiny spool. It started as a column near 21°F, then wind carried it somewhere colder, where flat plates grew on both ends."
+    },
+    {
+      "type": "idea",
+      "emoji": "💧",
+      "title": "Humidity picks the detail",
+      "text": "In drier air, crystals grow slowly into simple, faceted hexagonal prisms: order. When humidity is high, they grow fast, and fast growth makes branches sprout, then side-branches off those branches: chaos. The most fern-like stars grow fastest, with side-branches that pop up almost at random.",
+      "example": "Same temperature, different humidity: a plain hexagonal plate in dry air, a lacy star when the air is loaded with vapor."
+    },
+    {
+      "type": "idea",
+      "emoji": "☂️",
+      "title": "Symmetry with no blueprint",
+      "text": "There's no plan or genetic code inside a snowflake, and its six arms don't communicate. Each grows independently. But all six travel the same path through the cloud, so every change in temperature or humidity hits them at the same moment. Different paths mean no two crystals match.",
+      "example": "Think rainy day: everyone on your block carries an umbrella without texting each other. They all reacted to the same weather. Caltech physicist Kenneth Libbrecht has even grown near-identical twin crystals side by side in his lab.",
+      "why": {
+        "q": "If symmetry comes from a shared path, why aren't most real snowflakes perfectly symmetrical?",
+        "a": "Fast growth adds randomness: side-branches pop out at irregular spots on each arm. And irregular crystals are actually the most common kind."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "📜",
+      "title": "Hieroglyphs from the clouds",
+      "text": "Nakaya used to say snowflakes are like hieroglyphs from the clouds: read a crystal's shape and you can infer the conditions it grew in. But one piece is still unsolved. Science can't fully explain why ice grows as plates at some temperatures and columns at others. The answer lies in complicated surface physics.",
+      "example": "A snowflake that is part column, part plate is a two-chapter story: first a stretch near 21°F, then a colder layer."
+    },
+    {
+      "type": "think",
+      "question": "Nakaya used weak equipment and a free resource, snow, to crack a problem no one had solved. What's a resource around you that's cheap or free that you could build a project, business or experiment around?",
+      "nudges": [
+        "Think about what's abundant where you live, or something people throw away.",
+        "What question could you answer by testing it over and over under different conditions?",
+        "What would count as your 'rabbit hair' moment?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "You find a snow crystal shaped like a long, slender column. Roughly what temperature was it growing at?",
+          "options": [
+            {
+              "text": "Near 21°F (−6°C)",
+              "correct": true,
+              "why": "Right. Columns and needles are typical near −6°C."
+            },
+            {
+              "text": "Near 5°F (−15°C)",
+              "correct": false,
+              "why": "That's the range for big plates and stars, not columns."
+            },
+            {
+              "text": "Near 28°F (−2°C)",
+              "correct": false,
+              "why": "Near −2°C you mostly get thin plates."
+            },
+            {
+              "text": "Exactly 32°F (0°C)",
+              "correct": false,
+              "why": "That's the melting point itself. The diagram puts columns near −6°C."
+            }
+          ]
+        },
+        {
+          "q": "Two clouds are both near 5°F. Cloud A is very humid, cloud B is drier. What do you expect?",
+          "options": [
+            {
+              "text": "A makes more branched, lacy crystals; B makes simpler plates",
+              "correct": true,
+              "why": "Yes. High humidity means fast growth and more branching."
+            },
+            {
+              "text": "Both make identical crystals, since temperature is all that matters",
+              "correct": false,
+              "why": "Temperature picks plate vs column, but humidity changes how complex they get."
+            },
+            {
+              "text": "B makes more branched crystals because dry air is colder",
+              "correct": false,
+              "why": "Dry air means slow growth, which favors simple faceted shapes."
+            },
+            {
+              "text": "A makes columns, B makes plates",
+              "correct": false,
+              "why": "At about 5°F both grow plate-like; humidity changes the detail, not plate vs column."
+            }
+          ]
+        },
+        {
+          "q": "Which best explains why a crystal's six arms match?",
+          "options": [
+            {
+              "text": "They grow independently but experience the same changing conditions together",
+              "correct": true,
+              "why": "Exactly: shared history, not coordination."
+            },
+            {
+              "text": "Quantum or sound vibrations keep the arms in sync",
+              "correct": false,
+              "why": "Libbrecht says no mysterious forces link the arms."
+            },
+            {
+              "text": "The central hexagon sends a signal along each arm",
+              "correct": false,
+              "why": "Nothing synchronizes the arms; each grows on its own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Temperature decides…",
+        "Humidity decides…",
+        "The six arms match because…"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Snowflake Science",
+      "publisher": "SnowCrystals.com (Kenneth G. Libbrecht, Caltech)",
+      "url": "https://www.snowcrystals.com/science/science.html",
+      "supports": "Snow crystals are not frozen raindrops (that is sleet) and form when vapor turns directly into ice; water molecules form a hexagonal lattice and young crystals are hexagonal prisms from columns to plates; slow growth gives simple prisms, rapid growth gives chaotic branching in fernlike stellar dendrites (faceting = order, branching = chaos); no blueprint or genetic code; the six arms grow independently and nothing synchronizes them, they respond alike to shared conditions (umbrella analogy); no mysterious quantum or acoustic forces; no two follow the same path; lab 'identical-twin' snowflakes; irregular crystals are the most common type; stellar crystals grow in a narrow range around −15°C (5°F); cloud temperatures are often warmer than the ground's."
+    },
+    {
+      "title": "Snow Crystal Morphology Diagram",
+      "publisher": "SnowCrystals.com (Kenneth G. Libbrecht, Caltech)",
+      "url": "https://www.snowcrystals.com/morphology/morphology.html",
+      "supports": "Thin plates near −2°C (28°F), slender columns near −6°C (21°F), large thin plates near −15°C (5°F); simpler forms at low humidity and slow growth, branched forms at high humidity and fast growth; Nakaya discovered the diagram in the 1930s by growing crystals at different temperatures and humidities; Nakaya said snowflakes are like hieroglyphs from the clouds; capped columns start near −6°C and get plates on the ends in colder air; science still cannot explain why crystals grow as plates or columns depending on temperature (surface physics)."
+    },
+    {
+      "title": "Ukichiro Nakaya",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ukichiro_Nakaya",
+      "supports": "Nakaya joined Hokkaido University in 1930, where the physics department had minimal equipment and few research funds but unlimited natural snow; cotton string failed (crystals grew like caterpillars); a crystal found on a rabbit-fur coat hair led to the breakthrough; on March 12, 1936, three years after the first attempt, he made the first artificial snow crystal on the tip of a single rabbit hair."
+    }
+  ],
+  "video": {
+    "youtube_id": "FwGH4gulLX4",
+    "title": "The science of snowflakes - Maruša Bradač",
+    "channel": "TED-Ed",
+    "duration_sec": 270,
+    "why": "See how water molecules link up into a hexagon, why that seed keeps its six sides as vapor sticks to the corners, and why each flake's path makes it unique."
+  }
+}
