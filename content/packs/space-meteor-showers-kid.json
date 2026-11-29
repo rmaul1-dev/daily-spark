@@ -1,0 +1,242 @@
+{
+  "id": "space-meteor-showers-kid",
+  "topic": "space",
+  "subject": "meteor-showers",
+  "level": "kid",
+  "title": "Shooting Stars Are Not Stars",
+  "emoji": "🌠",
+  "summary": "A shooting star is a speck of space dust burning up high in the sky, and in December the Earth flies through a whole trail of them.",
+  "minutes": 6,
+  "date_added": "2026-11-29",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What makes the streak of light we call a shooting star?",
+      "answer": "A tiny bit of space rock or dust zooms into our air very fast and burns up. It is not a star at all.",
+      "options": [
+        {
+          "text": "A tiny bit of space rock burning up in our air",
+          "correct": true
+        },
+        {
+          "text": "A star falling out of the sky",
+          "correct": false
+        },
+        {
+          "text": "A plane flying very high up",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "Why do meteor showers come back at about the same time each year?",
+      "answer": "Each year the Earth passes through the same dusty trail left in space, at the same point in its trip around the Sun.",
+      "options": [
+        {
+          "text": "Earth passes through the same dusty trail each year",
+          "correct": true
+        },
+        {
+          "text": "The Moon throws rocks at us once a year",
+          "correct": false
+        },
+        {
+          "text": "Stars get tired and fall in winter",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "What is the best way to see a meteor shower?",
+      "answer": "Go somewhere dark, lie back, look at lots of sky, and give your eyes about 30 minutes to get used to the dark.",
+      "options": [
+        {
+          "text": "Find a dark spot, look at lots of sky, and wait",
+          "correct": true
+        },
+        {
+          "text": "Use a telescope and look at one tiny spot",
+          "correct": false
+        },
+        {
+          "text": "Stand under a bright street light",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "✨",
+      "title": "Make a wish?",
+      "text": "Have you ever seen a quick streak of light zip across the night sky? People call it a shooting star. Lots of people make a wish on one. But here is a secret: it is not a star at all. So what is it?"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "A shooting star is made by a bit of stuff from space. How big do you think most of those bits are?",
+      "options": [
+        {
+          "text": "About as big as a car"
+        },
+        {
+          "text": "From a grain of sand to a pea",
+          "correct": true
+        },
+        {
+          "text": "About as big as a house"
+        }
+      ],
+      "reveal": "Most are tiny! They are about the size of a grain of sand or a pea.",
+      "reveal_after": 1
+    },
+    {
+      "type": "idea",
+      "emoji": "🔥",
+      "title": "A speck that glows",
+      "text": "Space has lots of tiny bits of rock and dust. When one rushes into our air very fast, it burns up and makes a bright streak. That streak is called a meteor. It happens about 50 to 75 miles above the ground.",
+      "example": "Most bits are as small as a grain of sand or a pea. Tiny, but they are moving so fast that they glow.",
+      "why": {
+        "q": "Why don't we have to worry about meteor showers hitting us?",
+        "a": "The bits are so small that they burn up high in the air, far above our heads."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "☄️",
+      "title": "Dusty trails in space",
+      "text": "Comets are space objects that loop around the Sun. As they go, they leave a dusty trail behind them. Every year, the Earth flies through some of these trails. Then we see lots of meteors in one night. That is a meteor shower!",
+      "example": "On a normal clear night you might see a few meteors in an hour. During a shower you can see many more.",
+      "why": {
+        "q": "Why does the same shower come back at the same time every year?",
+        "a": "The Earth goes around the Sun once a year. It reaches the same dusty trail at the same point each trip."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "♊",
+      "title": "The December show",
+      "text": "One of the best showers comes in December. It is called the Geminids. Most showers come from comets, but this one comes from a space rock called Phaethon. In 2026 it is best on the night of December 13 to 14.",
+      "example": "The Geminids start around 9 or 10 at night. That makes it a good shower for kids, since you don't have to wait until the middle of the night."
+    },
+    {
+      "type": "idea",
+      "emoji": "🛌",
+      "title": "How to watch",
+      "text": "Go somewhere dark, away from city and street lights. Bundle up, then lie on your back and look up at as much sky as you can. Wait about 30 minutes, and your eyes will get used to the dark. You don't need a telescope. Your eyes work best!",
+      "example": "A sleeping bag or a lawn chair in a dark backyard or park works great. Meteors can show up anywhere in the sky."
+    },
+    {
+      "type": "think",
+      "question": "Lots of people make a wish on a shooting star. Now that you know it is a tiny speck of space dust, does it feel more special or less special? Why?",
+      "nudges": [
+        "That speck came all the way from space to make that light.",
+        "What would you wish for?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "What is a meteor?",
+          "options": [
+            {
+              "text": "The streak of light from a space bit burning up in our air",
+              "correct": true,
+              "why": "Yes! The glowing streak is the meteor."
+            },
+            {
+              "text": "A star that fell out of the sky",
+              "correct": false,
+              "why": "Good guess, since people call them shooting stars. But no star is falling."
+            },
+            {
+              "text": "A big comet crashing into the ground",
+              "correct": false,
+              "why": "Not quite. Most of these bits are tiny and burn up high in the sky."
+            }
+          ]
+        },
+        {
+          "q": "Where do most meteor showers come from?",
+          "options": [
+            {
+              "text": "Dusty trails left behind by comets",
+              "correct": true,
+              "why": "Right! The Earth flies through the trail and we see the show."
+            },
+            {
+              "text": "Rocks thrown off the Moon",
+              "correct": false,
+              "why": "Some space rocks do come from the Moon, but showers come from trails in space."
+            },
+            {
+              "text": "Clouds full of sparks",
+              "correct": false,
+              "why": "Clouds can't make meteors. The bits come from space."
+            }
+          ]
+        },
+        {
+          "q": "Why is it better to use just your eyes than a telescope?",
+          "options": [
+            {
+              "text": "Your eyes can watch lots of sky at once",
+              "correct": true,
+              "why": "Yes! Meteors can pop up anywhere, so you want to see a lot of sky."
+            },
+            {
+              "text": "Telescopes scare meteors away",
+              "correct": false,
+              "why": "Meteors can't tell! A telescope just shows a tiny bit of sky."
+            },
+            {
+              "text": "Meteors only show up next to the Moon",
+              "correct": false,
+              "why": "Meteors show up all over the sky, and moonlight makes them harder to see."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "A shooting star is really…",
+        "A meteor shower happens when…",
+        "To see the Geminids, you should…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "F4xavj2hqSU",
+    "title": "What's a Meteor Shower? | Astronomy for Kids",
+    "channel": "SciShow Kids",
+    "duration_sec": 230,
+    "why": "SciShow Kids shows what makes a meteor and why the Earth gets a shower when it passes through a comet's dust."
+  },
+  "sources": [
+    {
+      "title": "Geminids Meteor Shower",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/",
+      "supports": "The Geminids peak in mid-December and are one of the best showers; 2026 peak Dec. 13-14; they come from 3200 Phaethon, unlike most showers which come from comets; the shower starts around 9 or 10 p.m., good for young viewers; go away from city and street lights, dress warm, lie on your back and look at as much sky as possible; eyes adapt after about 30 minutes; meteors show up all over the sky; comets leave a dusty trail and Earth passes through these trails every year."
+    },
+    {
+      "title": "Meteors & Meteorites Facts",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/solar-system/meteors-meteorites/facts/",
+      "supports": "Meteoroids enter the atmosphere at high speed and burn up, called meteors or shooting stars; several meteors per hour can be seen on any clear night, many more in a shower; showers happen as Earth passes through dusty comet trails; most comet debris is between a grain of sand and a pea and burns up."
+    },
+    {
+      "title": "Meteors FAQ",
+      "publisher": "American Meteor Society",
+      "url": "https://www.amsmeteors.org/faq/",
+      "supports": "No actual star is involved in a shooting star; meteors happen about 50-75 miles up; showers return around the same dates because Earth meets the stream at the same point in its orbit; no equipment needed, binoculars and telescopes restrict your view; moonlight washes out fainter meteors; meteor showers pose no meaningful danger, the particles burn up high up."
+    }
+  ]
+}

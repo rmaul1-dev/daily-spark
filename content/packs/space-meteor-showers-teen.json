@@ -1,0 +1,213 @@
+{
+  "id": "space-meteor-showers-teen",
+  "topic": "space",
+  "subject": "meteor-showers",
+  "level": "teen",
+  "title": "Meteor Showers: Earth vs. the Debris Trail",
+  "emoji": "🌠",
+  "summary": "Meteor showers are Earth plowing through old debris trails on a fixed calendar, and the December Geminids come from a rock that breaks the usual rule.",
+  "minutes": 7,
+  "date_added": "2026-11-29",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "Why does a meteor shower come back on about the same dates every year?",
+      "answer": "Debris spreads along its parent's orbit. Earth crosses that stream at the same point in its own orbit each year, so the shower repeats on the calendar."
+    },
+    {
+      "id": "k2",
+      "prompt": "Why do shower meteors seem to come from one point in the sky (the radiant)?",
+      "answer": "They travel on nearly parallel paths, and perspective makes parallel paths look like they spread from one point, like railway tracks."
+    },
+    {
+      "id": "k3",
+      "prompt": "What makes the Geminids unusual?",
+      "answer": "Most showers come from comets, but the Geminids come from 3200 Phaethon, which looks like an asteroid. Its debris is much denser than comet dust."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "📅",
+      "title": "A show that keeps its schedule",
+      "text": "Some comets swing by the Sun only once in more than a century. Yet NASA says the Geminid meteor shower peaks in mid-December. Every single year. How can a light show from random space dust keep such a reliable schedule?"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "Most meteor showers are made of debris from comets. What do you think the December Geminids come from?",
+      "options": [
+        {
+          "text": "A comet, like the rest"
+        },
+        {
+          "text": "An object that looks like an asteroid",
+          "correct": true
+        },
+        {
+          "text": "Chunks knocked off the Moon"
+        },
+        {
+          "text": "Old satellites burning up"
+        }
+      ],
+      "reveal": "An object that looks like an asteroid: 3200 Phaethon. That makes the Geminids the odd one out.",
+      "reveal_after": 4
+    },
+    {
+      "type": "idea",
+      "emoji": "🔤",
+      "title": "Three words, three stages",
+      "text": "A meteoroid is a small object in space, often a fragment of a comet or asteroid. When it hits our atmosphere at high speed and burns up, the glowing streak is a meteor, or shooting star. If any piece survives to the ground, it's a meteorite. Most meteors flash about 50 to 75 miles up.",
+      "example": "Most shower particles are between a grain of sand and a pea. They hit the air at roughly 25,000 to 160,000 mph, so even a speck carries a lot of energy."
+    },
+    {
+      "type": "idea",
+      "emoji": "🔁",
+      "title": "Why it's on the calendar",
+      "text": "As a comet loops around the Sun, it sheds a trail of dust that spreads out along its orbit. Earth crosses some of these streams at the same point in its own orbit every year. So each shower returns on about the same dates, even if its comet is nowhere nearby.",
+      "example": "The Perseids peak around August 12 every year. Their comet, Swift-Tuttle, only swings by the Sun about every 135 years.",
+      "why": {
+        "q": "Why does a shower have a peak instead of the same rate for its whole run?",
+        "a": "The stream isn't evenly spread. The peak is when Earth passes through its densest part."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🛤️",
+      "title": "The radiant is an illusion",
+      "text": "Shower meteors seem to burst out of one spot called the radiant. That's perspective. The particles travel on nearly parallel paths, and parallel lines look like they spread from a single point, like railway tracks meeting in the distance. Showers are named for the constellation the radiant sits in.",
+      "example": "The Geminids seem to come from Gemini, but the stars of Gemini have nothing to do with them. Meteors can show up anywhere in the sky, so don't stare only at the radiant."
+    },
+    {
+      "type": "idea",
+      "emoji": "🪨",
+      "title": "The rock comet mystery",
+      "text": "The Geminids come from 3200 Phaethon, a 3-mile-wide object that doesn't grow a comet tail and looks rocky, like an asteroid. Its debris is about 2 to 3 grams per cubic centimeter, several times denser than comet dust (0.3). Yet its long, stretched orbit looks like a comet's. Some astronomers call it a \"rock comet.\"",
+      "example": "The shower has grown, too. It only began appearing in the mid-1800s, with 10 to 20 meteors per hour. Today the peak can reach 120 per hour under perfect conditions.",
+      "why": {
+        "q": "Why does the density of the debris matter as evidence?",
+        "a": "Comet dust flakes are light, about 0.3 g/cc. Debris several times denser points to a rocky parent, not an icy comet."
+      }
+    },
+    {
+      "type": "think",
+      "question": "Phaethon behaves partly like an asteroid and partly like a comet. When something doesn't fit the categories we made, should we stretch an old category, invent a new one, or just call it a weird case? Argue for one choice, then argue against it.",
+      "nudges": [
+        "Think of another time scientists had to redraw a category.",
+        "Who uses the category, and what do they need it for?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Earth crosses a debris stream at the same place in its orbit each year. What does that mean for the shower?",
+          "options": [
+            {
+              "text": "It peaks on about the same dates every year",
+              "correct": true,
+              "why": "Right. Same point in the orbit means the same time of year."
+            },
+            {
+              "text": "It only happens when the comet itself is nearby",
+              "correct": false,
+              "why": "The debris is spread along the whole orbit, so the comet can be far away."
+            },
+            {
+              "text": "It moves to a new month each year",
+              "correct": false,
+              "why": "Earth's orbit repeats every year, so the timing stays about the same."
+            },
+            {
+              "text": "It happens only about once a century",
+              "correct": false,
+              "why": "That's how often a comet like Swift-Tuttle comes back, but its debris stream is there every year."
+            }
+          ]
+        },
+        {
+          "q": "A friend says, \"The Geminids come from the stars in Gemini.\" What's the best correction?",
+          "options": [
+            {
+              "text": "They only seem to come from there because of perspective",
+              "correct": true,
+              "why": "Yes. Parallel paths look like they spread from one point, so the name just marks the direction."
+            },
+            {
+              "text": "They come from Gemini, but only at the peak",
+              "correct": false,
+              "why": "The stars in Gemini are never the source. The debris comes from 3200 Phaethon."
+            },
+            {
+              "text": "They come from a comet passing through Gemini right now",
+              "correct": false,
+              "why": "Their parent is 3200 Phaethon, and Gemini is only a direction marker."
+            }
+          ]
+        },
+        {
+          "q": "Which clue best suggests Phaethon is not an ordinary icy comet?",
+          "options": [
+            {
+              "text": "Its debris is several times denser than comet dust",
+              "correct": true,
+              "why": "Right. Dense, rocky bits point to a rocky parent."
+            },
+            {
+              "text": "It has a long, stretched orbit",
+              "correct": false,
+              "why": "That clue actually points the other way. Comet-like orbits are why some call it a comet."
+            },
+            {
+              "text": "Its shower peaks in December",
+              "correct": false,
+              "why": "The date comes from where Earth crosses the stream, not from what the parent is made of."
+            },
+            {
+              "text": "Its meteors seem to come from Gemini",
+              "correct": false,
+              "why": "That's perspective. It says nothing about what the parent is made of."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "A meteor shower happens when…",
+        "It comes back every year because…",
+        "The Geminids are strange because…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "sT3D6t8VT-k",
+    "title": "ScienceCasts: Embers from a Rock Comet: The 2014 Geminid Meteor Shower",
+    "channel": "NASA Science",
+    "duration_sec": 205,
+    "why": "NASA explains how 3200 Phaethon, an asteroid that gets scorched near the Sun, sheds the debris behind the Geminids. (The dates in it are for 2014.)"
+  },
+  "sources": [
+    {
+      "title": "Geminids Meteor Shower",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/",
+      "supports": "Geminids from 3200 Phaethon, an asteroid or possible 'rock comet', unlike most showers which come from comets; no cometary tail and rocky spectra; debris 2-3 g/cc, several times denser than cometary dust at 0.3 g/cc; comet-like highly elliptical orbit; diameter 3.17 miles; first appeared in the mid-1800s at 10-20 per hour, now 120 per hour at peak in perfect conditions; radiant in Gemini, which is not the source, and Geminids are visible throughout the sky; peaks mid-December."
+    },
+    {
+      "title": "Meteors & Meteorites Facts",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/solar-system/meteors-meteorites/facts/",
+      "supports": "Perseids peak around August 12 every year and come from comet Swift-Tuttle; most comet debris is between a grain of sand and a pea; meteor/meteoroid/meteorite definitions; showers occur as Earth passes through comet debris trails."
+    },
+    {
+      "title": "Meteors FAQ",
+      "publisher": "American Meteor Society",
+      "url": "https://www.amsmeteors.org/faq/",
+      "supports": "Meteoroid, meteor and meteorite definitions; meteors occur about 80-120 km (50-75 miles) up; entry speeds of about 25,000-160,000 mph; streams spread along the parent's orbit and Earth meets them at the same point in its orbit each year, so showers return on about the same dates; the peak is when Earth passes a denser part of the stream; the radiant is a perspective effect of nearly parallel paths, like railway tracks; showers are named for the radiant's constellation; you don't need to look at the radiant."
+    }
+  ]
+}

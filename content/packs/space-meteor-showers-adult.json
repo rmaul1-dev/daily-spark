@@ -1,0 +1,215 @@
+{
+  "id": "space-meteor-showers-adult",
+  "topic": "space",
+  "subject": "meteor-showers",
+  "level": "adult",
+  "title": "Meteor Showers: Orbits, Forecasts and a Rock Comet",
+  "emoji": "🌠",
+  "summary": "Tons of space debris hit Earth daily; showers are scheduled orbital crossings, the headline rates are best-case numbers, and the Geminids' parent defies easy labels.",
+  "minutes": 8,
+  "date_added": "2026-11-29",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "Why do meteor showers recur on nearly the same dates each year?",
+      "answer": "Debris spreads along the parent body's orbit, and Earth crosses that stream at the same point in its own orbit every year."
+    },
+    {
+      "id": "k2",
+      "prompt": "Why will you usually see far fewer meteors than a shower's published rate (ZHR)?",
+      "answer": "ZHR assumes an ideal, very dark sky with the radiant overhead. Moonlight, light pollution, clouds and a low radiant all cut the real count."
+    },
+    {
+      "id": "k3",
+      "prompt": "What evidence makes 3200 Phaethon, the Geminids' parent, hard to classify?",
+      "answer": "It has a comet-like elongated orbit but no tail, rocky spectra and debris several times denser than comet dust, hence the label 'rock comet'."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "⚖️",
+      "title": "A steady rain you never notice",
+      "text": "On any clear night you can see a few meteors an hour, and many come from particles between a sand grain and a small pebble. Each one is trivial. Yet NASA estimates the material arriving across the whole planet each day is measured in tons. The tiny scale and the big total are both true."
+    },
+    {
+      "type": "predict",
+      "mode": "estimate",
+      "question": "Scientists estimate how much meteoritic material falls on Earth every day. Your guess, in tons?",
+      "estimate": {
+        "min": 0,
+        "max": 200,
+        "step": 0.5,
+        "unit": "tons",
+        "answer": 48.5
+      },
+      "reveal": "About 48.5 tons (44,000 kg) a day, by NASA's estimate.",
+      "reveal_after": 1
+    },
+    {
+      "type": "idea",
+      "emoji": "🔤",
+      "title": "Small mass, huge speed",
+      "text": "A meteoroid is the object in space; a meteor is the light as it enters the atmosphere, usually 80 to 120 km (50 to 75 miles) up; a meteorite is whatever survives to the ground. Entry speeds run about 11 to 72 km/s, so even sand-sized particles release enough energy to be seen. NASA estimates about 48.5 tons of material arrive daily.",
+      "example": "Most shower debris is between a sand grain and a pea and burns up. Don't expect meteorites after a shower: comet material is too fragile, and none has been definitively traced to the Geminids.",
+      "why": {
+        "q": "Why can a particle the size of a sand grain produce a visible streak?",
+        "a": "Its entry speed is enormous, 11 to 72 km/s, so even a tiny mass releases substantial energy in the atmosphere."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🗓️",
+      "title": "A calendar written in orbits",
+      "text": "Comets (and in a few cases asteroids) shed debris that spreads along their orbits into long streams. Earth crosses some streams at the same point in its own orbit each year, which is why showers return on nearly fixed dates. Activity rises over days or weeks to a peak, the densest part of the stream, then falls.",
+      "example": "Halley's Comet is linked to two showers: the Eta Aquarids in May and the Orionids in October. The Geminids run Dec. 4 to 17 in 2026, peaking Dec. 13-14.",
+      "why": {
+        "q": "Why can a forecaster name a shower's dates every year but not its exact strength?",
+        "a": "The date follows from orbital geometry. Strength depends on how dense the stream is where Earth crosses it, so the peak is a forecast, not an appointment."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "📉",
+      "title": "Best case vs. what you'll see",
+      "text": "A shower's headline rate is a best case. ZHR, the Zenithal Hourly Rate, is a standardized estimate assuming a very dark, clear sky with the radiant directly overhead. Real observers see less. Moonlight washes out faint meteors, and light pollution, clouds and a low radiant cut counts further. Even strong showers come in uneven bursts with quiet stretches.",
+      "example": "NASA lists the Geminid peak at 120 per hour under perfect conditions, but tells dark-sky observers to expect 40 to 50. A suburban backyard will see fewer still.",
+      "examples_by_interest": {
+        "business": "Say a pitch deck promises 120 customers a month 'under ideal conditions.' Like ZHR, that's a ceiling; a realistic plan budgets for something nearer the 40 to 50 a meteor watcher under dark skies would see."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🪨",
+      "title": "A parent that won't fit a box",
+      "text": "Most showers come from comets; the Geminids come from 3200 Phaethon, a 5.1 km body found in 1983. It grows no tail and its spectra look like a rocky asteroid. Its debris, at 2 to 3 g/cc, is several times denser than comet dust (0.3 g/cc). But its highly elliptical orbit is comet-like, so some call it a dead comet or a \"rock comet.\"",
+      "example": "The shower has also changed: it first appeared in the mid-1800s at only 10 to 20 meteors per hour, and has since become one of the most reliable showers of the year."
+    },
+    {
+      "type": "think",
+      "question": "ZHR is a defensible best-case metric that most people misread as a prediction. Where in your work or investing do you rely on a headline number defined under ideal conditions, and what would an honest 'expect 40 to 50' version of it look like? Then argue the case for publishing the best-case number anyway.",
+      "nudges": [
+        "Standardized metrics allow comparison even if no one experiences them.",
+        "Who is harmed when a ceiling is read as a forecast?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "NASA puts the Geminid peak at 120 per hour under perfect conditions. From a suburban yard with a bright Moon up, you count 15 in an hour near the peak. The best interpretation:",
+          "options": [
+            {
+              "text": "Consistent with the forecast: that rate assumes ideal dark skies",
+              "correct": true,
+              "why": "Right. Moonlight and light pollution alone can cut the visible count dramatically."
+            },
+            {
+              "text": "The shower underperformed this year",
+              "correct": false,
+              "why": "Maybe, but your conditions explain the gap without assuming that."
+            },
+            {
+              "text": "You were looking in the wrong direction, away from Gemini",
+              "correct": false,
+              "why": "Shower meteors appear across the sky; staring at the radiant isn't required."
+            },
+            {
+              "text": "The rate counts meteors seen worldwide, not from one spot",
+              "correct": false,
+              "why": "It's a rate for one observer, standardized to ideal conditions."
+            }
+          ]
+        },
+        {
+          "q": "Why do showers recur on nearly the same calendar dates?",
+          "options": [
+            {
+              "text": "Earth crosses each debris stream at the same point in its orbit every year",
+              "correct": true,
+              "why": "Yes. The calendar is orbital geometry."
+            },
+            {
+              "text": "Parent comets return to the inner solar system every year",
+              "correct": false,
+              "why": "Most don't. The debris is spread along the orbit, so the comet can be far away."
+            },
+            {
+              "text": "The constellation of the radiant rises at that season",
+              "correct": false,
+              "why": "The constellation is only a direction marker, not the cause."
+            },
+            {
+              "text": "Seasonal weather changes the upper atmosphere",
+              "correct": false,
+              "why": "Weather affects viewing, not whether Earth meets the stream."
+            }
+          ]
+        },
+        {
+          "q": "Which observation most directly argues that Phaethon is not a typical icy comet?",
+          "options": [
+            {
+              "text": "Its debris is several times denser than comet dust",
+              "correct": true,
+              "why": "Right. Dense, rocky meteoroids point to a rocky parent."
+            },
+            {
+              "text": "It has a highly elliptical orbit",
+              "correct": false,
+              "why": "That's the comet-like feature; it argues the other way."
+            },
+            {
+              "text": "Its shower has a broad, nearly 24-hour maximum",
+              "correct": false,
+              "why": "That describes the shower's timing, not what the parent is made of."
+            },
+            {
+              "text": "Its meteors are yellow",
+              "correct": false,
+              "why": "Color is interesting, but density and spectra are the direct evidence here."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Meteor showers repeat every year because…",
+        "The rate you read about is…",
+        "The Geminids are odd because…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "TuDfZ2Md5x8",
+    "title": "Meteors: Crash Course Astronomy #23",
+    "channel": "CrashCourse",
+    "duration_sec": 681,
+    "start": 0,
+    "end": 386,
+    "why": "Phil Plait on meteoroid energy, debris streams, the radiant as perspective, and why the Geminids are the exception. Clipped before the meteorite and impact sections."
+  },
+  "sources": [
+    {
+      "title": "Geminids Meteor Shower",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/",
+      "supports": "Geminids from 3200 Phaethon (asteroid or possible 'rock comet'/'dead comet'), unlike most showers which come from comets; no cometary tail, rocky spectra; debris 2-3 g/cc vs 0.3 g/cc for comet dust; highly elliptical comet-like orbit; diameter 5.10 km; discovered Oct. 11, 1983; first appeared mid-1800s at 10-20/hr, now one of the major, most reliable showers; 120/hr at peak under perfect conditions, 40-50/hr expected under dark skies; active Dec. 4-17, 2026, peak Dec. 13-14; nearly 24-hour broad maximum; yellow meteors."
+    },
+    {
+      "title": "Meteors & Meteorites Facts",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/solar-system/meteors-meteorites/facts/",
+      "supports": "About 48.5 tons (44,000 kg) of meteoritic material falls on Earth each day; several meteors per hour on any clear night; showers from comet debris trails and in a few cases asteroids; Eta Aquarids (May) and Orionids (October) both linked to Halley; most comet debris between a sand grain and a pea; don't expect meteorites after a shower since comet material is fragile, and none traced definitively to the Geminids."
+    },
+    {
+      "title": "Meteors FAQ",
+      "publisher": "American Meteor Society",
+      "url": "https://www.amsmeteors.org/faq/",
+      "supports": "Meteoroid/meteor/meteorite definitions; meteors at about 80-120 km (50-75 miles); entry at about 11-72 km/s so even small particles release substantial energy; sand-grain to small-pebble particles; streams spread along orbits and Earth meets them at the same point each year; activity over days or weeks with a peak at the densest part; the peak is a forecast; ZHR definition (ideal dark sky, radiant overhead) and observed rates are usually lower; moonlight, light pollution, clouds and a low radiant reduce counts; uneven activity with quiet stretches; meteors appear across the sky."
+    }
+  ]
+}

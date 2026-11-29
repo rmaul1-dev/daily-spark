@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "topics": [
   {
    "id": "history",
@@ -700,6 +700,17 @@
     "kid": "science-snowflakes-kid"
    },
    "dinner_question": "A snowflake's shape is a record of the path it took through the cloud. If someone could read the shape of your day today, what would it show about where you went and what changed along the way?"
+  },
+  {
+   "date": "2026-12-07",
+   "topic": "space",
+   "title": "Meteor showers: shooting stars that aren't stars",
+   "packs": {
+    "adult": "space-meteor-showers-adult",
+    "teen": "space-meteor-showers-teen",
+    "kid": "space-meteor-showers-kid"
+   },
+   "dinner_question": "The Geminid meteor shower peaks the night of December 13 to 14. Where could we go to find the darkest sky, and what should we bring?"
   }
  ],
  "series": [
@@ -3010,6 +3021,45 @@
    "minutes": 8,
    "date_added": "2026-11-21",
    "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "space-meteor-showers-kid",
+   "topic": "space",
+   "level": "kid",
+   "title": "Shooting Stars Are Not Stars",
+   "emoji": "🌠",
+   "subject": "meteor-showers",
+   "summary": "A shooting star is a speck of space dust burning up high in the sky, and in December the Earth flies through a whole trail of them.",
+   "minutes": 6,
+   "date_added": "2026-11-29",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "space-meteor-showers-teen",
+   "topic": "space",
+   "level": "teen",
+   "title": "Meteor Showers: Earth vs. the Debris Trail",
+   "emoji": "🌠",
+   "subject": "meteor-showers",
+   "summary": "Meteor showers are Earth plowing through old debris trails on a fixed calendar, and the December Geminids come from a rock that breaks the usual rule.",
+   "minutes": 7,
+   "date_added": "2026-11-29",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "space-meteor-showers-adult",
+   "topic": "space",
+   "level": "adult",
+   "title": "Meteor Showers: Orbits, Forecasts and a Rock Comet",
+   "emoji": "🌠",
+   "subject": "meteor-showers",
+   "summary": "Tons of space debris hit Earth daily; showers are scheduled orbital crossings, the headline rates are best-case numbers, and the Geminids' parent defies easy labels.",
+   "minutes": 8,
+   "date_added": "2026-11-29",
+   "cards": 9,
    "keys_count": 3
   },
   {
