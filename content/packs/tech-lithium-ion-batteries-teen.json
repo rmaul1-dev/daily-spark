@@ -1,0 +1,222 @@
+{
+  "id": "tech-lithium-ion-batteries-teen",
+  "topic": "tech",
+  "subject": "lithium-ion-batteries",
+  "level": "teen",
+  "title": "Lithium-Ion: The Battery an Oil Company Gave Up On",
+  "emoji": "🔋",
+  "summary": "How three chemists turned a fire-prone idea into the battery in every phone, and why its price fell more than 99%.",
+  "minutes": 7,
+  "date_added": "2026-11-30",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "How does a lithium-ion battery store and release energy without wearing out quickly?",
+      "answer": "Lithium ions shuttle between two electrodes and tuck into spaces in them (intercalation), instead of reactions that break the electrodes down."
+    },
+    {
+      "id": "k2",
+      "prompt": "What did each of the three Nobel laureates add?",
+      "answer": "Whittingham made the first working lithium battery; Goodenough's cobalt oxide cathode nearly doubled the voltage; Yoshino removed pure lithium, making it safe."
+    },
+    {
+      "id": "k3",
+      "prompt": "Why did lithium-ion batteries get so much cheaper?",
+      "answer": "A learning curve: as total production grew, thousands of small improvements cut costs, about 19% for each doubling of production since 1998."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🛢️",
+      "title": "An oil company's battery",
+      "text": "In the 1970s, the oil giant Exxon hired top researchers to explore energy ideas beyond oil. One of them, Stanley Whittingham, stumbled onto a powerful battery material, and Exxon decided to develop it. Then oil got cheap and Exxon dropped the project. Today that line of research powers phones, laptops and electric cars. How did a fire-prone lab idea survive?"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "Today the battery cells in a standard electric car cost around $5,000. What would the same cells have cost at 1991 prices?",
+      "options": [
+        {
+          "text": "About $8,000"
+        },
+        {
+          "text": "About $60,000"
+        },
+        {
+          "text": "Almost $600,000",
+          "correct": true
+        }
+      ],
+      "reveal": "Almost $600,000. Cell prices fell from about $9,200 per kilowatt-hour in 1991 to $78 thirty-three years later.",
+      "reveal_after": 5
+    },
+    {
+      "type": "idea",
+      "emoji": "🅿️",
+      "title": "Ions in parking spots",
+      "text": "In a battery, electrons flow from the negative electrode (the anode) to the positive one (the cathode), and that flow powers your device. Lithium is one of the elements that most willingly gives up an electron. In a lithium-ion battery, lithium ions slip into atom-sized spaces in the electrodes, a trick called intercalation. Using the battery sends ions one way; charging sends them back.",
+      "example": "Think of a parking garage on each side: the ions just move their cars across and back.",
+      "why": {
+        "q": "Why does intercalation let the battery be recharged hundreds of times?",
+        "a": "Most batteries rely on reactions that slowly change the electrodes. Here the ions just move in and out of spaces, so the electrodes aren't destroyed."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🔥",
+      "title": "Whittingham: great potential, real fires",
+      "text": "During the 1970s oil crisis, Stanley Whittingham built a cathode of titanium disulphide and an anode partly made of lithium metal. It gave just over two volts. But with repeated charging, thin lithium whiskers grew until they touched the other electrode and short-circuited it. The fire brigade had to put out a number of fires.",
+      "example": "When oil prices fell dramatically in the early 1980s, Exxon cut back and licensed the technology to other companies."
+    },
+    {
+      "type": "idea",
+      "emoji": "⚡",
+      "title": "Goodenough: double the voltage",
+      "text": "John Goodenough predicted a metal oxide would beat a metal sulphide. His team searched systematically, and in 1980 he showed lithium-cobalt oxide could reach four volts, almost twice Whittingham's battery. He also realised batteries didn't have to be built charged; they could be charged after they were made.",
+      "example": "As a child, Goodenough had serious trouble learning to read, one reason he was drawn to math and later physics."
+    },
+    {
+      "type": "idea",
+      "emoji": "🇯🇵",
+      "title": "Yoshino: take out the lithium metal",
+      "text": "In Japan, electronics companies wanted light batteries for video cameras, cordless phones and computers. Akira Yoshino paired Goodenough's cathode with petroleum coke, a carbon material that can also hold lithium ions, so no reactive lithium metal was needed. In a 1986 test he dropped a large piece of iron on it and nothing happened. It went on sale in 1991.",
+      "example": "Yoshino's own explanation: \"I just sort of sniffed out the direction that trends were moving.\""
+    },
+    {
+      "type": "idea",
+      "emoji": "📉",
+      "title": "The learning curve",
+      "text": "Cell prices fell more than 99%, from about $9,200 per kilowatt-hour in 1991 to $78 thirty-three years later. There was no single breakthrough. Since 1998, each time total battery production doubled, the price dropped about 19%. Energy density also more than tripled since the 1990s, so batteries hold more energy in less space.",
+      "example": "Car battery cells that cost around $5,000 today would have cost almost $600,000 at 1991 prices.",
+      "examples_by_interest": {
+        "business": "Say your startup builds e-bike batteries for $100 each. If the same 19% learning rate held, then once your total production doubled, each one would cost about $81. Double again and it's about $65.61."
+      }
+    },
+    {
+      "type": "think",
+      "question": "Exxon funded the research, then walked away before it paid off. Was that a bad decision, or a reasonable one given what Exxon knew in the early 1980s? Argue both sides.",
+      "nudges": [
+        "What did cheap oil mean for demand for electric cars back then?",
+        "Who ended up benefiting from Exxon's research?",
+        "Can you think of a company today betting on something years away?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "What is intercalation in a lithium-ion battery?",
+          "options": [
+            {
+              "text": "Lithium ions slipping into spaces inside the electrodes",
+              "correct": true,
+              "why": "Right. The ions move in and out of spaces without destroying the electrodes."
+            },
+            {
+              "text": "The battery melting and re-forming each time it charges",
+              "correct": false,
+              "why": "No. The point is that the electrodes stay mostly intact."
+            },
+            {
+              "text": "Electrons traveling through the electrolyte",
+              "correct": false,
+              "why": "Not quite. Intercalation is about lithium ions tucking into the electrodes, not electrons."
+            },
+            {
+              "text": "Lithium turning into cobalt",
+              "correct": false,
+              "why": "Elements don't change like that here. The ions just move between electrodes."
+            }
+          ]
+        },
+        {
+          "q": "Whittingham's battery was too dangerous to sell widely. Why?",
+          "options": [
+            {
+              "text": "Lithium whiskers grew from the lithium metal and short-circuited it",
+              "correct": true,
+              "why": "Yes. That could cause fires and even explosions."
+            },
+            {
+              "text": "The titanium in the cathode wore out after one charge",
+              "correct": false,
+              "why": "No. The danger came from whiskers growing on the lithium metal anode."
+            },
+            {
+              "text": "It produced too little voltage to be useful",
+              "correct": false,
+              "why": "Actually it produced just over two volts, which was promising."
+            },
+            {
+              "text": "It used water as its electrolyte",
+              "correct": false,
+              "why": "That wasn't the issue. Lithium whiskers caused short circuits."
+            }
+          ]
+        },
+        {
+          "q": "Say a battery costs $200 per kilowatt-hour, and total production doubles once with a 19% learning rate. About what is the new price?",
+          "options": [
+            {
+              "text": "$162",
+              "correct": true,
+              "why": "Right: $200 x 0.81 = $162."
+            },
+            {
+              "text": "$181",
+              "correct": false,
+              "why": "That would be a 9.5% drop. A 19% drop from $200 is $38, giving $162."
+            },
+            {
+              "text": "$100",
+              "correct": false,
+              "why": "That's a 50% drop. The learning rate here is 19%."
+            },
+            {
+              "text": "$38",
+              "correct": false,
+              "why": "$38 is the size of the drop, not the new price. $200 - $38 = $162."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Inside a lithium-ion battery, lithium ions…",
+        "Three chemists each solved a problem:…",
+        "Prices fell more than 99% because…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "vc8UBSp1tz0",
+    "title": "Why your phone battery gets worse over time - George Zaidan",
+    "channel": "TED-Ed",
+    "duration_sec": 325,
+    "why": "A 5-minute TED-Ed animation showing lithium ions 'docking' on each side of the battery, why they slowly go off course over many charges, and why recycling matters."
+  },
+  "sources": [
+    {
+      "title": "The Nobel Prize in Chemistry 2019 - Popular information: They developed the world's most powerful battery",
+      "publisher": "NobelPrize.org (Royal Swedish Academy of Sciences)",
+      "url": "https://www.nobelprize.org/prizes/chemistry/2019/popular-information/",
+      "supports": "Exxon recruited leading energy researchers, free to work on anything not involving petroleum, including Whittingham in 1972; he discovered an energy-rich material while studying superconductors and Exxon decided to develop a commercial battery; electrons flow from anode to cathode and lithium is one of the elements that most willingly releases an electron; intercalation of lithium ions; Whittingham's titanium disulphide cathode; lithium whiskers short-circuited the battery and the fire brigade had to put out a number of fires; oil prices fell dramatically in the early 1980s, Exxon cut back and licensed the technology to three companies; Goodenough's childhood trouble learning to read; his metal-oxide prediction, systematic search, lithium-cobalt oxide at four volts (almost twice), and insight that batteries could be charged after manufacture; Japanese demand for batteries for video cameras, cordless phones and computers; Yoshino's quote; petroleum coke anode; the 1986 iron-drop test; first sales in 1991; ions flow without damaging reactions, so the battery can be charged hundreds of times."
+    },
+    {
+      "title": "Press release: The Nobel Prize in Chemistry 2019",
+      "publisher": "NobelPrize.org (Royal Swedish Academy of Sciences)",
+      "url": "https://www.nobelprize.org/prizes/chemistry/2019/press-release/",
+      "supports": "Foundation laid during the 1970s oil crisis; Whittingham's anode was partly metallic lithium and the battery gave just over two volts; Goodenough's cobalt oxide cathode in 1980 gave up to four volts; Yoshino's first commercially viable battery in 1985 used petroleum coke; on the market from 1991; 2019 Nobel Prize in Chemistry to all three."
+    },
+    {
+      "title": "Battery costs have declined by 99% in the last three decades, making electrified transport a reality",
+      "publisher": "Our World in Data",
+      "url": "https://ourworldindata.org/battery-price-decline",
+      "supports": "Lithium-ion cell prices fell more than 99%, from about $9,200 per kWh in 1991 to $78 thirty-three years later; car battery cells cost around $5,000 today versus almost $600,000 at 1991 prices; prices fell through a learning curve of many small improvements, not one breakthrough; about 19% price drop per doubling of cumulative production since 1998; energy density more than tripled since the 1990s."
+    }
+  ]
+}

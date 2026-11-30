@@ -1,0 +1,218 @@
+{
+  "id": "tech-lithium-ion-batteries-adult",
+  "topic": "tech",
+  "subject": "lithium-ion-batteries",
+  "level": "adult",
+  "title": "Lithium-Ion: Chemistry, Safety Trade-offs and a 99% Cost Curve",
+  "emoji": "🔋",
+  "summary": "Why intercalation won, how a reactivity problem was engineered out, and what Wright's-law-style learning did to cell prices.",
+  "minutes": 8,
+  "date_added": "2026-11-30",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "Why can a lithium-ion cell survive hundreds of charge cycles when many earlier batteries degraded quickly?",
+      "answer": "Its ions intercalate, moving in and out of host electrodes, rather than relying on reactions that progressively break the electrodes down."
+    },
+    {
+      "id": "k2",
+      "prompt": "What safety trade-off did Yoshino's design resolve, and how?",
+      "answer": "Metallic lithium gives high potential but grows whiskers that short-circuit cells. He replaced it with a carbon host (petroleum coke) that holds lithium ions."
+    },
+    {
+      "id": "k3",
+      "prompt": "What has driven the more-than-99% fall in lithium-ion cell prices?",
+      "answer": "A learning curve: roughly 19% cheaper per doubling of cumulative production since 1998, from thousands of small gains plus competition and scale."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "⚖️",
+      "title": "Strength and weakness in one element",
+      "text": "Lithium's appeal for batteries is that its single outer electron has a strong drive to leave. That same reactivity is why pure lithium must be stored in oil, and why the first rechargeable lithium battery caused a number of lab fires. The commercial story is largely about keeping lithium's energy while engineering out its temper."
+    },
+    {
+      "type": "predict",
+      "mode": "estimate",
+      "question": "In 1991, lithium-ion cells cost about $9,200 per kilowatt-hour. What did they cost 33 years later, in dollars per kWh?",
+      "estimate": {
+        "min": 0,
+        "max": 800,
+        "step": 2,
+        "unit": "$",
+        "answer": 78
+      },
+      "reveal": "$78 per kWh, a decline of more than 99%.",
+      "reveal_after": 4
+    },
+    {
+      "type": "idea",
+      "emoji": "🧲",
+      "title": "Intercalation sets the voltage and the lifespan",
+      "text": "Electrons should flow from an anode that readily gives them up to a cathode at higher potential. Whittingham's 1970s titanium disulphide cathode stored lithium ions in molecular-scale spaces, yielding just over two volts. Goodenough predicted an oxide would do better; in 1980 lithium-cobalt oxide reached about four volts. Because the ions shuttle between hosts rather than consuming the electrodes, cells last hundreds of cycles.",
+      "example": "Earlier rechargeables had electrodes that broke down when they reacted with the electrolyte, which is what killed the batteries.",
+      "why": {
+        "q": "Why does moving ions between host structures matter more than the specific chemistry?",
+        "a": "Reactions that change the electrodes wear them out with each cycle; intercalation leaves the hosts largely intact, which is what makes repeated recharging practical."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🔥",
+      "title": "Energy versus safety",
+      "text": "A metallic lithium anode maximises the drive to release electrons, but repeated charging grew thin lithium whiskers that bridged to the cathode and shorted the cell, causing fires. Yoshino's 1985 design swapped the metal for petroleum coke, a carbon host that also intercalates lithium ions. In a 1986 test, a large piece of iron dropped on his cell did nothing; a pure-lithium cell exploded.",
+      "example": "Before that, Whittingham's battery was made safer by adding aluminium to the lithium electrode and changing the electrolyte, and was produced on a small scale for a Swiss maker of solar-powered watches."
+    },
+    {
+      "type": "idea",
+      "emoji": "🏭",
+      "title": "Research push, market pull",
+      "text": "Exxon funded Whittingham's work in the 1970s as a hedge against finite oil, then cut back when oil prices fell in the early 1980s and licensed the technology. Goodenough also realised cells need not be manufactured in their charged state; they could be charged afterwards. Commercial pull came not from cars but from Japanese electronics makers wanting light batteries for video cameras, cordless phones and computers. Sales began in 1991.",
+      "example": "Note the path: the work Exxon dropped was carried forward by others, and the first big market was consumer electronics, not cars."
+    },
+    {
+      "type": "idea",
+      "emoji": "📉",
+      "title": "A learning curve, not a breakthrough",
+      "text": "Cell prices fell from about $9,200/kWh in 1991 to $78 thirty-three years later. Since 1998, each doubling of cumulative production cut prices by roughly 19%, similar to solar's ~20%. The early 1990s decline was slower: niche supply chains and Sony's near-monopoly made cost a lower priority; Samsung, LG and later Chinese makers brought price competition and automation.",
+      "example": "Cumulative production rose by a factor of 27 million from 1991 to 2023, and energy density went from about 200 to over 700 watt-hours per litre.",
+      "why": {
+        "q": "Why would competition matter to a learning curve that is supposedly driven by cumulative volume?",
+        "a": "Volume creates the opportunity for incremental gains, but OWID notes a near-monopoly made cost cuts a lower priority; competitors turned those gains into lower prices and pushed automation."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "♻️",
+      "title": "Remaining trade-offs",
+      "text": "The chemistry keeps evolving: Goodenough later replaced cobalt oxide with iron phosphate, which the Nobel committee notes is more environmentally friendly. Production itself has environmental impacts, weighed against the emissions reductions from electric vehicles and renewable storage. And as of the 2019 prize, no one had beaten lithium-ion's combination of high capacity and voltage despite searching the periodic table.",
+      "example": "Cell price is not pack price: OWID notes cooling, casing and control systems add cost on top of the cells."
+    },
+    {
+      "type": "think",
+      "question": "Exxon paid for foundational research, then stepped away before it paid off; others carried it to market. When does it make sense for a company, rather than governments or universities, to fund basic research it may not profit from?",
+      "nudges": [
+        "Consider option value versus shareholder time horizons.",
+        "Compare Bell Labs-style research with today's corporate R&D.",
+        "What would have happened if no one had licensed the technology?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Goodenough's cobalt oxide cathode roughly doubled cell voltage. What principle guided his search?",
+          "options": [
+            {
+              "text": "He predicted a metal oxide would give higher potential than a metal sulphide",
+              "correct": true,
+              "why": "Right. His knowledge of solid-state structure pointed to oxides, and a systematic search found lithium-cobalt oxide."
+            },
+            {
+              "text": "He wanted to eliminate lithium from the cathode entirely",
+              "correct": false,
+              "why": "No. The oxide still intercalated lithium ions; that's how it stores charge."
+            },
+            {
+              "text": "He was trying to make the anode safer",
+              "correct": false,
+              "why": "Anode safety was Yoshino's contribution. Goodenough worked on the cathode."
+            },
+            {
+              "text": "Cobalt was cheaper than titanium",
+              "correct": false,
+              "why": "Cost wasn't the stated driver; the goal was higher potential."
+            }
+          ]
+        },
+        {
+          "q": "Why was replacing metallic lithium with a carbon host so important commercially?",
+          "options": [
+            {
+              "text": "It removed the whisker-driven short circuits that made metallic-lithium cells a fire risk",
+              "correct": true,
+              "why": "Yes. Safety testing was described as the moment the lithium-ion battery was born."
+            },
+            {
+              "text": "Carbon produces a higher voltage than lithium metal",
+              "correct": false,
+              "why": "No. Metallic lithium has a strong drive to release electrons; the gain was safety, not voltage."
+            },
+            {
+              "text": "It made the battery single-use and therefore cheaper",
+              "correct": false,
+              "why": "The battery stayed rechargeable; that was the point."
+            },
+            {
+              "text": "It eliminated the need for a cathode",
+              "correct": false,
+              "why": "Every cell still needs a cathode; Yoshino used Goodenough's cobalt oxide."
+            }
+          ]
+        },
+        {
+          "q": "Under a 19% learning rate, cumulative production doubles three times. Roughly what fraction of the original price remains?",
+          "options": [
+            {
+              "text": "About 53%",
+              "correct": true,
+              "why": "Right: 0.81 x 0.81 x 0.81 = 0.531."
+            },
+            {
+              "text": "About 43%",
+              "correct": false,
+              "why": "That would be subtracting 19 points three times (100 - 57). Learning rates compound multiplicatively."
+            },
+            {
+              "text": "About 81%",
+              "correct": false,
+              "why": "That's after one doubling, not three."
+            },
+            {
+              "text": "About 19%",
+              "correct": false,
+              "why": "19% is the drop per doubling, not what remains."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Lithium-ion cells last because…",
+        "The key safety fix was…",
+        "Prices fell more than 99% because…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "QpNOLH-9FCs",
+    "title": "The science inside lithium-ion batteries - with the Faraday Institution",
+    "channel": "The Royal Institution",
+    "duration_sec": 381,
+    "why": "Six minutes inside a battery lab: how electrodes are coated, layered with a separator and filled with electrolyte, and what intercalation means in practice."
+  },
+  "sources": [
+    {
+      "title": "The Nobel Prize in Chemistry 2019 - Popular information: They developed the world's most powerful battery",
+      "publisher": "NobelPrize.org (Royal Swedish Academy of Sciences)",
+      "url": "https://www.nobelprize.org/prizes/chemistry/2019/popular-information/",
+      "supports": "Lithium's single outer electron and reactivity; pure lithium stored in oil; electrons flow from anode to cathode; Whittingham's titanium disulphide intercalation cathode; earlier rechargeable batteries' electrodes broke down reacting with the electrolyte; lithium whiskers short-circuited cells and caused fires; aluminium added to the lithium electrode and the electrolyte changed, then small-scale production for a Swiss clockmaker's solar-powered timepieces; Exxon's diversification, the early-1980s oil price fall and licensing; Goodenough's oxide prediction, lithium-cobalt oxide at four volts, and charging after manufacture; Japanese electronics demand (video cameras, cordless phones, computers); Yoshino's petroleum coke anode and 1986 iron-drop test; first sold 1991; hundreds of charges; iron phosphate as a more environmentally friendly replacement for cobalt oxide; production has environmental impacts but enables cleaner technologies; no one has yet beaten lithium-ion's capacity and voltage."
+    },
+    {
+      "title": "Press release: The Nobel Prize in Chemistry 2019",
+      "publisher": "NobelPrize.org (Royal Swedish Academy of Sciences)",
+      "url": "https://www.nobelprize.org/prizes/chemistry/2019/press-release/",
+      "supports": "Whittingham's battery gave just over two volts and was too explosive to be viable; Goodenough in 1980 showed cobalt oxide with intercalated lithium can produce as much as four volts; Yoshino's 1985 first commercially viable battery used petroleum coke; ions flow back and forth instead of reactions that break down electrodes; on the market since 1991."
+    },
+    {
+      "title": "Battery costs have declined by 99% in the last three decades, making electrified transport a reality",
+      "publisher": "Our World in Data",
+      "url": "https://ourworldindata.org/battery-price-decline",
+      "supports": "Cell prices about $9,200/kWh in 1991 and $78 thirty-three years later (more than 99% decline); roughly 19% price drop per doubling of cumulative production since 1998, similar to solar's ~20%; slow early decline due to immature, niche supply chains and Sony's near-monopoly; competition from Samsung, LG and later Chinese manufacturers with automated production; cumulative production up 27 million-fold 1991–2023; energy density from 200 to over 700 Wh per litre; pack costs (cooling, casing, controls) exceed cell costs."
+    }
+  ]
+}

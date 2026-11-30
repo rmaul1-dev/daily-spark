@@ -1,0 +1,232 @@
+{
+  "id": "tech-lithium-ion-batteries-kid",
+  "topic": "tech",
+  "subject": "lithium-ion-batteries",
+  "level": "kid",
+  "title": "The Battery in Your Pocket",
+  "emoji": "🔋",
+  "summary": "Inside a phone battery, tiny bits of lithium move back and forth. Three scientists won a Nobel Prize for making it work safely.",
+  "minutes": 6,
+  "date_added": "2026-11-30",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What moves inside a lithium-ion battery when you use it or charge it?",
+      "answer": "Lithium ions move from one side to the other when you use it. Charging sends them back again.",
+      "options": [
+        {
+          "text": "Lithium ions move back and forth between the two sides",
+          "correct": true
+        },
+        {
+          "text": "Tiny gears spin around inside",
+          "correct": false
+        },
+        {
+          "text": "Water flows from the top to the bottom",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "Why was Akira Yoshino's battery safer than the older lithium battery?",
+      "answer": "It had no pure lithium metal inside. Pure lithium is very reactive and can catch fire.",
+      "options": [
+        {
+          "text": "It had no pure lithium metal inside",
+          "correct": true
+        },
+        {
+          "text": "It was made much bigger",
+          "correct": false
+        },
+        {
+          "text": "It could only be used once",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "What makes lithium a good metal for batteries?",
+      "answer": "It is the lightest solid element, and it gives away an electron very easily.",
+      "options": [
+        {
+          "text": "It is very light and gives away an electron easily",
+          "correct": true
+        },
+        {
+          "text": "It is very heavy and holds on to its electrons",
+          "correct": false
+        },
+        {
+          "text": "It glows in the dark",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "📱",
+      "title": "Where does the power hide?",
+      "text": "Hold a phone or a tablet. It can play music, take photos and show videos for hours with no cord. The power is stored in a thin battery inside. How can something so light hold so much energy?"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "In 1986, Akira Yoshino tested his new battery. He dropped a big piece of iron on it! What do you think happened?",
+      "options": [
+        {
+          "text": "It blew up"
+        },
+        {
+          "text": "Nothing happened",
+          "correct": true
+        },
+        {
+          "text": "It started to glow"
+        }
+      ],
+      "reveal": "Nothing happened! His battery had no pure lithium inside. When he tried the same test on a battery with pure lithium, it blew up.",
+      "reveal_after": 4
+    },
+    {
+      "type": "idea",
+      "emoji": "🪨",
+      "title": "A light metal named for stone",
+      "text": "Lithium is a metal. Its name comes from the Greek word for stone. But it is the lightest solid element of all! Lithium also has one electron that it really wants to give away. That is what makes the power.",
+      "example": "Because lithium is so light, you hardly notice the battery in your phone.",
+      "why": {
+        "q": "Why does it help that lithium gives away an electron so easily?",
+        "a": "A battery makes power when electrons flow from one side to the other. Lithium is great at letting its electron go."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🔁",
+      "title": "Back and forth",
+      "text": "A lithium-ion battery has two sides. Each side has tiny spaces where bits of lithium, called ions, can tuck in. When you use the battery, the ions move to the other side. When you charge it, they move back. The sides do not wear out fast, so you can charge it hundreds of times.",
+      "example": "It is like kids moving between two sets of chairs, then back again."
+    },
+    {
+      "type": "idea",
+      "emoji": "🧪",
+      "title": "Three scientists, three steps",
+      "text": "In the 1970s, Stanley Whittingham made the first lithium battery that worked. But it used pure lithium, which can catch fire. In 1980, John Goodenough found a new material that made the battery about twice as strong. In 1985, Akira Yoshino made one with no pure lithium.",
+      "example": "In 2019, all three won the Nobel Prize in Chemistry."
+    },
+    {
+      "type": "idea",
+      "emoji": "🛡️",
+      "title": "The safety test",
+      "text": "Pure lithium is so jumpy that it must be kept in oil, away from air. Yoshino left it out of his battery. In 1986, he dropped a big piece of iron on his battery, and nothing happened. He called that test the moment the battery was born. It went on sale in 1991.",
+      "example": "After that, phones got smaller and computers became easy to carry."
+    },
+    {
+      "type": "think",
+      "question": "Which thing in your home could not work without a battery like this? What would you do if it needed a cord all the time?",
+      "nudges": [
+        "Think about games, phones, tablets and laptops.",
+        "What about a car or a bike?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "What happens inside the battery when you charge it?",
+          "options": [
+            {
+              "text": "Lithium ions move back to the first side",
+              "correct": true,
+              "why": "Yes! Charging sends the ions back, ready to be used again."
+            },
+            {
+              "text": "The battery fills up with water",
+              "correct": false,
+              "why": "Not quite. Lithium ions move back to the first side."
+            },
+            {
+              "text": "The battery makes new metal from air",
+              "correct": false,
+              "why": "Nope. The same lithium ions just move back again."
+            }
+          ]
+        },
+        {
+          "q": "Why can pure lithium be a problem in a battery?",
+          "options": [
+            {
+              "text": "It can catch fire",
+              "correct": true,
+              "why": "Right! That is why Yoshino left it out."
+            },
+            {
+              "text": "It is too heavy",
+              "correct": false,
+              "why": "Actually, lithium is the lightest solid element."
+            },
+            {
+              "text": "It is too hard to find",
+              "correct": false,
+              "why": "That was not the problem. Pure lithium can catch fire."
+            }
+          ]
+        },
+        {
+          "q": "Who won the 2019 Nobel Prize in Chemistry for this battery?",
+          "options": [
+            {
+              "text": "Whittingham, Goodenough and Yoshino",
+              "correct": true,
+              "why": "Yes! Each one added a key step."
+            },
+            {
+              "text": "Only Akira Yoshino",
+              "correct": false,
+              "why": "He was one of them. Whittingham and Goodenough won too."
+            },
+            {
+              "text": "A team of phone makers",
+              "correct": false,
+              "why": "Not quite. It went to three scientists."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "A lithium-ion battery works by…",
+        "It was made safer when…",
+        "Three scientists won a Nobel Prize because…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "8xwovQN4WSM",
+    "title": "Nobel Prize Lessons – The Nobel Prize in Chemistry 2019",
+    "channel": "Nobel Prize Museum",
+    "duration_sec": 137,
+    "why": "A 2-minute lesson from the Nobel Prize Museum on the three scientists and how each one made the battery better."
+  },
+  "sources": [
+    {
+      "title": "The Nobel Prize in Chemistry 2019 - Popular information: They developed the world's most powerful battery",
+      "publisher": "NobelPrize.org (Royal Swedish Academy of Sciences)",
+      "url": "https://www.nobelprize.org/prizes/chemistry/2019/popular-information/",
+      "supports": "Lithium is a metal named after the Greek word for stone (lithos) and is the lightest solid element, so we hardly notice phone batteries; it has one outer electron with a strong drive to leave; pure lithium must be stored in oil so it does not react with air; lithium ions are stored in spaces in the electrodes and flow one way when the battery is used and back when it is charged; the battery can be charged hundreds of times; Whittingham made the first functional lithium battery in the early 1970s; Goodenough doubled its potential in 1980; Yoshino removed pure lithium in 1985; the 1986 iron-drop test (nothing happened, while a pure-lithium battery exploded) and Yoshino calling it \"the moment when the lithium-ion battery was born\"; first sold in 1991, after which phones shrank and computers became portable."
+    },
+    {
+      "title": "Press release: The Nobel Prize in Chemistry 2019",
+      "publisher": "NobelPrize.org (Royal Swedish Academy of Sciences)",
+      "url": "https://www.nobelprize.org/prizes/chemistry/2019/press-release/",
+      "supports": "The 2019 Nobel Prize in Chemistry went to John B. Goodenough, M. Stanley Whittingham and Akira Yoshino for the development of lithium-ion batteries; metallic lithium is reactive and Whittingham's battery was too explosive to be viable; Goodenough's cobalt oxide cathode gave about four volts versus just over two; Yoshino made the first commercially viable lithium-ion battery in 1985."
+    }
+  ]
+}
