@@ -1,0 +1,213 @@
+{
+  "id": "body-kidneys-teen",
+  "topic": "body",
+  "subject": "kidneys",
+  "level": "teen",
+  "title": "The Filter That Throws Everything Out",
+  "emoji": "🫘",
+  "summary": "Your kidneys dump almost everything out of your blood, then take nearly all of it back. Here's why that works.",
+  "minutes": 7,
+  "date_added": "2026-12-01",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What are the two steps a nephron uses to clean blood?",
+      "answer": "The glomerulus filters small molecules and water out of the blood; the tubule then returns what the body needs and leaves wastes as urine."
+    },
+    {
+      "id": "k2",
+      "prompt": "Why does so little of the filtered fluid become urine?",
+      "answer": "The tubules reabsorb almost all the water plus nutrients like glucose, so only about 1–2 of roughly 150 quarts a day leave as urine."
+    },
+    {
+      "id": "k3",
+      "prompt": "How do the kidneys help control red blood cell production?",
+      "answer": "When oxygen is low, kidney cells release the hormone erythropoietin (EPO), which tells bone marrow to make more red blood cells."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🧩",
+      "title": "A strange way to clean",
+      "text": "Picture cleaning your room by throwing every single thing into the hallway, then carrying back only what you want to keep. Sounds wasteful. But that's roughly how your kidneys clean your blood, around the clock. And it works."
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "The cleaning happens in microscopic filtering units called nephrons. About how many nephrons are in ONE kidney?",
+      "options": [
+        {
+          "text": "About 1,000"
+        },
+        {
+          "text": "About 1 million",
+          "correct": true
+        },
+        {
+          "text": "About 1 billion"
+        }
+      ],
+      "reveal": "About a million in each kidney, each one a tiny filter plus a tube.",
+      "reveal_after": 1
+    },
+    {
+      "type": "idea",
+      "emoji": "🔬",
+      "title": "A million mini-factories",
+      "text": "Each kidney (about the size of a fist) holds about a million nephrons. Each nephron has two parts. The glomerulus, a tight cluster of tiny blood vessels, is the filter: water, wastes and small molecules pass through its thin walls, while proteins and blood cells are too big and stay in the blood. The tubule then processes that filtered fluid.",
+      "example": "Think of a driving-range sorting screen: holes sized so golf balls drop through while bigger stuff stays on top."
+    },
+    {
+      "type": "idea",
+      "emoji": "🔄",
+      "title": "Filter everything, take it back",
+      "text": "Your kidneys filter about 150 quarts of blood a day, yet only 1 to 2 quarts become urine. That means roughly 99% of the filtered fluid is reclaimed. As fluid moves down the tubule, a blood vessel running alongside reabsorbs almost all the water, plus the minerals and nutrients you need. What's left, wastes and extra water, is urine.",
+      "example": "1 to 2 quarts out of 150 is about 0.7% to 1.3%. So you keep around 99 of every 100 cups that get filtered.",
+      "why": {
+        "q": "Why reabsorb so much instead of filtering less?",
+        "a": "The filtered fluid is mostly water, salts and nutrients the body needs; the tubule's job is to return those and leave only waste and extra water."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🍬",
+      "title": "Glucose: almost never wasted",
+      "text": "Glucose, your blood sugar, gets filtered out too. Normally the tubule takes back almost 100% of it using sodium-glucose transport proteins. If glucose isn't reabsorbed, it shows up in urine, a sign called glycosuria that is linked with diabetes.",
+      "example": "That's one reason doctors test urine: sugar in it can be a clue linked with diabetes."
+    },
+    {
+      "type": "idea",
+      "emoji": "💧",
+      "title": "The water dial",
+      "text": "Your kidneys also decide how much water to keep. When your blood volume is low, your body releases a hormone called ADH. It opens water channels called aquaporins in the collecting ducts at the end of the tubules, so more water returns to the blood and less ends up in urine.",
+      "example": "Say you finish a hot soccer practice without drinking much. ADH helps your kidneys hang on to water, so you make less urine."
+    },
+    {
+      "type": "idea",
+      "emoji": "🩸",
+      "title": "The kidney hormone athletes cheated with",
+      "text": "Kidneys also make hormones. When oxygen is low, kidney cells release erythropoietin (EPO), which tells bone marrow to make more red blood cells. In adults, about 90% of EPO comes from the kidneys. Because it boosts red blood cell production, EPO became a performance-enhancing drug. It has been banned in sports since the early 1990s, but a test for it wasn't available until the 2000 Summer Olympics.",
+      "example": "Studies of cyclists consistently link EPO with a higher maximal aerobic capacity (VO2max), a measure of top-end endurance fitness."
+    },
+    {
+      "type": "think",
+      "question": "Engineers often design filters that grab only the bad stuff. Your kidneys do the opposite: dump almost everything, then take back what's useful. What might be an advantage of that design, and what might it cost?",
+      "nudges": [
+        "What if a brand-new waste showed up that the body had never seen?",
+        "How much work does it take to reabsorb 150 quarts a day?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Which part of the nephron acts as the filter?",
+          "options": [
+            {
+              "text": "The glomerulus",
+              "correct": true,
+              "why": "Right. Its thin-walled tiny blood vessels let water and small molecules through."
+            },
+            {
+              "text": "The bladder",
+              "correct": false,
+              "why": "The bladder stores urine; it doesn't filter blood."
+            },
+            {
+              "text": "The ureter",
+              "correct": false,
+              "why": "The ureter is the tube carrying urine to the bladder."
+            },
+            {
+              "text": "The aquaporin",
+              "correct": false,
+              "why": "Aquaporins are water channels that help reabsorb water later in the tubule."
+            }
+          ]
+        },
+        {
+          "q": "If your kidneys filter 150 quarts a day and you make 1.5 quarts of urine, what percent of the filtered fluid did you reabsorb?",
+          "options": [
+            {
+              "text": "99%",
+              "correct": true,
+              "why": "Yes. 1.5 is 1% of 150, so 99% went back into the blood."
+            },
+            {
+              "text": "90%",
+              "correct": false,
+              "why": "That would leave 15 quarts of urine. Check: 1.5 ÷ 150 = 1%."
+            },
+            {
+              "text": "50%",
+              "correct": false,
+              "why": "That would be 75 quarts of urine a day. Way too much!"
+            },
+            {
+              "text": "1%",
+              "correct": false,
+              "why": "That's the share that leaves as urine, not the share reabsorbed."
+            }
+          ]
+        },
+        {
+          "q": "A person's blood volume is low. What do the kidneys do?",
+          "options": [
+            {
+              "text": "ADH opens water channels so more water is reabsorbed",
+              "correct": true,
+              "why": "Exactly. Less water leaves as urine."
+            },
+            {
+              "text": "They stop filtering blood completely",
+              "correct": false,
+              "why": "Filtering keeps going; what changes is how much water is taken back."
+            },
+            {
+              "text": "They release extra glucose into the urine",
+              "correct": false,
+              "why": "Healthy kidneys normally reabsorb almost all glucose."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Kidneys clean blood in two steps…",
+        "Out of about 150 quarts filtered a day…",
+        "Kidneys also make a hormone called EPO that…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "FN3MFhYPWWo",
+    "title": "How do your kidneys work? - Emma Bryce",
+    "channel": "TED-Ed",
+    "duration_sec": 234,
+    "why": "Animated tour of nephrons filtering and taking back, the water dial, and kidney hormones. (It uses a higher daily estimate, 180 liters, than our NIH source.)"
+  },
+  "sources": [
+    {
+      "title": "Your Kidneys & How They Work",
+      "publisher": "NIDDK (National Institutes of Health)",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work",
+      "supports": "Kidneys about the size of a fist; about a million nephrons per kidney, each with a glomerulus (filter) and a tubule; thin glomerular walls let water, wastes and smaller molecules pass while proteins and blood cells stay; a blood vessel alongside the tubule reabsorbs almost all the water plus minerals and nutrients; remaining fluid and wastes become urine; about 150 quarts filtered a day, only 1 to 2 quarts become urine."
+    },
+    {
+      "title": "Renal physiology",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Renal_physiology",
+      "supports": "Glucose reabsorption almost 100% via sodium-glucose transport proteins; unreabsorbed glucose appears in urine (glycosuria), associated with diabetes; when plasma blood volume is low, ADH is released and opens aquaporins in the collecting duct; kidneys secrete erythropoietin in response to hypoxia, stimulating red blood cell production in bone marrow."
+    },
+    {
+      "title": "Erythropoietin",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Erythropoietin",
+      "supports": "In adults EPO is mainly (90%) made in the kidney; as a performance-enhancing drug EPO has been banned since the early 1990s, but a test was not available until the 2000 Summer Olympics; studies of EPO in cycling consistently associate it with increased maximal aerobic capacity (VO2max)."
+    }
+  ]
+}

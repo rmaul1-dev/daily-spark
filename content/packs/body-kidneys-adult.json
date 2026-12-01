@@ -1,0 +1,218 @@
+{
+  "id": "body-kidneys-adult",
+  "topic": "body",
+  "subject": "kidneys",
+  "level": "adult",
+  "title": "Kidneys: Filter Everything, Keep What Matters",
+  "emoji": "🫘",
+  "summary": "Why the kidneys run a counterintuitive dump-and-reclaim design, and how a diabetes drug class exploits it.",
+  "minutes": 8,
+  "date_added": "2026-12-01",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "Why do the kidneys filter far more fluid than they excrete?",
+      "answer": "Glomeruli filter about 150 quarts a day; tubules reabsorb roughly 99% (water, salts, glucose), so only 1–2 quarts leave as urine."
+    },
+    {
+      "id": "k2",
+      "prompt": "How do SGLT2 inhibitors lower blood sugar?",
+      "answer": "They block SGLT2, the transporter behind about 90% of the kidney's glucose reabsorption, so more glucose is excreted in urine."
+    },
+    {
+      "id": "k3",
+      "prompt": "How does the loop of Henle let the kidney make concentrated urine?",
+      "answer": "Its ascending limb lets salt out but not water, making the medulla salty; when ADH opens water channels, water leaves the collecting duct by osmosis."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🧮",
+      "title": "The 1% output",
+      "text": "Your kidneys filter about 150 quarts of blood a day, roughly 37 gallons, and send only 1 to 2 quarts to the bladder. Nearly everything they pull out of your blood, they put back. It looks wasteful. It is actually the core of how kidneys work: filter broadly, then decide what to keep."
+    },
+    {
+      "type": "predict",
+      "mode": "estimate",
+      "question": "Two fist-sized organs. What share of the blood your heart pumps each minute do you think flows through your kidneys?",
+      "estimate": {
+        "min": 0,
+        "max": 50,
+        "step": 1,
+        "unit": "%",
+        "answer": 20
+      },
+      "reveal": "Roughly 20%, about 1 liter of blood a minute in a 70-kg man.",
+      "reveal_after": 2
+    },
+    {
+      "type": "idea",
+      "emoji": "🔬",
+      "title": "Step one: a size filter",
+      "text": "Each kidney has about a million nephrons. Each starts with a glomerulus, a tuft of capillaries whose thin walls let water, wastes, salts and other small molecules pass into the tubule, while proteins and blood cells stay behind. The filter is simple: it sorts mostly by size, not by usefulness. Usefulness is decided downstream.",
+      "example": "Like an e-discovery team that copies every email, then has reviewers pull back what's privileged. Broad collection first, judgment second.",
+      "why": {
+        "q": "Why does the glomerulus hold back proteins and blood cells but let glucose through?",
+        "a": "It filters mainly by size: thin capillary walls pass water and small molecules, while larger proteins and cells stay in the blood."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🫀",
+      "title": "Step two: an expensive reclaim",
+      "text": "The kidneys receive roughly 20% of cardiac output, about 1 L/min in a 70-kg adult male. Of the ~150 quarts filtered daily, the tubules return about 99%: roughly 65% of filtered sodium is reabsorbed in the proximal tubule alone, and amino acids and glucose are taken back nearly completely. The 1–2 quarts left are wastes plus whatever water and salt you didn't need.",
+      "example": "1.5 quarts out of 150 is 1%. A filtration system that 'loses' 99% of its intake and recovers it is the point, not a bug.",
+      "why": {
+        "q": "Why does reclaiming about 99% of the filtrate make sense?",
+        "a": "Most of what gets filtered is water, salts and nutrients the body needs; returning them leaves only wastes and excess water as urine."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "💊",
+      "title": "A drug that exploits the design",
+      "text": "Glucose is filtered freely, then nearly 100% reabsorbed by sodium-glucose transport proteins; SGLT2 handles about 90% of it. SGLT2 inhibitors (gliflozins) block that step, so glucose is excreted and blood sugar falls. The 2022 ADA standards list them as first-line therapy for type 2 diabetes, specifically in patients with chronic kidney disease, cardiovascular disease or heart failure. The trade-off: sugar in urine. Genital infections appear to be the most common side effect, and the FDA warned in 2015 of diabetic ketoacidosis risk.",
+      "example": "It's a lever on the reclaim step rather than on insulin: the drug doesn't make the body use glucose, it just lets more of it go."
+    },
+    {
+      "type": "idea",
+      "emoji": "🧂",
+      "title": "Concentrating urine with a salt gradient",
+      "text": "Water reabsorption is tunable. The thick ascending limb of the loop of Henle lets salt out but is impermeable to water, so the medulla becomes increasingly salty (a countercurrent system). When blood volume is low, ADH opens aquaporin channels in the collecting duct, and water flows out into that salty tissue by osmosis. Urea recycling makes the gradient steeper.",
+      "example": "The gradient is the infrastructure; ADH is the valve. Building one without the other would get you nowhere."
+    },
+    {
+      "type": "idea",
+      "emoji": "🩸",
+      "title": "Not just a filter: an endocrine organ",
+      "text": "The kidneys also secrete hormones: renin, the first step of the renin–angiotensin system, whose hormones increase the kidney's sodium absorption and help control blood pressure; erythropoietin, released when tissue oxygen is low, which drives red blood cell production in bone marrow; and calcitriol, the activated form of vitamin D, which promotes calcium absorption. They also help keep the blood's acid-base balance.",
+      "example": "So the job list reaches well past waste removal: NIDDK lists controlling blood pressure, making red blood cells and keeping bones healthy."
+    },
+    {
+      "type": "think",
+      "question": "The kidney spends a fifth of your blood flow on a 'collect everything, reclaim what matters' design. Where in your work or investing would you choose broad intake with tough downstream filtering over a narrow, targeted screen, and what would it cost?",
+      "nudges": [
+        "What does a narrow screen miss?",
+        "Where does the 'reclaim' step get expensive or error-prone?",
+        "SGLT2 drugs show one lever on the reclaim step. What's the analog in your process?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Healthy glomeruli mostly keep which of these in the blood?",
+          "options": [
+            {
+              "text": "Proteins and blood cells",
+              "correct": true,
+              "why": "Correct. They're too large to cross the thin capillary walls."
+            },
+            {
+              "text": "Glucose",
+              "correct": false,
+              "why": "Glucose is small and filtered freely; it's reclaimed later in the tubule."
+            },
+            {
+              "text": "Urea",
+              "correct": false,
+              "why": "Urea is a small waste molecule that gets filtered."
+            },
+            {
+              "text": "Sodium",
+              "correct": false,
+              "why": "Sodium is filtered and then mostly reabsorbed, about 65% in the proximal tubule."
+            }
+          ]
+        },
+        {
+          "q": "A patient starts an SGLT2 inhibitor. Which change in their urine is expected?",
+          "options": [
+            {
+              "text": "More glucose in the urine",
+              "correct": true,
+              "why": "Yes. Blocking SGLT2 stops most glucose reabsorption, so it's excreted."
+            },
+            {
+              "text": "More protein in the urine",
+              "correct": false,
+              "why": "The drug acts on glucose reabsorption in the tubule, not the glomerular filter."
+            },
+            {
+              "text": "No change; the drug works in the pancreas",
+              "correct": false,
+              "why": "It works in the kidney's proximal tubule, on glucose reuptake."
+            },
+            {
+              "text": "Less water in the urine",
+              "correct": false,
+              "why": "The extra glucose in the tubule tends to pull more water along, not less."
+            }
+          ]
+        },
+        {
+          "q": "Without the salty medullary gradient built by the loop of Henle, what would ADH be least able to do?",
+          "options": [
+            {
+              "text": "Concentrate urine by pulling water out of the collecting duct",
+              "correct": true,
+              "why": "Right. Aquaporins let water move, but it only moves if the surrounding tissue is saltier."
+            },
+            {
+              "text": "Filter blood in the glomerulus",
+              "correct": false,
+              "why": "Filtration happens upstream and doesn't depend on ADH."
+            },
+            {
+              "text": "Reabsorb glucose",
+              "correct": false,
+              "why": "Glucose is reclaimed by sodium-glucose transporters, mainly earlier in the proximal tubule."
+            },
+            {
+              "text": "Release erythropoietin",
+              "correct": false,
+              "why": "EPO responds to low oxygen, not to ADH."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Kidneys filter about 150 quarts a day but…",
+        "That design matters because…",
+        "A diabetes drug class uses it by…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "l128tW1H5a8",
+    "title": "Urinary System, Part 1: Crash Course Anatomy & Physiology #38",
+    "channel": "CrashCourse",
+    "duration_sec": 618,
+    "why": "Filtration, reabsorption and secretion step by step, including the loop of Henle's salt gradient and urea recycling, plus a 'clean out the whole fridge' analogy."
+  },
+  "sources": [
+    {
+      "title": "Your Kidneys & How They Work",
+      "publisher": "NIDDK (National Institutes of Health)",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work",
+      "supports": "About a million nephrons per kidney, each with a glomerulus and tubule; glomerulus passes water, wastes and smaller molecules while proteins and blood cells stay in the blood; tubule returns needed substances; about 150 quarts of blood filtered daily, 1 to 2 quarts become urine; kidneys are fist-sized; kidney hormones help control blood pressure, make red blood cells and keep bones strong; kidneys remove acid."
+    },
+    {
+      "title": "Renal physiology",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Renal_physiology",
+      "supports": "Kidneys receive roughly 20% of cardiac output, about 1 L/min in a 70-kg adult male; sodium reabsorption 65% in proximal tubule; glucose almost 100% and amino acids nearly completely reabsorbed; glycosuria; ascending thick limb impermeable to water but permeable to NaCl, countercurrent system concentrating the medulla; ADH opens collecting-duct aquaporins when blood volume is low; urea recycling; renin (renin–angiotensin system increases sodium absorption), erythropoietin released in hypoxia stimulating red cell production, calcitriol (activated vitamin D) promoting calcium absorption; acid-base balance."
+    },
+    {
+      "title": "SGLT2 inhibitor",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/SGLT2_inhibitor",
+      "supports": "SGLT2 is responsible for about 90% of the kidney's glucose reabsorption; gliflozins block it, preventing glucose reuptake and lowering blood sugar; 2022 ADA standards list SGLT2 inhibitors as first-line therapy for type 2 diabetes, specifically in patients with CKD, cardiovascular disease or heart failure; genital infections the most common adverse effect; FDA warning in May 2015 about diabetic ketoacidosis risk."
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "id": "body-kidneys-kid",
+  "topic": "body",
+  "subject": "kidneys",
+  "level": "kid",
+  "title": "Your Two Bean Cleaners",
+  "emoji": "🫘",
+  "summary": "Meet your kidneys: two bean-shaped organs that clean your blood and make pee.",
+  "minutes": 6,
+  "date_added": "2026-12-01",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What is the main job of your kidneys?",
+      "answer": "They clean your blood. They take out waste and extra water, and that turns into pee.",
+      "options": [
+        {
+          "text": "They clean your blood and make pee",
+          "correct": true
+        },
+        {
+          "text": "They pump blood around your body"
+        },
+        {
+          "text": "They break down the food you eat"
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "Your kidneys filter lots of liquid every day. What happens to most of it?",
+      "answer": "Most of it goes back into your blood. Only a small part becomes pee.",
+      "options": [
+        {
+          "text": "Most of it goes back into your blood",
+          "correct": true
+        },
+        {
+          "text": "All of it becomes pee"
+        },
+        {
+          "text": "It gets stored in your kidneys"
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "Why is your pee pale when you drink lots of water?",
+      "answer": "Your body has extra water to get rid of, so your pee has more water in it.",
+      "options": [
+        {
+          "text": "Your body is getting rid of extra water",
+          "correct": true
+        },
+        {
+          "text": "Your kidneys stopped working for a while"
+        },
+        {
+          "text": "Water washes the color out of your blood"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "✊",
+      "title": "Try this",
+      "text": "Make a fist. Now put both fists on your back, just below your ribs. Under there, one on each side of your spine, are your kidneys. Each one is about the size of a grown-up's fist. They are working right now, and they never take a day off!"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "Your kidneys filter about 150 quarts of blood every day. How much of that do you think turns into pee?",
+      "options": [
+        {
+          "text": "About 1 to 2 quarts",
+          "correct": true
+        },
+        {
+          "text": "About 50 quarts"
+        },
+        {
+          "text": "All 150 quarts"
+        }
+      ],
+      "reveal": "Only about 1 to 2 quarts! Almost all of it goes back into your blood.",
+      "reveal_after": 3
+    },
+    {
+      "type": "idea",
+      "emoji": "🫘",
+      "title": "Two bean-shaped helpers",
+      "text": "You have two kidneys. They are shaped like beans. Their big job is to clean your blood. They take out waste and extra water. That waste and water become pee, also called urine.",
+      "example": "Pee goes from your kidneys down two thin tubes to your bladder. Your bladder holds it until you go to the bathroom."
+    },
+    {
+      "type": "idea",
+      "emoji": "🔬",
+      "title": "A million tiny filters",
+      "text": "Each kidney has about a million tiny filters inside. Blood flows through them. Small things, like water and waste, slip through. Big things, like blood cells, are too big. They stay in your blood.",
+      "example": "It's a bit like a pasta strainer. The water runs out, but the pasta stays in.",
+      "why": {
+        "q": "Why is it good that blood cells can't fit through the filter?",
+        "a": "Your body needs its blood cells, so they stay in the blood instead of ending up in pee."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🔄",
+      "title": "Take back what you need",
+      "text": "Your kidneys filter about 150 quarts of blood a day. But only 1 to 2 quarts become pee! Tiny tubes pull almost all the water back into your blood. They take back good things your body needs, too. Only the waste and extra water are left.",
+      "example": "Think of cleaning out your backpack. You dump it all out, put back what you need, and toss the trash.",
+      "why": {
+        "q": "Why not just turn all of it into pee?",
+        "a": "Most of it is water and other things your body needs, so the tubes put them back in your blood."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "💧",
+      "title": "What your pee tells you",
+      "text": "Your kidneys also keep the right amount of water in your body. When you drink a lot, you pee more. Your pee is pale yellow, because your body is getting rid of extra water.",
+      "example": "After a long soccer game, drink some water. Your kidneys will keep what you need and send out the rest."
+    },
+    {
+      "type": "idea",
+      "emoji": "🦴",
+      "title": "More hidden jobs",
+      "text": "Kidneys do more than make pee. They make special messages called hormones. These help control blood pressure, help make red blood cells, and keep your bones strong. And here's a fun fact: people can live a healthy life with just one kidney!",
+      "example": "So next time someone says kidneys just make pee, you can tell them about their secret jobs!"
+    },
+    {
+      "type": "think",
+      "question": "Your kidneys clean your blood all day and all night, even while you sleep. What do you think would happen if they took a day off?",
+      "nudges": [
+        "What would happen to the waste in your blood?",
+        "What about extra water?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Where are your kidneys?",
+          "options": [
+            {
+              "text": "Below your ribs, one on each side of your spine",
+              "correct": true,
+              "why": "Yes! They sit near your back, just under your ribs."
+            },
+            {
+              "text": "Inside your head, next to your brain",
+              "correct": false,
+              "why": "Not quite. They are lower down, below your ribs near your back."
+            },
+            {
+              "text": "In your chest, next to your heart",
+              "correct": false,
+              "why": "Close, but they are a bit lower, below your ribs near your back."
+            }
+          ]
+        },
+        {
+          "q": "What stays in your blood when it goes through the tiny filters?",
+          "options": [
+            {
+              "text": "Big things, like blood cells",
+              "correct": true,
+              "why": "Right. Blood cells are too big to slip through, so they stay."
+            },
+            {
+              "text": "Waste",
+              "correct": false,
+              "why": "Waste slips through the filters. Then it leaves in your pee."
+            },
+            {
+              "text": "Nothing at all",
+              "correct": false,
+              "why": "Some big things stay, like blood cells. Your body needs them."
+            }
+          ]
+        },
+        {
+          "q": "Which one is a job your kidneys do?",
+          "options": [
+            {
+              "text": "They help keep your bones strong",
+              "correct": true,
+              "why": "Yes! Kidneys make hormones that help your bones."
+            },
+            {
+              "text": "They help you see colors",
+              "correct": false,
+              "why": "That's your eyes. Kidneys clean your blood and make hormones."
+            },
+            {
+              "text": "They chew your food",
+              "correct": false,
+              "why": "That's your teeth. Kidneys clean your blood."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "My kidneys are two bean-shaped…",
+        "They clean my blood by…",
+        "Most of the water goes…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "2_7Q1xQ-NWU",
+    "title": "How the Urinary System Works",
+    "channel": "Nemours KidsHealth",
+    "duration_sec": 314,
+    "why": "Chloe and Nurb show where your fist-sized kidneys sit, how pee travels to the bladder, and how pee color tells you if you drank enough water."
+  },
+  "sources": [
+    {
+      "title": "Your Kidneys & How They Work",
+      "publisher": "NIDDK (National Institutes of Health)",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work",
+      "supports": "Two bean-shaped kidneys, each about the size of a fist, just below the rib cage on each side of the spine; remove wastes and extra water to make urine; ureters carry urine to the bladder, which stores it; about a million filtering units (nephrons) per kidney; the filter lets small molecules, wastes and fluid through while proteins and blood cells stay in the blood; the tubule returns needed substances to the blood; about 150 quarts of blood filtered a day, only 1 to 2 quarts become urine; hormones help control blood pressure, make red blood cells and keep bones strong."
+    },
+    {
+      "title": "Urinary System & Kidneys",
+      "publisher": "Nemours KidsHealth",
+      "url": "https://kidshealth.org/en/parents/urinary-system.html",
+      "supports": "Kidneys are under the ribcage in the back, one on each side; each adult kidney is about the size of a fist; people can live a normal, healthy life with one kidney; urine is pee; bladder holds pee; drinking a lot makes you pee more and pee is pale yellow because the body is getting rid of extra water; kidneys keep bones healthy and make a hormone that controls red blood cell production."
+    }
+  ]
+}
