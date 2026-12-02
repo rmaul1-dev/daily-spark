@@ -1,0 +1,222 @@
+{
+  "topic": "ideas",
+  "subject": "prisoners-dilemma",
+  "date_added": "2026-12-02",
+  "id": "ideas-prisoners-dilemma-adult",
+  "level": "adult",
+  "title": "The Prisoner's Dilemma: When Rationality Backfires",
+  "emoji": "♟️",
+  "summary": "Dominant strategies, backward induction, the shadow of the future, and what Axelrod's tournaments do and don't prove.",
+  "minutes": 8,
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "Why is mutual defection the equilibrium of a one-shot prisoner's dilemma, even though both prefer mutual cooperation?",
+      "answer": "With T > R > P > S, defecting is better whatever the other does (a dominant strategy), so both defect, an equilibrium that is not Pareto efficient."
+    },
+    {
+      "id": "k2",
+      "prompt": "Why does an uncertain end (the 'shadow of the future') make cooperation sustainable?",
+      "answer": "With a known last round, backward induction unravels cooperation. If the game may continue, a defection today can be punished tomorrow."
+    },
+    {
+      "id": "k3",
+      "prompt": "What did Axelrod's tournaments suggest, and what is the main caveat?",
+      "answer": "Nice, retaliatory, forgiving, clear strategies like Tit for Tat did well. But success depends on the field; no strategy is best everywhere."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "♟️",
+      "title": "Two rational players, one bad outcome",
+      "text": "Give two self-interested players a choice in which defecting beats cooperating no matter what the other does. Both defect, and both end up worse off than if both had cooperated. Nobody made a mistake. The Stanford Encyclopedia of Philosophy describes the common view: the puzzle illustrates a conflict between individual and group rationality."
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "Two players know they'll play exactly 100 rounds of the prisoner's dilemma. What does standard game theory (backward induction) say rational players do?",
+      "options": [
+        {
+          "text": "Cooperate every round"
+        },
+        {
+          "text": "Cooperate, then defect near the end"
+        },
+        {
+          "text": "Defect in every round",
+          "correct": true
+        },
+        {
+          "text": "Alternate cooperating and defecting"
+        }
+      ],
+      "reveal": "Defect in every round. Yet when the game's RAND inventors had two colleagues play 100 rounds, they often cooperated.",
+      "reveal_after": 2
+    },
+    {
+      "type": "idea",
+      "emoji": "📐",
+      "title": "The structure",
+      "text": "Label the payoffs T (temptation: defect on a cooperator), R (reward: both cooperate), P (punishment: both defect) and S (sucker: cooperate against a defector). A prisoner's dilemma requires T > R > P > S. Defection then strictly dominates, mutual defection is the only strong Nash equilibrium, and that equilibrium is not Pareto efficient: both would prefer mutual cooperation.",
+      "example": "In the classic story: going free (T) beats 1 year (R), which beats 2 years (P), which beats 3 years (S). Repeated versions also require 2R > T + S, so taking turns exploiting each other can't beat steady cooperation."
+    },
+    {
+      "type": "idea",
+      "emoji": "🧪",
+      "title": "Theory vs. the first experiment",
+      "text": "Merrill Flood and Melvin Dresher devised the game at RAND in 1950 and had economist Armen Alchian and mathematician John Williams play 100 rounds. They often cooperated. Theory says that in a known, finite game you defect in the last round, so also in the one before, and so on back to round one. SEP notes that people in long fixed-length games act much like those in open-ended ones, except in the final few rounds.",
+      "example": "The prison-sentence story came later: Albert Tucker used it to make Flood and Dresher's game accessible to an audience of Stanford psychologists.",
+      "why": {
+        "q": "Why does backward induction unravel cooperation all the way to round one?",
+        "a": "In the last round there is no future to protect, so both defect. Knowing that, the round before becomes the effective last round, and the logic repeats back to the start."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🔮",
+      "title": "The shadow of the future",
+      "text": "Most modern models make the game's length uncertain: each round continues with probability p (the 'shadow of the future'), or later payoffs are discounted. Robert Aumann showed in 1959 that rational players in indefinitely long games can sustain cooperation. The catch, per SEP: a 'folk theorem' says equilibria exist with any rate of mutual cooperation, and always defecting remains one of them.",
+      "example": "Say you can sell a client a cheaper part and pocket the difference once. In a one-off deal that is the dominant move. If the client might order again every quarter, the shortcut puts every future order at risk, and the math can flip."
+    },
+    {
+      "type": "idea",
+      "emoji": "🏆",
+      "title": "Axelrod's tournaments",
+      "text": "Political scientist Robert Axelrod ran round-robin computer tournaments of the repeated game (200 rounds per pairing in the first). Anatol Rapoport's Tit for Tat (cooperate first, then copy the opponent's last move) won. It won again in a second tournament whose 63 entrants had all seen the first results. Axelrod credited four traits: nice (never defect first), retaliatory, forgiving, and clear."
+    },
+    {
+      "type": "idea",
+      "emoji": "⚠️",
+      "title": "What it doesn't prove",
+      "text": "SEP cautions that Axelrod's ideas aren't precise enough to prove Tit for Tat's supremacy: success depends on the field. Among players who always defect, defecting every time is optimal. Tit for Tat is also brittle with errors; one misread move can start a cycle of retaliation, which is why a version that sometimes cooperates anyway (around 1–5% of the time) can do better.",
+      "example": "Cooperation isn't always good for everyone else. For cartel members, cooperating means holding a price floor and defecting means undercutting it. Antitrust authorities want them to defect, so consumers get the lowest prices."
+    },
+    {
+      "type": "think",
+      "question": "Where in your work or investing are you in a one-shot game, and where in a repeated one? What would lengthen the shadow of the future in a relationship that matters? And when is cooperation itself the problem?",
+      "nudges": [
+        "Think about suppliers, clients, colleagues, or counterparties.",
+        "Consider collusion, or a group that cooperates at outsiders' expense."
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Which payoff ordering defines a prisoner's dilemma?",
+          "options": [
+            {
+              "text": "T > R > P > S",
+              "correct": true,
+              "why": "Correct. The temptation tops everything, yet mutual cooperation beats mutual defection."
+            },
+            {
+              "text": "R > T > P > S",
+              "correct": false,
+              "why": "If R > T, cooperating against a cooperator is already best, so there's no dilemma."
+            },
+            {
+              "text": "T > R > S > P",
+              "correct": false,
+              "why": "If S > P, cooperating against a defector beats defecting back, which changes the game (closer to the snowdrift game)."
+            },
+            {
+              "text": "R > P > T > S",
+              "correct": false,
+              "why": "With R on top and T below P, cooperation dominates. No tension at all."
+            }
+          ]
+        },
+        {
+          "q": "Two rational, self-interested players know their game ends after exactly 50 rounds. What does backward induction predict?",
+          "options": [
+            {
+              "text": "Defection in every round",
+              "correct": true,
+              "why": "Right. Defection in the last round unravels backward to the first."
+            },
+            {
+              "text": "Cooperation until round 50",
+              "correct": false,
+              "why": "Backward induction says that if you'll defect in round 50, round 49 is effectively the last, and so on."
+            },
+            {
+              "text": "Tit for Tat throughout",
+              "correct": false,
+              "why": "Tit for Tat did well in Axelrod's tournaments, but it is not the backward-induction prediction for a known ending."
+            },
+            {
+              "text": "Cooperation in odd rounds only",
+              "correct": false,
+              "why": "There's no basis for alternating; each round's logic is the same."
+            }
+          ]
+        },
+        {
+          "q": "A population is made up almost entirely of players who always defect. What does the theory say is the best strategy there?",
+          "options": [
+            {
+              "text": "Always defect",
+              "correct": true,
+              "why": "Correct. The best strategy depends on the field; against unconditional defectors, defecting every time is optimal."
+            },
+            {
+              "text": "Tit for Tat",
+              "correct": false,
+              "why": "Tit for Tat loses a little on each first move against defectors, so it is at a slight disadvantage."
+            },
+            {
+              "text": "Always cooperate",
+              "correct": false,
+              "why": "Always cooperating is exploited every round."
+            },
+            {
+              "text": "Tit for Tat with forgiveness",
+              "correct": false,
+              "why": "Forgiveness only helps when others will reciprocate; here they won't."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "In a one-shot prisoner's dilemma, rational players…",
+        "Cooperation can survive when…",
+        "Axelrod's tournaments suggest…, but…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "mScpHTIi-kM",
+    "title": "Once you understand game theory, you understand the world.",
+    "channel": "Veritasium",
+    "duration_sec": 1638,
+    "start": 131,
+    "end": 952,
+    "why": "RAND's 1950 game, the arms race, then Axelrod's two tournaments with his own commentary on why Tit for Tat won. Clipped before the sponsor segment."
+  },
+  "sources": [
+    {
+      "title": "Prisoner's Dilemma",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/prisoner-dilemma/",
+      "supports": "The common view that the puzzle illustrates a conflict between individual and group rationality; Flood and Dresher at RAND, colleagues playing 100 times; Albert Tucker's prison story for an audience of Stanford psychologists; backward induction in fixed finite games; people behave much the same in long fixed-length and indeterminate games except in the final few rounds; the 'shadow of the future' continuation probability p (or discount factor); Tit for Tat won the second tournament of 63 entrants who had seen the first results; four traits nice, retaliatory, forgiving, clear; ideas not precise enough to prove TFT's supremacy; folk theorem: Nash equilibria for any fraction of mutual cooperation; always-defect is also an equilibrium; with errors of execution or perception, one error between two Tit for Tat players sets off a long chain of alternating defections, so successful strategies must be more forgiving."
+    },
+    {
+      "title": "Prisoner's dilemma",
+      "publisher": "Wikipedia (encyclopedia article with cited research)",
+      "url": "https://en.wikipedia.org/wiki/Prisoner%27s_dilemma",
+      "supports": "T > R > P > S; defection strictly dominant; mutual defection the only strong Nash equilibrium, not Pareto efficient; 2R > T + S for the iterated game; Flood and Dresher 1950, Alchian and Williams played 100 rounds and often cooperated; finite known-length game: defect in all rounds; Aumann's 1959 paper on sustaining cooperation in indefinitely long games; tit for tat by Anatol Rapoport; in a population of always-defectors, defecting every time is optimal; tit for tat with forgiveness (around 1–5%) escapes cycles of defection; cartels and price floors, antitrust authorities want members to defect."
+    },
+    {
+      "title": "The Evolution of Cooperation",
+      "publisher": "Wikipedia (encyclopedia article with cited research)",
+      "url": "https://en.wikipedia.org/wiki/The_Evolution_of_Cooperation",
+      "supports": "Robert Axelrod is a political scientist; each strategy was paired with each other strategy for 200 iterations in the first tournament; tit for tat won, and won again in the second tournament."
+    }
+  ]
+}

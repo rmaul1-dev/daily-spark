@@ -1,0 +1,221 @@
+{
+  "topic": "ideas",
+  "subject": "prisoners-dilemma",
+  "date_added": "2026-12-02",
+  "id": "ideas-prisoners-dilemma-teen",
+  "level": "teen",
+  "title": "The Prisoner's Dilemma: When Smart Choices Backfire",
+  "emoji": "🧠",
+  "summary": "Why doing what's best for you can leave everyone worse off, and how repeat games rescue cooperation.",
+  "minutes": 7,
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What makes the prisoner's dilemma a dilemma?",
+      "answer": "Betraying is each player's best move no matter what the other does, yet if both betray, both end up worse off than if both had cooperated."
+    },
+    {
+      "id": "k2",
+      "prompt": "What is a dominant strategy?",
+      "answer": "A move that is your best choice no matter what the other player does. In the prisoner's dilemma, betraying (defecting) is dominant."
+    },
+    {
+      "id": "k3",
+      "prompt": "How does Tit for Tat play, and why can repeated games make cooperation smart?",
+      "answer": "It cooperates first, then copies the opponent's last move. When you'll meet again, a betrayal now can be punished later."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🏆",
+      "title": "Four lines beat the experts",
+      "text": "Around 1980, political scientist Robert Axelrod invited experts from around the world to submit computer programs to a strategy contest. Some entries were long and clever. The winner was the simplest program entered: just four lines of BASIC. To see why it won, you first need the puzzle it was playing."
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "Axelrod shared the results and ran a second contest. Every entrant knew which program had won the first. What happened?",
+      "options": [
+        {
+          "text": "Someone built a program that crushed it"
+        },
+        {
+          "text": "The same simple program won again",
+          "correct": true
+        },
+        {
+          "text": "A program that always betrayed won"
+        }
+      ],
+      "reveal": "Tit for Tat won again, even though all 63 entrants had seen the first contest's results.",
+      "reveal_after": 4
+    },
+    {
+      "type": "idea",
+      "emoji": "⚖️",
+      "title": "The setup",
+      "text": "Two partners in crime are held in separate cells. Each can stay silent (cooperate) or testify against the other (defect). Both silent: 1 year each. One testifies, the other stays silent: the one who testifies goes free and the other gets 3 years. Both testify: 2 years each. Neither learns the other's choice until both are locked in."
+    },
+    {
+      "type": "idea",
+      "emoji": "🧮",
+      "title": "Why betrayal wins on paper",
+      "text": "Look from prisoner A's side. If B stays silent, testifying means going free instead of 1 year. If B testifies, testifying means 2 years instead of 3. Either way, testifying is better. That makes it a dominant strategy: best no matter what the other player does. B reasons the same way, so both testify and serve 2 years, worse than the 1 year each from staying silent.",
+      "why": {
+        "q": "If both would rather serve 1 year than 2, why don't they both just stay silent?",
+        "a": "Neither can be sure the other will. And even if the other stays silent, testifying gets you off free, so the temptation never goes away."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🏃",
+      "title": "It's not just about prisons",
+      "text": "The same trap shows up in sports. Two rival athletes could each take an illegal drug for an edge. If only one does, that athlete gains an advantage. If both do, the advantages cancel out and only the dangers remain, leaving both worse off than if neither had.",
+      "example": "Rival companies face something similar with ads. When cigarette ads were legal in the U.S., rival firms' ads largely canceled each other out while costs rose. Later, the firms backed laws banning cigarette ads, expecting lower costs.",
+      "examples_by_interest": {
+        "business": "Say two coffee shops on the same street each spend $500 a month on ads, and the ads mostly cancel out. Neither gains customers, and each is $6,000 a year poorer. Both would do better cutting back, but neither wants to stop first."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🔁",
+      "title": "Play again, and everything changes",
+      "text": "Repeat the game with the same partner and you can reward or punish past moves. In Axelrod's first contest, each program played every other one for 200 rounds. The winner, Tit for Tat, was entered by Anatol Rapoport. It cooperates on the first move, then copies whatever its opponent did on the previous move.",
+      "why": {
+        "q": "Why can repeating the game make cooperation the smart choice?",
+        "a": "If you betray now, your partner can betray you back later. A small gain today can cost you many rounds of cooperation."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🧩",
+      "title": "What the winners had in common",
+      "text": "Axelrod credited four traits. Nice: never the first to defect (all eight nice entries finished in the top eight). Retaliatory: it strikes back, so it is hard to exploit. Forgiving: it goes back to cooperating once the other player does. Clear: easy for others to read, so trust can build."
+    },
+    {
+      "type": "think",
+      "question": "Pick a real situation: a group project, teammates sharing the ball, two rival businesses. Is it a one-time game or a repeated one? How would that change your strategy? Then argue the other side: when could always cooperating be a mistake?",
+      "nudges": [
+        "Will you deal with the same people again?",
+        "What happens to a player who never strikes back?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Prisoner B stays silent. What is A's best move if A only cares about A's own sentence?",
+          "options": [
+            {
+              "text": "Testify and go free",
+              "correct": true,
+              "why": "Right: going free beats 1 year. That's the temptation."
+            },
+            {
+              "text": "Stay silent and serve 1 year",
+              "correct": false,
+              "why": "Staying silent costs A a year, when testifying would mean going free."
+            },
+            {
+              "text": "Testify and serve 2 years",
+              "correct": false,
+              "why": "A only serves 2 years if both testify. Here B stayed silent."
+            },
+            {
+              "text": "It makes no difference",
+              "correct": false,
+              "why": "It matters: free vs. 1 year is a real difference for A."
+            }
+          ]
+        },
+        {
+          "q": "Tit for Tat's opponent cooperated in round 3 and defected in round 4. What does Tit for Tat play in round 5?",
+          "options": [
+            {
+              "text": "Defect",
+              "correct": true,
+              "why": "Yes. It copies the opponent's previous move, and that move was a defection."
+            },
+            {
+              "text": "Cooperate",
+              "correct": false,
+              "why": "Not this time. It copies the last move, which was a defection."
+            },
+            {
+              "text": "Defect for the rest of the game",
+              "correct": false,
+              "why": "That's a grudge strategy. Tit for Tat goes back to cooperating once the opponent does."
+            },
+            {
+              "text": "Pick at random",
+              "correct": false,
+              "why": "Tit for Tat isn't random. Being clear is one of its strengths."
+            }
+          ]
+        },
+        {
+          "q": "Why does repeating the game help cooperation?",
+          "options": [
+            {
+              "text": "Betrayal today can be punished in later rounds",
+              "correct": true,
+              "why": "Exactly. The future gives each player a reason to keep the other cooperating."
+            },
+            {
+              "text": "Players forget earlier rounds",
+              "correct": false,
+              "why": "The opposite: remembering past moves is what makes it work."
+            },
+            {
+              "text": "The payoffs for betrayal disappear",
+              "correct": false,
+              "why": "The payoffs stay the same each round. What changes is that the future matters."
+            },
+            {
+              "text": "Players can now sign binding deals",
+              "correct": false,
+              "why": "Not in this game. No deals are signed; what changes is that past moves can be rewarded or punished."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "The prisoner's dilemma is when…",
+        "Betraying is a dominant strategy because…",
+        "In repeated games, Tit for Tat…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "emyi4z-O0ls",
+    "title": "How to outsmart the Prisoner’s Dilemma - Lucas Husted",
+    "channel": "TED-Ed",
+    "duration_sec": 344,
+    "why": "Two gingerbread men face the dilemma, betray each other, then must replay it forever, and the math shows why caring about tomorrow makes cooperation pay."
+  },
+  "sources": [
+    {
+      "title": "Prisoner's dilemma",
+      "publisher": "Wikipedia (encyclopedia article with cited research)",
+      "url": "https://en.wikipedia.org/wiki/Prisoner%27s_dilemma",
+      "supports": "Payoffs in the standard story (both silent 1 year; one testifies and goes free while the other gets 3 years; both testify 2 years each; no communication); the best-response reasoning that defecting is a strictly dominant strategy; doping in sport as an example; cigarette advertising as a similar case and manufacturers endorsing laws banning cigarette ads to reduce costs; Axelrod invited colleagues from around the world; tit for tat, by Anatol Rapoport, was the simplest program entered, four lines of BASIC; it cooperates first, then does what the opponent did on the previous move."
+    },
+    {
+      "title": "Prisoner's Dilemma",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/prisoner-dilemma/",
+      "supports": "Tit for Tat won Axelrod's second tournament, whose sixty-three entrants were all given the results of the first; Axelrod attributed its success to being nice, retaliatory, forgiving and clear; the eight nice entries were the eight highest-ranking strategies."
+    },
+    {
+      "title": "The Evolution of Cooperation",
+      "publisher": "Wikipedia (encyclopedia article with cited research)",
+      "url": "https://en.wikipedia.org/wiki/The_Evolution_of_Cooperation",
+      "supports": "Robert Axelrod is a political scientist; in the first tournament each strategy was paired with each other strategy for 200 iterations; tit for tat won, and won again in a second tournament."
+    }
+  ]
+}

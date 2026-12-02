@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "topics": [
   {
    "id": "history",
@@ -733,6 +733,17 @@
     "kid": "body-kidneys-kid"
    },
    "dinner_question": "Your kidneys clean by dumping almost everything out and then taking back what they need. What is something in your life you could clean or sort the same way?"
+  },
+  {
+   "date": "2026-12-10",
+   "topic": "ideas",
+   "title": "The prisoner's dilemma: share or grab?",
+   "packs": {
+    "adult": "ideas-prisoners-dilemma-adult",
+    "teen": "ideas-prisoners-dilemma-teen",
+    "kid": "ideas-prisoners-dilemma-kid"
+   },
+   "dinner_question": "When is it smart to trust someone you'll see again tomorrow, and when should you be more careful?"
   }
  ],
  "series": [
@@ -3828,6 +3839,45 @@
    "summary": "How conditioning on survival distorts fund returns, success advice and published science, what Wald actually did, and how to correct for it.",
    "minutes": 8,
    "date_added": "2026-11-24",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "ideas-prisoners-dilemma-kid",
+   "topic": "ideas",
+   "level": "kid",
+   "title": "The Share-or-Grab Puzzle",
+   "emoji": "🤝",
+   "subject": "prisoners-dilemma",
+   "summary": "Why two smart players can both lose, and how playing again and again changes the game.",
+   "minutes": 6,
+   "date_added": "2026-12-02",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "ideas-prisoners-dilemma-teen",
+   "topic": "ideas",
+   "level": "teen",
+   "title": "The Prisoner's Dilemma: When Smart Choices Backfire",
+   "emoji": "🧠",
+   "subject": "prisoners-dilemma",
+   "summary": "Why doing what's best for you can leave everyone worse off, and how repeat games rescue cooperation.",
+   "minutes": 7,
+   "date_added": "2026-12-02",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "ideas-prisoners-dilemma-adult",
+   "topic": "ideas",
+   "level": "adult",
+   "title": "The Prisoner's Dilemma: When Rationality Backfires",
+   "emoji": "♟️",
+   "subject": "prisoners-dilemma",
+   "summary": "Dominant strategies, backward induction, the shadow of the future, and what Axelrod's tournaments do and don't prove.",
+   "minutes": 8,
+   "date_added": "2026-12-02",
    "cards": 10,
    "keys_count": 3
   }

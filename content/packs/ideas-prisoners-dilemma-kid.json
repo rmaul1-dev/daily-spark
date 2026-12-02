@@ -1,0 +1,221 @@
+{
+  "topic": "ideas",
+  "subject": "prisoners-dilemma",
+  "date_added": "2026-12-02",
+  "id": "ideas-prisoners-dilemma-kid",
+  "level": "kid",
+  "title": "The Share-or-Grab Puzzle",
+  "emoji": "🤝",
+  "summary": "Why two smart players can both lose, and how playing again and again changes the game.",
+  "minutes": 6,
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What is the trap in the prisoner's dilemma?",
+      "answer": "Grabbing seems best for each player. But if both grab, both end up worse off than if both had shared.",
+      "options": [
+        {
+          "text": "If both players grab, both end up worse off than if both had shared",
+          "correct": true
+        },
+        {
+          "text": "Sharing always gets you the most points"
+        },
+        {
+          "text": "Whoever picks first always wins"
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "How does the Tit for Tat program play?",
+      "answer": "It shares on the first turn. Then it copies what the other player did last time.",
+      "options": [
+        {
+          "text": "It shares first, then copies what the other player did last",
+          "correct": true
+        },
+        {
+          "text": "It grabs every single time"
+        },
+        {
+          "text": "It picks share or grab at random"
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "What did the best programs in Axelrod's contest have in common?",
+      "answer": "They were nice and never grabbed first. They hit back when someone grabbed, and they forgave.",
+      "options": [
+        {
+          "text": "They never grabbed first, hit back, and forgave",
+          "correct": true
+        },
+        {
+          "text": "They grabbed first to get ahead"
+        },
+        {
+          "text": "They never hit back, no matter what"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🍪",
+      "title": "Share or grab?",
+      "text": "Imagine a game with a friend. You each pick, in secret, to share or to grab. Here is the twist. Grabbing always looks like the smart move. But if you both grab, you both end up with less. How can that be?"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "Experts once sent computer programs to play this game against each other, again and again. Which kind of program do you think won?",
+      "options": [
+        {
+          "text": "A sneaky one that grabbed a lot"
+        },
+        {
+          "text": "A long, tricky one"
+        },
+        {
+          "text": "A short, simple one that started out nice",
+          "correct": true
+        }
+      ],
+      "reveal": "The simplest program won! It shared first. Then it copied what the other player did last.",
+      "reveal_after": 3
+    },
+    {
+      "type": "idea",
+      "emoji": "🎲",
+      "title": "How the game works",
+      "text": "In this example, you and a friend each pick share or grab. If you both share, you each get 3 points. If one grabs and one shares, the grabber gets 5 and the sharer gets 0. If you both grab, you each get just 1.",
+      "example": "Look at it from your side. If your friend shares, grabbing gets you 5 instead of 3. If your friend grabs, grabbing gets you 1 instead of 0."
+    },
+    {
+      "type": "idea",
+      "emoji": "😬",
+      "title": "The trap",
+      "text": "So grabbing gets you more, no matter what your friend picks. But your friend can do the same math. You both grab and get 1 point each. If you had both shared, you would each have 3! This puzzle is called the prisoner's dilemma.",
+      "why": {
+        "q": "Why is it called the prisoner's dilemma?",
+        "a": "Albert Tucker told the puzzle as a story about two prisoners. Each one could stay quiet or tell on the other."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "💻",
+      "title": "Play again and again",
+      "text": "Things change when you play many times. Robert Axelrod, a scientist who studies politics, held a contest for computer programs. Each one played the others over and over. The winner was the simplest program. It was called Tit for Tat.",
+      "example": "Tit for Tat shares on the first turn. After that, it copies what the other player did last time. Grab from it, and it grabs back. Share again, and it shares again too."
+    },
+    {
+      "type": "idea",
+      "emoji": "🌟",
+      "title": "Nice, but not a pushover",
+      "text": "Axelrod looked at the programs that did best. Almost all of them were nice. That means they never grabbed first. They also hit back when someone grabbed. And they forgave, so they could go back to sharing.",
+      "why": {
+        "q": "Why does it help to hit back sometimes?",
+        "a": "A player who never hits back is easy to take from. Programs that always shared got grabbed from again and again."
+      }
+    },
+    {
+      "type": "think",
+      "question": "Think of a time when everyone would do better by sharing, but each person wants to grab. What could help people share?",
+      "nudges": [
+        "Think about chores, games, or group projects.",
+        "Does it matter if you will see the same people again tomorrow?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "In the game, what happens if both players grab?",
+          "options": [
+            {
+              "text": "They each get less than if both had shared",
+              "correct": true,
+              "why": "Yes! Both grab and get 1 point each, instead of 3 each."
+            },
+            {
+              "text": "They each get the most points",
+              "correct": false,
+              "why": "Not quite. Both sharing gives more: 3 points each."
+            },
+            {
+              "text": "One wins and one loses",
+              "correct": false,
+              "why": "Not quite. When both grab, they get the same small amount."
+            }
+          ]
+        },
+        {
+          "q": "How does Tit for Tat play?",
+          "options": [
+            {
+              "text": "It shares first, then copies the other player",
+              "correct": true,
+              "why": "Right! Share first, then do what the other player did last."
+            },
+            {
+              "text": "It always grabs",
+              "correct": false,
+              "why": "Not quite. It only grabs after the other player grabs."
+            },
+            {
+              "text": "It always shares, no matter what",
+              "correct": false,
+              "why": "Not quite. It hits back when someone grabs."
+            }
+          ]
+        },
+        {
+          "q": "Which kind of program did best in Axelrod's contest?",
+          "options": [
+            {
+              "text": "Nice ones that never grabbed first",
+              "correct": true,
+              "why": "Yes! Almost all the top programs were nice."
+            },
+            {
+              "text": "Sneaky ones that grabbed first",
+              "correct": false,
+              "why": "Not quite. Grabbing first did not pay off over many rounds."
+            },
+            {
+              "text": "Ones that never hit back",
+              "correct": false,
+              "why": "Not quite. A program that never hits back is easy to take from."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "In the share-or-grab game…",
+        "The trap is that…",
+        "Tit for Tat won because…"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Prisoner's dilemma",
+      "publisher": "Wikipedia (encyclopedia article with cited research)",
+      "url": "https://en.wikipedia.org/wiki/Prisoner%27s_dilemma",
+      "supports": "The game: each player can cooperate or betray (defect); defecting gives a better payoff no matter what the other does, yet both cooperating gives each more. Albert W. Tucker framed it as a story about two prisoners who could stay silent or testify against each other. Robert Axelrod's computer tournament; the winner, tit for tat by Anatol Rapoport, was the simplest program entered; it cooperates first and then does what the opponent did last. Almost all top-scoring strategies were nice (never defect first); successful ones retaliate and forgive; Always Cooperate is frequently exploited."
+    },
+    {
+      "title": "The Evolution of Cooperation",
+      "publisher": "Wikipedia (encyclopedia article with cited research)",
+      "url": "https://en.wikipedia.org/wiki/The_Evolution_of_Cooperation",
+      "supports": "Robert Axelrod is a political scientist; in his tournament each strategy was paired with every other strategy for many rounds, and tit for tat won."
+    }
+  ]
+}
