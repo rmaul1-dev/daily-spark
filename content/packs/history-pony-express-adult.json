@@ -1,0 +1,220 @@
+{
+ "id": "history-pony-express-adult",
+ "topic": "history",
+ "subject": "pony-express",
+ "level": "adult",
+ "title": "The Pony Express: A Legend That Lost Money",
+ "emoji": "🐎",
+ "summary": "The 1860 mail relay as a case study in buying speed, pricing a premium, betting on a contract, and being disrupted by the technology it carried.",
+ "minutes": 8,
+ "date_added": "2026-12-03",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "What was the core operational trade-off of the Pony Express relay?",
+   "answer": "It bought speed with capital: fresh horses every 10 to 15 miles and riders every 75 to 100, a costly network running day and night."
+  },
+  {
+   "id": "k2",
+   "prompt": "Why did a service that met its 10-day promise still fail financially?",
+   "answer": "Premium pricing kept volume small, fixed network costs were high, and the government mail contract it bet on never came. It grossed about $90,000 and lost about $200,000."
+  },
+  {
+   "id": "k3",
+   "prompt": "How did the telegraph both use and replace the Pony Express?",
+   "answer": "While the line was built, riders carried telegrams between the wire ends. When it connected coast to coast in October 1861, the service shut down."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🤔",
+   "title": "Eighteen months, then forever",
+   "text": "The Pony Express ran from April 1860 to October 1861, about 18 months. It delivered on a promise many called impossible: Missouri to California in 10 days. More than 160 years later, it is still a symbol of the Old West. Yet it went bankrupt, and the founders never got the government contract they were counting on."
+  },
+  {
+   "type": "predict",
+   "mode": "estimate",
+   "question": "Over its life the Pony Express took in about $90,000. Roughly how much did it lose?",
+   "estimate": {
+    "min": 0,
+    "max": 500000,
+    "step": 10000,
+    "unit": "$",
+    "answer": 200000
+   },
+   "reveal": "About $200,000, more than twice what it took in.",
+   "reveal_after": 3
+  },
+  {
+   "type": "idea",
+   "emoji": "🔄",
+   "title": "Buying speed with capital",
+   "text": "The demand was real: California had 380,000 people by 1860, and news of the 1856 election took months to arrive. The answer was a relay: a fresh horse every 10 to 15 miles, a fresh rider every 75 to 100, about 75 horses for one one-way trip, averaging 10 mph. A mochila, a leather cover with four locked pockets, moved between saddles in one throw. Riders could not weigh over 125 pounds.",
+   "example": "1,800 miles in 10 days is 180 miles a day; at 10 mph that is 18 hours of motion daily. The schedule only worked if the network never paused.",
+   "why": {
+    "q": "Why does a relay beat a single fast stagecoach over this distance?",
+    "a": "Horse fatigue is the binding constraint. Swapping animals and riders keeps speed near its peak, at the cost of staffing and stocking every station."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🏷️",
+   "title": "Pricing a premium",
+   "text": "A half-ounce letter cost $5 at launch, 250 times the 2-cent regular rate. Prices fell to $2.50, then $1 by July 1861, still steep for one letter. Total volume over the service's life was about 35,000 letters. Price cuts can grow volume, but each letter still rode through the same costly chain of stations.",
+   "example": "About $90,000 in revenue over about 35,000 letters works out to roughly $2.60 per letter, far below the launch price."
+  },
+  {
+   "type": "idea",
+   "emoji": "🎲",
+   "title": "The contract bet",
+   "text": "Russell, Majors and Waddell, already big freight contractors, built the system in about two months: over 100 stations and 400 to 500 horses at an estimated $70,000. The plan leaned on winning an exclusive government mail contract. It went elsewhere. The service grossed about $90,000 and lost about $200,000.",
+   "example": "Many ventures today run the same play: build a costly proof of concept, then count on one big buyer to cover it. If the buyer says no, the proof is all you have.",
+   "why": {
+    "q": "Why was the contract so central to the plan?",
+    "a": "Letter sales at premium prices couldn't carry the fixed costs. A steady government contract could have paid for the network even when few letters came in."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "⚡",
+   "title": "Disrupted by its own cargo",
+   "text": "On June 16, 1860, about ten weeks after launch, Congress authorized support for a transcontinental telegraph. While crews built toward each other, riders carried telegrams between the advancing wire ends. News of Lincoln's election ran by wire to Fort Kearny, by pony to Fort Churchill, then by wire again, reaching California papers 7 days and 17 hours after the East. On October 26, 1861, San Francisco could reach New York by wire, and the service officially ended.",
+   "example": "A bridge technology can be the best option in a market and still have a known end date. The only question is when the permanent fix arrives."
+  },
+  {
+   "type": "idea",
+   "emoji": "📜",
+   "title": "Legend versus record",
+   "text": "The Pony Express was quickly romanticized as a story of frontier grit. Yet only about 250 pieces of its mail survive, and until the 1950s most of what was known came from a few accounts, hearsay and folklore. What it did prove was solid: a coast-to-coast communication system could run on the central route year-round.",
+   "example": "Sorting brand from balance sheet: the brand was a huge success and the business was not. Both are true."
+  },
+  {
+   "type": "think",
+   "question": "Was the Pony Express a failure, or a successful proof of concept that someone else cashed in on? Make the strongest case for each.",
+   "nudges": [
+    "What did the founders learn that later operators could use?",
+    "Would you have funded it in 1860, knowing a telegraph bill was likely?",
+    "Where do you see bridge businesses today, and how should they plan for their end?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "Which constraint most shaped the relay's design?",
+     "options": [
+      {
+       "text": "Horse fatigue over long distances",
+       "correct": true,
+       "why": "Right. Fresh horses every 10 to 15 miles kept speed near its peak."
+      },
+      {
+       "text": "A shortage of mail to carry",
+       "correct": false,
+       "why": "Volume was low, but that shaped the economics, not the relay design."
+      },
+      {
+       "text": "Rules on rider pay",
+       "correct": false,
+       "why": "Pay was a cost, but the station spacing came from what a horse could sustain."
+      },
+      {
+       "text": "The telegraph schedule",
+       "correct": false,
+       "why": "The relay came first. The wire was being built at the same time."
+      }
+     ]
+    },
+    {
+     "q": "What best explains the financial loss?",
+     "options": [
+      {
+       "text": "High fixed network costs, low volume at premium prices, and no government contract",
+       "correct": true,
+       "why": "Yes. About $90,000 in, about $200,000 lost."
+      },
+      {
+       "text": "It failed to meet its 10-day promise",
+       "correct": false,
+       "why": "It largely met it. The problem was money, not speed."
+      },
+      {
+       "text": "Prices were too low from the start",
+       "correct": false,
+       "why": "It launched at 250 times regular postage."
+      },
+      {
+       "text": "Most mail was lost on the trail",
+       "correct": false,
+       "why": "The sources point to costs and revenue, not lost mail."
+      }
+     ]
+    },
+    {
+     "q": "During 1860–61, how did the Pony Express relate to the telegraph?",
+     "options": [
+      {
+       "text": "It carried telegrams between the unfinished wire ends, then was replaced",
+       "correct": true,
+       "why": "Right: first a complement, then made obsolete."
+      },
+      {
+       "text": "It competed by cutting prices below telegraph rates",
+       "correct": false,
+       "why": "The sources describe a handoff, not a price war."
+      },
+      {
+       "text": "The telegraph was built only after it closed",
+       "correct": false,
+       "why": "Congress acted in June 1860, ten weeks after launch."
+      },
+      {
+       "text": "It ran for years alongside a finished telegraph",
+       "correct": false,
+       "why": "It officially ended on October 26, 1861, the day San Francisco reached New York by wire."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "The Pony Express bought speed by…",
+    "It lost money because…",
+    "The lesson for any bridge business is…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "EgoGx3SlmfM",
+  "title": "Fleet and Fleeting: The Legacy of the Pony Express",
+  "channel": "Smithsonian National Air and Space Museum",
+  "duration_sec": 267,
+  "start": 165,
+  "end": 252,
+  "why": "Clipped: a Smithsonian curator on legend versus record: 18 months, $5 letters, little mail, Buffalo Bill's retelling, and the telegraph."
+ },
+ "sources": [
+  {
+   "title": "History & Culture: A Brief History",
+   "publisher": "National Park Service, Pony Express National Historic Trail",
+   "url": "https://www.nps.gov/poex/learn/historyculture/index.htm",
+   "supports": "More than 1,800 miles in 10 days from St. Joseph, Missouri, to Sacramento, California; in operation only 18 months, April 1860 to October 1861; the need came from the Gold Rush and westward migration; founders Russell, Majors and Waddell; on June 16, 1860, about ten weeks after it began, Congress authorized subsidizing a transcontinental telegraph; telegrams were carried between the advancing wire ends; on October 26, 1861, San Francisco was in direct contact with New York and the Pony Express was officially terminated; the last letters finished in November."
+  },
+  {
+   "title": "The First Ride",
+   "publisher": "National Park Service, Pony Express National Historic Trail",
+   "url": "https://www.nps.gov/poex/learn/historyculture/the-first-ride.htm",
+   "supports": "Two months to set it up in early 1860; over 100 stations and 400-500 horses at an estimated cost of $70,000; first delivery April 3, 1860, from St. Joseph with 49 letters and five telegrams; a cannon fired at 7:15 p.m.; a fresh horse every 10-15 miles and a fresh rider every 75-100 miles; 75 horses for a one-way trip; average speed 10 miles per hour; the first pouch reached San Francisco around midnight on April 14, 1860."
+  },
+  {
+   "title": "Pony Express",
+   "publisher": "Wikipedia (encyclopedia article with cited sources)",
+   "url": "https://en.wikipedia.org/wiki/Pony_Express",
+   "supports": "California's population reached 380,000 by 1860; news of the 1856 election took months to reach the West; price of $5 per half ounce, 250 times the regular $0.02, cut to $2.50 and then $1 by July 1861; the mochila thrown over the saddle with four locked pockets so it could be moved quickly; riders could not weigh over 125 pounds and rode day and night; Lincoln's election news went from Fort Kearny to Fort Churchill, the two telegraph ends, reaching California papers 7 days and 17 hours after the East; about 35,000 letters carried; the founders hoped for a government mail contract but did not get it; it grossed $90,000 and lost $200,000; it went bankrupt but showed a year-round transcontinental system could work; only about 250 pieces of its mail survive; until the 1950s most of what was known came from a few accounts, hearsay and folklore; it quickly became romanticized."
+  }
+ ]
+}

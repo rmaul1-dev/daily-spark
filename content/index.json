@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "topics": [
   {
    "id": "history",
@@ -744,6 +744,17 @@
     "kid": "ideas-prisoners-dilemma-kid"
    },
    "dinner_question": "When is it smart to trust someone you'll see again tomorrow, and when should you be more careful?"
+  },
+  {
+   "date": "2026-12-11",
+   "topic": "history",
+   "title": "The Pony Express: fast, famous and broke",
+   "packs": {
+    "adult": "history-pony-express-adult",
+    "teen": "history-pony-express-teen",
+    "kid": "history-pony-express-kid"
+   },
+   "dinner_question": "The Pony Express reached its goal but lost money and lasted only 18 months. Was it a success or a failure, and why?"
   }
  ],
  "series": [
@@ -1280,6 +1291,45 @@
    "summary": "Chicago's river reversal as engineering, coalition politics and an early fight over who pays for pollution downstream.",
    "minutes": 8,
    "date_added": "2026-11-25",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "history-pony-express-kid",
+   "topic": "history",
+   "level": "kid",
+   "title": "The Pony Express: Mail at a Gallop",
+   "emoji": "🐎",
+   "subject": "pony-express",
+   "summary": "How riders on fast horses carried mail across the West in 10 days, and why it only lasted 18 months.",
+   "minutes": 6,
+   "date_added": "2026-12-03",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "history-pony-express-teen",
+   "topic": "history",
+   "level": "teen",
+   "title": "The Pony Express: A Startup With 18 Months to Live",
+   "emoji": "🐎",
+   "subject": "pony-express",
+   "summary": "The famous mail relay as a business: a brilliant system, a premium price, big losses, and a wire that made it obsolete.",
+   "minutes": 7,
+   "date_added": "2026-12-03",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "history-pony-express-adult",
+   "topic": "history",
+   "level": "adult",
+   "title": "The Pony Express: A Legend That Lost Money",
+   "emoji": "🐎",
+   "subject": "pony-express",
+   "summary": "The 1860 mail relay as a case study in buying speed, pricing a premium, betting on a contract, and being disrupted by the technology it carried.",
+   "minutes": 8,
+   "date_added": "2026-12-03",
    "cards": 10,
    "keys_count": 3
   },

@@ -1,0 +1,246 @@
+{
+ "id": "history-pony-express-kid",
+ "topic": "history",
+ "subject": "pony-express",
+ "level": "kid",
+ "title": "The Pony Express: Mail at a Gallop",
+ "emoji": "🐎",
+ "summary": "How riders on fast horses carried mail across the West in 10 days, and why it only lasted 18 months.",
+ "minutes": 6,
+ "date_added": "2026-12-03",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "How did the Pony Express get mail across the West so fast?",
+   "answer": "Riders swapped to a fresh horse every 10 to 15 miles. A new rider took over every 75 to 100 miles.",
+   "options": [
+    {
+     "text": "Riders kept swapping to fresh horses, like a relay race",
+     "correct": true
+    },
+    {
+     "text": "One rider rode the same horse the whole way"
+    },
+    {
+     "text": "The mail rode on a fast train"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "prompt": "Why did the Pony Express stop after only 18 months?",
+   "answer": "The telegraph was finished. It sent messages across the country right away, so nobody needed the horses.",
+   "options": [
+    {
+     "text": "The telegraph could send messages right away",
+     "correct": true
+    },
+    {
+     "text": "The horses got too old"
+    },
+    {
+     "text": "People stopped writing letters"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "prompt": "Why was the mail bag, called a mochila, so clever?",
+   "answer": "It slid right over the saddle. A rider could move it to a new horse in a moment.",
+   "options": [
+    {
+     "text": "It could be moved to a new horse in a moment",
+     "correct": true
+    },
+    {
+     "text": "It kept the letters warm"
+    },
+    {
+     "text": "It could hold a whole bag of packages"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "✉️",
+   "title": "Ten days on horseback",
+   "text": "Picture this. There are no phones and no email. You need to send a letter from Missouri to California. That is more than 1,800 miles! In 1860, riders on fast horses did it in just 10 days."
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "The Pony Express became one of the most famous mail services ever. How long do you think it lasted?",
+   "options": [
+    {
+     "text": "About 18 months",
+     "correct": true
+    },
+    {
+     "text": "About 20 years"
+    },
+    {
+     "text": "About 100 years"
+    }
+   ],
+   "reveal": "Only about 18 months! A new invention, the telegraph, made it old news.",
+   "reveal_after": 5
+  },
+  {
+   "type": "idea",
+   "emoji": "🏁",
+   "title": "The first ride",
+   "text": "On April 3, 1860, a crowd met in St. Joseph, Missouri. A rider got a mail bag with 49 letters inside. At 7:15 in the evening, a cannon went off. The rider raced away! About 10 days later, the mail reached California.",
+   "example": "From St. Joseph to Sacramento is more than 1,800 miles. That is a very long way to ride!"
+  },
+  {
+   "type": "idea",
+   "emoji": "🔄",
+   "title": "A giant relay race",
+   "text": "No horse can run 1,800 miles. So there were stations along the trail. A rider got a fresh horse every 10 to 15 miles. A new rider took over every 75 to 100 miles. They rode day and night.",
+   "example": "It works like a relay race at field day. Each runner goes fast for one part, then hands off. Nobody has to run the whole way.",
+   "why": {
+    "q": "Why did riders keep switching horses?",
+    "a": "A horse gets tired after running hard. A fresh horse could keep going fast, so the mail never slowed down."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🎒",
+   "title": "A bag made for speed",
+   "text": "The mail rode in a leather cover called a mochila. It slid over the saddle, and the rider sat on it. It had four pockets with locks. At a station, the rider just pulled it off and threw it on the next horse. Riders could weigh no more than 125 pounds, so the horses could go faster.",
+   "example": "Think of a backpack you can grab in one move. No buckles, no waiting.",
+   "why": {
+    "q": "Why did the riders have to be light?",
+    "a": "Every pound the horse carries slows it down. Light riders helped the horses run fast."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "💰",
+   "title": "Very fast, very pricey",
+   "text": "At first, a small letter cost $5. A normal letter cost just 2 cents. So the Pony Express cost 250 times as much! Later the price dropped to $1. In all, it carried about 35,000 letters.",
+   "example": "That is like paying for 250 pieces of gum when everyone else pays for one."
+  },
+  {
+   "type": "idea",
+   "emoji": "⚡",
+   "title": "Beaten by a wire",
+   "text": "While the riders raced, workers built telegraph lines. A telegraph sends messages through a wire right away. In October 1861, the wire reached all the way across the country. The Pony Express stopped. It had lasted only 18 months.",
+   "example": "A letter took about 10 days by horse. A telegraph message got there almost at once."
+  },
+  {
+   "type": "think",
+   "question": "The Pony Express was fast and famous, but it only lasted 18 months. Was it a success or not?",
+   "nudges": [
+    "What did it do really well?",
+    "What problems did it have?",
+    "Can something end fast and still matter?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "How did riders keep the mail moving fast?",
+     "options": [
+      {
+       "text": "They got a fresh horse every 10 to 15 miles",
+       "correct": true,
+       "why": "Yes! Fresh horses could keep running fast."
+      },
+      {
+       "text": "They rode one horse the whole way",
+       "correct": false,
+       "why": "No horse could run 1,800 miles. They swapped a lot."
+      },
+      {
+       "text": "They let the horses rest every night",
+       "correct": false,
+       "why": "They rode day and night. Fresh horses waited at stations."
+      }
+     ]
+    },
+    {
+     "q": "What was the mochila?",
+     "options": [
+      {
+       "text": "A leather mail cover that fit over the saddle",
+       "correct": true,
+       "why": "Right. It could move to a new horse in a moment."
+      },
+      {
+       "text": "A kind of horse",
+       "correct": false,
+       "why": "It was the mail cover, not a horse."
+      },
+      {
+       "text": "The name of the first rider",
+       "correct": false,
+       "why": "It was the leather cover for the mail."
+      }
+     ]
+    },
+    {
+     "q": "What made the Pony Express stop?",
+     "options": [
+      {
+       "text": "The telegraph could send messages right away",
+       "correct": true,
+       "why": "Yes. A wire beat the fastest horse."
+      },
+      {
+       "text": "It ran out of horses",
+       "correct": false,
+       "why": "It had lots of horses. A new invention ended it."
+      },
+      {
+       "text": "A big storm",
+       "correct": false,
+       "why": "It was the telegraph, not the weather."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "The Pony Express carried mail…",
+    "It was so fast because…",
+    "It ended when…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "EgoGx3SlmfM",
+  "title": "Fleet and Fleeting: The Legacy of the Pony Express",
+  "channel": "Smithsonian National Air and Space Museum",
+  "duration_sec": 267,
+  "start": 0,
+  "end": 123,
+  "why": "A Smithsonian museum clip shows the trail across the West, how riders and fresh horses passed the mail along, and stamps made to honor it."
+ },
+ "sources": [
+  {
+   "title": "History & Culture: A Brief History",
+   "publisher": "National Park Service, Pony Express National Historic Trail",
+   "url": "https://www.nps.gov/poex/learn/historyculture/index.htm",
+   "supports": "More than 1,800 miles in 10 days from St. Joseph, Missouri, to Sacramento, California; in operation only 18 months, April 1860 to October 1861; the need came from the Gold Rush and westward migration; founders Russell, Majors and Waddell; on June 16, 1860, about ten weeks after it began, Congress authorized subsidizing a transcontinental telegraph; telegrams were carried between the advancing wire ends; on October 26, 1861, San Francisco was in direct contact with New York and the Pony Express was officially terminated; the last letters finished in November."
+  },
+  {
+   "title": "The First Ride",
+   "publisher": "National Park Service, Pony Express National Historic Trail",
+   "url": "https://www.nps.gov/poex/learn/historyculture/the-first-ride.htm",
+   "supports": "Two months to set it up in early 1860; over 100 stations and 400-500 horses at an estimated cost of $70,000; first delivery April 3, 1860, from St. Joseph with 49 letters and five telegrams; a cannon fired at 7:15 p.m.; a fresh horse every 10-15 miles and a fresh rider every 75-100 miles; 75 horses for a one-way trip; average speed 10 miles per hour; the first pouch reached San Francisco around midnight on April 14, 1860."
+  },
+  {
+   "title": "Pony Express",
+   "publisher": "Wikipedia (encyclopedia article with cited sources)",
+   "url": "https://en.wikipedia.org/wiki/Pony_Express",
+   "supports": "California's population reached 380,000 by 1860; news of the 1856 election took months to reach the West; price of $5 per half ounce, 250 times the regular $0.02, cut to $2.50 and then $1 by July 1861; the mochila thrown over the saddle with four locked pockets so it could be moved quickly; riders could not weigh over 125 pounds and rode day and night; Lincoln's election news went from Fort Kearny to Fort Churchill, the two telegraph ends, reaching California papers 7 days and 17 hours after the East; about 35,000 letters carried; the founders hoped for a government mail contract but did not get it; it grossed $90,000 and lost $200,000; it went bankrupt but showed a year-round transcontinental system could work; only about 250 pieces of its mail survive; until the 1950s most of what was known came from a few accounts, hearsay and folklore; it quickly became romanticized."
+  }
+ ]
+}
