@@ -1,0 +1,216 @@
+{
+ "id": "civics-great-compromise-adult",
+ "topic": "civics",
+ "subject": "great-compromise",
+ "level": "adult",
+ "title": "Equal States, Unequal People: The Great Compromise",
+ "emoji": "🤝",
+ "summary": "How the 1787 deadlock over representing people versus states was broken, what each side traded, and why the result is nearly impossible to amend.",
+ "minutes": 8,
+ "date_added": "2026-12-04",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "What two theories of representation collided at the 1787 Convention?",
+   "answer": "Representation of people (seats by population, the Virginia Plan) versus representation of states as equal sovereigns (one state, one vote, the New Jersey Plan)."
+  },
+  {
+   "id": "k2",
+   "prompt": "What did each side get in the Great Compromise?",
+   "answer": "Large states got a population-based House plus the rule that revenue bills start there; small states got equal votes in the Senate."
+  },
+  {
+   "id": "k3",
+   "prompt": "Why is equal Senate representation unusually hard to change?",
+   "answer": "Article V says no state can be deprived of its equal Senate suffrage without its own consent, so a normal amendment isn't enough."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "📊",
+   "title": "Two senators each",
+   "text": "California and Wyoming each elect two senators. In the House, the 2020 apportionment gave California 52 seats and Wyoming 1. That split is not an accident or a drift; it is the deal that kept the 1787 Convention from collapsing, and it passed by a margin of one state."
+  },
+  {
+   "type": "predict",
+   "mode": "estimate",
+   "question": "Using 2020 apportionment populations, how many times more people does California have than Wyoming?",
+   "estimate": {
+    "min": 1,
+    "max": 100,
+    "step": 0.5,
+    "unit": "×",
+    "answer": 68.5
+   },
+   "reveal": "About 68.5 times: 39,576,757 vs. 577,719. The House reflects that (52 seats vs. 1); the Senate deliberately does not.",
+   "reveal_after": 4
+  },
+  {
+   "type": "idea",
+   "emoji": "🏛️",
+   "title": "People or states?",
+   "text": "The Virginia Plan, drafted by Madison, made both houses proportional to population. Madison argued that whatever case existed for state equality in a league of sovereign states \"must cease when a national Government should be put into place.\" Paterson's reply, behind the New Jersey Plan of one house and one vote per state: \"sovereignty supposes equality.\"",
+   "example": "Under the Articles of Confederation, each state already had one equal vote, so small states were defending an existing entitlement, not asking for a new one."
+  },
+  {
+   "type": "idea",
+   "emoji": "⚔️",
+   "title": "Interests behind the theories",
+   "text": "Large states argued they contributed more of the nation's financial and defensive resources. Small states like Delaware feared being drowned out. Madison countered that a large-state alliance was unrealistic because the large states differed so much from each other. The Carolinas and Georgia, small but expecting growth, favored proportional representation.",
+   "why": {
+    "q": "Why would small, fast-growing southern states favor seats by population?",
+    "a": "They expected to grow, so proportional seats would reward them later; their position followed projected population, not current size."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🔁",
+   "title": "How the deadlock broke",
+   "text": "Sherman's June 11 motion for equal Senate votes lost by one vote; the New Jersey Plan was rejected June 19. On July 2 the Senate question tied 5–5 with one state divided. A committee of one delegate per state revived Sherman's plan, and Franklin added that revenue bills must originate in the House. On July 16 it passed 5–4, Massachusetts divided.",
+   "why": {
+    "q": "What did the revenue-origination rule buy?",
+    "a": "It was added to make the plan more acceptable to large states: their population advantage in the House came with first say over taxing and spending bills."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🧮",
+   "title": "The arithmetic today",
+   "text": "The House's 435 seats are apportioned by census population; in 2020 California got 52 and Wyoming 1. Each state still gets two senators, so a Wyoming resident's share of Senate representation is about 68.5 times a Californian's. Article V adds that no state can lose its equal Senate suffrage without its consent.",
+   "example": "39,576,757 ÷ 577,719 ≈ 68.5. Federalism defenders see protection for less-populous states; critics see unequal weight for individual voters."
+  },
+  {
+   "type": "idea",
+   "emoji": "🗳️",
+   "title": "The nationalists' partial comeback",
+   "text": "Madison, King and Morris saw the vote as a setback: the Senate looked like the old Confederation Congress. On July 23, Morris and King moved that senators vote individually rather than as state blocs, and Ellsworth backed them. Combined with long terms, that made senators independent actors rather than state delegations, weakening the Senate as a pure safeguard of state power.",
+   "example": "In the Confederation Congress a state delegation voted as one bloc. After July 23, each senator votes individually, so two senators from the same state can cancel each other out."
+  },
+  {
+   "type": "think",
+   "question": "Should a legislature represent people equally, places equally, or some mix? Make the strongest case for the side you find weaker.",
+   "nudges": [
+    "What risks does a purely population-based Congress pose to less-populous states?",
+    "What does equal Senate weight cost an individual voter in a large state?",
+    "Would the Constitution have been ratified at all without this bargain?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "Which best describes why small states held out for equal Senate votes?",
+     "options": [
+      {
+       "text": "They were defending the equal state vote they already had under the Articles",
+       "correct": true,
+       "why": "Right. Paterson framed states as equal sovereigns, and equality was the status quo."
+      },
+      {
+       "text": "They wanted the House to be equal too and saw the Senate as a first step",
+       "correct": false,
+       "why": "Not quite. The compromise accepted a population-based House."
+      },
+      {
+       "text": "They contributed more financial and defensive resources",
+       "correct": false,
+       "why": "That was the large states' argument for proportional seats."
+      },
+      {
+       "text": "The Virginia Plan gave them no seats at all",
+       "correct": false,
+       "why": "No. It gave them seats in proportion to population, which they feared would drown them out."
+      }
+     ]
+    },
+    {
+     "q": "Why did Franklin's revenue-origination rule matter to the bargain?",
+     "options": [
+      {
+       "text": "It gave large states, strong in the House, first say over tax and spending bills",
+       "correct": true,
+       "why": "Yes. It was a side payment to make the plan more acceptable to large states."
+      },
+      {
+       "text": "It let the Senate block all taxes",
+       "correct": false,
+       "why": "Not quite. The rule only decides where revenue bills must start."
+      },
+      {
+       "text": "It gave small states control of the budget",
+       "correct": false,
+       "why": "The opposite: it favored the population-based chamber."
+      },
+      {
+       "text": "It replaced the Three-Fifths Compromise",
+       "correct": false,
+       "why": "No. That was a separate question about counting population for the House."
+      }
+     ]
+    },
+    {
+     "q": "A reform group wants Senate seats allocated by population. Under Article V, what is the biggest obstacle?",
+     "options": [
+      {
+       "text": "Any state losing equal suffrage would have to consent",
+       "correct": true,
+       "why": "Right. Article V protects equal Senate suffrage unless a state agrees to give it up."
+      },
+      {
+       "text": "Only the Supreme Court can change the Senate",
+       "correct": false,
+       "why": "No. Structure changes go through amendments, and this one has an extra consent requirement."
+      },
+      {
+       "text": "A simple law passed by Congress would do it",
+       "correct": false,
+       "why": "Not quite. Senate representation is set in the Constitution, not by statute."
+      },
+      {
+       "text": "There is no obstacle beyond a normal amendment",
+       "correct": false,
+       "why": "Article V adds a special protection on top of the usual amendment process."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "The 1787 Convention deadlocked over whether Congress should represent people or states…",
+    "The Great Compromise gave large states… and small states…",
+    "The trade-off still shows up today because…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "kDrHOQrgs6w",
+  "title": "The Connecticut Compromise at the Constitutional Convention (Act II), by Professor Gordon Lloyd",
+  "channel": "American History Videos",
+  "duration_sec": 332,
+  "why": "Professor Gordon Lloyd explains the \"partly national, partly federal\" logic and why a 5-4 vote with one state divided was a breakthrough, not a consensus."
+ },
+ "sources": [
+  {
+   "title": "About the Senate & the U.S. Constitution: Equal State Representation",
+   "publisher": "U.S. Senate",
+   "url": "https://www.senate.gov/about/origins-foundations/senate-and-constitution/equal-state-representation.htm",
+   "supports": "Virginia Plan drafted by Madison with both houses proportional; Madison's \"must cease\" quote; Paterson's \"sovereignty supposes equality\" and the one-house New Jersey Plan; Articles gave each state an equal voice; large states' financial and defensive resources argument; June 11 motion lost by one vote; June 19 rejection; July 2 tie; Grand Committee; Franklin's revenue-origination provision; July 16 adoption; Article I text on two Senators per state."
+  },
+  {
+   "title": "Connecticut Compromise",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Connecticut_Compromise",
+   "supports": "Delaware's fear of being drowned out; Madison's argument that a large-state conspiracy was unrealistic; the Carolinas and Georgia expected growth and favored proportional representation; July 2 five for, five against, one divided; one-delegate-per-state committee; Franklin's rule made the plan more acceptable to larger states; 5-4 vote with Massachusetts divided; Madison, King, Morris opposition; July 23 individual-votes motion backed by Ellsworth; long terms and senators' independence; Article V equal-suffrage protection."
+  },
+  {
+   "title": "Table 1. Apportionment Population and Number of Representatives by State: 2020 Census",
+   "publisher": "U.S. Census Bureau",
+   "url": "https://www2.census.gov/programs-surveys/decennial/2020/data/apportionment/apportionment-2020-table01.pdf",
+   "supports": "California 39,576,757 people and 52 Representatives; Wyoming 577,719 and 1; 435 total seats apportioned by population."
+  }
+ ]
+}

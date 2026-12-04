@@ -1,0 +1,212 @@
+{
+ "id": "civics-great-compromise-teen",
+ "topic": "civics",
+ "subject": "great-compromise",
+ "level": "teen",
+ "title": "The One-Vote Deal That Built Congress",
+ "emoji": "🤝",
+ "summary": "Big states wanted power by population, small states wanted equality. The Great Compromise gave each side one chamber.",
+ "minutes": 7,
+ "date_added": "2026-12-04",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "What did the Virginia Plan and the New Jersey Plan each want for representation in Congress?",
+   "answer": "Virginia: two houses, both based on population. New Jersey: one house where every state had one equal vote."
+  },
+  {
+   "id": "k2",
+   "prompt": "How did the Great Compromise split representation between the two chambers?",
+   "answer": "The House is based on each state's population; the Senate gives every state the same number of seats, two each."
+  },
+  {
+   "id": "k3",
+   "prompt": "What extra piece did Franklin add to win over the large states?",
+   "answer": "Bills to raise revenue (tax and spending bills) must start in the House, where seats follow population."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🧩",
+   "title": "A deal that almost didn't happen",
+   "text": "In the summer of 1787, the Constitutional Convention came close to falling apart over one question: should a state's power in Congress depend on its population, or should every state count the same? The answer we still live with passed by a single vote."
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "On July 2, 1787, the delegates voted on giving every state an equal vote in the Senate. What happened?",
+   "options": [
+    {
+     "text": "It passed easily"
+    },
+    {
+     "text": "It failed badly"
+    },
+    {
+     "text": "It ended in a tie",
+     "correct": true
+    }
+   ],
+   "reveal": "A tie: five states for, five against, one divided. That deadlock opened the door to a compromise.",
+   "reveal_after": 2
+  },
+  {
+   "type": "idea",
+   "emoji": "📜",
+   "title": "Two rival plans",
+   "text": "The Virginia Plan, drafted by James Madison, proposed a bicameral (two-house) Congress with both houses based on population. Large states argued they contributed more money and defense, so they deserved more say. William Paterson's New Jersey Plan proposed one house where each state got one vote, as under the Articles of Confederation.",
+   "example": "Paterson's argument: \"sovereignty supposes equality.\" In other words, if each state governs itself, each should count the same."
+  },
+  {
+   "type": "idea",
+   "emoji": "🔒",
+   "title": "Deadlock",
+   "text": "On June 11, Roger Sherman of Connecticut moved for equal votes in the Senate. It lost by one vote. The New Jersey Plan was voted down on June 19. Then on July 2, a new vote on equal Senate seats tied, and the convention handed the problem to a committee with one delegate from each state.",
+   "why": {
+    "q": "Why did a tie help, instead of just being another failure?",
+    "a": "It showed neither side could win outright. A small shift had created the possibility for compromise."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🤝",
+   "title": "The deal",
+   "text": "The committee backed Sherman's idea: House seats by population, equal votes per state in the Senate. Benjamin Franklin added that revenue bills must start in the House, to make the plan more acceptable to large states. On July 16, it passed 5 to 4, with Massachusetts divided. Each state got two senators.",
+   "why": {
+    "q": "Why would the revenue rule appeal to large states?",
+    "a": "The House is where big states have more seats, so tax and spending bills would start in the chamber they had more power in."
+   },
+   "examples_by_interest": {
+    "business": "Say two co-founders start a company. One puts in more money and wants votes by money; the other wants equal votes. A fix: one board votes by shares, a second gives each founder one vote, and new spending plans must start with the shares board."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "⚖️",
+   "title": "Not everyone was happy",
+   "text": "Madison, Rufus King and Gouverneur Morris strongly opposed it, because the Senate still looked like the old Congress. Franklin summed up the logic: when the edges of planks don't fit, \"the artist takes a little from both, and makes a good joint.\" The House count also used the Three-Fifths Compromise, which counted three-fifths of enslaved people and gave slaveholding states more seats.",
+   "example": "Today the House is capped at 435 seats split by population, while every state has two senators."
+  },
+  {
+   "type": "think",
+   "question": "Is it fair that a state with far fewer people has the same number of senators as a huge one? Make the best case for both sides.",
+   "nudges": [
+    "What does a small state risk if everything goes by population?",
+    "What does a person in a big state lose under equal Senate seats?",
+    "Would the Constitution have passed without this deal?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "Which plan would have given every state one equal vote in a single-house Congress?",
+     "options": [
+      {
+       "text": "The New Jersey Plan",
+       "correct": true,
+       "why": "Right. Paterson's plan kept the equal state vote from the Articles of Confederation."
+      },
+      {
+       "text": "The Virginia Plan",
+       "correct": false,
+       "why": "Not quite. Virginia wanted two houses, both based on population."
+      },
+      {
+       "text": "The Great Compromise",
+       "correct": false,
+       "why": "Close, but the compromise had two houses, with only the Senate equal."
+      },
+      {
+       "text": "The Three-Fifths Compromise",
+       "correct": false,
+       "why": "No. That was about how to count population for the House."
+      }
+     ]
+    },
+    {
+     "q": "Under the Great Compromise, State A has 10 times the population of State B. What's true?",
+     "options": [
+      {
+       "text": "A has more House seats, but both have two senators",
+       "correct": true,
+       "why": "Yes. The House follows population; the Senate is equal."
+      },
+      {
+       "text": "A has 10 times as many senators",
+       "correct": false,
+       "why": "No. Senate seats don't depend on population."
+      },
+      {
+       "text": "They have the same number of House seats",
+       "correct": false,
+       "why": "Not quite. House seats are based on population."
+      },
+      {
+       "text": "B gets more House seats to make up for being small",
+       "correct": false,
+       "why": "No. The House follows population, though every state gets at least one seat."
+      }
+     ]
+    },
+    {
+     "q": "Why did a committee with one delegate per state get the problem after July 2?",
+     "options": [
+      {
+       "text": "The vote on equal Senate seats had tied, so the convention was stuck",
+       "correct": true,
+       "why": "Exactly. The deadlock pushed them to look for a middle path."
+      },
+      {
+       "text": "The large states had already won",
+       "correct": false,
+       "why": "Not quite. Nobody had won; the vote tied."
+      },
+      {
+       "text": "The New Jersey Plan had just passed",
+       "correct": false,
+       "why": "No. It had been voted down on June 19."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "In 1787, big and small states fought over…",
+    "The Great Compromise made the House… and the Senate…",
+    "It passed by just one vote, and…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "kCCmuftyj8A",
+  "title": "Constitutional Compromises: Crash Course Government and Politics #5",
+  "channel": "CrashCourse",
+  "duration_sec": 537,
+  "why": "Crash Course covers why the Articles failed, the Virginia and New Jersey Plans, Sherman's Great Compromise, the Three-Fifths Compromise and ratification."
+ },
+ "sources": [
+  {
+   "title": "About the Senate & the U.S. Constitution: Equal State Representation",
+   "publisher": "U.S. Senate",
+   "url": "https://www.senate.gov/about/origins-foundations/senate-and-constitution/equal-state-representation.htm",
+   "supports": "Virginia Plan drafted by Madison (two houses, both proportional); large states said they contributed more financial and defensive resources; Paterson's quote and New Jersey Plan (one house, one vote per state, June 15); Sherman's June 11 motion for equal Senate votes lost by one vote; New Jersey Plan voted down June 19; July 2 tie; Grand Committee; Franklin's provision that revenue and spending bills originate in the House; July 16 adoption; Three-Fifths counting of enslaved people for the House."
+  },
+  {
+   "title": "Connecticut Compromise",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Connecticut_Compromise",
+   "supports": "July 2 deadlock: five for, five against, one divided; committee of one delegate from each state; Franklin added the revenue-bill rule to make the plan more acceptable to larger states; Madison, King and Morris opposed it because the Senate resembled the Confederation Congress; adopted 5-4 on July 16 with Massachusetts divided; two senators per state."
+  },
+  {
+   "title": "Proportional Representation",
+   "publisher": "U.S. House of Representatives: History, Art & Archives",
+   "url": "https://history.house.gov/Institution/Origins-Development/Proportional-Representation/",
+   "supports": "Franklin's quote about planks and a good joint; Articles of Confederation gave each state one vote; Three-Fifths Compromise and southern delegates' aim of more Representatives; House capped at 435 since 1911."
+  }
+ ]
+}

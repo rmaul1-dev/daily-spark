@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "topics": [
   {
    "id": "history",
@@ -755,6 +755,17 @@
     "kid": "history-pony-express-kid"
    },
    "dinner_question": "The Pony Express reached its goal but lost money and lasted only 18 months. Was it a success or a failure, and why?"
+  },
+  {
+   "date": "2026-12-12",
+   "topic": "civics",
+   "title": "The Great Compromise: big states vs. small states",
+   "packs": {
+    "adult": "civics-great-compromise-adult",
+    "teen": "civics-great-compromise-teen",
+    "kid": "civics-great-compromise-kid"
+   },
+   "dinner_question": "When should everyone get an equal say, and when should a bigger group get more say? Can you think of a fair middle path?"
   }
  ],
  "series": [
@@ -2434,6 +2445,45 @@
    "summary": "The discretionary docket: how the Court got the power to choose, the rule of four, cert-worthiness, and the cert pool's efficiency-versus-judgment trade-off.",
    "minutes": 8,
    "date_added": "2026-11-26",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "civics-great-compromise-kid",
+   "topic": "civics",
+   "level": "kid",
+   "title": "Big States, Small States",
+   "emoji": "🤝",
+   "subject": "great-compromise",
+   "summary": "In 1787, big and small states fought over who gets more say. One deal fixed it.",
+   "minutes": 6,
+   "date_added": "2026-12-04",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "civics-great-compromise-teen",
+   "topic": "civics",
+   "level": "teen",
+   "title": "The One-Vote Deal That Built Congress",
+   "emoji": "🤝",
+   "subject": "great-compromise",
+   "summary": "Big states wanted power by population, small states wanted equality. The Great Compromise gave each side one chamber.",
+   "minutes": 7,
+   "date_added": "2026-12-04",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "civics-great-compromise-adult",
+   "topic": "civics",
+   "level": "adult",
+   "title": "Equal States, Unequal People: The Great Compromise",
+   "emoji": "🤝",
+   "subject": "great-compromise",
+   "summary": "How the 1787 deadlock over representing people versus states was broken, what each side traded, and why the result is nearly impossible to amend.",
+   "minutes": 8,
+   "date_added": "2026-12-04",
    "cards": 10,
    "keys_count": 3
   },

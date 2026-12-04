@@ -1,0 +1,241 @@
+{
+ "id": "civics-great-compromise-kid",
+ "topic": "civics",
+ "subject": "great-compromise",
+ "level": "kid",
+ "title": "Big States, Small States",
+ "emoji": "🤝",
+ "summary": "In 1787, big and small states fought over who gets more say. One deal fixed it.",
+ "minutes": 6,
+ "date_added": "2026-12-04",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "How many seats does each state get in the Senate?",
+   "answer": "Two. Every state gets two, big or small.",
+   "options": [
+    {
+     "text": "Two for every state",
+     "correct": true
+    },
+    {
+     "text": "More for states with more people",
+     "correct": false
+    },
+    {
+     "text": "One for every state",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "prompt": "What decides how many seats a state gets in the House?",
+   "answer": "How many people live in the state.",
+   "options": [
+    {
+     "text": "How many people live there",
+     "correct": true
+    },
+    {
+     "text": "How big the land is",
+     "correct": false
+    },
+    {
+     "text": "How old the state is",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "prompt": "Why is this deal called a compromise?",
+   "answer": "Each side got part of what it wanted and gave up part.",
+   "options": [
+    {
+     "text": "Each side got part of what it wanted",
+     "correct": true
+    },
+    {
+     "text": "The big states got everything",
+     "correct": false
+    },
+    {
+     "text": "A judge picked the answer",
+     "correct": false
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🍕",
+   "title": "Who gets more votes?",
+   "text": "Imagine your class votes on a pizza party. Should each kid get a vote? Or should each table get one vote, no matter how many kids sit there? In 1787, the leaders of a brand-new country had to answer a question just like this."
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "The leaders finally voted on a deal to fix this fight. How close was the vote?",
+   "options": [
+    {
+     "text": "Everyone agreed"
+    },
+    {
+     "text": "It won by lots of votes"
+    },
+    {
+     "text": "It won by just one vote",
+     "correct": true
+    }
+   ],
+   "reveal": "It won by just one vote! Without it, there might have been no Constitution.",
+   "reveal_after": 3
+  },
+  {
+   "type": "idea",
+   "emoji": "🏛️",
+   "title": "Writing new rules",
+   "text": "In the hot summer of 1787, leaders met in Philadelphia. They were writing the Constitution, the main rules for the country. One big job was planning Congress. Congress is the group that makes the country's laws.",
+   "example": "The Constitution says Congress has two parts: a Senate and a House of Representatives."
+  },
+  {
+   "type": "idea",
+   "emoji": "⚖️",
+   "title": "Big states vs. small states",
+   "text": "States with lots of people said they paid more and did more to protect the country. So they wanted more seats in Congress. Small states wanted every state to count the same. Neither side wanted to give in.",
+   "example": "Say one state has ten times more people than another. Should it get ten times more votes?",
+   "why": {
+    "q": "Why were small states so worried?",
+    "a": "If seats went only by number of people, they feared their freedom would be in danger."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🤝",
+   "title": "The deal: two parts",
+   "text": "Roger Sherman and Oliver Ellsworth of Connecticut helped shape a deal. In the House, states with more people get more seats. In the Senate, every state gets two seats. On July 16, 1787, the deal passed by one vote.",
+   "example": "A state with lots of people gets many House seats. A tiny state gets at least one. Both get two senators."
+  },
+  {
+   "type": "idea",
+   "emoji": "🪚",
+   "title": "A little off both sides",
+   "text": "Ben Franklin said it was like building a wide table. If the boards don't fit, the builder takes a little from both. That makes a good joint. Each side gave up something, so the plan could hold together.",
+   "example": "Today the House has 435 seats, split up by how many people live in each state."
+  },
+  {
+   "type": "think",
+   "question": "When is it fair for everyone to get the same say? When should a bigger group get more say?",
+   "nudges": [
+    "Think about a class vote or a team captain vote.",
+    "What would a small state say? What would a big state say?",
+    "Can you think of a deal where both sides win a little?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "How many senators does each state get?",
+     "options": [
+      {
+       "text": "Two",
+       "correct": true,
+       "why": "Yes! Every state gets two, big or small."
+      },
+      {
+       "text": "It depends on how many people live there",
+       "correct": false,
+       "why": "Not quite. That is how the House works. The Senate gives every state two."
+      },
+      {
+       "text": "Ten",
+       "correct": false,
+       "why": "Not quite. Each state gets two senators."
+      }
+     ]
+    },
+    {
+     "q": "Your state has many more people than its neighbor. Where does that give it more seats?",
+     "options": [
+      {
+       "text": "In the House",
+       "correct": true,
+       "why": "Right! House seats depend on how many people live in a state."
+      },
+      {
+       "text": "In the Senate",
+       "correct": false,
+       "why": "Good guess, but no. In the Senate, every state gets two seats."
+      },
+      {
+       "text": "Nowhere at all",
+       "correct": false,
+       "why": "Not quite. More people means more seats in the House."
+      }
+     ]
+    },
+    {
+     "q": "Why did Ben Franklin talk about building a table?",
+     "options": [
+      {
+       "text": "To show that each side had to give a little",
+       "correct": true,
+       "why": "Yes! The builder takes a little from both boards to make them fit."
+      },
+      {
+       "text": "Because the leaders needed new furniture",
+       "correct": false,
+       "why": "Ha, no. It was a way to explain the deal."
+      },
+      {
+       "text": "To show the big states should win",
+       "correct": false,
+       "why": "Not quite. His point was that both sides give up a bit."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "In 1787, big and small states argued about…",
+    "The deal said the House…",
+    "The Senate gives every state…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "C31YmCbHsX4",
+  "title": "Constitutional Compromise | Government & Civics for Kids",
+  "channel": "Colonial Williamsburg",
+  "duration_sec": 146,
+  "start": 0,
+  "end": 61,
+  "why": "A one-minute clip that shows the two plans and the deal that gave us a Senate and a House."
+ },
+ "sources": [
+  {
+   "title": "A Great Compromise",
+   "publisher": "U.S. Senate Historical Office",
+   "url": "https://www.senate.gov/artandhistory/history/minute/A_Great_Compromise.htm",
+   "supports": "Framers met at Independence Hall in the hot summer of 1787; the Great Compromise (Connecticut Compromise, after Roger Sherman and Oliver Ellsworth) gave House seats by population and equal Senate seats; large states said they contributed more to the nation's money and defense; small states wanted equal representation; adopted July 16, 1787, by one vote; without it there would likely have been no Constitution."
+  },
+  {
+   "title": "Proportional Representation",
+   "publisher": "U.S. House of Representatives: History, Art & Archives",
+   "url": "https://history.house.gov/Institution/Origins-Development/Proportional-Representation/",
+   "supports": "Franklin's broad-table quote (small states feared for their liberties, take a little from both planks to make a good joint); the compromise made the House by population and gave each state two Senate seats regardless of population; the House has been capped at 435 seats."
+  },
+  {
+   "title": "The Constitution of the United States: A Transcription",
+   "publisher": "National Archives",
+   "url": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "supports": "All legislative powers go to a Congress made of a Senate and House of Representatives; two Senators from each State; each State shall have at least one Representative."
+  }
+ ]
+}
