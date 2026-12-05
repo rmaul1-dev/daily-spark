@@ -1,0 +1,233 @@
+{
+ "id": "money-what-is-money-kid",
+ "topic": "money",
+ "subject": "what-is-money",
+ "level": "kid",
+ "title": "The Island of Stone Money",
+ "emoji": "🗿",
+ "summary": "Why trading is tricky, and how giant stones on an island show what money really is.",
+ "minutes": 6,
+ "date_added": "2026-12-05",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "Why is it hard to trade without money?",
+   "answer": "You have to find someone who has what you want and also wants what you have.",
+   "options": [
+    {
+     "text": "You must find someone who wants your thing and has what you want",
+     "correct": true
+    },
+    {
+     "text": "Trading is against the rules",
+     "correct": false
+    },
+    {
+     "text": "Things are too heavy to trade",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "prompt": "How did people on Yap know who owned a giant stone?",
+   "answer": "Everyone remembered the stone's story, including who owned it. The stone did not have to move.",
+   "options": [
+    {
+     "text": "Everyone remembered who owned it",
+     "correct": true
+    },
+    {
+     "text": "The owner kept it in their house",
+     "correct": false
+    },
+    {
+     "text": "Each stone had a name tag",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "prompt": "What are money's three jobs?",
+   "answer": "You can trade with it, measure prices with it, and save it for later.",
+   "options": [
+    {
+     "text": "Trade with it, measure prices with it, save it",
+     "correct": true
+    },
+    {
+     "text": "Eat it, wear it, plant it",
+     "correct": false
+    },
+    {
+     "text": "Only spend it right away",
+     "correct": false
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🥪",
+   "title": "Pencil for a sandwich?",
+   "text": "Imagine you have a cool pencil. You want your friend's sandwich. But your friend doesn't want a pencil. Now what? People have faced this puzzle for a very long time."
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "On an island called Yap, a giant stone used as money fell off a boat and sank to the bottom of the sea. What happened next?",
+   "options": [
+    {
+     "text": "It was worth nothing"
+    },
+    {
+     "text": "People kept using it as money",
+     "correct": true
+    },
+    {
+     "text": "Fish used it as a house"
+    }
+   ],
+   "reveal": "People kept using it! Everyone agreed the stone was still down there, so it still counted.",
+   "reveal_after": 3
+  },
+  {
+   "type": "idea",
+   "emoji": "🔁",
+   "title": "Trading is tricky",
+   "text": "Swapping things is called barter. It only works if you both want what the other has. That is hard to find! Money fixes this. You can sell your pencil to anyone, then use the money to buy a sandwich from someone else.",
+   "why": {
+    "q": "Why does money make trading easier?",
+    "a": "Almost everyone takes money, so you don't have to find the one person who wants your pencil."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🗿",
+   "title": "Money made of stone",
+   "text": "Long ago, people on the Yap islands used big stones as money. Most are round, with a hole in the middle. Most are 12 to 20 inches wide. The biggest is 12 feet wide and weighs 8,800 pounds!"
+  },
+  {
+   "type": "idea",
+   "emoji": "📜",
+   "title": "The stone that stayed put",
+   "text": "Big stones were too heavy to move. So people did not carry them to pay. Instead, everyone remembered each stone's story, and who owned it. When a stone was given away, the story got a new owner. That is why the stone that sank to the sea floor still worked. People still use these stones for rare, big events, like weddings.",
+   "why": {
+    "q": "Why could a stone under the sea still be money?",
+    "a": "What mattered was that everyone agreed who owned it, not where it was."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "💵",
+   "title": "Money's three jobs",
+   "text": "Money has three big jobs. You can trade with it. You can use it to measure prices. And you can save it for later. Paper money was first used in China a very long time ago. Like Yap's stones, a dollar works because people agree it has value.",
+   "example": "Say you get $10 for your birthday. You could buy a book, see that a $5 toy costs half as much, or save it."
+  },
+  {
+   "type": "think",
+   "question": "If your class made its own money, what would you use? Why would everyone trust it?",
+   "nudges": [
+    "Should it be easy or hard to make more of it?",
+    "What if it broke or got lost easily?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "You have stickers and want a cookie. Your friend has cookies but wants a ball. What's the problem?",
+     "options": [
+      {
+       "text": "Your friend doesn't want stickers",
+       "correct": true,
+       "why": "Yes! A swap only works if you both want what the other has."
+      },
+      {
+       "text": "Cookies cost too much",
+       "correct": false,
+       "why": "Not quite. The problem is that your friend wants a ball, not stickers."
+      },
+      {
+       "text": "Stickers are not real",
+       "correct": false,
+       "why": "They're real! But your friend wants a ball, so the swap doesn't work."
+      }
+     ]
+    },
+    {
+     "q": "How did people on Yap pay with a stone that was too heavy to move?",
+     "options": [
+      {
+       "text": "Everyone agreed it had a new owner",
+       "correct": true,
+       "why": "Right! The stone stayed put, and its story got a new owner."
+      },
+      {
+       "text": "They rolled it to the new owner's house",
+       "correct": false,
+       "why": "Big stones were rarely moved. People just remembered who owned them."
+      },
+      {
+       "text": "They broke it into small pieces",
+       "correct": false,
+       "why": "That would ruin it. Instead, everyone remembered the new owner."
+      }
+     ]
+    },
+    {
+     "q": "Which is one of money's three jobs?",
+     "options": [
+      {
+       "text": "Saving it for later",
+       "correct": true,
+       "why": "Yes! Money can keep its value so you can spend it later."
+      },
+      {
+       "text": "Keeping you warm",
+       "correct": false,
+       "why": "That's a coat's job! Money helps you trade, measure prices and save."
+      },
+      {
+       "text": "Making prices go up",
+       "correct": false,
+       "why": "Not quite. Money's jobs are trading, measuring prices and saving."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "Trading without money is hard because…",
+    "On Yap, a stone at the bottom of the sea…",
+    "Money has three jobs:…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "Byy6RMVNkvo",
+  "title": "Ancient Pacific Currency Yapese Rai Stones: The Fascinating History",
+  "channel": "American Numismatic Association",
+  "duration_sec": 243,
+  "why": "A money museum shows real Yap stones and tells how the stones stayed put while everyone remembered who owned them, even the one that sank."
+ },
+ "sources": [
+  {
+   "title": "Rai stones",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rai_stones",
+   "supports": "Yap's stone money is shaped like a disk with a hole in the middle; the biggest is 3.6 m (12 ft) across and 4,000 kg (8,800 lb); most are 30–50 cm; stones were rarely moved; owners were remembered in each stone's spoken history; a stone that sank was still traded; still used for rare important exchanges like weddings."
+  },
+  {
+   "title": "Money",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Money",
+   "supports": "Barter needs a coincidence of wants; money's jobs: medium of exchange, unit of account, store of value; paper money was first used in China during the Song dynasty."
+  }
+ ]
+}

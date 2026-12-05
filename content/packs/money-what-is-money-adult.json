@@ -1,0 +1,219 @@
+{
+ "id": "money-what-is-money-adult",
+ "topic": "money",
+ "subject": "what-is-money",
+ "level": "adult",
+ "title": "What Makes Money Money: Stones, Ledgers and Trust",
+ "emoji": "🪙",
+ "summary": "Why the barter story is mostly myth, what Yap's immovable stones reveal about ledgers, and what actually backs a dollar today.",
+ "minutes": 8,
+ "date_added": "2026-12-05",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "What three jobs must something do to work as money?",
+   "answer": "It must be a medium of exchange, a unit of account for pricing and debts, and a store of value that holds up over time."
+  },
+  {
+   "id": "k2",
+   "prompt": "What do Yap's rai stones show about what money really is?",
+   "answer": "Ownership was a shared record, not possession. A stone could change hands, even from the sea floor, because everyone agreed who owned it."
+  },
+  {
+   "id": "k3",
+   "prompt": "What backs the dollar since 1971, and where does most money in developed countries come from?",
+   "answer": "No commodity: its value rests on legal tender status and trust it will be accepted. Most money is bank deposits created when banks make loans."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🌊",
+   "title": "Wealth on the sea floor",
+   "text": "On Yap, in Micronesia, a large rai stone being carried by canoe fell overboard and sank. Nobody ever saw it again. Yet everyone agreed it was still there, so it kept being traded like any other stone. That sounds absurd until you ask where your own money physically is right now."
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "In developed countries today, what makes up by far the largest part of the money supply?",
+   "options": [
+    {
+     "text": "Paper bills and coins"
+    },
+    {
+     "text": "Gold held by the central bank"
+    },
+    {
+     "text": "Bank deposits created when banks make loans",
+     "correct": true
+    },
+    {
+     "text": "Government bonds"
+    }
+   ],
+   "reveal": "Bank deposits. Most money is created by commercial banks recording loans as deposits, not printed as cash.",
+   "reveal_after": 4
+  },
+  {
+   "type": "idea",
+   "emoji": "🔁",
+   "title": "The barter story is mostly myth",
+   "text": "The textbook tale: barter fails because you need a coincidence of wants, someone who has what you want and wants what you have, so money was invented. The problem is real, but the history isn't. Wikipedia's Money article notes there is no evidence of any society or economy that relied mainly on barter. Societies without money ran largely on gifts and debt, and barter happened mostly between strangers or potential enemies.",
+   "example": "That matters for how you think about money: it looks less like a better swap token and more like a way to keep track of who owes what.",
+   "why": {
+    "q": "Why would gifts and debts work inside a village but not between strangers?",
+    "a": "Neighbours can remember and enforce who owes whom. With strangers or enemies there is no shared record to rely on, so you swap on the spot."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🧰",
+   "title": "Three jobs, six properties",
+   "text": "Economists define money by what it does: a medium of exchange, a unit of account for quoting prices and writing debts, and a store of value. To do those jobs it should be fungible, durable, divisible, portable, widely accepted and scarce. The jobs can pull apart: by shrinking money's value, inflation weakens its store-of-value role even while it still works fine for buying lunch. And money need not come from a government: prisoners of war famously traded in cigarettes.",
+   "example": "A brokerage account priced in dollars uses the dollar as a unit of account even when you hold none in cash; that's why inflation shows up as a hidden cost on idle balances."
+  },
+  {
+   "type": "idea",
+   "emoji": "🗿",
+   "title": "Yap: money as a shared ledger",
+   "text": "Rai stones run up to 3.6 metres across and 4,000 kg, so they were rarely moved. So ownership was set by each stone's oral history of past owners, not by where it sat. In 1991 Milton Friedman compared this to the New York Fed's gold vault, which can move gold between governments without it leaving the room. A 2022 paper by Jo Lindsay Walton cautions that Western retellings of Yap often carry errors and tend to reflect the author's own economic arguments.",
+   "why": {
+    "q": "Why could a sunken stone still be spent?",
+    "a": "Because the value lived in the community's agreed record of who owned it. The physical object only needed to be agreed to exist."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🏦",
+   "title": "From gold receipts to bank ledgers",
+   "text": "Coins appeared in Lydia around 650 to 600 BC. Paper notes began in Song-dynasty China, and in Europe with Stockholms Banco in 1661, often as receipts for metal. Bretton Woods fixed the dollar at $35 per troy ounce of gold from 1944 to 1971, when the U.S. ended convertibility. Since then the world has run on fiat money, valued because people agree on it and trust it will be accepted. Most of it isn't cash at all: it is deposits banks create when they lend.",
+   "example": "Say a bank approves a $300,000 mortgage. It records the loan as a new $300,000 deposit for the borrower; it isn't simply passing along savers' deposits."
+  },
+  {
+   "type": "think",
+   "question": "Fiat money isn't tied to gold or any other commodity. Economists split on the risk: Austrian, monetarist and New Classical schools stress excess money growth in hyperinflations, while Modern Monetary Theory economists say a prior collapse in real production came first. Which side's argument do you find stronger, and what evidence would change your mind?",
+   "nudges": [
+    "The first camp often cites Weimar Germany, Zimbabwe and Venezuela. What would you need to know about each economy to test the second camp's claim?",
+    "Argue the other side: after World War I, why did governments suspend turning notes into gold on demand?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "What does the historical record suggest about barter?",
+     "options": [
+      {
+       "text": "No society is known to have relied mainly on it; gift and debt were more common",
+       "correct": true,
+       "why": "Right. Barter occurred, mostly between strangers, but not as the backbone of an economy."
+      },
+      {
+       "text": "Every early economy ran on barter until coins appeared",
+       "correct": false,
+       "why": "That's the textbook story, but there's no evidence of a society that relied mainly on barter."
+      },
+      {
+       "text": "Barter was invented after paper money failed",
+       "correct": false,
+       "why": "Barter-like trade is very old. The point is that it was never the main system."
+      },
+      {
+       "text": "Barter worked best between close neighbours",
+       "correct": false,
+       "why": "The reverse: it was usually between strangers or potential enemies. Neighbours used gifts and debts."
+      }
+     ]
+    },
+    {
+     "q": "Inflation runs 5% a year. Which job of money suffers most for cash you leave idle?",
+     "options": [
+      {
+       "text": "Store of value",
+       "correct": true,
+       "why": "Yes. The cash still buys things and prices things, but it buys less each year."
+      },
+      {
+       "text": "Medium of exchange",
+       "correct": false,
+       "why": "Shops still accept it, so that job works. What erodes is its value over time."
+      },
+      {
+       "text": "Unit of account",
+       "correct": false,
+       "why": "Prices are still quoted in dollars. The damage is to what each saved dollar can buy later."
+      },
+      {
+       "text": "Portability",
+       "correct": false,
+       "why": "That's a property, not one of the three jobs, and inflation doesn't change it."
+      }
+     ]
+    },
+    {
+     "q": "Friedman compared Yap's stones to the New York Fed's gold vault. What is the shared idea?",
+     "options": [
+      {
+       "text": "Ownership can change by updating an agreed record while the asset stays put",
+       "correct": true,
+       "why": "Exactly. In both cases the record moves, not the object."
+      },
+      {
+       "text": "Both stones and gold are valuable because they are heavy",
+       "correct": false,
+       "why": "Weight is why they weren't moved, not why they were valued."
+      },
+      {
+       "text": "Both systems were run by governments",
+       "correct": false,
+       "why": "Yap's system ran on community oral history, not a government ledger."
+      },
+      {
+       "text": "Both proved money must be physically held to be owned",
+       "correct": false,
+       "why": "The opposite: they show ownership without possession."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "Money is less a thing than…",
+    "Yap's sunken stone shows…",
+    "Since 1971, the dollar is backed by…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "Dugn51K_6WA",
+  "title": "Money and Finance: Crash Course Economics #11",
+  "channel": "CrashCourse",
+  "duration_sec": 635,
+  "start": 0,
+  "end": 183,
+  "why": "First three minutes only: barter's matching problem, money's three jobs, cigarette and Yap stone money, and money that lives on bank computers."
+ },
+ "sources": [
+  {
+   "title": "Money",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Money",
+   "supports": "Functions of money (medium of exchange, unit of account, store of value); barter's missing coincidence of wants; no evidence of a society relying primarily on barter, non-monetary societies ran on gift and debt, barter mostly between strangers or potential enemies; properties (fungible, durable, divisible, portable, acceptable, scarce); inflation and store of value; POW cigarettes; Lydian coins c. 650–600 BC; Song dynasty jiaozi; Stockholms Banco notes 1661; 1971 end of dollar–gold convertibility; bank money is by far the largest part of broad money in developed countries and most money is created by commercial banks making loans."
+  },
+  {
+   "title": "Rai stones",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rai_stones",
+   "supports": "Yap's stone money; largest stone 3.6 m and 4,000 kg; ownership set by shared oral history, not location; the stone that sank and kept being transacted; Milton Friedman's 1991 comparison with the New York Fed gold vault and France's 1932 demands; Jo Lindsay Walton's 2022 critique of Western accounts."
+  },
+  {
+   "title": "Fiat money",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fiat_money",
+   "supports": "Fiat money has value because users agree on it and trust it will be accepted; Bretton Woods fixed $35 to one troy ounce of gold from 1944 to 1971; the 1971 Nixon shock ended convertibility and national fiat monies have been used globally since; Austrian, monetarist and New Classical economists vs Modern Monetary Theory economists on the causes of hyperinflation."
+  }
+ ]
+}

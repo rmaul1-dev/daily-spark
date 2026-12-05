@@ -1,0 +1,216 @@
+{
+ "id": "money-what-is-money-teen",
+ "topic": "money",
+ "subject": "what-is-money",
+ "level": "teen",
+ "title": "What Makes Money Money?",
+ "emoji": "🪙",
+ "summary": "Barter's big problem, money's three jobs, and an island where a stone at the bottom of the sea still counted as cash.",
+ "minutes": 7,
+ "date_added": "2026-12-05",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "What is the coincidence of wants, and how does money solve it?",
+   "answer": "In a swap, each side must want what the other has. Money lets you sell to anyone and buy from anyone else later."
+  },
+  {
+   "id": "k2",
+   "prompt": "What are money's three jobs?",
+   "answer": "Medium of exchange (you trade with it), unit of account (prices are measured in it) and store of value (it keeps its worth over time)."
+  },
+  {
+   "id": "k3",
+   "prompt": "Why does a dollar bill have value if it can't be traded in for gold?",
+   "answer": "Because people agree on its value and trust that others will accept it. Since 1971 the dollar hasn't been convertible to gold."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🗿",
+   "title": "The island of stone money",
+   "text": "On the Yap islands in the Pacific, some money was giant stone discs. The biggest is 3.6 metres across and weighs 4,000 kg. You can't stuff that in a wallet. So how did anyone pay with it?"
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "Once, a big stone being moved by canoe sank to the sea floor and was never seen again. What happened to it as money?",
+   "options": [
+    {
+     "text": "It became worthless"
+    },
+    {
+     "text": "Divers pulled it back up"
+    },
+    {
+     "text": "People kept trading it as if it were on land",
+     "correct": true
+    },
+    {
+     "text": "It was split among the canoe crew"
+    }
+   ],
+   "reveal": "Everyone agreed it was still down there, so it kept being traded like any other stone.",
+   "reveal_after": 3
+  },
+  {
+   "type": "idea",
+   "emoji": "🔁",
+   "title": "Barter's big problem",
+   "text": "Swapping goods directly is called barter. It needs a coincidence of wants: the other person must have what you want and want what you have. Money breaks that knot, because you can sell to one person and buy from someone else. Plot twist: there's no evidence of any society that ran mainly on barter. Before money, communities leaned on gifts and debts, keeping track of who owed whom.",
+   "example": "Say you have extra golf balls and want a new hat. The hat seller wants a skateboard, not golf balls. With money, you sell the balls to a golfer and pay the hat seller in cash.",
+   "why": {
+    "q": "Why does money make trading so much easier than swapping?",
+    "a": "Everyone accepts it, so you no longer need to find the one person who both has what you want and wants what you have."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🧰",
+   "title": "Money's three jobs",
+   "text": "Economists say money does three jobs. It's a medium of exchange: you trade with it. It's a unit of account: prices are measured in it. And it's a store of value: it holds its worth so you can spend later. Good money is durable, divisible, portable, widely accepted and scarce. It doesn't have to come from a government: prisoners of war famously used cigarettes.",
+   "example": "Your $40 birthday cash does all three: you could buy a game with it, compare two shoes priced in dollars, or save it for next month."
+  },
+  {
+   "type": "idea",
+   "emoji": "📜",
+   "title": "The stone that never moved",
+   "text": "Rai stones were too heavy to move, so they mostly stayed put. Ownership wasn't about who held the stone. Each big stone had a spoken history of its owners, and when it changed hands, the community simply added the new owner to the story. That's why the stone that sank to the sea floor still worked. Rai stones are still used today in rare, important exchanges.",
+   "why": {
+    "q": "Why could a stone on the sea floor still be money?",
+    "a": "Its value lived in what everyone agreed about who owned it, not in where it was."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "💵",
+   "title": "Paper backed by trust",
+   "text": "Paper money began in China during the Song dynasty. Europe's first banknotes came from Stockholms Banco in 1661. For years, a U.S. dollar could be traded in for gold: from 1944 to 1971, $35 equalled one ounce. In 1971 President Nixon ended that. Today's dollar is fiat money. It's valuable because people agree it is and trust others will accept it, a lot like Yap's stones."
+  },
+  {
+   "type": "think",
+   "question": "Imagine your school started its own money for the cafeteria and school store. What would make students trust it, and what could make it fail?",
+   "nudges": [
+    "Look at the list: durable, divisible, portable, accepted, scarce. Which would be hardest?",
+    "What would happen if anyone could make more of it?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "Maya has a basketball and wants headphones. Leo has headphones but wants a scooter. What's the problem?",
+     "options": [
+      {
+       "text": "There's no coincidence of wants",
+       "correct": true,
+       "why": "Right. Leo doesn't want what Maya has, so a straight swap fails. Money would fix it."
+      },
+      {
+       "text": "The basketball is worth too little",
+       "correct": false,
+       "why": "Maybe, but even equal values wouldn't help if Leo doesn't want a basketball."
+      },
+      {
+       "text": "Barter is against the law",
+       "correct": false,
+       "why": "Swapping is legal. The issue is that their wants don't match."
+      },
+      {
+       "text": "Headphones aren't divisible",
+       "correct": false,
+       "why": "That can matter, but the main problem is that Leo wants a scooter, not a ball."
+      }
+     ]
+    },
+    {
+     "q": "A store tags a jacket at $60. Which job of money is the price tag showing?",
+     "options": [
+      {
+       "text": "Unit of account",
+       "correct": true,
+       "why": "Yes. The dollar is the measuring stick for value."
+      },
+      {
+       "text": "Store of value",
+       "correct": false,
+       "why": "That's about saving money for later. A price tag is about measuring."
+      },
+      {
+       "text": "Medium of exchange",
+       "correct": false,
+       "why": "That happens when you actually pay. The tag just measures the price."
+      },
+      {
+       "text": "Scarcity",
+       "correct": false,
+       "why": "Scarcity is a property money needs, not one of its three jobs."
+      }
+     ]
+    },
+    {
+     "q": "Why can't you trade a dollar for gold at a bank today?",
+     "options": [
+      {
+       "text": "The U.S. ended dollar-to-gold convertibility in 1971",
+       "correct": true,
+       "why": "Correct. Since then the dollar has been fiat money, backed by trust."
+      },
+      {
+       "text": "The U.S. ran out of gold in 1944",
+       "correct": false,
+       "why": "No. 1944 is when the $35-an-ounce system began, not when gold ran out."
+      },
+      {
+       "text": "Gold is too heavy for banks to hand out",
+       "correct": false,
+       "why": "Weight isn't the issue. The link between the dollar and gold was cut in 1971."
+      },
+      {
+       "text": "Banks only swap dollars for stones",
+       "correct": false,
+       "why": "Stones were money on Yap, not at U.S. banks."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "Barter is hard because…",
+    "On Yap, a stone at the bottom of the sea…",
+    "A dollar is worth something because…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "XNu5ppFZbHo",
+  "title": "What gives a dollar bill its value? - Doug Levinson",
+  "channel": "TED-Ed",
+  "duration_sec": 231,
+  "why": "A quick animated look at why a paper dollar is worth anything once it stopped being linked to gold in 1971, and why printing endless money backfires."
+ },
+ "sources": [
+  {
+   "title": "Money",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Money",
+   "supports": "Money's functions (medium of exchange, unit of account, store of value); barter and the coincidence of wants; no evidence of a society relying mainly on barter, gift and debt instead; properties (durable, divisible, portable, acceptable, scarce); prisoners of war trading in cigarettes; Song-dynasty jiaozi as the first paper money; Stockholms Banco banknotes in 1661; the U.S. suspended dollar-to-gold convertibility in 1971."
+  },
+  {
+   "title": "Rai stones",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rai_stones",
+   "supports": "Yap's rai stones, up to 3.6 m across and 4,000 kg; ownership set by shared oral history, not location; a stone that sank during transport kept being traded; still used in rare important exchanges."
+  },
+  {
+   "title": "Fiat money",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fiat_money",
+   "supports": "Fiat money has value because people agree on it and trust it will be accepted; from 1944 to 1971 $35 equalled one troy ounce of gold; President Nixon ended convertibility in 1971."
+  }
+ ]
+}
