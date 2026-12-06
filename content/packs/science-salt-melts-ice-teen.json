@@ -1,0 +1,224 @@
+{
+  "id": "science-salt-melts-ice-teen",
+  "topic": "science",
+  "subject": "salt-melts-ice",
+  "level": "teen",
+  "title": "Salt vs. Ice: A Rate Race",
+  "emoji": "🧂",
+  "summary": "Salt doesn't heat ice. It rigs the race between melting and freezing, and that trick has a hard floor and a practical limit.",
+  "minutes": 7,
+  "date_added": "2026-12-06",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "At the surface of ice, what does dissolved salt change to make the ice melt?",
+      "answer": "Fewer water molecules from the salty liquid stick to the ice, while just as many break off. Melting wins, so the freezing point drops."
+    },
+    {
+      "id": "k2",
+      "prompt": "Salt brine can stay liquid down to about −6°F. Why do road crews treat about 15°F as salt's practical limit?",
+      "answer": "Below about 15°F, salt dissolves and melts ice too slowly to be worth it. The −6°F floor is a lab limit, not a road limit."
+    },
+    {
+      "id": "k3",
+      "prompt": "Why can a salted road refreeze later?",
+      "answer": "Meltwater dilutes the brine. Weaker brine has a higher freezing point, and once that's above the pavement temperature, it freezes again."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🚚",
+      "title": "Cold salt, melting ice",
+      "text": "Every winter, trucks spread rock salt that is just as cold as the road. Nothing in that pile is warm. Yet the ice under it turns to slush. If salt isn't adding heat, what is it actually doing?"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "Pour salt into a glass of water and stir. What happens to the water's temperature?",
+      "options": [
+        {
+          "text": "It gets warmer"
+        },
+        {
+          "text": "It gets colder",
+          "correct": true
+        },
+        {
+          "text": "It stays exactly the same"
+        }
+      ],
+      "reveal": "It gets colder. Dissolving salt absorbs heat from its surroundings, so salt melts ice without supplying any heat.",
+      "reveal_after": 3
+    },
+    {
+      "type": "idea",
+      "emoji": "⚖️",
+      "title": "A tug-of-war at the edge",
+      "text": "Where ice touches water, molecules constantly trade places. Some break off the ice into the liquid; others stick onto the ice. When it's warmer, breaking off wins and ice melts. When it's colder, sticking wins and water freezes. The freezing point, 32°F (0°C) for pure water, is where the two rates are exactly equal.",
+      "example": "Think of a busy doorway: the room only fills up if more people walk in than walk out."
+    },
+    {
+      "type": "idea",
+      "emoji": "🧂",
+      "title": "Salt tilts the balance",
+      "text": "Ice always has a thin film of liquid water on its surface. Salt dissolves in that film. Now there are fewer water molecules in each drop of liquid, so fewer stick to the ice, while just as many break off. Melting wins. The meltwater dissolves more salt, which melts more ice: a chain reaction.",
+      "example": "A dry grain of salt on a dry road just sits there until a liquid film forms on it. That's why crews can wet the salt before spreading it, called prewetting, to get the brine started faster.",
+      "why": {
+        "q": "Why does salt need some liquid water to work at all?",
+        "a": "Salt only lowers the freezing point once it's dissolved. Dry salt on dry ice can't start the chain reaction until a liquid film forms."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🥶",
+      "title": "Not heat. Actually, cooling",
+      "text": "A popular explanation says salt gives off heat as it dissolves. Scientific American had to correct that. Overall, dissolving salt absorbs heat, which chemists call endothermic. You can feel it: stir salt into water and test it with your finger. It gets colder.",
+      "example": "Calcium chloride is the opposite. It pulls water out of the air and releases heat as it dissolves, which helps it make brine faster than plain salt."
+    },
+    {
+      "type": "idea",
+      "emoji": "📉",
+      "title": "A floor and a practical limit",
+      "text": "More dissolved salt means a lower freezing point, but only to a point. The lowest is a brine of about 23% salt, which freezes near −6°F (−21°C). Add more salt than that and the freezing point stops dropping. On real roads, some highway agencies say salt is too slow to be practical below about 15°F (−9.5°C).",
+      "example": "That gap matters: −6°F is what a lab mix can do; 15°F is where salt is still worth spreading."
+    },
+    {
+      "type": "idea",
+      "emoji": "💧",
+      "title": "Dilution means refreeze",
+      "text": "As ice melts, the brine gets watered down, and weaker brine freezes at a higher temperature. If that freezing point climbs above the pavement temperature, the road refreezes. At 15°F (−10°C), salt brine refreezes once it's diluted to about 13.5% salt.",
+      "example": "Dumping on extra salt isn't the fix: more salt than needed does not melt ice faster. One guide says a 12-ounce mug, about 1 pound, covers 250 square feet.",
+      "examples_by_interest": {
+        "business": "Say you run a winter sidewalk-salting business. A 1,000-square-foot lot needs about 4 pounds at 1 pound per 250 square feet. Spreading 12 pounds won't melt it faster; it just triples your salt cost."
+      }
+    },
+    {
+      "type": "think",
+      "question": "Salt makes roads safer, but the chloride stays in lakes and soil, and it damages concrete and cars. If you ran a town's winter roads, how would you decide when salt is worth it and when it isn't?",
+      "nudges": [
+        "How would pavement temperature change your decision?",
+        "What could you do before a storm instead of after?",
+        "Argue the other side: what goes wrong if a town uses too little?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "At pure water's freezing point, what's true at the boundary between ice and water?",
+          "options": [
+            {
+              "text": "Molecules break off and stick on at equal rates",
+              "correct": true,
+              "why": "Exactly. 32°F is the balance point of the two rates."
+            },
+            {
+              "text": "No molecules move at all",
+              "correct": false,
+              "why": "Molecules keep trading places; the rates just balance."
+            },
+            {
+              "text": "Only breaking off happens",
+              "correct": false,
+              "why": "That would mean the ice is melting, which happens above the freezing point."
+            },
+            {
+              "text": "Only sticking happens",
+              "correct": false,
+              "why": "That would mean water is freezing, which happens below the freezing point."
+            }
+          ]
+        },
+        {
+          "q": "The pavement is 10°F. A friend says, \"Just use twice the rock salt.\" Best response?",
+          "options": [
+            {
+              "text": "Below about 15°F salt works too slowly; doubling it won't fix that",
+              "correct": true,
+              "why": "Right. More salt doesn't melt faster, and 10°F is below salt's practical limit."
+            },
+            {
+              "text": "Good idea: more salt always melts ice faster",
+              "correct": false,
+              "why": "The guide says more salt than needed does not melt ice faster."
+            },
+            {
+              "text": "Salt can't work below 32°F",
+              "correct": false,
+              "why": "Salt works below 32°F; that's the whole point. Its practical limit is about 15°F."
+            },
+            {
+              "text": "Salt only fails below −60°F",
+              "correct": false,
+              "why": "Even salt's lab floor is about −6°F, and its practical limit is far warmer, about 15°F."
+            }
+          ]
+        },
+        {
+          "q": "A driveway is 20 feet by 25 feet. Using 1 pound of salt per 250 square feet, how much salt does it need?",
+          "options": [
+            {
+              "text": "2 pounds",
+              "correct": true,
+              "why": "Yes. 20 × 25 = 500 square feet, and 500 ÷ 250 = 2 pounds."
+            },
+            {
+              "text": "5 pounds",
+              "correct": false,
+              "why": "Check the area: 20 × 25 = 500 square feet, which is 2 × 250."
+            },
+            {
+              "text": "20 pounds",
+              "correct": false,
+              "why": "That's ten times too much; the extra just washes away."
+            },
+            {
+              "text": "Half a pound",
+              "correct": false,
+              "why": "500 square feet is twice 250, so it needs 2 pounds."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Salt doesn't melt ice with heat; it…",
+        "There's a limit, because…",
+        "A salted road can refreeze when…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "JkhWV2uaHaA",
+    "title": "How Does Salt Melt Ice?",
+    "channel": "Reactions",
+    "duration_sec": 193,
+    "start": 0,
+    "end": 131,
+    "why": "The American Chemical Society's Reactions shows salt's ions blocking ice from forming, salt's cold limit, and its downsides. Clipped before a deicer list."
+  },
+  "sources": [
+    {
+      "title": "Why do we put salt on icy sidewalks in the winter?",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/why-do-we-put-salt-on-icy/",
+      "supports": "Editor's note correcting the heat-of-hydration explanation; overall dissolving salt absorbs heat (test a glass of water with your finger: it gets colder); salt dissolves in the liquid film always on ice, lowering its freezing point so ice melts, making more liquid that dissolves more salt; at the ice–water interface molecules detach and attach, and at the freezing point the rates are equal; dissolved salt lowers the attachment rate, so the melting point is lower."
+    },
+    {
+      "title": "Manual of Practice for an Effective Anti-Icing Program, Appendix B: Freezing-Point of Chemical Solutions",
+      "publisher": "Federal Highway Administration",
+      "url": "https://www.fhwa.dot.gov/publications/research/safety/95202/005.cfm",
+      "supports": "Salt must dissolve to lower the freezing point; a dry salt particle on a dry surface sits until a liquid film forms; prewetting speeds brine formation; salt dissolving is endothermic, calcium chloride absorbs moisture and is exothermic; freezing point drops with concentration up to the eutectic, 23% NaCl at about −21°C (−6°F); some agencies find salt impractical below about −9.5°C (15°F) because it acts too slowly; dilution by meltwater can cause refreeze; NaCl refreeze concentration at −10°C (15°F) is about 13.5%."
+    },
+    {
+      "title": "Winter Salt Guide: Homeowners - Application Rates",
+      "publisher": "Minnesota LTAP, University of Minnesota",
+      "url": "https://mnltap.umn.edu/guides/smartwintersalt/homeowners/rates",
+      "supports": "A 12-oz coffee mug holds about one pound of salt, enough for 250 square feet; applying more salt than needed does not melt ice faster; chloride is a permanent pollutant that damages soils, vegetation, concrete and vehicles."
+    }
+  ]
+}

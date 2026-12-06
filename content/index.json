@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "topics": [
   {
    "id": "history",
@@ -777,6 +777,17 @@
     "kid": "money-what-is-money-kid"
    },
    "dinner_question": "If our family agreed that bottle caps were money starting tomorrow, what would make that work, and what would make it fall apart?"
+  },
+  {
+   "date": "2026-12-14",
+   "topic": "science",
+   "title": "Why salt melts ice",
+   "packs": {
+    "adult": "science-salt-melts-ice-adult",
+    "teen": "science-salt-melts-ice-teen",
+    "kid": "science-salt-melts-ice-kid"
+   },
+   "dinner_question": "Salt keeps our steps safe but ends up in lakes for good. What is something we do to stay safe or comfortable that has a hidden cost somewhere else, and is it worth it?"
   }
  ],
  "series": [
@@ -1733,6 +1744,45 @@
    "summary": "How a dust speck, a vapor tug-of-war and a shared path through the cloud produce six matching arms, and why the textbook snowflake is rare.",
    "minutes": 8,
    "date_added": "2026-11-28",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "science-salt-melts-ice-kid",
+   "topic": "science",
+   "level": "kid",
+   "title": "Why Salt Melts Ice",
+   "emoji": "🧂",
+   "subject": "salt-melts-ice",
+   "summary": "Salt is not warm, but it melts ice by making water harder to freeze. It has limits, and it does not go away.",
+   "minutes": 6,
+   "date_added": "2026-12-06",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "science-salt-melts-ice-teen",
+   "topic": "science",
+   "level": "teen",
+   "title": "Salt vs. Ice: A Rate Race",
+   "emoji": "🧂",
+   "subject": "salt-melts-ice",
+   "summary": "Salt doesn't heat ice. It rigs the race between melting and freezing, and that trick has a hard floor and a practical limit.",
+   "minutes": 7,
+   "date_added": "2026-12-06",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "science-salt-melts-ice-adult",
+   "topic": "science",
+   "level": "adult",
+   "title": "Road Salt: Kinetics, Phase Diagrams and the Bill",
+   "emoji": "🧂",
+   "subject": "salt-melts-ice",
+   "summary": "Salt melts ice by shifting molecular rates, not by adding heat; its useful range ends well above its lab floor, and its costs land far from the road.",
+   "minutes": 8,
+   "date_added": "2026-12-06",
    "cards": 10,
    "keys_count": 3
   },

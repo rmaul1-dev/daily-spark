@@ -1,0 +1,246 @@
+{
+  "id": "science-salt-melts-ice-kid",
+  "topic": "science",
+  "subject": "salt-melts-ice",
+  "level": "kid",
+  "title": "Why Salt Melts Ice",
+  "emoji": "🧂",
+  "summary": "Salt is not warm, but it melts ice by making water harder to freeze. It has limits, and it does not go away.",
+  "minutes": 6,
+  "date_added": "2026-12-06",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "Salt is not warm. So how does it melt ice?",
+      "answer": "Salt lowers the freezing point of water. Salty water has to get colder than 32°F to freeze, so the ice melts.",
+      "options": [
+        {
+          "text": "It makes water need to get colder before it can freeze",
+          "correct": true
+        },
+        {
+          "text": "It heats up the ice like a tiny stove",
+          "correct": false
+        },
+        {
+          "text": "It soaks up the ice like a sponge",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "Why does rock salt work badly on very cold days?",
+      "answer": "Rock salt works well down to about 15°F. When it is colder, melting is slow and you need more salt.",
+      "options": [
+        {
+          "text": "Below about 15°F, it melts ice very slowly",
+          "correct": true
+        },
+        {
+          "text": "Cold salt turns into sand",
+          "correct": false
+        },
+        {
+          "text": "Salt only works when the sun is out",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "Where does salt go after the ice melts?",
+      "answer": "It washes into streams and lakes. It stays there for good and can harm living things.",
+      "options": [
+        {
+          "text": "It washes into water and stays there",
+          "correct": true
+        },
+        {
+          "text": "It disappears into the air",
+          "correct": false
+        },
+        {
+          "text": "It turns back into plain water",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🧊",
+      "title": "Two ice cubes",
+      "text": "Try this. Put one ice cube on each of two plates. Sprinkle salt on one of them. Watch them both. The salty one starts to melt into a puddle first. But the salt is not hot at all. So what is it doing?"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "It is 0°F outside, which is very, very cold. You sprinkle rock salt on an icy step. What do you think happens?",
+      "options": [
+        {
+          "text": "The ice melts extra fast"
+        },
+        {
+          "text": "It works the same as on any winter day"
+        },
+        {
+          "text": "It melts the ice very slowly, or barely at all",
+          "correct": true
+        }
+      ],
+      "reveal": "Rock salt works well only down to about 15°F. On colder days it melts ice very slowly, and you need more salt.",
+      "reveal_after": 3
+    },
+    {
+      "type": "idea",
+      "emoji": "🌡️",
+      "title": "Water's freezing point",
+      "text": "Plain water freezes at 32°F. That number is called its freezing point. When it is colder than that, water turns into ice. When it is warmer, ice melts back into water.",
+      "example": "A puddle can freeze at night when the air drops below 32°F. Then it melts again on a warmer afternoon."
+    },
+    {
+      "type": "idea",
+      "emoji": "🧂",
+      "title": "Salt gets in the way",
+      "text": "To make ice, tiny bits of water called molecules must line up in a neat pattern. When salt mixes with water, it splits into even tinier pieces. They push between the water molecules and make it hard for them to line up. So salty water has to get colder than 32°F before it can freeze.",
+      "example": "The more salt you mix into water, the colder it has to get before it turns to ice.",
+      "why": {
+        "q": "Why does the ice melt, even though salt is not warm?",
+        "a": "Salt lowers the freezing point. The ice is now warmer than the new freezing point, so it melts."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🥶",
+      "title": "Too cold for salt",
+      "text": "Rock salt has a limit. It works well down to about 15°F. When it is colder than that, the ice melts very slowly, and you need more salt. Other kinds of salt, like calcium chloride, work in colder weather.",
+      "example": "That is why a salted step can still be slippery on a freezing cold morning."
+    },
+    {
+      "type": "idea",
+      "emoji": "☕",
+      "title": "A little goes a long way",
+      "text": "A 12-ounce coffee mug holds about one pound of salt. That is enough for 250 square feet of sidewalk or driveway. Using more salt does not melt ice faster. It just leaves more salt behind.",
+      "example": "Say your sidewalk is 5 feet wide. One mug of salt covers a stretch 50 feet long, because 5 × 50 = 250."
+    },
+    {
+      "type": "idea",
+      "emoji": "🐟",
+      "title": "Salt does not go away",
+      "text": "When the ice melts, the salt does not disappear. It washes into streams and lakes. Just one teaspoon of salt can pollute five gallons of water for good. Salt can also hurt plants, wild animals, cars and concrete.",
+      "example": "The salt stays in the water for good. So each winter, a little more of it builds up."
+    },
+    {
+      "type": "think",
+      "question": "Salt helps keep people from slipping, but it can hurt lakes and animals. If you were in charge of your school's front steps, how would you decide how much salt to use?",
+      "nudges": [
+        "What could you do before using any salt at all?",
+        "How would you know if it is too cold for salt to help?",
+        "Who uses the steps, and what do they need?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "What does salt do to water?",
+          "options": [
+            {
+              "text": "It makes water need to get colder before it freezes",
+              "correct": true,
+              "why": "Yes! Salt lowers the freezing point, so ice melts."
+            },
+            {
+              "text": "It makes water warmer",
+              "correct": false,
+              "why": "Good guess, but salt is not warm. It changes the freezing point instead."
+            },
+            {
+              "text": "It makes water freeze faster",
+              "correct": false,
+              "why": "It is the other way around. Salt makes water harder to freeze."
+            }
+          ]
+        },
+        {
+          "q": "It is 5°F outside. Will rock salt work well?",
+          "options": [
+            {
+              "text": "No, it will be very slow",
+              "correct": true,
+              "why": "Right. Rock salt works well only down to about 15°F."
+            },
+            {
+              "text": "Yes, salt works at any temperature",
+              "correct": false,
+              "why": "Salt has a limit. Below about 15°F, it melts ice very slowly."
+            },
+            {
+              "text": "Yes, if you use ten times more",
+              "correct": false,
+              "why": "More salt does not melt ice faster. It just leaves more salt behind."
+            }
+          ]
+        },
+        {
+          "q": "About how much space can one coffee mug of salt cover?",
+          "options": [
+            {
+              "text": "About 250 square feet",
+              "correct": true,
+              "why": "Yes! One mug holds about a pound, enough for 250 square feet."
+            },
+            {
+              "text": "Just one small step",
+              "correct": false,
+              "why": "It goes much further than that. A little salt is enough."
+            },
+            {
+              "text": "A whole street",
+              "correct": false,
+              "why": "That is too much. One mug covers about 250 square feet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Salt melts ice because…",
+        "But on really cold days…",
+        "We should not use too much salt because…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "1vg6ef-Udes",
+    "title": "Why Do We Put Salt on Icy Sidewalks? | Winter Science | SciShow Kids",
+    "channel": "SciShow Kids",
+    "duration_sec": 273,
+    "why": "Watch a cup of plain water and a cup of salty water go into the freezer. Only one turns to ice. Then see why that helps on a sidewalk."
+  },
+  "sources": [
+    {
+      "title": "Winter Salt Guide: Homeowners - What is Salt and How Does it Work?",
+      "publisher": "Minnesota LTAP, University of Minnesota",
+      "url": "https://mnltap.umn.edu/guides/smartwintersalt/homeowners/whatissalt",
+      "supports": "Water freezes at 32°F; salt lowers the freezing point so ice melts; rock salt works well down to about 15°F; magnesium and calcium chlorides work in colder temperatures; the colder it is, the slower melting is and the more salt is needed; one teaspoon of salt will permanently pollute five gallons of water."
+    },
+    {
+      "title": "Winter Salt Guide: Homeowners - Application Rates",
+      "publisher": "Minnesota LTAP, University of Minnesota",
+      "url": "https://mnltap.umn.edu/guides/smartwintersalt/homeowners/rates",
+      "supports": "A 12-oz coffee mug holds about one pound of salt, enough for 250 square feet; applying more salt than needed does not melt ice faster; chloride from salt is a permanent pollutant that washes into waterways and damages soils, vegetation, concrete and vehicles and can harm wildlife."
+    },
+    {
+      "title": "How Does Salt Battle Road Ice?",
+      "publisher": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/science/why-does-salt-melt-road-ice",
+      "supports": "When water freezes, its molecules arrange into an ordered structure; dissolved salt splits into sodium and chloride ions that push water molecules apart and make it harder for ice to form; the more salt dissolved, the lower the freezing point."
+    }
+  ]
+}

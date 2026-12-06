@@ -1,0 +1,220 @@
+{
+  "id": "science-salt-melts-ice-adult",
+  "topic": "science",
+  "subject": "salt-melts-ice",
+  "level": "adult",
+  "title": "Road Salt: Kinetics, Phase Diagrams and the Bill",
+  "emoji": "🧂",
+  "summary": "Salt melts ice by shifting molecular rates, not by adding heat; its useful range ends well above its lab floor, and its costs land far from the road.",
+  "minutes": 8,
+  "date_added": "2026-12-06",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "Mechanistically, why does dissolved salt lower the melting point of ice?",
+      "answer": "Solute lowers the concentration of water in the liquid, so fewer molecules attach to the ice while detachment is unchanged. Melting wins until it's colder."
+    },
+    {
+      "id": "k2",
+      "prompt": "Why is a deicer's eutectic temperature a poor guide to how well it works on a road?",
+      "answer": "Below about 15°F salt acts too slowly to be practical, and near the road's range NaCl and CaCl2 brines freeze similarly. Speed and dilution matter more."
+    },
+    {
+      "id": "k3",
+      "prompt": "What makes road salt's costs hard to see at the point of use?",
+      "answer": "Damage lands elsewhere and later: corroded infrastructure, an estimated $1,700 to $17,000 per ton, and chloride that permanently pollutes water."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🌡️",
+      "title": "A cold crystal that melts ice",
+      "text": "Rock salt sits at road temperature, and dissolving it actually absorbs heat. Yet it turns ice to slush. It's also cheap, and one guide credits it with cutting crash frequency by nearly 90%. The catch is a ledger that never shows up at the hardware store."
+    },
+    {
+      "type": "predict",
+      "mode": "estimate",
+      "question": "Chloride is toxic to freshwater life. One teaspoon of salt can pollute how many gallons of water to the national standard for protecting aquatic life?",
+      "estimate": {
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "unit": "gallons",
+        "answer": 5
+      },
+      "reveal": "About 5 gallons, and that pollution is permanent. A little salt goes a long way, in both directions.",
+      "reveal_after": 5
+    },
+    {
+      "type": "idea",
+      "emoji": "⚖️",
+      "title": "Melting is a rate race",
+      "text": "At an ice–water interface, molecules continuously detach from the ice and attach to it. The freezing point is simply where the two rates are equal. Dissolved salt doesn't change the detachment rate, but it lowers the concentration of water molecules in the liquid, so attachment slows. The balance point shifts colder.",
+      "example": "Salt first dissolves in the thin liquid film always present on ice. The new meltwater dissolves more salt, so melting feeds on itself until the brine is too dilute or too cold.",
+      "why": {
+        "q": "Why does it matter that salt leaves the detachment rate unchanged?",
+        "a": "The ice side is untouched; only the liquid side slows down. That asymmetry means ice that was stable at its temperature now melts."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🧪",
+      "title": "Endothermic, not exothermic",
+      "text": "A common explanation, that salt releases heat as its ions bind water, was publicly corrected by Scientific American: breaking salt into ions absorbs more heat than hydration releases. Net, dissolving NaCl cools. Calcium chloride is genuinely exothermic and hygroscopic, pulling moisture from air above 42% relative humidity versus 76% for NaCl.",
+      "example": "Combined, the two complement each other: CaCl2 absorbs moisture and releases heat, which speeds the dissolution of the salt around it."
+    },
+    {
+      "type": "idea",
+      "emoji": "📉",
+      "title": "The eutectic is a lab number",
+      "text": "Brine freezing point falls with concentration down to the eutectic: about 23% NaCl at −21°C (−6°F); CaCl2 stays liquid to −51°C (−60°F). But some agencies treat about 15°F (−9.5°C) as salt's practical floor because it acts too slowly below it. And from 32°F to about 15°F, FHWA notes, NaCl and CaCl2 brines freeze similarly.",
+      "example": "FHWA's conclusion is pointed: calcium chloride's much lower eutectic \"is not of importance for anti-icing operations.\" Shopping by eutectic optimizes the wrong variable."
+    },
+    {
+      "type": "idea",
+      "emoji": "💧",
+      "title": "Dilution sets the clock",
+      "text": "Every gram of ice melted dilutes the brine and raises its freezing point. Once that rises above pavement temperature, the road refreezes. At −10°C (15°F), refreeze hits at about 11% for MgCl2, 12.5% for CaCl2 and 13.5% for NaCl. Hence anti-icing: get brine down early, as a barrier against a bonded ice layer.",
+      "example": "FHWA's guidance is to run brine as close as possible to, but below, the eutectic concentration and to monitor dilution so it doesn't drift into refreeze."
+    },
+    {
+      "type": "idea",
+      "emoji": "💸",
+      "title": "An externality ledger",
+      "text": "Benefits are local and immediate: fewer crashes and falls, open roads. Costs are diffuse and delayed: corroded rebar, bridges and cars; burned vegetation; chloride that permanently pollutes surface and groundwater. Minnesota LTAP estimates each ton applied causes $1,700 to $17,000 in damage and repairs.",
+      "example": "In this example, apply that range to the roughly 403,600 tons Minnesota applies each winter: about $0.69 billion to $6.9 billion in downstream costs a year, before counting ecological harm.",
+      "why": {
+        "q": "Why does a cheap input tend to get overused when its costs land elsewhere?",
+        "a": "The person spreading it pays the purchase price and reaps the safety and liability benefit, while repairs and polluted water fall on others, often taxpayers."
+      }
+    },
+    {
+      "type": "think",
+      "question": "Salt's benefits go to the people on the road today; its costs fall on lakes, wells, bridges and future taxpayers. Who should set limits on its use, and how would you weigh a slip-and-fall lawsuit against a lake's chloride level?",
+      "nudges": [
+        "Make the strongest case for liberal salting, then for strict limits.",
+        "Would better measurement (pavement sensors, calibrated spreaders) dissolve most of the conflict?",
+        "What would change if property owners bore the downstream costs directly?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Which statement best explains why salt lowers ice's melting point?",
+          "options": [
+            {
+              "text": "It reduces the liquid's water concentration, slowing attachment while detachment is unchanged",
+              "correct": true,
+              "why": "Right: a kinetic imbalance at the interface, not a heat input."
+            },
+            {
+              "text": "Ion hydration releases enough heat to melt the ice",
+              "correct": false,
+              "why": "That's the explanation Scientific American corrected; net dissolution of NaCl absorbs heat."
+            },
+            {
+              "text": "Salt raises the detachment rate of molecules from the ice",
+              "correct": false,
+              "why": "Detachment is unaffected; it's the attachment side that slows."
+            },
+            {
+              "text": "Salt crystals physically abrade the ice",
+              "correct": false,
+              "why": "Salt works chemically, by lowering the freezing point, not by grinding the ice."
+            }
+          ]
+        },
+        {
+          "q": "A buyer for a city fleet proposes switching from NaCl to CaCl2 because its eutectic is −60°F versus −6°F. Pavement is usually 18–28°F. Best critique?",
+          "options": [
+            {
+              "text": "In that range the two brines freeze similarly; eutectic isn't the deciding factor",
+              "correct": true,
+              "why": "Yes. FHWA says the lower eutectic \"is not of importance\" for anti-icing in that range."
+            },
+            {
+              "text": "Good call: a lower eutectic always means faster melting",
+              "correct": false,
+              "why": "Eutectic is a lab floor; speed and dilution behavior matter more on the road."
+            },
+            {
+              "text": "CaCl2 won't work above 15°F",
+              "correct": false,
+              "why": "Both work above 15°F; their brines behave similarly from 32°F to about 15°F."
+            },
+            {
+              "text": "NaCl is ineffective above 15°F",
+              "correct": false,
+              "why": "Above about 15°F is exactly where NaCl is practical."
+            }
+          ]
+        },
+        {
+          "q": "At 15°F, a NaCl brine is diluted from 20% to 12% by meltwater. What happens?",
+          "options": [
+            {
+              "text": "It refreezes, since NaCl refreezes at about 13.5% at that temperature",
+              "correct": true,
+              "why": "Right. Below roughly 13.5%, the brine's freezing point rises above 15°F."
+            },
+            {
+              "text": "Nothing; dilution lowers the freezing point",
+              "correct": false,
+              "why": "Dilution raises the freezing point; concentration is what lowers it."
+            },
+            {
+              "text": "It keeps melting faster because there is more liquid",
+              "correct": false,
+              "why": "More liquid means weaker brine, which loses its grip at that temperature."
+            },
+            {
+              "text": "It refreezes only below −6°F",
+              "correct": false,
+              "why": "−6°F is the eutectic for a 23% brine; a 12% brine refreezes much warmer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Salt melts ice by shifting a balance, not by heating it…",
+        "Its real limit isn't the lab number, because…",
+        "The trade-off is that…"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Manual of Practice for an Effective Anti-Icing Program, Appendix B: Freezing-Point of Chemical Solutions",
+      "publisher": "Federal Highway Administration",
+      "url": "https://www.fhwa.dot.gov/publications/research/safety/95202/005.cfm",
+      "supports": "Salt dissolution is endothermic; CaCl2 is hygroscopic, deliquescent and exothermic (absorbs moisture at 42% RH vs 76% for NaCl) and speeds NaCl dissolution when combined; freezing point falls with concentration to the eutectic: about 23% NaCl at −21°C (−6°F), about 30% CaCl2 at −51°C (−60°F); some agencies find salt impractical below about −9.5°C (15°F) because it is too slow; NaCl and CaCl2 brines freeze similarly from 32°F to 15°F; CaCl2's lower eutectic 'is not of importance for anti-icing operations'; operate as close as possible to but below the eutectic and monitor dilution to avoid refreeze; refreeze concentrations at −10°C (15°F): about 11% MgCl2, 12.5% CaCl2, 13.5% NaCl; anti-icing aims to prevent a bonded snow/ice layer."
+    },
+    {
+      "title": "Why do we put salt on icy sidewalks in the winter?",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/why-do-we-put-salt-on-icy/",
+      "supports": "Correction of the heat-of-hydration explanation: ion decomposition absorbs more heat than hydration releases, so dissolution absorbs heat; salt dissolves in the liquid film on ice and the melting feeds on itself; at the freezing point detachment and attachment rates are equal; dissolved salt leaves detachment unaffected but lowers attachment because water concentration in the liquid is lower."
+    },
+    {
+      "title": "Winter Salt Guide: Homeowners - Safety, Cost, and Environmental Impacts",
+      "publisher": "Minnesota LTAP, University of Minnesota",
+      "url": "https://mnltap.umn.edu/guides/smartwintersalt/homeowners/impacts",
+      "supports": "Salt use has reduced crash frequency by nearly 90%; salt corrodes concrete, steel reinforcement, bridges and vehicles; each ton applied causes an estimated $1,700 to $17,000 in damage and repair costs; about 403,600 tons applied each winter in Minnesota; taxpayers pay for public repairs; one teaspoon of salt permanently pollutes five gallons of water to the national standard for protecting aquatic life from chloride; salt contaminates groundwater, burns vegetation and stresses fish and amphibians; liability fears lead to overuse."
+    }
+  ],
+  "video": {
+    "youtube_id": "GMk_I-3fB4w",
+    "title": "SoT Shorts: Salting Our Lakes",
+    "channel": "Trout Lake Station",
+    "duration_sec": 600,
+    "start": 0,
+    "end": 335,
+    "why": "UW–Madison lake scientist Hilary Dugan does the one-teaspoon, five-gallon math with a bucket and shows chloride rising in Wisconsin lakes and wells."
+  }
+}
