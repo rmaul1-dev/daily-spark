@@ -1,0 +1,212 @@
+{
+  "id": "space-why-astronauts-float-teen",
+  "topic": "space",
+  "subject": "why-astronauts-float",
+  "level": "teen",
+  "title": "Astronauts Aren't Floating. They're Falling.",
+  "emoji": "🛰️",
+  "summary": "The space station sits deep in Earth's gravity. Its crew floats because an orbit is a nonstop fall that keeps missing the ground.",
+  "minutes": 7,
+  "date_added": "2026-12-07",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "If gravity at the space station is about 90% as strong as on the ground, why do astronauts float?",
+      "answer": "They are in free fall, and so is the station. Everything falls at the same rate, so the crew seems to float compared with the station."
+    },
+    {
+      "id": "k2",
+      "prompt": "What keeps the space station from crashing into Earth?",
+      "answer": "Its sideways speed, about 17,500 mph. It falls the whole time, but the ground curves away just as fast as it drops."
+    },
+    {
+      "id": "k3",
+      "prompt": "Why is \"zero gravity\" the wrong name for life on the space station?",
+      "answer": "Gravity is still strong there and is what holds the station in orbit. The crew only seems weightless, so NASA calls it microgravity."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🤔",
+      "title": "The answer almost everyone gets wrong",
+      "text": "Ask people why astronauts float and most say, \"There's no gravity in space.\" But the space station orbits only 200 to 250 miles up. If a road went straight up, that would be only a three- or four-hour drive at 60 mph. Can Earth's gravity really just switch off that close?"
+    },
+    {
+      "type": "predict",
+      "mode": "estimate",
+      "question": "To keep from crashing, the space station has to move sideways very fast. How fast do you think it goes, in miles per hour?",
+      "estimate": {
+        "min": 0,
+        "max": 30000,
+        "step": 500,
+        "unit": "mph",
+        "answer": 17500
+      },
+      "reveal": "About 17,500 mph. At that speed, its fall curves around the Earth instead of into it.",
+      "reveal_after": 3
+    },
+    {
+      "type": "idea",
+      "emoji": "🧲",
+      "title": "Gravity is still about 90% on",
+      "text": "Gravity gets weaker with distance, but not by much at the station's height. NASA says it is about 90% as strong as on the ground. Gravity is also what holds the Moon in orbit around Earth, and Earth around the Sun. So \"no gravity\" can't be why astronauts float.",
+      "example": "NASA's version: a person who weighs 100 pounds on the ground would weigh 90 pounds at the top of a ladder that reached the station.",
+      "why": {
+        "q": "How do we know gravity is acting on the station right now?",
+        "a": "Gravity is what holds things in orbit, like the Moon around Earth. The station keeps circling Earth, so gravity must be pulling on it."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🎢",
+      "title": "Falling together",
+      "text": "Free fall means gravity is the only thing speeding you up. Without air, everything falls at the same rate, whatever its mass. So the station, the crew and their gear all fall together. Nothing falls faster than the floor below it, so compared with the station, the crew seems to float.",
+      "example": "On a drop-tower ride, let go of a ball as the cabin falls. You and the ball fall together, so it hangs in front of you."
+    },
+    {
+      "type": "idea",
+      "emoji": "💣",
+      "title": "Newton's cannonball",
+      "text": "In a book published in 1728, Isaac Newton imagined firing a cannonball sideways from a very high mountain, with no air. Slow shots curve down and hit the ground. At just the right speed, the ball circles the Earth and comes back to the mountain. Even faster, it swings out in an oval, or escapes completely.",
+      "example": "The space station is that cannonball. At about 17,500 mph, the curve of its fall matches the curve of the Earth, so it keeps falling and never lands.",
+      "examples_by_interest": {
+        "golf": "Say you hit a ball off a tee on a mountain top. Every faster swing sends it farther before it lands. Newton's question: what if it were so fast the ground curved away before it could land?",
+        "soccer": "Say you kick a ball sideways off a cliff. Kick it harder and it lands farther out. Newton's question: what if it were so fast the ground curved away before it could land?"
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🌅",
+      "title": "16 sunrises a day",
+      "text": "That speed adds up fast. The station circles Earth about every 90 minutes, or 16 times a day. So the crew passes through 16 sunrises and 16 sunsets every 24 hours. NASA says it covers a distance like going to the Moon and back in about a day.",
+      "example": "A seven-person crew can be on board, and people have lived there nonstop since November 2000."
+    },
+    {
+      "type": "idea",
+      "emoji": "🏋️",
+      "title": "Weightless has a price",
+      "text": "Microgravity is useful for science. Flames burn rounder and crystals grow in more perfect shapes. But the body pays for it. Muscles and bones weaken when they don't have to fight gravity, so astronauts work out at least two hours a day. NASA studies this to keep crews healthy on long trips, like months on the way to Mars.",
+      "example": "NASA can test microgravity on Earth too: special planes fly up-and-down arcs that give about 20 to 30 seconds of free fall each."
+    },
+    {
+      "type": "think",
+      "question": "Crystals grow in more perfect shapes in microgravity. If you ran a startup, what would you test up there first, and how would you decide if the trip to space was worth what it costs?",
+      "nudges": [
+        "What can only be done in free fall, not on Earth?",
+        "Compare the cost of a launch with what the product could sell for."
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Gravity at the space station is about 90% of what it is on the ground. Why do astronauts float?",
+          "options": [
+            {
+              "text": "The crew and the station are falling at the same rate",
+              "correct": true,
+              "why": "Right. When everything falls together, the crew seems to float compared with the station."
+            },
+            {
+              "text": "The station is too far away for gravity to reach",
+              "correct": false,
+              "why": "Gravity reaches far enough to hold the Moon in orbit. At 200 to 250 miles up, it's still about 90%."
+            },
+            {
+              "text": "There's no air up there to push them down",
+              "correct": false,
+              "why": "Air isn't what holds us down; gravity is. Without air, things fall more freely, not less."
+            },
+            {
+              "text": "The station's engines cancel out gravity",
+              "correct": false,
+              "why": "The station isn't fighting gravity. It falls the whole time; its sideways speed keeps it from landing."
+            }
+          ]
+        },
+        {
+          "q": "In Newton's cannonball idea, what happens if the ball is fired too slowly?",
+          "options": [
+            {
+              "text": "It curves down and hits the ground",
+              "correct": true,
+              "why": "Yes. Only at the right speed does its fall match the Earth's curve."
+            },
+            {
+              "text": "It circles the Earth anyway",
+              "correct": false,
+              "why": "Circling needs just the right speed. Too slow, and it lands."
+            },
+            {
+              "text": "It escapes into space",
+              "correct": false,
+              "why": "That's what happens if it's fired very fast, not too slowly."
+            }
+          ]
+        },
+        {
+          "q": "The station circles Earth about every 90 minutes. About how many sunrises does the crew see in 24 hours?",
+          "options": [
+            {
+              "text": "16",
+              "correct": true,
+              "why": "Right: 24 hours divided by 1.5 hours per orbit is 16 orbits, and each brings a sunrise."
+            },
+            {
+              "text": "1",
+              "correct": false,
+              "why": "That's us on the ground. The crew goes around the planet much faster than Earth spins."
+            },
+            {
+              "text": "4",
+              "correct": false,
+              "why": "Check the math: 24 hours ÷ 1.5 hours is 16, not 4."
+            },
+            {
+              "text": "90",
+              "correct": false,
+              "why": "90 is the minutes per orbit, not the number of sunrises."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Astronauts don't float because gravity is gone; they float because…",
+        "The station doesn't crash because…",
+        "Newton figured this out by imagining…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "iQOHRKKNNLQ",
+    "title": "Why Are Astronauts Weightless?",
+    "channel": "Veritasium",
+    "duration_sec": 220,
+    "why": "Veritasium asks people on the street why astronauts float, shows how close the station really is, and explains the nonstop fall."
+  },
+  "sources": [
+    {
+      "title": "What Is Microgravity? (Grades 5-8)",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-2/",
+      "supports": "Some people think there is no gravity in space; gravity holds the Moon around Earth and Earth around the Sun; it weakens with distance; the station orbits at 200-250 miles where gravity is about 90%, 100 pounds becomes 90 pounds; astronauts float because they are in free fall; in a vacuum all objects fall at the same rate regardless of mass; free-fall ride example; the station moves at 17,500 mph so the curve of its fall matches Earth's; muscles and bones weaken; months in microgravity for Mars trips; flames more round, crystals grow better; airplane parabolas give 20-30 seconds of free fall; \"zero gravity\" is misleading."
+    },
+    {
+      "title": "Newton's cannonball",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Newton%27s_cannonball",
+      "supports": "Newton's thought experiment in De mundi systemate, published 1728: a projectile fired from a high mountain with no air falls back if slow, circles at orbital speed and returns to the mountain, follows an ellipse if faster, and escapes if very fast."
+    },
+    {
+      "title": "International Space Station Facts and Figures",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+      "supports": "Continuously occupied since November 2000; a crew of seven; orbits about every 90 minutes, 16 orbits and 16 sunrises and sunsets in 24 hours; travels the equivalent of the Moon and back in about a day; astronauts work out at least two hours a day to limit muscle and bone loss."
+    }
+  ]
+}

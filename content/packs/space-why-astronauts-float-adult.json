@@ -1,0 +1,218 @@
+{
+  "id": "space-why-astronauts-float-adult",
+  "topic": "space",
+  "subject": "why-astronauts-float",
+  "level": "adult",
+  "title": "Zero-G Is a Misnomer: Orbit as Perpetual Free Fall",
+  "emoji": "🛰️",
+  "summary": "Gravity at the space station is about 90% of surface strength. Weightlessness comes from free fall, and 'micro' rather than 'zero' is the honest label.",
+  "minutes": 8,
+  "date_added": "2026-12-07",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "Gravity at the ISS is about 90% of surface strength. Why do astronauts feel weightless?",
+      "answer": "Station and crew are in free fall together. Felt weight comes from contact forces like a floor pushing back, and in free fall nothing has to push."
+    },
+    {
+      "id": "k2",
+      "prompt": "What keeps an orbiting spacecraft from falling to the ground?",
+      "answer": "Horizontal speed, not escaping gravity. At about 17,500 mph the ISS falls continuously, but Earth's surface curves away as fast as it drops."
+    },
+    {
+      "id": "k3",
+      "prompt": "Why do engineers say \"microgravity\" instead of \"zero gravity\"?",
+      "answer": "Gravity is nearly full strength, and free fall is imperfect: tidal differences, thin-air drag and crew motion leave tiny residual accelerations."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "📏",
+      "title": "The 10% paradox",
+      "text": "The International Space Station orbits 200 to 250 miles up, and gravity there is only about 10% weaker than on the ground. Yet the crew floats and can move equipment weighing hundreds of pounds with their fingertips. The everyday explanation, \"zero gravity,\" gets the physics backwards."
+    },
+    {
+      "type": "predict",
+      "mode": "estimate",
+      "question": "How strong is Earth's gravity at the space station's altitude, as a percentage of its strength at the surface?",
+      "estimate": {
+        "min": 0,
+        "max": 100,
+        "step": 5,
+        "unit": "%",
+        "answer": 90
+      },
+      "reveal": "About 90%. A 100-pound person would weigh about 90 pounds at the top of a ladder reaching the station.",
+      "reveal_after": 1
+    },
+    {
+      "type": "idea",
+      "emoji": "📉",
+      "title": "Gravity barely fades with altitude",
+      "text": "Gravity falls off with distance, but slowly relative to Earth's size. NASA puts it at about 90% of surface strength at the station's altitude. To cut Earth's pull to one-thousandth of its surface value, you would need to be about 200,000 km away; to one-millionth, about 6 million km. Cutting the Sun's pull that far takes about 3.7 billion km, a distance only four probes have reached: Voyager 1 and 2 and Pioneer 10 and 11.",
+      "example": "A ladder thought experiment from NASA: someone weighing 100 pounds at the base would weigh about 90 pounds at the top, standing next to a station whose crew is floating.",
+      "why": {
+        "q": "Why can't distance from Earth explain why astronauts float?",
+        "a": "At the station's altitude gravity is still about 90% of surface strength. Getting to truly weak gravity takes hundreds of thousands of kilometers."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "⚖️",
+      "title": "Weight is a contact force",
+      "text": "What we feel as weight is not gravity itself but the push of floors, seats and scales resisting it. In free fall, gravity is the only force producing acceleration, and in a vacuum it accelerates every mass at the same rate. Crew, station and loose objects all accelerate identically, so there is nothing to push against and no felt weight. The flip side: a rotating station or accelerating vehicle creates felt weight without any gravity at all.",
+      "example": "NASA's parabolic-flight aircraft recreate this on Earth. At the top of each arc, everyone inside is in free fall for about 20 to 30 seconds.",
+      "why": {
+        "q": "Why does a spinning station create a sensation of weight?",
+        "a": "The rotating structure has to keep pushing on occupants to curve their path, and that contact force is what weight feels like, with or without gravity."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🌍",
+      "title": "An orbit is a fall that keeps missing",
+      "text": "The station is falling toward Earth at every moment. It also moves sideways at about 17,500 mph, so the curve of its fall matches the curvature of the planet, and it never gets closer. The Moon is doing the same thing. Space journalist James Oberg's summary: \"Speed, not position or lack of gravity, keeps satellites in orbit around the Earth.\"",
+      "example": "That speed means an orbit about every 90 minutes: 16 sunrises and 16 sunsets every 24 hours."
+    },
+    {
+      "type": "idea",
+      "emoji": "🔬",
+      "title": "Micro, not zero",
+      "text": "Free fall in orbit is imperfect. The pull differs slightly across the station's length, a tidal differential of roughly 0.384 micro-g per meter at 400 km. Thin air at orbital altitude adds drag that is only corrected now and then. Even a crew member pushing off a wall nudges the whole station the other way. These residuals are why NASA calls the environment microgravity.",
+      "example": "For a delicate materials experiment, an astronaut's workout is a source of noise. The ideal free-fall lab is quiet as well as high."
+    },
+    {
+      "type": "idea",
+      "emoji": "⏱️",
+      "title": "Free fall is expensive to buy",
+      "text": "On Earth, free fall is costly in height and time. NASA Glenn's 145-meter vacuum drop shaft gives 5.18 seconds; a parabolic flight, 20 to 30 seconds per arc. Orbit gives months, with a bill. Muscle loss begins within the first two weeks, bones lose mineral, fluid shifts toward the upper body, and nearly half of astronauts get space motion sickness. Crews exercise at least two hours a day.",
+      "example": "The upside is science that is hard to do on Earth: flames burn rounder and crystals grow in more perfect shapes. A Mars mission would mean months of exposure each way."
+    },
+    {
+      "type": "think",
+      "question": "For a Mars mission with months of travel each way, would you invest in spinning the spacecraft to create felt weight, or rely on exercise and medicine to manage microgravity? What evidence would change your mind?",
+      "nudges": [
+        "Spinning recreates felt weight, but it complicates the structure and the experiments.",
+        "Exercise works partly. How much risk is acceptable for a crew that can't come home early?",
+        "Argue the side you'd reject, in its strongest form."
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "An astronaut floats in the ISS while gravity there is about 90% of surface strength. Which explanation is correct?",
+          "options": [
+            {
+              "text": "Crew and station share the same free-fall acceleration, so no contact force acts on the crew",
+              "correct": true,
+              "why": "Right. Felt weight is the push of a support; when everything falls together, nothing needs to push."
+            },
+            {
+              "text": "The station is beyond the reach of Earth's gravity",
+              "correct": false,
+              "why": "Gravity still holds the Moon in orbit. At 200 to 250 miles up it's about 90% of surface strength."
+            },
+            {
+              "text": "The station's engines cancel gravity",
+              "correct": false,
+              "why": "Engines fire only occasionally, for example to offset drag. The station is falling the whole time."
+            },
+            {
+              "text": "The vacuum of space removes the pressure that holds us down",
+              "correct": false,
+              "why": "Air pressure isn't what holds us down; gravity is. A vacuum just lets objects fall without air slowing them."
+            }
+          ]
+        },
+        {
+          "q": "Engineers aboard want the quietest microgravity for a crystal-growth run. Which choice helps most?",
+          "options": [
+            {
+              "text": "Schedule it while the crew is resting, not exercising",
+              "correct": true,
+              "why": "Yes. Crew motion nudges the whole station, one of the residual accelerations that make it micro, not zero, g."
+            },
+            {
+              "text": "Use a heavier container to hold the sample down",
+              "correct": false,
+              "why": "In free fall every mass accelerates at the same rate, so a heavier container floats just the same."
+            },
+            {
+              "text": "Run it while thrusters fire to make up for drag",
+              "correct": false,
+              "why": "A thruster firing accelerates the station itself, the opposite of quiet free fall."
+            },
+            {
+              "text": "It doesn't matter, because orbit is exactly zero g",
+              "correct": false,
+              "why": "Orbit is never exactly zero g: tidal effects, drag and crew motion all leave small residuals."
+            }
+          ]
+        },
+        {
+          "q": "Which statement about free fall on Earth vs. in orbit is accurate?",
+          "options": [
+            {
+              "text": "A 145-meter vacuum drop shaft buys about 5 seconds; orbit sustains free fall for months",
+              "correct": true,
+              "why": "Correct. Ground facilities give seconds; orbit gives months, at a real cost to the body."
+            },
+            {
+              "text": "Parabolic flights give about 10 minutes of continuous weightlessness per arc",
+              "correct": false,
+              "why": "Each arc gives about 20 to 30 seconds; a whole multi-parabola flight can add up to minutes."
+            },
+            {
+              "text": "Drop towers work only because they remove gravity",
+              "correct": false,
+              "why": "Gravity is fully present in a drop tower. The vacuum removes air drag so the experiment falls freely."
+            },
+            {
+              "text": "Free fall in orbit has no physiological effects for short stays",
+              "correct": false,
+              "why": "Space motion sickness hits nearly half of astronauts early on, and muscle loss begins within two weeks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Gravity at the space station is still about…",
+        "Astronauts float because…",
+        "It's called microgravity rather than zero gravity because…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "FO_Ox_dH0M8",
+    "title": "This is how zero-g flights actually work",
+    "channel": "Tom Scott",
+    "duration_sec": 245,
+    "why": "Tom Scott rides ESA's parabolic flight and shows the counterintuitive part: free fall starts while the plane is still climbing."
+  },
+  "sources": [
+    {
+      "title": "What Is Microgravity? (Grades 5-8)",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-2/",
+      "supports": "Microgravity defined; \"zero gravity\" is misleading; astronauts move equipment weighing hundreds of pounds with their fingertips; ISS at 200-250 miles where gravity is about 90%, 100 pounds becomes 90; floating is free fall; in a vacuum all objects fall at the same rate; the station falls at 17,500 mph with its fall matching Earth's curve; the Moon falls around Earth too; muscles and bones weaken; months in microgravity for Mars; flames rounder, crystals grow better; airplane parabolas give 20-30 seconds of free fall; drop towers."
+    },
+    {
+      "title": "Weightlessness",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Weightlessness",
+      "supports": "Weight sensation comes from contact with floors, seats and scales; a rotating station or accelerating vehicle produces felt weight without gravity; James Oberg quote on speed keeping satellites in orbit; residual accelerations in orbit (tidal/centrifugal differential about 0.384 micro-g per meter at 400 km, drag corrected only from time to time, crew pushing off walls); 200,000 km for one-thousandth and 6 million km for one-millionth of Earth's gravity; 3.7 billion km for one-millionth of the Sun's, reached only by Voyager 1 and 2 and Pioneer 10 and 11; NASA Glenn 145 m shaft with 5.18 s free fall; nearly half of astronauts get space motion sickness; muscle atrophy begins in the first two weeks; bone mineral loss; fluid shift toward the upper body."
+    },
+    {
+      "title": "International Space Station Facts and Figures",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+      "supports": "The station orbits about every 90 minutes, making 16 orbits and passing through 16 sunrises and sunsets in 24 hours; astronauts work out at least two hours a day to limit muscle and bone loss."
+    }
+  ]
+}

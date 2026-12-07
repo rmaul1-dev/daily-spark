@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "topics": [
   {
    "id": "history",
@@ -788,6 +788,17 @@
     "kid": "science-salt-melts-ice-kid"
    },
    "dinner_question": "Salt keeps our steps safe but ends up in lakes for good. What is something we do to stay safe or comfortable that has a hidden cost somewhere else, and is it worth it?"
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "space",
+   "title": "Why astronauts float",
+   "packs": {
+    "adult": "space-why-astronauts-float-adult",
+    "teen": "space-why-astronauts-float-teen",
+    "kid": "space-why-astronauts-float-kid"
+   },
+   "dinner_question": "Most people think astronauts float because there is no gravity in space, but they are really falling all the time. What is something you used to believe that turned out to be wrong when you looked closer?"
   }
  ],
  "series": [
@@ -3332,6 +3343,45 @@
    "minutes": 8,
    "date_added": "2026-11-29",
    "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "space-why-astronauts-float-kid",
+   "topic": "space",
+   "level": "kid",
+   "title": "Why Astronauts Float",
+   "emoji": "🧑‍🚀",
+   "subject": "why-astronauts-float",
+   "summary": "There is lots of gravity at the space station. Astronauts float because they are falling all the time, around the Earth.",
+   "minutes": 6,
+   "date_added": "2026-12-07",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "space-why-astronauts-float-teen",
+   "topic": "space",
+   "level": "teen",
+   "title": "Astronauts Aren't Floating. They're Falling.",
+   "emoji": "🛰️",
+   "subject": "why-astronauts-float",
+   "summary": "The space station sits deep in Earth's gravity. Its crew floats because an orbit is a nonstop fall that keeps missing the ground.",
+   "minutes": 7,
+   "date_added": "2026-12-07",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "space-why-astronauts-float-adult",
+   "topic": "space",
+   "level": "adult",
+   "title": "Zero-G Is a Misnomer: Orbit as Perpetual Free Fall",
+   "emoji": "🛰️",
+   "subject": "why-astronauts-float",
+   "summary": "Gravity at the space station is about 90% of surface strength. Weightlessness comes from free fall, and 'micro' rather than 'zero' is the honest label.",
+   "minutes": 8,
+   "date_added": "2026-12-07",
+   "cards": 10,
    "keys_count": 3
   },
   {

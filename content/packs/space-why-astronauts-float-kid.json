@@ -1,0 +1,238 @@
+{
+  "id": "space-why-astronauts-float-kid",
+  "topic": "space",
+  "subject": "why-astronauts-float",
+  "level": "kid",
+  "title": "Why Astronauts Float",
+  "emoji": "🧑‍🚀",
+  "summary": "There is lots of gravity at the space station. Astronauts float because they are falling all the time, around the Earth.",
+  "minutes": 6,
+  "date_added": "2026-12-07",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "Is there gravity at the space station?",
+      "answer": "Yes! Gravity there is still strong. A kid who weighs 100 pounds on the ground would weigh about 90 pounds up there.",
+      "options": [
+        {
+          "text": "Yes, it is still strong up there",
+          "correct": true
+        },
+        {
+          "text": "No, there is no gravity in space",
+          "correct": false
+        },
+        {
+          "text": "Only a tiny bit, like on the Moon",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "Why do astronauts float in the space station?",
+      "answer": "They are falling, and the station and everything in it fall with them. Since they all fall together, they seem to float.",
+      "options": [
+        {
+          "text": "They and the station are all falling together",
+          "correct": true
+        },
+        {
+          "text": "There is no air to hold them down",
+          "correct": false
+        },
+        {
+          "text": "Their space suits are full of light gas",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "Why doesn't the falling space station crash into the Earth?",
+      "answer": "It moves sideways super fast. As it falls, the round Earth curves away under it, so it keeps falling around the planet.",
+      "options": [
+        {
+          "text": "It goes so fast that the Earth curves away as it falls",
+          "correct": true
+        },
+        {
+          "text": "A big rope holds it up",
+          "correct": false
+        },
+        {
+          "text": "Its engines push it up all the time",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🎢",
+      "title": "Let go on the drop ride",
+      "text": "Picture a drop ride at a fair. You hold a ball out in front of you. The ride drops, and you let go of the ball. What do you think the ball does? Keep your guess. It is the secret to how astronauts float!"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "A kid weighs 100 pounds on the ground. Say they could climb a giant ladder all the way up to the space station. What would they weigh at the top?",
+      "options": [
+        {
+          "text": "0 pounds"
+        },
+        {
+          "text": "About 50 pounds"
+        },
+        {
+          "text": "About 90 pounds",
+          "correct": true
+        }
+      ],
+      "reveal": "About 90 pounds! Gravity at the space station is still strong.",
+      "reveal_after": 1
+    },
+    {
+      "type": "idea",
+      "emoji": "🧲",
+      "title": "Gravity is still up there",
+      "text": "Lots of people think there is no gravity in space. Not true! The space station flies about 200 to 250 miles above the Earth. At that height, Earth's gravity is still strong. A kid who weighs 100 pounds on the ground would weigh about 90 pounds at the top of a ladder that tall.",
+      "example": "Gravity is also what keeps the Moon going around the Earth. It reaches very far!"
+    },
+    {
+      "type": "idea",
+      "emoji": "⬇️",
+      "title": "Falling together",
+      "text": "Back to the drop ride. You and the ball fall at the same speed. So the ball stays right in front of you. It looks like it floats! The space station works the same way. The station, the crew and all their stuff are falling together. So they all seem to float.",
+      "example": "Without air in the way, a hammer and a feather fall at the same speed. Gravity pulls on big and small things the same way.",
+      "why": {
+        "q": "Why does the ball look like it floats on the drop ride?",
+        "a": "You and the ball fall at the same speed, so the ball never gets closer to the ground than you."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "⚾",
+      "title": "Falling around the Earth",
+      "text": "So why doesn't the station crash? It also zooms sideways, about 17,500 miles per hour! When you throw a baseball, it curves down and hits the ground. The station goes so fast that its curve matches the curve of the round Earth. It keeps falling, but it never hits the ground.",
+      "example": "The Moon does this too. It is also falling around the Earth, all the time.",
+      "why": {
+        "q": "What would happen if the station stopped zooming sideways?",
+        "a": "Gravity would pull it straight down toward the Earth. Its fast sideways speed is what lets it fall around the Earth instead."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🔥",
+      "title": "A floaty life",
+      "text": "Floating changes things. Astronauts can push gear that weighs hundreds of pounds with just their fingertips. Flames burn in a round shape. But floating is hard on the body. Muscles and bones can get weaker. So astronauts work out at least two hours every day.",
+      "example": "Scientists on Earth can make short floaty times too. A special plane flies up and down in big arcs. At the top, people inside float for about 20 to 30 seconds."
+    },
+    {
+      "type": "think",
+      "question": "Say you lived on the space station for a week. What everyday thing would be the hardest to do? What would be the most fun?",
+      "nudges": [
+        "Think about eating, sleeping and brushing your teeth.",
+        "What would happen to a cup of juice?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Why do astronauts float?",
+          "options": [
+            {
+              "text": "They and the station are falling together",
+              "correct": true,
+              "why": "Yes! They all fall at the same speed, so they seem to float."
+            },
+            {
+              "text": "There is no gravity in space",
+              "correct": false,
+              "why": "A lot of people think that. But gravity at the station is still strong."
+            },
+            {
+              "text": "They are too far away from Earth",
+              "correct": false,
+              "why": "Good guess, but the station is only about 200 to 250 miles up. Gravity is still strong there."
+            }
+          ]
+        },
+        {
+          "q": "How fast does the space station zoom around the Earth?",
+          "options": [
+            {
+              "text": "About 17,500 miles per hour",
+              "correct": true,
+              "why": "Right! That speed lets it fall around the Earth."
+            },
+            {
+              "text": "About 60 miles per hour, like a car",
+              "correct": false,
+              "why": "Much faster than that! At car speed, it would fall to the ground."
+            },
+            {
+              "text": "It does not move at all",
+              "correct": false,
+              "why": "If it stood still, gravity would pull it down. It has to keep zooming."
+            }
+          ]
+        },
+        {
+          "q": "Why do astronauts work out every day?",
+          "options": [
+            {
+              "text": "Floating can make muscles and bones weaker",
+              "correct": true,
+              "why": "Yes! Exercise helps keep their bodies strong."
+            },
+            {
+              "text": "To keep the space station warm",
+              "correct": false,
+              "why": "Not quite. The workouts are to keep their own bodies strong."
+            },
+            {
+              "text": "So they can float faster",
+              "correct": false,
+              "why": "Floating doesn't take any muscle. The workouts help their muscles and bones stay strong."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Astronauts float because…",
+        "The space station doesn't crash because…",
+        "If I lived on the space station, I would…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "dh5wGSLw1p4",
+    "title": "Why Do Things Float in Space? | How We Study Space | SciShow Kids",
+    "channel": "SciShow Kids",
+    "duration_sec": 438,
+    "start": 51,
+    "end": 355,
+    "why": "See water float in blobs and a round flame on the space station, then hear why the station is always falling around Earth."
+  },
+  "sources": [
+    {
+      "title": "What Is Microgravity? (Grades K-4)",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-k-4/",
+      "supports": "Some people think there is no gravity in space; gravity keeps the Moon in orbit; the station orbits about 200 to 250 miles high where gravity is still strong, a 100-pound person would weigh 90 pounds; astronauts float because they are in free fall; hammer and feather fall together without air; free-fall ride and ball; the station falls around Earth at 17,500 mph, its curve matching Earth's like a thrown baseball; the Moon falls around Earth too; astronauts move objects weighing hundreds of pounds with fingertips; flames are more round; muscles and bones can get weaker; airplanes flying parabolas give 20-30 seconds of free fall."
+    },
+    {
+      "title": "International Space Station Facts and Figures",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+      "supports": "To limit muscle and bone loss in microgravity, astronauts work out at least two hours a day."
+    }
+  ]
+}
