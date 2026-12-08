@@ -1,0 +1,218 @@
+{
+  "id": "tech-leds-teen",
+  "topic": "tech",
+  "subject": "leds",
+  "level": "teen",
+  "title": "The Blue LED: 30 Years of 'Impossible'",
+  "emoji": "🔵",
+  "summary": "Why blue was the missing piece for LED lighting, how a small-company engineer and a university team cracked it, and who got paid.",
+  "minutes": 7,
+  "date_added": "2026-12-08",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "How does an LED turn electricity into light?",
+      "answer": "A voltage pushes electrons and holes into a thin active layer. When an electron fills a hole, the energy comes out as a photon."
+    },
+    {
+      "id": "k2",
+      "prompt": "Why did the blue LED matter so much for lighting?",
+      "answer": "Red and green LEDs already existed, but white light needs blue. Blue LEDs made bright, efficient white LED lamps possible."
+    },
+    {
+      "id": "k3",
+      "prompt": "Why are LEDs far more efficient than incandescent bulbs?",
+      "answer": "They turn electricity straight into light. A bulb heats a wire until it glows, and most of its electricity ends up as heat."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🏭",
+      "title": "The engineer who wouldn't stop",
+      "text": "In the late 1980s, Shuji Nakamura worked at Nichia, a small chemical company in Japan. Many labs and companies were trying to make a bright blue LED, and he bet on a material others thought was the weaker choice. At one point his company ordered him to stop. He kept going, and in 2014 he shared the Nobel Prize in Physics. Why was blue so hard?"
+    },
+    {
+      "type": "predict",
+      "mode": "estimate",
+      "question": "An old incandescent bulb makes about 16 lumens of light per watt of electricity. Say an LED makes 300 lumens per watt. How many times as much light per watt is that?",
+      "estimate": {
+        "min": 1,
+        "max": 40,
+        "step": 0.25,
+        "unit": "times",
+        "answer": 18.75
+      },
+      "reveal": "300 ÷ 16 = 18.75, so almost 19 times as much light from the same electricity. The LED record in 2014 was just over 300 lumens per watt.",
+      "reveal_after": 4
+    },
+    {
+      "type": "idea",
+      "emoji": "⚡",
+      "title": "Electrons meet holes",
+      "text": "An LED is a stack of semiconductor layers. The n-type layer has extra electrons. The p-type layer is short of electrons, which leaves \"holes,\" spots where an electron could go. A voltage pushes both into a thin active layer between them. When an electron drops into a hole, the energy comes out as a particle of light, a photon.",
+      "example": "The material sets the color: each semiconductor gives off light of its own wavelength.",
+      "why": {
+        "q": "Why does an LED waste less energy than a glowing wire?",
+        "a": "It turns electricity directly into photons. A bulb has to heat a filament first, and most of its electricity ends up as heat."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🌈",
+      "title": "Why blue was the hard one",
+      "text": "Red LEDs arrived at the end of the 1950s, in calculators and digital watches. Blue sits at the short-wave end of the rainbow: high-energy photons that only some materials can make. Gallium nitride looked right on paper, but nobody could grow high-quality crystals of it, and making a p-type layer seemed nearly impossible.",
+      "example": "Without blue, there was no white light. Today most bright white LEDs shine blue light on a phosphor, a coating that glows in other colors, because that is simpler and cheaper than mixing red, green and blue LEDs."
+    },
+    {
+      "type": "idea",
+      "emoji": "🔬",
+      "title": "Two teams, two fixes",
+      "text": "In 1986, Isamu Akasaki and Ph.D. student Hiroshi Amano at Nagoya University grew high-quality gallium nitride on a sapphire base. Nakamura found his own route: a thin layer grown at low temperature first, then hotter layers on top. For the p-type layer, Akasaki and Amano got a lucky boost from an electron microscope; in 1992 Nakamura did it by simply heating the material.",
+      "example": "Nakamura also explained the microscope trick: its electron beam removed hydrogen that was blocking the p-type layer. Heating did the same job, more simply and cheaply."
+    },
+    {
+      "type": "idea",
+      "emoji": "📊",
+      "title": "The efficiency payoff",
+      "text": "Light per watt is measured in lumens per watt. In 2014 the LED record was just over 300, versus 16 for regular bulbs and close to 70 for fluorescent tubes. About one fourth of the world's electricity goes to lighting, so that gap matters. LEDs can also last up to 100,000 hours, versus about 1,000 for incandescent bulbs.",
+      "example": "300 ÷ 16 = 18.75, so the record LED made almost 19 times as much light from each watt as a regular bulb."
+    },
+    {
+      "type": "idea",
+      "emoji": "💴",
+      "title": "The ¥20,000 bonus",
+      "text": "By 2001, blue LED products were 60% of Nichia's sales. Nakamura said he got only ¥20,000 (about $180) for his key patent, and he sued. A court awarded him ¥20 billion; Nichia appealed, and in 2005 they settled for ¥840 million, a record for a Japanese company paying an employee for an invention. Nichia said raises and bonuses had paid him fairly.",
+      "example": "Nichia's president said the company had paid Nakamura ¥62 million in promotions and bonuses over 11 years.",
+      "why": {
+        "q": "Why might a company and its inventor disagree so much about a fair reward?",
+        "a": "Nichia counted years of raises and bonuses as payment. Nakamura compared his reward with how much the company earned from the invention."
+      }
+    },
+    {
+      "type": "think",
+      "question": "Nichia paid Nakamura's salary and funded the project, but also told him to stop. Nakamura had the idea and did the work. Who deserves the profits from an invention made at work? Argue both sides.",
+      "nudges": [
+        "Who would have lost money if the blue LED had failed?",
+        "Would bigger rewards make inventors take on harder problems?",
+        "Is a court award ten times what he asked for fair to the company?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "What actually produces the light in an LED?",
+          "options": [
+            {
+              "text": "An electron dropping into a hole in the active layer",
+              "correct": true,
+              "why": "Right. The energy released when they recombine leaves as a photon."
+            },
+            {
+              "text": "A filament heated until it glows",
+              "correct": false,
+              "why": "That's an incandescent bulb, which loses most of its energy as heat."
+            },
+            {
+              "text": "Gas inside a tube hit by an electric discharge",
+              "correct": false,
+              "why": "That's closer to how fluorescent lamps work."
+            },
+            {
+              "text": "A coating that glows with no power at all",
+              "correct": false,
+              "why": "A phosphor coating needs light from the LED to glow; it can't make light on its own."
+            }
+          ]
+        },
+        {
+          "q": "Say a bulb at 16 lumens per watt makes 800 lumens. An LED at 100 lumens per watt makes the same 800 lumens. How many watts does each use?",
+          "options": [
+            {
+              "text": "50 W for the bulb, 8 W for the LED",
+              "correct": true,
+              "why": "Right: 800 ÷ 16 = 50 and 800 ÷ 100 = 8."
+            },
+            {
+              "text": "16 W for the bulb, 100 W for the LED",
+              "correct": false,
+              "why": "Those are the lumens-per-watt ratings, not the watts used. Divide 800 by each rating."
+            },
+            {
+              "text": "50 W for the bulb, 80 W for the LED",
+              "correct": false,
+              "why": "Check the LED: 800 ÷ 100 is 8, not 80."
+            },
+            {
+              "text": "12.8 W for the bulb, 8 W for the LED",
+              "correct": false,
+              "why": "12.8 comes from multiplying 0.016 by 800. Divide 800 by 16 instead."
+            }
+          ]
+        },
+        {
+          "q": "Why was the blue LED the key to LED lighting?",
+          "options": [
+            {
+              "text": "Without blue, LEDs couldn't make white light",
+              "correct": true,
+              "why": "Yes. White needs blue, either mixed with red and green or shining on a phosphor."
+            },
+            {
+              "text": "Blue LEDs were the first LEDs ever made",
+              "correct": false,
+              "why": "Red LEDs came decades earlier, at the end of the 1950s."
+            },
+            {
+              "text": "Blue LEDs don't need a semiconductor",
+              "correct": false,
+              "why": "They do: gallium nitride is a semiconductor."
+            },
+            {
+              "text": "Blue light makes less heat than any other color",
+              "correct": false,
+              "why": "That isn't the reason. The point was making white light possible."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "An LED makes light when…",
+        "Blue was the hard color because…",
+        "Nakamura's story shows…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "oCEKMEeZXug",
+    "title": "How Modern Light Bulbs Work",
+    "channel": "minutephysics",
+    "duration_sec": 143,
+    "why": "A quick 2-minute tour of how regular, halogen, fluorescent and LED lights each turn electricity into light, ending with an LED's two layers."
+  },
+  "sources": [
+    {
+      "title": "The Nobel Prize in Physics 2014 - Popular information: Blue LEDs - Filling the world with new light",
+      "publisher": "NobelPrize.org (Royal Swedish Academy of Sciences)",
+      "url": "https://www.nobelprize.org/prizes/physics/2014/popular-information/",
+      "supports": "LED structure (n-type, p-type, active layer, electrons and holes recombine into photons; wavelength depends on the semiconductor); blue is short-wave and high-energy; red LED end of 1950s in watches and calculators; red+green+blue for white; GaN crystal growth and p-type problems; Nakamura chose GaN over zinc selenide; Akasaki and Ph.D. student Amano grew high-quality GaN on sapphire in 1986; electron microscope p-type discovery; Nakamura's low-temperature first layer, hydrogen explanation and heating in 1992; white light by phosphor or RGB; blue laser stores four times more than infrared, leading to Blu-ray; 300 vs 16 vs ~70 lm/W; one fourth of electricity for lighting; 100,000 vs 1,000 hours; 2014 Nobel Prize."
+    },
+    {
+      "title": "Shuji Nakamura",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shuji_Nakamura",
+      "supports": "Nakamura joined Nichia (Tokushima) in 1979; the company's new president ordered him to stop GaN work and he continued; blue LED products were 60% of Nichia's ¥80 billion sales by 2001; his claim of ¥20,000 (about $180) for the 404 patent; Nichia's ¥62 million over 11 years; 2001 lawsuit, ¥20 billion court award (ten times the ¥2 billion he sought), appeal and 2005 settlement for ¥840 million, the largest payment by a Japanese company to an employee for an invention."
+    },
+    {
+      "title": "Light-emitting diode",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Light-emitting_diode",
+      "supports": "The phosphor method is simpler and cheaper than an RGB system needing control circuits, and most high-intensity white LEDs on the market use phosphor conversion."
+    }
+  ]
+}

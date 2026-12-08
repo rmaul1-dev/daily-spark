@@ -1,0 +1,218 @@
+{
+  "id": "tech-leds-adult",
+  "topic": "tech",
+  "subject": "leds",
+  "level": "adult",
+  "title": "The Blue LED: Physics, Bets and Payoffs",
+  "emoji": "💡",
+  "summary": "Why blue stalled LED lighting for three decades, how gallium nitride was tamed, and how to read the efficiency and lifetime numbers.",
+  "minutes": 8,
+  "date_added": "2026-12-08",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "Why is an LED fundamentally more efficient than an incandescent bulb?",
+      "answer": "It converts electricity directly into photons as electrons and holes recombine; a filament lamp must heat a wire, and most of its input becomes heat."
+    },
+    {
+      "id": "k2",
+      "prompt": "Why did the bright blue LED take three decades, and what unlocked it?",
+      "answer": "Good GaN crystals were hard to grow and p-type GaN seemed impossible. A thin first layer fixed crystal growth; removing hydrogen (by electron beam, then heating) fixed p-type."
+    },
+    {
+      "id": "k3",
+      "prompt": "Why should LED efficiency and lifetime claims be read carefully?",
+      "answer": "Lab records exceed product efficacy, fixtures and drivers cut delivered light, and rated life usually means falling to 70% output, with electronics often failing first."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "📉",
+      "title": "Sixteen versus three hundred",
+      "text": "In 2014 the best LED turned one watt into just over 300 lumens of light; a regular incandescent bulb managed 16. Red and green LEDs had existed for decades, yet LED lighting waited on a bright blue diode that eluded industry and academia for thirty years. Part of the answer came from an engineer at a small Japanese chemical company, betting on a material others considered the less promising choice."
+    },
+    {
+      "type": "predict",
+      "mode": "estimate",
+      "question": "Roughly what share of the world's electricity goes to lighting?",
+      "estimate": {
+        "min": 0,
+        "max": 60,
+        "step": 1,
+        "unit": "%",
+        "answer": 25
+      },
+      "reveal": "About one fourth, per the Nobel committee. That is why a light source almost 19 times as efficient as an incandescent bulb (300 vs 16 lm/W) mattered so much.",
+      "reveal_after": 3
+    },
+    {
+      "type": "idea",
+      "emoji": "⚛️",
+      "title": "Light without the heat detour",
+      "text": "An LED is a stack of semiconductors: an n-type layer with surplus electrons and a p-type layer with surplus \"holes.\" Under voltage both are driven into an active layer, where they recombine and emit photons; the wavelength depends entirely on the material. Incandescent and halogen lamps heat a filament, and fluorescent lamps run a gas discharge. In those older sources most of the electricity becomes heat and only a small amount becomes light.",
+      "example": "Light from a semiconductor was first reported in 1907, and the red LED arrived at the end of the 1950s; the theory behind the effect came decades after the first observation."
+    },
+    {
+      "type": "idea",
+      "emoji": "🔬",
+      "title": "Taming gallium nitride",
+      "text": "Blue light is high-energy, and only some materials emit it. Gallium nitride (GaN) was a candidate, but no one could grow good crystals, and p-type GaN seemed virtually impossible; Nakamura chose it over zinc selenide, which others favored. In 1986 Akasaki and Amano grew high-quality GaN on aluminium nitride over sapphire, then found an electron beam activated p-type GaN, showing a bright blue diode in 1992. Nakamura used a thin low-temperature first layer, showed the beam drove out hydrogen, and in 1992 got p-type GaN by heating.",
+      "example": "The Nobel committee stresses method: they built their own equipment and ran thousands of experiments, most of which failed.",
+      "why": {
+        "q": "Why couldn't red and green LEDs alone transform general lighting?",
+        "a": "General lighting needs white light, and white requires blue: either mixed with red and green, or used to make a phosphor glow."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "📊",
+      "title": "Reading the efficiency numbers",
+      "text": "Lighting uses about a fourth of world electricity. The 300 lm/W figure was a 2014 record, against 16 for regular bulbs and close to 70 for fluorescents. The U.S. Department of Energy describes efficacies up to 150 lm/W or more in specialized cases, and long-term goals of 250–325 lm/W for warm-white LED packages. What you save also depends on the fixture, the power supply and optics. LEDs help there: with many conventional fixtures only 50%–60% of the light produced gets out.",
+      "example": "Say you swap a 60 W incandescent (60 × 16 = 960 lumens) for an LED at 100 lm/W: 960 ÷ 100 = 9.6 W, an 84% cut in power for the same light.",
+      "why": {
+        "q": "Why can a chip rating overstate what a lamp delivers?",
+        "a": "DOE notes electricity use depends on fixture design, power-supply efficiency and features that trade some efficiency for other benefits, not just the LED device."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "⏳",
+      "title": "Lifetime claims, read carefully",
+      "text": "The Nobel committee cites LEDs lasting up to 100,000 hours, versus 1,000 for incandescent bulbs and about 10,000 for fluorescent lamps. DOE uses a stricter yardstick: useful life usually ends when output falls to 70% of the original, typically 30,000–50,000 hours for good white LED products. Because the LEDs last so long, the electronics may fail first, or the color may drift beyond what's acceptable.",
+      "example": "Say a lamp runs 3 hours a day: 30,000 hours is 10,000 days, over 27 years."
+    },
+    {
+      "type": "idea",
+      "emoji": "💴",
+      "title": "Who captures the value?",
+      "text": "Nichia's sales rose from just over ¥20 billion in 1993 to ¥80 billion in 2001, 60% from blue LED products. Nakamura said he got ¥20,000 for his key patent; Nichia's president countered that promotions and bonuses totaled ¥62 million over 11 years. A court awarded Nakamura ¥20 billion; Nichia appealed, and in 2005 they settled for ¥840 million, the largest payment a Japanese company had made to an employee for an invention.",
+      "example": "Earlier, Nichia's new president had ordered Nakamura to suspend GaN work as too costly; he kept going on his own."
+    },
+    {
+      "type": "think",
+      "question": "Nichia carried the cost and risk, at one point tried to stop the project, and then built a business on it. How should the gains from an employee's breakthrough be split? Make the strongest case for the company, then for the inventor.",
+      "nudges": [
+        "Who would have absorbed the loss if GaN had been a dead end?",
+        "Would larger inventor rewards change which projects researchers attempt, or which firms hire them?",
+        "How do salaries, bonuses and patents already divide risk and reward?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "What made p-type gallium nitride so hard, and what fixed it?",
+          "options": [
+            {
+              "text": "Hydrogen blocked the p-type layer; an electron beam, and later simple heating, removed it",
+              "correct": true,
+              "why": "Right. Nakamura explained the hydrogen effect and replaced the beam with cheaper heating."
+            },
+            {
+              "text": "GaN cannot conduct electricity; adding zinc selenide fixed it",
+              "correct": false,
+              "why": "Zinc selenide was the rival material, not an additive. GaN is a semiconductor."
+            },
+            {
+              "text": "Sapphire contaminated the crystal; switching substrates fixed it",
+              "correct": false,
+              "why": "Sapphire was part of the fix: Akasaki and Amano grew good GaN on aluminium nitride over sapphire."
+            },
+            {
+              "text": "It needed cryogenic cooling to work",
+              "correct": false,
+              "why": "Nothing in the story involves cooling; the fix was removing hydrogen."
+            }
+          ]
+        },
+        {
+          "q": "A building swaps in LED fixtures whose chips are rated 150 lm/W, but the savings come in below what that rating implies. What is the most likely explanation?",
+          "options": [
+            {
+              "text": "Fixture design, power-supply efficiency and optics reduce delivered light per watt",
+              "correct": true,
+              "why": "Right. DOE stresses luminaire efficacy, not just the device, determines electricity use."
+            },
+            {
+              "text": "Lumens per watt only applies to colored LEDs",
+              "correct": false,
+              "why": "It applies to any light source, including white LEDs and incandescent bulbs."
+            },
+            {
+              "text": "LEDs typically burn out within the first year",
+              "correct": false,
+              "why": "Good LED products are expected to last tens of thousands of hours."
+            },
+            {
+              "text": "LEDs turn most of their electricity into heat, like filaments",
+              "correct": false,
+              "why": "That describes incandescent bulbs; LEDs convert electricity directly into light."
+            }
+          ]
+        },
+        {
+          "q": "A spec sheet says \"50,000-hour life.\" Under the measure DOE describes, what does that usually mean?",
+          "options": [
+            {
+              "text": "Hours until light output falls to 70% of the original",
+              "correct": true,
+              "why": "Right. That is the usual definition of useful life for LED products."
+            },
+            {
+              "text": "Hours until the LED stops emitting light completely",
+              "correct": false,
+              "why": "That is catastrophic failure, a different measure; often the electronics cause it."
+            },
+            {
+              "text": "A guarantee that the driver electronics will not fail first",
+              "correct": false,
+              "why": "DOE notes the reverse risk: the electronics may fail before the LEDs."
+            },
+            {
+              "text": "Hours of use at the 2014 record efficiency of 300 lm/W",
+              "correct": false,
+              "why": "Lifetime and efficacy are separate measures."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "LEDs beat filament bulbs because…",
+        "The blue LED took thirty years because…",
+        "When I read an LED box, I should remember…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "_DjHR4PWYOs",
+    "title": "Blue LEDs and the 2014 Nobel Prize in Physics - Sixty Symbols",
+    "channel": "Sixty Symbols",
+    "duration_sec": 338,
+    "why": "A physicist sketches band gaps, holes and doping, then explains the p-type gallium nitride problem and how each team solved it."
+  },
+  "sources": [
+    {
+      "title": "The Nobel Prize in Physics 2014 - Popular information: Blue LEDs - Filling the world with new light",
+      "publisher": "NobelPrize.org (Royal Swedish Academy of Sciences)",
+      "url": "https://www.nobelprize.org/prizes/physics/2014/popular-information/",
+      "supports": "LED structure and recombination; wavelength set by the material; older sources convert most electricity to heat; 1907 first report of semiconductor light; red LED at end of 1950s; blue is short-wave and high-energy; three-decade challenge; GaN crystal growth and p-type problems; Nakamura chose GaN over zinc selenide; Akasaki and Amano's 1986 GaN on aluminium nitride over sapphire, electron-microscope p-type discovery and 1992 bright blue diode; Nakamura began in 1988, low-temperature first layer, hydrogen explanation, heating in 1992; own equipment and thousands of experiments; 300 vs 16 vs ~70 lm/W; one fourth of electricity for lighting; 100,000 vs 1,000 vs 10,000 hours."
+    },
+    {
+      "title": "LED Basics",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/cmei/ssl/led-basics",
+      "supports": "LED efficacies up to 150 lm/W or more in specialized instances; DOE long-term goal of 250–325 lm/W for warm-white packages; electricity use depends on fixture design, power-supply efficiency and features; many conventional fixtures emit only 50%–60% of the light produced; useful life = hours until 70% output, typically 30,000–50,000 hours; incandescent ~1,000 hours; electronics may fail before the LEDs and color may shift."
+    },
+    {
+      "title": "Shuji Nakamura",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shuji_Nakamura",
+      "supports": "Nichia's new president ordered Nakamura to suspend GaN work as too costly and he continued; sales from just over ¥20 billion (1993) to ¥80 billion (2001), 60% blue LED products; his ¥20,000 claim and Nichia's ¥62 million over 11 years; ¥20 billion court award, appeal, 2005 settlement for ¥840 million, the largest payment ever by a Japanese company to an employee for an invention."
+    }
+  ]
+}

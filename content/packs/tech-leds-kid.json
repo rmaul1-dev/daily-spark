@@ -1,0 +1,242 @@
+{
+  "id": "tech-leds-kid",
+  "topic": "tech",
+  "subject": "leds",
+  "level": "kid",
+  "title": "The Light That Needed Blue",
+  "emoji": "💡",
+  "summary": "LED lights make light from tiny layers, not a hot wire. Making a blue one took scientists about 30 years.",
+  "minutes": 6,
+  "date_added": "2026-12-08",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "How does an LED make light?",
+      "answer": "Inside thin layers, electrons meet holes. Each time they meet, a bit of light comes out.",
+      "options": [
+        {
+          "text": "Electrons meet holes inside thin layers and give off light",
+          "correct": true
+        },
+        {
+          "text": "A thin wire gets so hot that it glows",
+          "correct": false
+        },
+        {
+          "text": "A gas inside glows when it gets cold",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "Why was a blue LED such a big deal?",
+      "answer": "Red and green LEDs were already around. With blue too, people could make white LED light.",
+      "options": [
+        {
+          "text": "With blue, people could finally make white LED light",
+          "correct": true
+        },
+        {
+          "text": "Blue was the very first LED color ever made",
+          "correct": false
+        },
+        {
+          "text": "Blue LEDs are the only ones that never break",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "Why does an LED use less electricity than an old bulb?",
+      "answer": "An old bulb turns most of its power into heat. An LED turns power right into light.",
+      "options": [
+        {
+          "text": "It turns power right into light instead of heat",
+          "correct": true
+        },
+        {
+          "text": "It makes lots of heat, and the heat glows",
+          "correct": false
+        },
+        {
+          "text": "It only turns on for half of the time",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🔦",
+      "title": "A secret inside white light",
+      "text": "Look at a white LED lamp. The light looks plain white. But in lots of LED lamps, the light starts out blue! Something inside turns it white. How does that trick work?"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "Red LEDs were made back in the 1950s. But for a long time, nobody could make a bright blue one. How long do you think scientists kept trying?",
+      "options": [
+        {
+          "text": "About 3 weeks"
+        },
+        {
+          "text": "About 3 years"
+        },
+        {
+          "text": "About 30 years",
+          "correct": true
+        }
+      ],
+      "reveal": "About 30 years! Blue light stayed a puzzle for three decades. Many labs tried and failed.",
+      "reveal_after": 3
+    },
+    {
+      "type": "idea",
+      "emoji": "🔥",
+      "title": "Old bulbs: a wire that glows",
+      "text": "An old light bulb sends power through a thin wire. The wire gets so hot that it glows. But most of the power turns into heat, not light. That is a lot of waste!",
+      "example": "Heat also wears out the wire. An old bulb lasts about 1,000 hours."
+    },
+    {
+      "type": "idea",
+      "emoji": "🥪",
+      "title": "An LED is a tiny sandwich",
+      "text": "An LED is made of thin layers. One layer has extra electrons. Another has holes, which are spots where an electron could go. When power pushes them together, they meet in the middle and make light!",
+      "example": "The stuff the layers are made of picks the color. Change the stuff, and you change the color.",
+      "why": {
+        "q": "Why does an LED waste less power than an old bulb?",
+        "a": "It turns power right into light. It does not have to heat up a wire first."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🔵",
+      "title": "The missing color",
+      "text": "Red LEDs came long before blue, at the end of the 1950s. They lit up watches and calculators. But to make white light, you need red, green and blue. Blue was super hard to make. A material called gallium nitride could do it, but no one could grow good crystals of it.",
+      "example": "Three scientists in Japan kept going. They built their own machines and did thousands of tests. Most failed! In the early 1990s, they made bright blue light. In 2014 they won the Nobel Prize in Physics."
+    },
+    {
+      "type": "idea",
+      "emoji": "⚪",
+      "title": "The white light trick",
+      "text": "There are two ways to make white light with LEDs. One way uses three LEDs: red, green and blue. Your eyes mix them into white. The other way shines blue light on a special coating. The coating glows red and green, and all the colors mix into white.",
+      "example": "That is the trick from the start! In lots of white LED lamps, blue light plus a coating makes white.",
+      "why": {
+        "q": "Why couldn't people make white LED light before the blue LED?",
+        "a": "White light needs blue. Red and green alone can't make white."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🌍",
+      "title": "Light for the whole world",
+      "text": "About one fourth of the world's electricity is used for lights. LEDs need much less power, so they save a lot. They can also last up to 100,000 hours. That is up to 100 times longer than an old bulb!",
+      "example": "In 2014, more than 1.5 billion people had no power lines at home. LED lamps need so little power that cheap solar power can run them."
+    },
+    {
+      "type": "think",
+      "question": "The scientists failed again and again for years before blue light worked. Why do you think they kept going? Have you ever kept trying at something hard?",
+      "nudges": [
+        "What might have helped them not give up?",
+        "What would we be missing if they had quit?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "What happens inside an LED to make light?",
+          "options": [
+            {
+              "text": "Electrons meet holes and give off light",
+              "correct": true,
+              "why": "Yes! When an electron meets a hole, a bit of light comes out."
+            },
+            {
+              "text": "A wire gets very hot and glows",
+              "correct": false,
+              "why": "That is how old bulbs work. LEDs don't need a hot wire."
+            },
+            {
+              "text": "Water inside turns into steam",
+              "correct": false,
+              "why": "There is no water inside. An LED is made of thin solid layers."
+            }
+          ]
+        },
+        {
+          "q": "Which LED color was the hardest to make?",
+          "options": [
+            {
+              "text": "Red",
+              "correct": false,
+              "why": "Red LEDs came long before blue ones, back in the 1950s."
+            },
+            {
+              "text": "Blue",
+              "correct": true,
+              "why": "Right! Blue took about 30 years of tries."
+            },
+            {
+              "text": "Green",
+              "correct": false,
+              "why": "Green LEDs were around long before bright blue ones."
+            }
+          ]
+        },
+        {
+          "q": "How can a blue LED make white light?",
+          "options": [
+            {
+              "text": "It shines on a coating that glows red and green",
+              "correct": true,
+              "why": "Yes! The colors mix, and our eyes see white."
+            },
+            {
+              "text": "It gets hotter and hotter until it turns white",
+              "correct": false,
+              "why": "Heat isn't the trick. The coating adds the other colors."
+            },
+            {
+              "text": "It blinks on and off very fast",
+              "correct": false,
+              "why": "Blinking doesn't change the color. Mixing colors does."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "An LED makes light when…",
+        "The blue LED was a big deal because…",
+        "LED lights help the world by…"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Nobel Prize in Physics 2014 - Popular information: Blue LEDs - Filling the world with new light",
+      "publisher": "NobelPrize.org (Royal Swedish Academy of Sciences)",
+      "url": "https://www.nobelprize.org/prizes/physics/2014/popular-information/",
+      "supports": "Old bulbs heat a wire filament and most electricity becomes heat; LED layers: n-type with extra electrons, p-type with holes, they meet in the active layer and make light; the material decides the color; red LED invented at the end of the 1950s, used in digital watches and calculators; red, green and blue are needed for white light; blue was a challenge for three decades and many labs failed; gallium nitride crystals were hard to grow; the scientists built their own equipment and did thousands of experiments, most failing; two ways to make white light (blue light on a phosphor that shines red and green, or red+green+blue LEDs mixed by the eye); about one fourth of world electricity is used for lighting; LEDs last up to 100,000 hours vs 1,000 for incandescent bulbs; more than 1.5 billion people lack grid power and LED lamps can run on cheap local solar power."
+    },
+    {
+      "title": "The 2014 Nobel Prize in Physics - Press release",
+      "publisher": "NobelPrize.org (Royal Swedish Academy of Sciences)",
+      "url": "https://www.nobelprize.org/prizes/physics/2014/press-release/",
+      "supports": "Akasaki, Amano and Nakamura won the 2014 Nobel Prize in Physics for efficient blue LEDs; they produced bright blue light beams in the early 1990s; the three worked in Japan (Nagoya University and Nichia Chemicals)."
+    },
+    {
+      "title": "Light-emitting diode",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Light-emitting_diode",
+      "supports": "The majority of high-intensity white LEDs on the market are made with phosphor light conversion (blue LED plus a phosphor coating)."
+    }
+  ]
+}
