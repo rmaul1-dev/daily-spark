@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "topics": [
   {
    "id": "history",
@@ -810,6 +810,17 @@
     "kid": "tech-leds-kid"
    },
    "dinner_question": "The blue LED took about 30 years of failed tries before it worked. What is something worth sticking with even when it keeps not working, and how do you decide when to keep going?"
+  },
+  {
+   "date": "2026-12-17",
+   "topic": "body",
+   "title": "Neurons: how nerve cells send messages",
+   "packs": {
+    "adult": "body-neurons-adult",
+    "teen": "body-neurons-teen",
+    "kid": "body-neurons-kid"
+   },
+   "dinner_question": "Your neurons send the same-size signal every time, and practice builds pathways between them. What is something you can do now without thinking that used to take all your focus, and what changed?"
   }
  ],
  "series": [
@@ -3782,6 +3793,45 @@
    "summary": "Why the kidneys run a counterintuitive dump-and-reclaim design, and how a diabetes drug class exploits it.",
    "minutes": 8,
    "date_added": "2026-12-01",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "body-neurons-kid",
+   "topic": "body",
+   "level": "kid",
+   "title": "Nerve Cells: Your Body's Messengers",
+   "emoji": "⚡",
+   "subject": "neurons",
+   "summary": "Meet neurons, the nerve cells that send messages all over your body, using electric sparks and tiny chemical jumps.",
+   "minutes": 6,
+   "date_added": "2026-12-09",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "body-neurons-teen",
+   "topic": "body",
+   "level": "teen",
+   "title": "Neurons: The All-or-Nothing Signal",
+   "emoji": "🧠",
+   "subject": "neurons",
+   "summary": "How nerve cells send electric spikes that are always the same size, pass messages with chemicals at synapses, and use myelin to go faster.",
+   "minutes": 7,
+   "date_added": "2026-12-09",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "body-neurons-adult",
+   "topic": "body",
+   "level": "adult",
+   "title": "Neurons: Digital Spikes, Chemical Handoffs",
+   "emoji": "⚡",
+   "subject": "neurons",
+   "summary": "How an all-or-none voltage spike carries every nerve message, why myelin buys speed and saves energy, and how synapses turn spikes back into chemistry.",
+   "minutes": 8,
+   "date_added": "2026-12-09",
    "cards": 10,
    "keys_count": 3
   },

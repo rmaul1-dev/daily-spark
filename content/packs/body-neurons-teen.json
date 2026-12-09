@@ -1,0 +1,222 @@
+{
+  "id": "body-neurons-teen",
+  "topic": "body",
+  "subject": "neurons",
+  "level": "teen",
+  "title": "Neurons: The All-or-Nothing Signal",
+  "emoji": "🧠",
+  "summary": "How nerve cells send electric spikes that are always the same size, pass messages with chemicals at synapses, and use myelin to go faster.",
+  "minutes": 7,
+  "date_added": "2026-12-09",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What is an action potential, and why is it called all-or-none?",
+      "answer": "It's a quick spike in voltage across a neuron's membrane, also called a nerve impulse. It fires fully at threshold or not at all; a stronger stimulus doesn't make a bigger spike."
+    },
+    {
+      "id": "k2",
+      "prompt": "How does a signal get across a synapse, the gap between two neurons?",
+      "answer": "The action potential makes the axon terminal release chemical messengers called neurotransmitters. They cross the gap and act on the next neuron, which may be pushed to fire or kept from firing."
+    },
+    {
+      "id": "k3",
+      "prompt": "How does myelin speed up a nerve signal?",
+      "answer": "Myelin insulates sections of the axon, so the signal seems to hop from one bare gap (a node of Ranvier) to the next. Myelination typically speeds signals up about tenfold."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🎛️",
+      "title": "One signal for everything",
+      "text": "Your neurons have only one kind of electric signal, and it's always about the same size. Yet those signals carry everything you feel and do, from \"a little cold in here\" to \"my hand is on a hot stove!\" How can one same-size signal say so many different things?"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "Nerve signals travel at different speeds in different nerves. What do you think is the fastest speed?",
+      "options": [
+        {
+          "text": "About 1 meter per second"
+        },
+        {
+          "text": "About 10 meters per second"
+        },
+        {
+          "text": "Over 100 meters per second",
+          "correct": true
+        },
+        {
+          "text": "The speed of light"
+        }
+      ],
+      "reveal": "Over 100 meters per second! Speeds range from about 1 m/s to over 100 m/s, and they depend a lot on the axon's diameter and whether it has myelin.",
+      "reveal_after": 4
+    },
+    {
+      "type": "idea",
+      "emoji": "🔋",
+      "title": "A charged-up cell",
+      "text": "A neuron is a cell with dendrites that receive messages, a cell body, and an axon that sends messages out. At rest, the inside of its membrane is more negative than the outside: about −70 millivolts (mV). There is more sodium outside the cell and more potassium inside. This difference is like a charged battery, ready to fire.",
+      "example": "The axon can be tiny or huge. The longest axon of a human motor neuron can be over a meter long, from the base of the spine to the toes."
+    },
+    {
+      "type": "idea",
+      "emoji": "⚡",
+      "title": "The spike: sodium in, potassium out",
+      "text": "If incoming signals push the voltage up to a threshold, about −55 mV, voltage-gated sodium channels open. Sodium ions rush in, and the inside shoots up to about +40 mV. Then the sodium channels close and potassium channels open. Potassium flows out, and the voltage drops back, even a bit below rest.",
+      "example": "In a typical neuron, the whole up-and-down spike takes about a thousandth of a second. Some neurons fire 10 to 100 times a second.",
+      "why": {
+        "q": "Why is the action potential called all-or-none?",
+        "a": "Below threshold, nothing fires. At threshold, every available sodium channel opens in a chain reaction, so the spike is always about the same size. A bigger stimulus doesn't make a bigger spike."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "📊",
+      "title": "Same size, different rate",
+      "text": "Because every spike is about the same size, a neuron can't send a \"bigger\" signal. Instead, it changes how often it fires. A weak stimulus tends to cause fewer spikes per second. A strong one causes more. Your brain reads the pattern of spikes, a bit like reading a code.",
+      "example": "Think of tapping a table. Soft tap, tap, tap means one thing. Fast tap-tap-tap-tap-tap means something stronger."
+    },
+    {
+      "type": "idea",
+      "emoji": "🚀",
+      "title": "Myelin: the fast lane",
+      "text": "Many axons are wrapped in myelin, a fatty insulating coating made by glial cells. There are bare gaps in the coating called nodes of Ranvier. The signal seems to hop from node to node, which is called saltatory conduction, from a Latin word for leaping. For axons bigger than about 1 micrometer, myelination typically speeds signals up about tenfold.",
+      "example": "Speeds range from about 1 m/s to over 100 m/s, and in general they rise with axon diameter. When diseases like multiple sclerosis damage myelin, signals slow down."
+    },
+    {
+      "type": "idea",
+      "emoji": "🧪",
+      "title": "The chemical handoff",
+      "text": "At the end of the axon, the signal reaches a synapse, a tiny gap to the next cell. The action potential opens calcium channels in the axon terminal. Calcium makes tiny sacs of neurotransmitters fuse with the membrane and release their chemicals. The chemicals cross the gap and act on the next neuron.",
+      "example": "Synapses can be excitatory, pushing the next neuron toward firing, or inhibitory, making it less likely to fire. So one neuron can turn another one up or down."
+    },
+    {
+      "type": "think",
+      "question": "Neurons send an all-or-none spike, a bit like a computer's 1s and 0s. Yet synapses can push the next neuron toward firing or hold it back. What are the advantages of this design? What might be the downsides?",
+      "nudges": [
+        "What happens to a signal that fades over distance, like a whisper down a long hallway?",
+        "How could changing the firing rate carry information?",
+        "How could synapses that turn signals up or down shape what a network does?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "A neuron gets a stimulus that pushes it to −60 mV. Its threshold is about −55 mV. What happens?",
+          "options": [
+            {
+              "text": "No action potential fires",
+              "correct": true,
+              "why": "Right. Below threshold, the neuron doesn't fire. It returns to rest."
+            },
+            {
+              "text": "A small action potential fires",
+              "correct": false,
+              "why": "Action potentials are all-or-none. There is no small version."
+            },
+            {
+              "text": "A full action potential fires, but slowly",
+              "correct": false,
+              "why": "It has to reach threshold first. At −60 mV it hasn't."
+            },
+            {
+              "text": "The neuron fires backward",
+              "correct": false,
+              "why": "Nothing fires at all until threshold is reached."
+            }
+          ]
+        },
+        {
+          "q": "What causes the rising part of an action potential?",
+          "options": [
+            {
+              "text": "Sodium ions rushing into the neuron",
+              "correct": true,
+              "why": "Yes. Positive sodium ions rush in and make the inside positive, up to about +40 mV."
+            },
+            {
+              "text": "Potassium ions rushing into the neuron",
+              "correct": false,
+              "why": "Potassium flows out later, which brings the voltage back down."
+            },
+            {
+              "text": "Neurotransmitters flowing down the axon",
+              "correct": false,
+              "why": "Neurotransmitters work at synapses. The spike itself is made by ions crossing the membrane."
+            },
+            {
+              "text": "Myelin releasing stored electricity",
+              "correct": false,
+              "why": "Myelin is insulation. It speeds the signal but doesn't make it."
+            }
+          ]
+        },
+        {
+          "q": "Why do myelinated axons usually carry signals faster?",
+          "options": [
+            {
+              "text": "The signal hops from one node of Ranvier to the next",
+              "correct": true,
+              "why": "Right. That's saltatory conduction, and myelination typically speeds signals up about tenfold."
+            },
+            {
+              "text": "Myelin makes each spike bigger",
+              "correct": false,
+              "why": "Spikes stay about the same size. Myelin changes how fast they travel."
+            },
+            {
+              "text": "Myelin removes all the nodes",
+              "correct": false,
+              "why": "The nodes are the bare gaps the signal hops between."
+            },
+            {
+              "text": "Myelin turns electric signals into chemical ones",
+              "correct": false,
+              "why": "That switch happens at synapses, not in the myelin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "An action potential is…",
+        "It's called all-or-none because…",
+        "Myelin speeds things up by…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "n0Zc01e1Frw",
+    "title": "What are Nerve Cells, Neurons & Synapses? | Physiology | Biology | FuseSchool",
+    "channel": "FuseSchool - Global Education",
+    "duration_sec": 207,
+    "why": "A 3-minute animated tour of sensory, relay and motor neurons, axon insulation, and how neurotransmitters cross a synapse."
+  },
+  "sources": [
+    {
+      "title": "Action potential",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Action_potential",
+      "supports": "Action potential = nerve impulse; resting potential around −70 mV, threshold around −55 mV; sodium channels open at threshold and sodium enters (rising phase), peak about +40 mV, potassium channels open and potassium leaves (falling phase), overshoot below rest; entire process about a thousandth of a second; neurons fire up to 10–100 per second; all-or-none: larger currents do not create larger action potentials; mean conduction velocity 1 m/s to over 100 m/s, increasing with axon diameter; myelination typically increases velocity tenfold (axons above ~1 µm); nodes of Ranvier and saltatory conduction (Latin for leaping); multiple sclerosis breakdown of myelin impairs coordinated movement; absolute refractory period keeps the signal going one way; all-or-none signal that does not decay with distance has similar advantages to digital electronics."
+    },
+    {
+      "title": "Neuron",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Neuron",
+      "supports": "Dendrites receive signals, axon sends signals out; longest axon of a human motor neuron over a meter, base of spine to toes; myelin formed by glial cells (oligodendrocytes in CNS, Schwann cells in PNS); at axon terminal, action potential opens voltage-gated calcium channels, calcium makes synaptic vesicles release neurotransmitter into the synaptic cleft, which diffuses across and activates receptors on the postsynaptic neuron; synapses can be excitatory or inhibitory."
+    },
+    {
+      "title": "Brain Basics: The Life and Death of a Neuron",
+      "publisher": "NINDS (National Institutes of Health)",
+      "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-life-and-death-neuron",
+      "supports": "Neurons use electrical and chemical signals; neurons communicate by sending chemicals called neurotransmitters across a tiny space called a synapse; a neuron has a cell body, an axon and dendrites."
+    }
+  ]
+}

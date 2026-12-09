@@ -1,0 +1,214 @@
+{
+  "id": "body-neurons-adult",
+  "topic": "body",
+  "subject": "neurons",
+  "level": "adult",
+  "title": "Neurons: Digital Spikes, Chemical Handoffs",
+  "emoji": "⚡",
+  "summary": "How an all-or-none voltage spike carries every nerve message, why myelin buys speed and saves energy, and how synapses turn spikes back into chemistry.",
+  "minutes": 8,
+  "date_added": "2026-12-09",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "Why is the action potential described as an all-or-none, digital-like signal?",
+      "answer": "Below threshold nothing fires; at threshold (~−55 mV) a sodium-driven chain reaction makes a stereotyped spike to about +40 mV. It doesn't decay with distance; strength is carried by firing rate."
+    },
+    {
+      "id": "k2",
+      "prompt": "What two advantages does myelin give an axon?",
+      "answer": "Speed and energy efficiency. The signal hops between nodes of Ranvier (saltatory conduction), typically about tenfold faster, and ions leak only at the nodes, so less energy is spent restoring them."
+    },
+    {
+      "id": "k3",
+      "prompt": "How does an electrical spike become a chemical message at a synapse?",
+      "answer": "The spike opens voltage-gated calcium channels in the axon terminal. Calcium makes vesicles release neurotransmitter into the synaptic cleft, where it excites or inhibits the next cell."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "💡",
+      "title": "One buzz for everything",
+      "text": "Every thought, sensation and voluntary movement runs on nerve impulses that are essentially identical: same shape, same size. A neuron can't send a bigger spike to say \"urgent.\" It can only change how often it fires, and which pathways carry the signal. That design looks limiting. It's actually what lets signals cross long stretches of axon without fading."
+    },
+    {
+      "type": "predict",
+      "mode": "estimate",
+      "question": "Roughly what share of the body's metabolic energy does the human nervous system use?",
+      "estimate": {
+        "min": 0,
+        "max": 50,
+        "step": 1,
+        "unit": "%",
+        "answer": 20
+      },
+      "reveal": "About 20%. That's one reason myelin matters: by confining ion leaks to the nodes of Ranvier, it saves metabolic energy.",
+      "reveal_after": 4
+    },
+    {
+      "type": "idea",
+      "emoji": "🔋",
+      "title": "A membrane held out of balance",
+      "text": "A resting neuron keeps its interior at about −70 mV relative to the outside. Pumps and channels maintain more sodium outside and more potassium inside. The lipid membrane itself is an insulator, so ions can only cross through protein channels. Separating the charges stores potential energy, like a charged battery waiting for a trigger.",
+      "example": "The most excitable spot is usually the axonal initial segment, just after the axon hillock where the axon leaves the cell body. That's where spikes typically start."
+    },
+    {
+      "type": "idea",
+      "emoji": "⚡",
+      "title": "Threshold and the sodium chain reaction",
+      "text": "Synaptic inputs nudge the voltage up or down. When it reaches threshold, about −55 mV, voltage-gated sodium channels open. Sodium rushes in, making the inside more positive, which opens more sodium channels. The process runs explosively until the spike peaks near +40 mV. Then sodium channels inactivate, potassium channels open, potassium flows out, and the voltage falls back, briefly overshooting below rest.",
+      "example": "In most neurons the whole cycle takes about a millisecond, and many neurons fire 10–100 spikes per second. Hodgkin, Huxley and Eccles shared the 1963 Nobel Prize in Physiology or Medicine for discoveries about the ionic mechanisms of excitation and inhibition in the nerve cell membrane.",
+      "why": {
+        "q": "Why doesn't a stronger stimulus produce a bigger spike?",
+        "a": "Once threshold is crossed, the positive feedback among sodium channels runs to completion. The spike's size and shape are set by the membrane's own channels, not by the stimulus."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "➡️",
+      "title": "Propagation, one way only",
+      "text": "Current flowing in at the spiking patch spreads along the axon and depolarizes neighboring membrane, triggering the next spike. Current spreads both ways, but the patch that just fired is in its refractory period: its sodium channels are inactivated. So in normal conduction the impulse moves only forward, toward the axon terminals.",
+      "example": "Because each patch triggers a full new spike, the signal doesn't shrink with distance, an advantage the action potential shares with digital electronics."
+    },
+    {
+      "type": "idea",
+      "emoji": "🚀",
+      "title": "Myelin: speed and savings",
+      "text": "Many axons are wrapped in myelin, made by oligodendrocytes in the brain and spinal cord and by Schwann cells in peripheral nerves. Myelin blocks ion flow along the covered stretches, leaving bare nodes of Ranvier. The signal appears to hop node to node: saltatory conduction. For axons above about 1 µm, myelination typically raises conduction speed about tenfold, and confining ion leaks to the nodes saves metabolic energy.",
+      "example": "A myelinated frog axon and the unmyelinated squid giant axon both conduct at about 25 m/s, but the frog axon is roughly 30 times smaller in diameter. Mean speeds across nerves run from about 1 m/s to over 100 m/s. In multiple sclerosis, myelin breaks down and conduction slows."
+    },
+    {
+      "type": "idea",
+      "emoji": "🧪",
+      "title": "The chemical handoff",
+      "text": "At the axon terminal, the arriving spike opens voltage-gated calcium channels. Calcium makes synaptic vesicles fuse with the membrane and release neurotransmitter into the synaptic cleft. The transmitter diffuses across and binds receptors on the next cell. Synapses can be excitatory or inhibitory; some neurons instead connect through electrical synapses, direct conductive junctions.",
+      "example": "A spike is stereotyped, but the synapse is adjustable: a synapse can be excitatory, pushing the next neuron toward firing, or inhibitory, holding it back."
+    },
+    {
+      "type": "think",
+      "question": "Nerves use a digital-like, all-or-none spike for long distances and an analog-like chemical handoff at synapses. What does each design do well, and where might a system built only one way fall short?",
+      "nudges": [
+        "What happens to an analog signal sent over a long, noisy wire?",
+        "Why might adjustable synapses be useful for learning?",
+        "Where in business or investing do you see a similar split between reliable transmission and flexible judgment?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "A sensory neuron is stimulated twice as strongly, but both stimuli are above threshold. What changes about its action potentials?",
+          "options": [
+            {
+              "text": "They come more often; each spike stays about the same size",
+              "correct": true,
+              "why": "Right. Spikes are all-or-none, and stimulus intensity is reflected in firing frequency."
+            },
+            {
+              "text": "Each spike is twice as tall",
+              "correct": false,
+              "why": "Larger currents don't create larger action potentials; the spike is stereotyped."
+            },
+            {
+              "text": "Each spike travels twice as fast",
+              "correct": false,
+              "why": "Conduction speed depends on axon diameter and myelin, not stimulus strength."
+            },
+            {
+              "text": "Nothing at all changes",
+              "correct": false,
+              "why": "The firing rate does change; stronger stimuli are correlated with more frequent spikes."
+            }
+          ]
+        },
+        {
+          "q": "Why does an action potential normally travel in only one direction along an axon?",
+          "options": [
+            {
+              "text": "The membrane just behind the spike is refractory and can't fire again yet",
+              "correct": true,
+              "why": "Yes. Its sodium channels are inactivated, so only the fresh membrane ahead responds."
+            },
+            {
+              "text": "Myelin acts as a one-way valve",
+              "correct": false,
+              "why": "Myelin insulates; direction comes from the refractory period."
+            },
+            {
+              "text": "Sodium ions can only flow toward the terminal",
+              "correct": false,
+              "why": "Currents spread both ways; only the unfired membrane ahead can respond."
+            },
+            {
+              "text": "The axon is physically narrower at one end",
+              "correct": false,
+              "why": "Axons usually keep a constant diameter; the refractory period sets direction."
+            }
+          ]
+        },
+        {
+          "q": "Two axons conduct at about 25 m/s: a myelinated frog axon and an unmyelinated squid giant axon. What does the comparison show?",
+          "options": [
+            {
+              "text": "Myelin lets a much thinner axon reach the same speed",
+              "correct": true,
+              "why": "Right. The frog axon is roughly 30 times smaller in diameter and still matches the squid's speed."
+            },
+            {
+              "text": "Myelin slows signals down",
+              "correct": false,
+              "why": "Myelination typically speeds conduction up, about tenfold for axons above ~1 µm."
+            },
+            {
+              "text": "Only axon diameter matters for speed",
+              "correct": false,
+              "why": "Diameter matters, but myelin lets a thin axon match a thick unmyelinated one."
+            },
+            {
+              "text": "Squid axons have thicker myelin",
+              "correct": false,
+              "why": "The squid giant axon in this comparison is unmyelinated."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "A nerve impulse is an all-or-none spike because…",
+        "Myelin helps because…",
+        "At a synapse, the electrical signal…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "OZG8M_ldA1M",
+    "title": "The Nervous System, Part 2 - Action! Potential!: Crash Course Anatomy & Physiology #9",
+    "channel": "CrashCourse",
+    "duration_sec": 703,
+    "why": "Hank Green builds the action potential from resting −70 mV through the all-or-nothing threshold to myelin and saltatory conduction, with a battery analogy."
+  },
+  "sources": [
+    {
+      "title": "Action potential",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Action_potential",
+      "supports": "Resting ≈ −70 mV, threshold ≈ −55 mV, peak ≈ +40 mV; voltage-gated sodium channels open and sodium enters explosively (positive feedback), then inactivate; potassium leaves for repolarization and afterhyperpolarization; lipid bilayer is an insulator, channel proteins pass ions; sodium and potassium are the principal ions, pumps maintain the ratio; axonal initial segment most excitable; ~1 ms, 10–100 spikes/s; all-or-none (amplitude set by membrane, not stimulus); frequency correlated with stimulus intensity; currents spread both ways but refractory membrane behind keeps one-way travel; myelin (oligodendrocytes in CNS, Schwann cells in PNS), nodes of Ranvier, saltatory conduction; tenfold speed-up above ~1 µm; 1 to >100 m/s; frog myelinated vs squid giant axon ~25 m/s, frog ~30-fold smaller diameter; energy savings, nervous system ~20% of body metabolic energy; multiple sclerosis; Hodgkin, Huxley and Eccles 1963 Nobel, squid giant axons; all-or-none non-decaying signal similar to digital electronics."
+    },
+    {
+      "title": "Neuron",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Neuron",
+      "supports": "Myelin formed by oligodendrocytes in the CNS and Schwann cells in the PNS; calcium entry at axon terminal triggers vesicle release of neurotransmitter into synaptic cleft, binding postsynaptic receptors; synapses excitatory or inhibitory; electrical synapses are direct conductive junctions; axon maintains a constant diameter."
+    },
+    {
+      "title": "The Nobel Prize in Physiology or Medicine 1963 - Summary",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/medicine/1963/summary/",
+      "supports": "The 1963 Nobel Prize in Physiology or Medicine was awarded jointly to Eccles, Hodgkin and Huxley \"for their discoveries concerning the ionic mechanisms involved in excitation and inhibition in the peripheral and central portions of the nerve cell membrane.\""
+    }
+  ]
+}

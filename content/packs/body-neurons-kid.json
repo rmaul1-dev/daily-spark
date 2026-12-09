@@ -1,0 +1,243 @@
+{
+  "id": "body-neurons-kid",
+  "topic": "body",
+  "subject": "neurons",
+  "level": "kid",
+  "title": "Nerve Cells: Your Body's Messengers",
+  "emoji": "⚡",
+  "summary": "Meet neurons, the nerve cells that send messages all over your body, using electric sparks and tiny chemical jumps.",
+  "minutes": 6,
+  "date_added": "2026-12-09",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What are the three main parts of a neuron?",
+      "answer": "A cell body, an axon that sends messages out, and dendrites that receive messages.",
+      "options": [
+        {
+          "text": "A cell body, an axon and dendrites",
+          "correct": true
+        },
+        {
+          "text": "An axon, a synapse and a coating of myelin"
+        },
+        {
+          "text": "A cell body, a nucleus and a coating of myelin"
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "How does a message get from one neuron to the next?",
+      "answer": "At a tiny gap called a synapse, the first neuron sends chemicals called neurotransmitters to the next neuron.",
+      "options": [
+        {
+          "text": "Chemicals cross a tiny gap called a synapse",
+          "correct": true
+        },
+        {
+          "text": "The two neurons are glued together, so the message flows straight through"
+        },
+        {
+          "text": "A drop of blood carries the message between them"
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "What does the myelin coating around some axons do?",
+      "answer": "It speeds up the electrical signal as it travels along the axon.",
+      "options": [
+        {
+          "text": "It helps the signal travel faster",
+          "correct": true
+        },
+        {
+          "text": "It stops the signal from moving"
+        },
+        {
+          "text": "It changes the signal into a sound"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "👆",
+      "title": "Tap your toe",
+      "text": "Tap your toe on the floor. Your brain just sent a message all the way down to your foot. Right now, messages are racing through your body. They let you move, talk, feel and think. How do they travel so fast?"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "The neurons that move your toes have a long tail called an axon. How long can one of those axons be?",
+      "options": [
+        {
+          "text": "About as long as a grain of rice"
+        },
+        {
+          "text": "About as long as a pencil"
+        },
+        {
+          "text": "Over a meter long, from the bottom of your spine to your toes",
+          "correct": true
+        }
+      ],
+      "reveal": "Over a meter long! One axon can reach from the bottom of your spine all the way to your toes.",
+      "reveal_after": 1
+    },
+    {
+      "type": "idea",
+      "emoji": "🌳",
+      "title": "Meet the neuron",
+      "text": "Neurons are nerve cells. They send messages all over your body. A neuron has three main parts. The cell body is in the middle. Dendrites look like tree branches and receive messages. The axon looks like a long tail and sends messages out. Some axons are very long, over a meter!",
+      "example": "Your brain has billions of neurons."
+    },
+    {
+      "type": "idea",
+      "emoji": "⚡",
+      "title": "A spark down the tail",
+      "text": "When a neuron sends a message, a tiny electric signal travels down its axon. Many axons have a coating called myelin. Myelin helps the signal move faster. Special cells make this coating.",
+      "example": "Think of a long hallway. The signal runs from one end to the other, and myelin helps it zip along.",
+      "why": {
+        "q": "Why would it help to have a faster signal?",
+        "a": "A faster signal gets to where it is going sooner, so your body can react quickly."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🌉",
+      "title": "The tiny gap",
+      "text": "Neurons pass messages to each other across a tiny gap called a synapse. At the end of its axon, a neuron sends out chemicals called neurotransmitters. They cross the gap and reach the next neuron.",
+      "example": "It's like tossing a ball across a small stream. The ball is the chemical message, and the stream is the synapse.",
+      "why": {
+        "q": "Why does a neuron need chemicals if its message is electric?",
+        "a": "The electric signal travels along one neuron. At the gap, chemicals carry the message across to the next neuron."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🔁",
+      "title": "Three kinds of messengers",
+      "text": "There are three kinds of neurons. Sensory neurons carry information from your eyes, ears and skin to your brain. Motor neurons carry messages from your brain to your muscles, so you can walk and talk. Interneurons connect sensory and motor neurons.",
+      "example": "You touch a soccer ball. Sensory neurons tell your brain you felt it. Motor neurons tell your foot to kick it."
+    },
+    {
+      "type": "idea",
+      "emoji": "🚲",
+      "title": "Practice makes pathways",
+      "text": "As you learn, messages travel from one neuron to another over and over. This builds connections, called pathways, in your brain. That's why something hard at first can become easy later.",
+      "example": "When someone first learns to drive, it takes a lot of focus. Later, it feels natural. The pathway became strong."
+    },
+    {
+      "type": "think",
+      "question": "Your neurons send messages that let you breathe, walk, talk and think. Which job of your neurons do you think is the most amazing? Why?",
+      "nudges": [
+        "Which jobs happen without you thinking about them?",
+        "What would be hard if messages moved slowly?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Which part of a neuron sends messages out?",
+          "options": [
+            {
+              "text": "The axon",
+              "correct": true,
+              "why": "Yes! The axon is like a long tail that sends messages out."
+            },
+            {
+              "text": "The dendrites",
+              "correct": false,
+              "why": "Dendrites receive messages. The axon sends them out."
+            },
+            {
+              "text": "The myelin",
+              "correct": false,
+              "why": "Myelin is a coating that helps signals go faster."
+            }
+          ]
+        },
+        {
+          "q": "What is a synapse?",
+          "options": [
+            {
+              "text": "A tiny gap between two neurons",
+              "correct": true,
+              "why": "Right! Chemicals called neurotransmitters cross that gap."
+            },
+            {
+              "text": "A coating around the axon",
+              "correct": false,
+              "why": "That coating is myelin. A synapse is the tiny gap."
+            },
+            {
+              "text": "The middle part of a neuron",
+              "correct": false,
+              "why": "That's the cell body. A synapse is between neurons."
+            }
+          ]
+        },
+        {
+          "q": "Which neurons carry messages from your brain to your muscles?",
+          "options": [
+            {
+              "text": "Motor neurons",
+              "correct": true,
+              "why": "Yes! Motor neurons tell your muscles to move."
+            },
+            {
+              "text": "Sensory neurons",
+              "correct": false,
+              "why": "Sensory neurons carry information from your senses to your brain."
+            },
+            {
+              "text": "Interneurons",
+              "correct": false,
+              "why": "Close! Interneurons connect sensory and motor neurons. Motor neurons carry messages to muscles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "A neuron is a nerve cell with…",
+        "The message travels down the axon as…",
+        "At a synapse, the message crosses using…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "uU_4uA6-zcE",
+    "title": "How do nerves work? - Elliot Krane",
+    "channel": "TED-Ed",
+    "duration_sec": 299,
+    "why": "Animated story of how touch, like a spider or a hot pan, turns into an electric nerve signal, and how chemicals pass it on at the synapse."
+  },
+  "sources": [
+    {
+      "title": "Brain Basics: The Life and Death of a Neuron",
+      "publisher": "NINDS (National Institutes of Health)",
+      "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-life-and-death-neuron",
+      "supports": "Neurons are nerve cells that send messages all over the body for breathing, talking, eating, walking and thinking; a neuron has three basic parts: cell body, axon (long tail that sends messages from the cell) and dendrites (tree-like branches that receive messages); neurons communicate by sending chemicals called neurotransmitters across a tiny space called a synapse; three kinds: sensory neurons (from sense organs to the brain), motor neurons (control voluntary muscle activity such as walking and talking, from the brain to muscles), and interneurons (connections between them)."
+    },
+    {
+      "title": "Neuron",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Neuron",
+      "supports": "The longest axon of a human motor neuron can be over a meter long, reaching from the base of the spine to the toes; many neurons have insulating sheaths of myelin around their axons, formed by glial cells, and the sheath enables action potentials to travel faster than in unmyelinated axons of the same diameter; axon terminals release neurotransmitters into a gap (synaptic cleft) between the terminals and the dendrites of the next neuron."
+    },
+    {
+      "title": "All About the Brain & Nervous System",
+      "publisher": "Nemours KidsHealth",
+      "url": "https://kidshealth.org/en/parents/nervous-system.html",
+      "supports": "The brain has billions of neurons; as you grow and learn, messages travel from one neuron to another over and over, creating connections or pathways, which is why driving takes much concentration at first but later is second nature."
+    }
+  ]
+}
