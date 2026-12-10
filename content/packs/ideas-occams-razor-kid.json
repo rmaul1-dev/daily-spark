@@ -1,0 +1,229 @@
+{
+  "id": "ideas-occams-razor-kid",
+  "topic": "ideas",
+  "subject": "occams-razor",
+  "level": "kid",
+  "title": "The Simplest-Answer Rule",
+  "emoji": "🪒",
+  "summary": "Occam's razor: when two ideas fit the clues, try the one with fewer extra guesses first.",
+  "minutes": 6,
+  "date_added": "2026-12-10",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What does Occam's razor tell you to do?",
+      "answer": "When two ideas fit the clues equally well, pick the one that needs fewer extra guesses.",
+      "options": [
+        {
+          "text": "Pick the idea that needs fewer extra guesses",
+          "correct": true
+        },
+        {
+          "text": "Pick the idea that sounds most exciting"
+        },
+        {
+          "text": "Pick the idea with the most details"
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "Why is it called a razor?",
+      "answer": "It shaves away extra guesses that an idea does not need.",
+      "options": [
+        {
+          "text": "It shaves away guesses you don't need",
+          "correct": true
+        },
+        {
+          "text": "Ockham made a new kind of razor"
+        },
+        {
+          "text": "Scientists used it as a cutting tool"
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "Is the simplest answer always right?",
+      "answer": "No. It is a good place to start, but new clues can show that a less simple answer is true.",
+      "options": [
+        {
+          "text": "No. New clues can show a less simple answer is true",
+          "correct": true
+        },
+        {
+          "text": "Yes. The simplest answer is always right"
+        },
+        {
+          "text": "Yes, if a grown-up agrees with it"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🍪",
+      "title": "The case of the missing cookie",
+      "text": "You left a cookie on the table. Now it is gone, and your sister has crumbs on her shirt. Maybe she ate it. Or maybe a raccoon sneaked in, ate it, and dropped crumbs on her. Which one would you bet on?"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "People have used the idea \"pick the simpler answer\" for a long time. How old do you think the idea is?",
+      "options": [
+        {
+          "text": "About 50 years old"
+        },
+        {
+          "text": "About 300 years old"
+        },
+        {
+          "text": "More than 2,000 years old",
+          "correct": true
+        }
+      ],
+      "reveal": "More than 2,000 years! Aristotle, a thinker in ancient Greece, wrote about it long before Ockham was born.",
+      "reveal_after": 2
+    },
+    {
+      "type": "idea",
+      "emoji": "🪒",
+      "title": "Shave off extra guesses",
+      "text": "Occam's razor is a rule for thinking. When two ideas fit the clues equally well, pick the one that needs fewer extra guesses. It is called a razor because it shaves away guesses you don't need.",
+      "example": "The raccoon idea needs lots of extra guesses. A raccoon got in, nobody saw it, and it dropped crumbs on your sister. The sister idea needs just one guess: she ate it.",
+      "why": {
+        "q": "Why do extra guesses make an idea less likely?",
+        "a": "Every guess you add is one more thing that could be wrong. An idea with fewer guesses has fewer ways to be wrong."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "📜",
+      "title": "Who was Ockham?",
+      "text": "William of Ockham was a friar, a kind of religious brother, from England. He lived about 700 years ago. He used the simple-answer rule a lot, so it got his name. But the idea is much older. Aristotle wrote about it in ancient Greece.",
+      "example": "Fun fact: the name \"Occam's razor\" did not show up until hundreds of years after Ockham died."
+    },
+    {
+      "type": "idea",
+      "emoji": "🐴",
+      "title": "Think horses, not zebras",
+      "text": "Doctors have a saying: \"When you hear hoofbeats, think of horses not zebras.\" It means a common cause is more likely than a rare one. So a doctor should not jump to a rare illness when a common one is more likely.",
+      "example": "Say your bike tire is flat. A tiny hole is a common cause. A spy sneaking in to let the air out is not. So you check for a hole first."
+    },
+    {
+      "type": "idea",
+      "emoji": "⚛️",
+      "title": "Simple is not always right",
+      "text": "The simplest idea is a place to start, not the final answer. Long ago, some scientists did not believe in atoms. Atoms were too tiny to see, so the idea seemed like too much. Then Albert Einstein's work helped show that atoms are real.",
+      "why": {
+        "q": "So why use the rule at all?",
+        "a": "It tells you which idea to try first. If new clues don't fit, you move on to a less simple idea."
+      }
+    },
+    {
+      "type": "think",
+      "question": "Think of a mystery at home or school, like a lost shoe. What is the simplest answer? What clue would make you change your mind?",
+      "nudges": [
+        "List two or three ideas. How many extra guesses does each one need?",
+        "What could you check to find out?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Two ideas fit the clues equally well. Which one does Occam's razor say to pick?",
+          "options": [
+            {
+              "text": "The one that needs fewer extra guesses",
+              "correct": true,
+              "why": "Yes! Fewer guesses means fewer ways to be wrong."
+            },
+            {
+              "text": "The one with the most exciting story",
+              "correct": false,
+              "why": "Not quite. A fun story can still need lots of extra guesses."
+            },
+            {
+              "text": "The one with the most details",
+              "correct": false,
+              "why": "Not quite. More details often means more guesses."
+            }
+          ]
+        },
+        {
+          "q": "Who is the rule named after?",
+          "options": [
+            {
+              "text": "William of Ockham, a friar from England",
+              "correct": true,
+              "why": "Right! He used the rule a lot, so it got his name."
+            },
+            {
+              "text": "Aristotle, from ancient Greece",
+              "correct": false,
+              "why": "Close! Aristotle wrote about the idea first, but the rule is named after Ockham."
+            },
+            {
+              "text": "Albert Einstein",
+              "correct": false,
+              "why": "Not quite. Einstein's work helped show atoms are real."
+            }
+          ]
+        },
+        {
+          "q": "What does \"think horses, not zebras\" mean?",
+          "options": [
+            {
+              "text": "A common cause is more likely than a rare one",
+              "correct": true,
+              "why": "Yes! So doctors think of common causes first."
+            },
+            {
+              "text": "Zebras are never real",
+              "correct": false,
+              "why": "Not quite. Zebras are real. The saying is about which cause is more likely."
+            },
+            {
+              "text": "Horses are faster than zebras",
+              "correct": false,
+              "why": "Not quite. The saying is about causes, not speed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Occam's razor says…",
+        "It is called a razor because…",
+        "But the simplest answer is not always right, because…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "skcCu4RUkAg",
+    "title": "What is Ockham's Razor? - Gentleman Thinker",
+    "channel": "Philosophy Tube",
+    "duration_sec": 74,
+    "why": "A funny 74-second clip: if gravity explains falling, we don't need invisible extra helpers. Its Latin saying was written down after Ockham's time."
+  },
+  "sources": [
+    {
+      "title": "Occam's razor",
+      "publisher": "Wikipedia (encyclopedia article with cited research)",
+      "url": "https://en.wikipedia.org/wiki/Occam%27s_razor",
+      "supports": "Occam's razor: when explanations fit equally well, prefer the one with the fewest assumptions; 'razor' means shaving away unnecessary assumptions. William of Ockham (c. 1287–1347) was an English Franciscan friar; he did not invent the principle, but it became tied to him because he used it so often. The phrase 'Occam's razor' did not appear until a few centuries after his death; Aristotle (384–322 BC) wrote about preferring fewer hypotheses. Every assumption adds a chance of error. Woodward's dictum 'When you hear hoofbeats, think of horses not zebras': reject an exotic diagnosis when a commonplace one is more likely. Some scientists (Mach and others) rejected atoms until Einstein's work on Brownian motion; simplest explanations can be ruled out by new data. The famous Latin wording comes from John Punch (1639)."
+    },
+    {
+      "title": "William of Ockham",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/ockham/",
+      "supports": "William of Ockham lived c. 1287–1347, was born in England, and was a Franciscan; the principle known as Ockham's Razor is named after him."
+    }
+  ]
+}

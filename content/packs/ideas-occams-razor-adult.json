@@ -1,0 +1,222 @@
+{
+  "id": "ideas-occams-razor-adult",
+  "topic": "ideas",
+  "subject": "occams-razor",
+  "level": "adult",
+  "title": "Occam's Razor: What Simplicity Buys, and What It Costs",
+  "emoji": "🪒",
+  "summary": "Where the razor came from, parsimony vs. elegance, why fewer assumptions often predict better, and its record of misfires.",
+  "minutes": 8,
+  "date_added": "2026-12-10",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "When does Occam's razor apply, and what doesn't it do?",
+      "answer": "Only among hypotheses with equal explanatory power. It guides model-building; it doesn't arbitrate between hypotheses that predict different things."
+    },
+    {
+      "id": "k2",
+      "prompt": "Why can a simpler model outpredict a complex one that fits the past better?",
+      "answer": "Extra parameters fit noise as well as signal (overfitting), and every assumption that adds no accuracy only adds a way to be wrong."
+    },
+    {
+      "id": "k3",
+      "prompt": "How do parsimony and elegance differ, and why can they conflict?",
+      "answer": "Parsimony counts the entities posited; elegance, the number and complexity of hypotheses. Positing Neptune added an entity but kept the laws simple."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "📉",
+      "title": "A rule with a mixed record",
+      "text": "A review of 32 papers comparing simple and complex economic forecasting methods found none showing that complexity improved accuracy; in the 25 that measured it, complexity raised errors 27% on average. Yet appeals to simplicity were also used against meteorites, continental drift and reverse transcriptase, all real. Same principle, opposite verdicts."
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "\"Entities must not be multiplied beyond necessity\" is the classic statement of Ockham's razor. Who actually wrote that wording?",
+      "options": [
+        {
+          "text": "William of Ockham, in his commentary on the Sentences"
+        },
+        {
+          "text": "Aristotle, in the Posterior Analytics"
+        },
+        {
+          "text": "John Punch, an Irish Franciscan, in 1639",
+          "correct": true
+        },
+        {
+          "text": "Isaac Newton, in the Principia (1687)"
+        }
+      ],
+      "reveal": "John Punch, in a 1639 commentary on Duns Scotus. Ockham never used those words, and the label \"Occam's razor\" came later still: Libert Froidmont claimed to have coined it in 1649.",
+      "reveal_after": 1
+    },
+    {
+      "type": "idea",
+      "emoji": "📜",
+      "title": "Older than Ockham, worded after him",
+      "text": "Aristotle preferred demonstrations from \"fewer postulates or hypotheses\"; Ptolemy and Aquinas said similar things. William of Ockham (c. 1287–1347) didn't invent it; its fame and link to him may come from how often and how effectively he used it. His own phrasing: \"Plurality must never be posited without necessity.\"",
+      "example": "Ockham's version had explicit exceptions. Per the Stanford Encyclopedia, you may posit more entities when reason, experience or infallible religious authority (Scripture) requires them. Modern uses of the razor are only loosely connected to the medieval figure."
+    },
+    {
+      "type": "idea",
+      "emoji": "⚖️",
+      "title": "Parsimony vs. elegance",
+      "text": "Philosophers split simplicity in two: elegance (how few and simple your hypotheses are) and parsimony (how few things you posit). They often trade off. Positing Neptune, then unseen, added an entity but explained other planets' orbital perturbations without complicating celestial mechanics. The razor also reads two ways: a reason to believe the simpler theory, or just to work with it.",
+      "example": "Say sales slipped. \"A new competitor is undercutting us\" adds an entity. \"Our demand model needs three seasonal elasticities\" adds hypothesis complexity. Which explanation is \"simpler\" depends on which axis you count."
+    },
+    {
+      "type": "idea",
+      "emoji": "🎯",
+      "title": "Why fewer assumptions often predict better",
+      "text": "Three arguments. Probability: an assumption that adds no accuracy only raises the odds the whole theory is wrong. Statistics: extra parameters fit noise as well as signal (overfitting, the bias–variance trade-off), though telling noise from signal is hard. Testability: a failing theory can always be saved with ad hoc hypotheses, so simpler, more falsifiable theories are preferred.",
+      "example": "Say a backtested trading rule with a dozen tuned thresholds beats a two-rule version over the past ten years. The razor says to be suspicious: some of that edge may be fitted noise that won't recur.",
+      "why": {
+        "q": "If simpler theories aren't guaranteed to be true, why prefer them?",
+        "a": "As a working rule: they have fewer ways to fail, overfit less, and are easier to test and discard. Science uses the razor as a heuristic, not a proof."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "☄️",
+      "title": "Where the razor misfires",
+      "text": "Ernst Mach and the logical positivists rejected Dalton's atoms, unobserved entities, until Einstein's work on Brownian motion made them evident. The aether seemed simpler than waves without a medium. Science prefers the simplest explanation consistent with current data, but future data often support more complex theories.",
+      "example": "Note the scope. The razor applies only among hypotheses with equal explanatory power. Newtonian, Lagrangian and Hamiltonian mechanics make the same predictions, so physicists don't use it to call two of them wrong; when hypotheses predict different things, experiments decide."
+    },
+    {
+      "type": "idea",
+      "emoji": "🧭",
+      "title": "Anti-razors and Einstein's constraint",
+      "text": "Ockham's contemporary Walter Chatton proposed an anti-razor: if three things aren't enough to verify a claim, add a fourth. Kant added that \"the variety of beings should not rashly be diminished.\" Einstein's caution: the goal is basic elements \"as simple and as few as possible without having to surrender the adequate representation of a single datum of experience.\"",
+      "example": "The punchier \"as simple as possible, but not simpler\" is the popular version, and it can't be verified as Einstein's own words."
+    },
+    {
+      "type": "think",
+      "question": "Where in your work or investing do you add assumptions to rescue a favored thesis? What evidence would make you cut them, and what would justify a genuinely more complex model?",
+      "nudges": [
+        "List the assumptions your current thesis needs. Which have evidence behind them?",
+        "Would your model have predicted the last surprise, or only explained it afterward?",
+        "Argue the other side: when has the simple story cost you?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Two models explain the same past data equally well; one has 3 parameters, the other 12. What does the razor recommend?",
+          "options": [
+            {
+              "text": "Adopt the 3-parameter model as the working theory, pending new data",
+              "correct": true,
+              "why": "Right. Equal explanatory power is the precondition, and the verdict is provisional."
+            },
+            {
+              "text": "Declare the 12-parameter model false",
+              "correct": false,
+              "why": "Too strong. The razor picks a working theory; it doesn't refute the alternative."
+            },
+            {
+              "text": "Treat the 3-parameter model as proven",
+              "correct": false,
+              "why": "No. Science uses the razor as a heuristic; future data can favor the complex model."
+            },
+            {
+              "text": "Prefer the 12-parameter model because it can absorb more surprises",
+              "correct": false,
+              "why": "That flexibility is the problem: it fits noise and resists testing."
+            }
+          ]
+        },
+        {
+          "q": "What does the prediction of Neptune illustrate?",
+          "options": [
+            {
+              "text": "Adding an entity can keep the laws simpler: parsimony and elegance can trade off",
+              "correct": true,
+              "why": "Yes. One unseen planet saved celestial mechanics from complications."
+            },
+            {
+              "text": "Parsimony should always win over elegance",
+              "correct": false,
+              "why": "Not quite. Here adding an entity was the better trade."
+            },
+            {
+              "text": "The razor forbids positing unseen entities",
+              "correct": false,
+              "why": "No. It forbids unnecessary ones; Neptune was necessary to explain the orbits."
+            },
+            {
+              "text": "Simplicity doesn't matter in physics",
+              "correct": false,
+              "why": "Not quite. The case is about which kind of simplicity to prize."
+            }
+          ]
+        },
+        {
+          "q": "Which case shows an appeal to simplicity going wrong?",
+          "options": [
+            {
+              "text": "Mach rejecting atoms as unobserved extra entities",
+              "correct": true,
+              "why": "Right. Brownian-motion evidence later made atoms hard to deny."
+            },
+            {
+              "text": "Lavoisier explaining chemistry without phlogiston",
+              "correct": false,
+              "why": "That's a success story for parsimony: phlogiston turned out to be unneeded."
+            },
+            {
+              "text": "Astronomers positing Neptune",
+              "correct": false,
+              "why": "That worked. The extra entity was real and kept the laws simple."
+            },
+            {
+              "text": "Preferring simple forecasting methods",
+              "correct": false,
+              "why": "The forecasting review actually favored simple methods."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Occam's razor only applies when…",
+        "Simpler models often predict better because…",
+        "The razor misfires when…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "3BxxKE-NcRo",
+    "title": "Occam's Razor - rational principles explained",
+    "channel": "Jeffrey Kaplan",
+    "duration_sec": 693,
+    "why": "A philosophy professor on the razor as minimizing posited entities, vs. inference to the best explanation, with a land-bridges vs. drift case."
+  },
+  "sources": [
+    {
+      "title": "Occam's razor",
+      "publisher": "Wikipedia (encyclopedia article with cited research)",
+      "url": "https://en.wikipedia.org/wiki/Occam%27s_razor",
+      "supports": "Equal explanatory power precondition; heuristic in developing models rather than arbiter; not for hypotheses making different predictions; equivalent formulations (Newtonian, Lagrangian, Hamiltonian). Aristotle 'fewer postulates or hypotheses', Ptolemy, Aquinas; Ockham c. 1287–1347 didn't invent the principle but used it often; 'Numquam ponenda est pluralitas sine necessitate' ('Plurality must never be posited without necessity'); wording 'Entities must not be multiplied beyond necessity' from John Punch, Irish Franciscan, 1639 commentary on Duns Scotus; Froidmont claimed to coin novacula occami in 1649. Assumptions add possibility of error; overfitting and bias–variance trade-off, hard to tell noise; ad hoc hypotheses and falsifiability. Forecasting review: 32 papers, 97 comparisons, none favored complexity; 25 quantitative papers, errors +27%. Simplicity appeals against meteorites, ball lightning, continental drift, reverse transcriptase; Mach and logical positivists rejected Dalton's atoms until Brownian motion (Einstein); aether; future data often support more complex theories. Chatton's anti-razor; Kant's counter-razor quote; Einstein's constraint quote; 'as simple as possible, but not simpler' unverified."
+    },
+    {
+      "title": "Simplicity",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/simplicity/",
+      "supports": "Elegance (syntactic simplicity: number and complexity of hypotheses) vs. parsimony (ontological simplicity: number of things posited); they often trade off; Neptune example (unobserved at the time, explained perturbations without complicating celestial mechanics); epistemic vs. methodological readings of the razor; Lavoisier on dispensing with phlogiston; modern formulations only tenuously connected to William of Ockham."
+    },
+    {
+      "title": "William of Ockham",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/ockham/",
+      "supports": "William of Ockham c. 1287–1347; the famous slogan is not found in his texts; in his fullest formulation, more entities may be posited when reason, experience or infallible religious authority (Scripture) supports them."
+    }
+  ]
+}

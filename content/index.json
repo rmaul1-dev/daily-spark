@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "topics": [
   {
    "id": "history",
@@ -821,6 +821,17 @@
     "kid": "body-neurons-kid"
    },
    "dinner_question": "Your neurons send the same-size signal every time, and practice builds pathways between them. What is something you can do now without thinking that used to take all your focus, and what changed?"
+  },
+  {
+   "date": "2026-12-18",
+   "topic": "ideas",
+   "title": "Occam's razor: the simplest-answer rule",
+   "packs": {
+    "adult": "ideas-occams-razor-adult",
+    "teen": "ideas-occams-razor-teen",
+    "kid": "ideas-occams-razor-kid"
+   },
+   "dinner_question": "Think of a time you blamed something complicated and the real reason turned out to be simple, or the other way around. How could you have figured it out sooner?"
   }
  ],
  "series": [
@@ -4228,6 +4239,45 @@
    "summary": "Dominant strategies, backward induction, the shadow of the future, and what Axelrod's tournaments do and don't prove.",
    "minutes": 8,
    "date_added": "2026-12-02",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "ideas-occams-razor-kid",
+   "topic": "ideas",
+   "level": "kid",
+   "title": "The Simplest-Answer Rule",
+   "emoji": "🪒",
+   "subject": "occams-razor",
+   "summary": "Occam's razor: when two ideas fit the clues, try the one with fewer extra guesses first.",
+   "minutes": 6,
+   "date_added": "2026-12-10",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "ideas-occams-razor-teen",
+   "topic": "ideas",
+   "level": "teen",
+   "title": "Occam's Razor: Cut the Extra Assumptions",
+   "emoji": "🪒",
+   "subject": "occams-razor",
+   "summary": "Why fewer assumptions is the smart first bet, why complex models can predict worse, and when simplicity misleads.",
+   "minutes": 7,
+   "date_added": "2026-12-10",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "ideas-occams-razor-adult",
+   "topic": "ideas",
+   "level": "adult",
+   "title": "Occam's Razor: What Simplicity Buys, and What It Costs",
+   "emoji": "🪒",
+   "subject": "occams-razor",
+   "summary": "Where the razor came from, parsimony vs. elegance, why fewer assumptions often predict better, and its record of misfires.",
+   "minutes": 8,
+   "date_added": "2026-12-10",
    "cards": 10,
    "keys_count": 3
   }

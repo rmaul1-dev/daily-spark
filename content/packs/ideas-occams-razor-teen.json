@@ -1,0 +1,199 @@
+{
+  "id": "ideas-occams-razor-teen",
+  "topic": "ideas",
+  "subject": "occams-razor",
+  "level": "teen",
+  "title": "Occam's Razor: Cut the Extra Assumptions",
+  "emoji": "🪒",
+  "summary": "Why fewer assumptions is the smart first bet, why complex models can predict worse, and when simplicity misleads.",
+  "minutes": 7,
+  "date_added": "2026-12-10",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What does Occam's razor actually say?",
+      "answer": "If two explanations fit the evidence equally well, prefer the one with fewer assumptions. It's a tie-breaker, not proof."
+    },
+    {
+      "id": "k2",
+      "prompt": "Why do extra assumptions make an explanation weaker?",
+      "answer": "Each one is another chance to be wrong, and add-on excuses (ad hoc hypotheses) can shield an idea from ever being tested."
+    },
+    {
+      "id": "k3",
+      "prompt": "When can the razor mislead you?",
+      "answer": "When new evidence supports a more complex idea. Simplicity arguments were once used against meteorites, continental drift and atoms."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🏺",
+      "title": "The leprechaun defense",
+      "text": "A vase is broken. The suspect says leprechauns did it. Shown a video of himself knocking it over, he says they tampered with the video too. You can't technically disprove him: every new piece of evidence gets a new excuse. So how do you decide he's wrong?"
+    },
+    {
+      "type": "predict",
+      "mode": "estimate",
+      "question": "A review compared simple and complex methods for economic forecasts. In the 25 papers that measured accuracy with numbers, how much did complexity change the size of forecast errors on average? (Negative = smaller.)",
+      "estimate": {
+        "min": -50,
+        "max": 100,
+        "step": 1,
+        "unit": "%",
+        "answer": 27
+      },
+      "reveal": "+27%. Complex methods made forecast errors 27% bigger on average, and none of the 32 papers reviewed found that complexity improved accuracy.",
+      "reveal_after": 3
+    },
+    {
+      "type": "idea",
+      "emoji": "🪒",
+      "title": "A tie-breaker, not a truth machine",
+      "text": "Occam's razor: if two explanations fit the evidence equally well, prefer the one with the fewest assumptions. It's named after William of Ockham, a 14th-century English friar who used the idea often, though he didn't invent it. The key word is \"equally.\" The razor isn't for choosing between ideas that predict different things.",
+      "example": "Say your lemonade sales drop on a rainy day. A: fewer people walked by. B: fewer people walked by, and a rival secretly bad-mouthed you. Both fit the data, but B adds an assumption with no evidence behind it."
+    },
+    {
+      "type": "idea",
+      "emoji": "🧩",
+      "title": "Why fewer assumptions win",
+      "text": "Every assumption is a chance to be wrong. If one doesn't make the theory explain things better, all it adds is risk. Worse, a failing idea can always be rescued with an add-on excuse, called an ad hoc hypothesis. Simpler theories tend to be more testable, so if they're wrong, you can find out.",
+      "why": {
+        "q": "Why does the leprechaun theory never lose?",
+        "a": "Each new excuse is built to block the evidence, so nothing could ever count against it. Untestable add-ons like that are exactly what the razor cuts."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "📉",
+      "title": "Complex can predict worse",
+      "text": "Extra details can make a model fit the past well but predict the future badly. This is overfitting: the model starts fitting random noise instead of the real pattern. In a review of 32 papers on economic forecasts, none showed complexity made forecasts more accurate. In the 25 that measured it, complexity raised errors by 27% on average.",
+      "example": "Say a soccer team won every game in which its striker wore red socks. A model that counts the socks fits last season perfectly, but the socks were noise. It can do worse next season than a model built on shots and saves."
+    },
+    {
+      "type": "idea",
+      "emoji": "☄️",
+      "title": "When simple was wrong",
+      "text": "The razor can mislead. Appeals to simplicity were used to argue against meteorites, ball lightning and continental drift, all real. Some scientists rejected atoms because invisible particles seemed like extra baggage, until Einstein's work on Brownian motion made atoms hard to deny.",
+      "example": "A popular line, \"Everything should be kept as simple as possible, but not simpler,\" is often credited to Einstein, but it can't be verified that he said it. Its point still stands: cut extras, not evidence."
+    },
+    {
+      "type": "think",
+      "question": "Pick something people argue about, like why a team keeps losing. What's the simplest explanation, and what evidence would make you add a more complex one?",
+      "nudges": [
+        "Count the assumptions in each explanation.",
+        "Is any explanation built so that no evidence could ever count against it?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Two explanations fit the evidence equally well. One needs 2 assumptions, the other 5. What does Occam's razor say?",
+          "options": [
+            {
+              "text": "Prefer the 2-assumption one, for now",
+              "correct": true,
+              "why": "Right. It's the better working bet, and new evidence can still change that."
+            },
+            {
+              "text": "The 2-assumption one is proven true",
+              "correct": false,
+              "why": "Not quite. The razor is a tie-breaker, not a proof."
+            },
+            {
+              "text": "Prefer the 5-assumption one because it's more detailed",
+              "correct": false,
+              "why": "Not quite. More detail without more evidence just adds ways to be wrong."
+            },
+            {
+              "text": "Neither, since the razor only works in physics",
+              "correct": false,
+              "why": "Not quite. It's used in science, medicine, everyday reasoning and more."
+            }
+          ]
+        },
+        {
+          "q": "Why is \"they tampered with the video too\" a problem?",
+          "options": [
+            {
+              "text": "It's an ad hoc excuse that makes the idea untestable",
+              "correct": true,
+              "why": "Yes. If every piece of evidence gets a new excuse, nothing can ever test the idea."
+            },
+            {
+              "text": "Videos can never be trusted as evidence",
+              "correct": false,
+              "why": "Not quite. The problem is the excuse, not videos in general."
+            },
+            {
+              "text": "It makes the leprechaun idea simpler",
+              "correct": false,
+              "why": "Not quite. It adds another assumption, making it more complex."
+            },
+            {
+              "text": "It proves the suspect is lying",
+              "correct": false,
+              "why": "Not quite. It can't be disproved, which is the issue, but that's not proof of lying."
+            }
+          ]
+        },
+        {
+          "q": "A model fits last season's data perfectly using 40 variables. What's the main risk?",
+          "options": [
+            {
+              "text": "It may be fitting noise and predict new data worse",
+              "correct": true,
+              "why": "Right. That's overfitting."
+            },
+            {
+              "text": "None. A perfect fit means it's right",
+              "correct": false,
+              "why": "Not quite. Fitting the past perfectly can mean fitting random noise."
+            },
+            {
+              "text": "It's too simple to be useful",
+              "correct": false,
+              "why": "Not quite. With 40 variables, the worry is the opposite."
+            },
+            {
+              "text": "It will only work for 40 games",
+              "correct": false,
+              "why": "Not quite. The number of variables isn't a game limit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Occam's razor says that when two explanations fit equally well…",
+        "Extra assumptions are risky because…",
+        "But the razor can mislead when…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "M5WDdvkFaDg",
+    "title": "What is Occam's Razor?",
+    "channel": "Occam's Answers",
+    "duration_sec": 168,
+    "why": "Under 3 minutes: the razor as a rule of thumb, how ad hoc fixes piled up in the Earth-centered model, and why the razor doesn't say which theory is true."
+  },
+  "sources": [
+    {
+      "title": "Occam's razor",
+      "publisher": "Wikipedia (encyclopedia article with cited research)",
+      "url": "https://en.wikipedia.org/wiki/Occam%27s_razor",
+      "supports": "Definition: among hypotheses with equal explanatory power, prefer the one with the fewest assumptions; not meant to choose between hypotheses that make different predictions. William of Ockham (c. 1287–1347), English Franciscan friar, 14th century; did not invent the principle but used it often. The leprechaun vase example and 'saving hypotheses'; ad hoc hypotheses prevent falsification; simpler theories tend to be more testable; assumptions add possibilities for error. Overfitting: complex models are affected by statistical noise. Forecasting review: 32 papers, 97 comparisons; none showed complexity improved accuracy; in 25 papers with quantitative comparisons complexity increased forecast errors by 27% on average. Simplicity appeals used against meteorites, ball lightning, continental drift; Mach and others rejected atoms until Einstein's Brownian-motion work. 'As simple as possible, but not simpler' cannot be verified as Einstein's."
+    },
+    {
+      "title": "William of Ockham",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/ockham/",
+      "supports": "William of Ockham lived c. 1287–1347, born in England, a Franciscan; Ockham's Razor is named after him, though the famous formulation is not found in his texts."
+    }
+  ]
+}
