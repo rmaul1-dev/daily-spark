@@ -1,0 +1,214 @@
+{
+  "id": "history-erie-canal-teen",
+  "topic": "history",
+  "subject": "erie-canal",
+  "level": "teen",
+  "title": "The Erie Canal: A Risky Bet That Paid Off",
+  "emoji": "🛶",
+  "summary": "How a state-funded, hand-dug canal cut freight costs by 90 percent, paid for itself, and built cities, until railroads caught up.",
+  "minutes": 7,
+  "date_added": "2026-12-11",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "Why did the Erie Canal cut the cost of shipping goods so much?",
+      "answer": "Goods could travel by boat instead of by wagon over rough roads. Shipping costs dropped by 90 percent compared with hauling by ox-drawn wagon."
+    },
+    {
+      "id": "k2",
+      "prompt": "How did the Erie Canal get boats up and down the 571 feet between Albany and Buffalo?",
+      "answer": "With lift locks. The original canal had 83 of them. At Lockport, a staircase of five locks blasted through solid rock lifted boats 49 feet."
+    },
+    {
+      "id": "k3",
+      "prompt": "Why was the Erie Canal a good investment for New York State?",
+      "answer": "It cost about $7.1 million and paid for itself in about 10 years. By 1882, when tolls ended, it had brought in nearly $121 million in tolls."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🤨",
+      "title": "A canal nobody was sure about",
+      "text": "In the 1810s, the plan sounded wild: dig a canal 363 miles across New York, through forests, swamps and rock, with hand tools. Many people doubted it. Within a few years of opening, it was one of the best investments a state had ever made."
+    },
+    {
+      "type": "predict",
+      "mode": "estimate",
+      "question": "Before the canal, moving a ton of wheat from the Genesee Valley to Albany by wagon cost $100. What do you think it cost to move a ton of wheat all the way to New York City once the canal opened?",
+      "estimate": {
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "unit": "$",
+        "answer": 5
+      },
+      "reveal": "$5. The trip also got faster: 10 days to New York City instead of 20 days just to reach Albany.",
+      "reveal_after": 4
+    },
+    {
+      "type": "idea",
+      "emoji": "⛰️",
+      "title": "Mountains in the way",
+      "text": "In the early 1800s, moving goods between the East Coast and the growing West was slow and expensive, and roads were rough. Before the canal, a stagecoach took 2 weeks to go from Albany to Buffalo.",
+      "example": "Before the canal, Genesee Valley wheat took 20 days to reach Albany by wagon. It cost $100 to move a single ton."
+    },
+    {
+      "type": "idea",
+      "emoji": "🏛️",
+      "title": "New York takes the risk",
+      "text": "The canal was a huge gamble for one state. DeWitt Clinton, a former mayor of New York City, U.S. senator and later governor, became its most persistent champion. Many people doubted the plan. New York went ahead anyway, and construction began in Rome, New York, in 1817.",
+      "example": "The canal cost $7,143,789 to build. New York charged tolls on freight, starting in 1820, to help pay it back.",
+      "why": {
+        "q": "Why would people doubt the plan?",
+        "a": "Nothing this big had been built in North America. The canal had to cross 363 miles of fields, forests, rocky cliffs and swamps, and few engineers had canal-building experience."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "👷",
+      "title": "Built by beginners",
+      "text": "Few engineers or contractors had canal-building experience, so the project became the nation's first practical school of civil engineering. Workers dug mostly with hand tools and animal power. They invented equipment to pull out stumps. They found limestone that made hydraulic cement, which hardens under water, for locks and aqueducts. The canal opened in 1825 with 83 locks.",
+      "example": "At Lockport, workers blasted a staircase of five locks through the solid rock of the Niagara Escarpment. Together, the locks lift boats 49 feet."
+    },
+    {
+      "type": "idea",
+      "emoji": "📉",
+      "title": "From $100 a ton to $5",
+      "text": "Once the canal opened, a ton of wheat could travel all the way to New York City in 10 days for only $5 in transportation charges. Overall, shipping costs dropped by 90 percent compared with ox-drawn wagons. Farm goods moved east, and manufactured goods moved west.",
+      "example": "In 1825, eastbound cargo included about 562,000 bushels of wheat, 221,000 barrels of flour and 32 million board feet of lumber. Only 32,000 tons went west.",
+      "examples_by_interest": {
+        "business": "Say shipping one crate to your customers costs $100 by wagon but $5 by canal. You can charge less, sell to more people far away, and still keep more profit per crate.",
+        "soccer": "Say your team sells $100 worth of jerseys in another city, but shipping them there by wagon costs $100. The shipping eats up the whole sale. If shipping drops to $5, selling far away suddenly pays."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "💰",
+      "title": "The payoff, and the rivals",
+      "text": "Tolls were small at first: $28,000 in 1820. By 1824, before the canal was finished, 10,000 boats paid $300,000. The canal paid for itself in about 10 years. By 1882, when tolls ended, it had brought in nearly $121 million. Cities like Albany, Syracuse, Rochester and Buffalo grew along it. Railroads soon competed, and the state once banned one railroad from carrying freight to protect the canal.",
+      "example": "Traffic got so heavy that New York enlarged the canal. By 1862 it was 70 feet wide and 7 feet deep.",
+      "why": {
+        "q": "Why did the canal keep hauling freight long after railroads arrived?",
+        "a": "Boats on water could carry heavy loads cheaply, which suited bulky freight. The canal's traffic kept growing for decades after railroads arrived, and its tonnage peaked in 1880."
+      }
+    },
+    {
+      "type": "think",
+      "question": "The Erie Canal was a huge, risky project that many people doubted, and it paid off. When should a government take a big risk on a project like this? When should it wait?",
+      "nudges": [
+        "Think about who pays if it fails and who benefits if it works.",
+        "Can you think of a modern example, like highways or the internet?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Who was the canal's most persistent champion?",
+          "options": [
+            {
+              "text": "DeWitt Clinton",
+              "correct": true,
+              "why": "Yes. Clinton led the political effort that made the canal a reality."
+            },
+            {
+              "text": "The president of the United States",
+              "correct": false,
+              "why": "No. The canal was a New York State project, championed by DeWitt Clinton."
+            },
+            {
+              "text": "A private railroad company",
+              "correct": false,
+              "why": "No. Railroads came later and competed with the canal."
+            },
+            {
+              "text": "The mayor of Buffalo",
+              "correct": false,
+              "why": "No. Clinton had been mayor of New York City, and he championed the canal."
+            }
+          ]
+        },
+        {
+          "q": "How did the canal lift boats up the steep Niagara Escarpment at Lockport?",
+          "options": [
+            {
+              "text": "A staircase of five locks blasted through solid rock",
+              "correct": true,
+              "why": "Right. Together, the five locks of the Lockport Flight lift boats 49 feet."
+            },
+            {
+              "text": "A long ramp that mules pulled boats up",
+              "correct": false,
+              "why": "No. Mules pulled boats along the towpath. Locks lifted them at Lockport."
+            },
+            {
+              "text": "A tunnel dug under the escarpment",
+              "correct": false,
+              "why": "No. The builders used a flight of five locks."
+            },
+            {
+              "text": "An aqueduct that carried boats over it",
+              "correct": false,
+              "why": "Aqueducts carried the canal over rivers. At Lockport, locks did the lifting."
+            }
+          ]
+        },
+        {
+          "q": "Before the canal, moving a ton of wheat to Albany cost $100. What did it cost to send a ton to New York City by canal?",
+          "options": [
+            {
+              "text": "$5",
+              "correct": true,
+              "why": "Yes. $5 for a longer trip, and in 10 days instead of 20."
+            },
+            {
+              "text": "$50",
+              "correct": false,
+              "why": "Cheaper than that. The cost fell to $5."
+            },
+            {
+              "text": "$90",
+              "correct": false,
+              "why": "Costs fell by 90 percent overall, but the wheat cost fell to $5."
+            },
+            {
+              "text": "$100",
+              "correct": false,
+              "why": "That was the old wagon cost to Albany. The canal cut it to $5."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "The Erie Canal was built because…",
+        "It changed shipping by…",
+        "In the end, it mattered because…"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "History and Culture",
+      "publisher": "Erie Canalway National Heritage Corridor",
+      "url": "https://eriecanalway.org/learn/history-culture",
+      "supports": "Built 1817-1825, 363 miles Albany to Buffalo; DeWitt Clinton most persistent champion, former state legislator, U.S. Senator, Mayor of New York City; few engineers or contractors had canal-building experience, so the project became the nation's first practical school of civil engineering; laborers mostly with hand tools and animal power, invented equipment to remove stumps, developed hydraulic cement that hardened underwater, blasted rock with hand drills and black powder; 83 lift locks; Lockport Flight, five locks blasted through solid rock of the Niagara Escarpment, raise and lower boats 49 feet; shipping costs dropped by 90 percent compared to hauling goods by ox-drawn wagon; freight from Buffalo to Albany, most continuing to New York City; 'Mother of Cities'."
+    },
+    {
+      "title": "Fast Facts",
+      "publisher": "Erie Canalway National Heritage Corridor",
+      "url": "https://eriecanalway.org/learn/history-culture/fast-facts",
+      "supports": "Start of construction 1817 in Rome, NY; grand opening 1825; 83 locks in 1825; cost to build $7,143,789; return on investment 10 years; enlarged Erie 1862: 7 ft deep x 70 ft wide. Travel time Albany to Buffalo by stagecoach: 2 weeks. Elevation change Albany to Buffalo 571 feet."
+    },
+    {
+      "title": "Historical Context: Erie Canal Freight",
+      "publisher": "Consider the Source (New York State Archives Partnership Trust)",
+      "url": "https://considerthesourceny.org/using-primary-sources/erie-canal-new-yorks-gift-nation/chapter-5-freight-and-passenger-travel-erie-canal/historical-context-erie-canal-freight",
+      "supports": "Before the canal, Genesee Valley wheat took 20 days to reach Albany by wagon at $100 per ton; with the canal, a ton of wheat could go to New York City in 10 days for $5; usually agricultural products moved east and manufactured goods west; 1825 eastbound cargo ~562,000 bushels wheat, 221,000 barrels flour, 32 million board feet lumber; only 32,000 tons westbound; tolls collected on freight beginning 1820 to help defray construction cost; tolls 1820 $28,000, 1824 10,000 boats paying $300,000; tolls ended 1882, total nearly $121 million; Mohawk and Hudson Railroad; legislature forbade Utica and Schenectady Railroad to carry freight, restrictions eliminated by the 1850s; 1880 greatest year, 4,608,651 tons."
+    }
+  ]
+}

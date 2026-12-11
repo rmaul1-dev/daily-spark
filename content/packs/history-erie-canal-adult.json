@@ -1,0 +1,211 @@
+{
+  "id": "history-erie-canal-adult",
+  "topic": "history",
+  "subject": "erie-canal",
+  "level": "adult",
+  "title": "The Erie Canal: A State Bet That Rewired a Nation",
+  "emoji": "🛶",
+  "summary": "How New York financed a canal others wouldn't fund, why cheap water transport reshaped trade, who paid the price, and how railroads came to compete with it.",
+  "minutes": 8,
+  "date_added": "2026-12-11",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "Why did the Erie Canal lower shipping costs so dramatically?",
+      "answer": "It replaced slow, costly overland hauling with boats on a continuous water route. Moving a ton of wheat fell from $100 by wagon to Albany to $5 by canal all the way to New York City."
+    },
+    {
+      "id": "k2",
+      "prompt": "How did the Erie Canal get built when others wouldn't pay for it?",
+      "answer": "Most other states refused support and President Madison vetoed national aid, so New York built it at its own expense. Tolls on freight then repaid the state many times over."
+    },
+    {
+      "id": "k3",
+      "prompt": "Who bore costs from the Erie Canal's success?",
+      "answer": "Canal building and the growth it triggered sped up the dispossession of Native nations in New York, including Seneca land taken for a canal reservoir."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "💵",
+      "title": "A $7.5 million gamble",
+      "text": "In 1817, New York began digging a canal clear across the state to link the Hudson River with Lake Erie. It would cost about $7.5 million. Other states largely declined to help, and the president vetoed federal aid. By 1882 the canal had collected nearly $121 million in tolls. How did a project many doubted become such a success, and who paid for it in other ways?"
+    },
+    {
+      "type": "predict",
+      "mode": "estimate",
+      "question": "Before the canal, moving a ton of wheat from the Genesee Valley to Albany by wagon cost $100 and took 20 days. Once the canal opened, what did it cost to move a ton of wheat all the way to New York City?",
+      "estimate": {
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "unit": "$",
+        "answer": 5
+      },
+      "reveal": "$5, in 10 days. A 95 percent drop in cost for a longer trip, which shows how much overland transport limited trade.",
+      "reveal_after": 2
+    },
+    {
+      "type": "idea",
+      "emoji": "🏛️",
+      "title": "Who pays for public works?",
+      "text": "New York hoped other states or Congress would share the cost. Massachusetts and Ohio supported it, but New Jersey, Connecticut, Vermont and Michigan Territory refused, and commissioners seeking Congress's aid were rebuffed. After the War of 1812, Congress passed a bill for national aid, but President Madison vetoed it on constitutional grounds. New York built the canal itself between 1817 and 1825, and charged tolls.",
+      "example": "The commissioners argued against private builders because \"too great a national interest is at stake.\" They opposed a route through Lake Ontario, fearing cargo would \"generally, go to Montreal.\"",
+      "why": {
+        "q": "Why did the commissioners see the canal as a national question, not just a state project?",
+        "a": "They argued that \"too great a national interest is at stake,\" and they worried that a route through Lake Ontario would send western trade to Montreal, in Canada."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "📉",
+      "title": "The cost collapse",
+      "text": "With the canal, a ton of wheat could travel from western New York all the way to New York City in 10 days for $5, versus 20 days and $100 just to reach Albany by wagon. Farm goods mostly moved east and manufactured goods west. In 1825, eastbound cargo totaled 185,000 tons, against only 32,000 tons westbound.",
+      "example": "Tolls started in 1820 on finished sections: $28,000 that year, then $300,000 from 10,000 boats in 1824, the year before the grand opening.",
+      "why": {
+        "q": "Why does cheaper transport create trade that didn't exist before?",
+        "a": "When shipping a ton costs $100, only high-value goods are worth moving far. At $5, bulky, low-priced farm goods can reach distant markets and still earn a profit."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🌆",
+      "title": "Winners along the route",
+      "text": "The canal carried farm products east toward Albany and New York City, and manufactured goods west. It set off an urban explosion along its route. For the state, the payoff was huge: by the time tolls ended in 1882, Erie Canal tolls had brought in nearly $121 million.",
+      "example": "Unlike many canals built after the Erie, the \"Grand Canal\" paid off handsomely as an investment."
+    },
+    {
+      "type": "idea",
+      "emoji": "🪶",
+      "title": "Who lost ground",
+      "text": "The canal boom and the urban growth it triggered dramatically accelerated the dispossession and disruption of Native nations in New York, during a period of state and federal policies promoting Indian removal. The canals crossed Mohawk, Oneida, Onondaga, Cayuga and Seneca homelands. Between 1858 and 1871, the state condemned portions of the Seneca's Oil Spring Reservation to build Cuba Lake, a reservoir for the Genesee Valley Canal.",
+      "example": "The first boat to travel the full canal, carrying Governor Clinton to the \"Wedding of the Waters\" celebration in 1825, was named the Seneca Chief. The heritage corridor notes the irony."
+    },
+    {
+      "type": "idea",
+      "emoji": "🚂",
+      "title": "Competition from railroads",
+      "text": "Railroads soon competed with the state-owned canal. The legislature first protected the canal by forbidding one parallel railroad, the Utica and Schenectady, to carry freight, but dropped such limits by the 1850s. Even so, the canal's greatest year was 1880, with 4,608,651 tons carried. Tolls ended in 1882.",
+      "example": "Even after railroads arrived, the canal's traffic kept growing for decades, peaking in 1880."
+    },
+    {
+      "type": "think",
+      "question": "The Erie Canal was a public investment that paid for itself and reshaped the economy, but its benefits and costs fell unevenly. How should we weigh a project's returns against the people who lose from it?",
+      "nudges": [
+        "Who captured the gains: the state, shippers, farmers, canal towns?",
+        "Who had little say in the decision?",
+        "Does paying for itself make a project a success?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Why did New York end up financing the Erie Canal itself?",
+          "options": [
+            {
+              "text": "Most other states refused support, and Madison vetoed federal aid",
+              "correct": true,
+              "why": "Yes. Massachusetts and Ohio supported it, but several states refused, and Madison vetoed national aid on constitutional grounds."
+            },
+            {
+              "text": "Congress offered money, but New York turned it down",
+              "correct": false,
+              "why": "No. Congress passed an aid bill, but the president vetoed it."
+            },
+            {
+              "text": "A private company built it and sold it to the state",
+              "correct": false,
+              "why": "No. The commissioners opposed private construction, and the state built it."
+            },
+            {
+              "text": "Canada agreed to pay for it",
+              "correct": false,
+              "why": "No. The commissioners actually worried about Canadian rivalry for western trade."
+            }
+          ]
+        },
+        {
+          "q": "Moving a ton of wheat cost $100 by wagon to Albany and $5 by canal to New York City. What was the cost reduction?",
+          "options": [
+            {
+              "text": "95 percent",
+              "correct": true,
+              "why": "Right. ($100 − $5) ÷ $100 = 95 percent, for a longer trip."
+            },
+            {
+              "text": "50 percent",
+              "correct": false,
+              "why": "Much more than half. The drop was $95 out of $100."
+            },
+            {
+              "text": "20 percent",
+              "correct": false,
+              "why": "No. $5 is one-twentieth of $100, a 95 percent reduction."
+            },
+            {
+              "text": "5 percent",
+              "correct": false,
+              "why": "No. $5 is the new cost, not the percentage drop."
+            }
+          ]
+        },
+        {
+          "q": "In 1825, how did eastbound and westbound canal cargo compare?",
+          "options": [
+            {
+              "text": "Eastbound was much larger: 185,000 tons vs. 32,000 tons",
+              "correct": true,
+              "why": "Yes. Farm goods and lumber mostly moved east, while manufactured goods moved west."
+            },
+            {
+              "text": "They were about equal",
+              "correct": false,
+              "why": "No. Eastbound cargo was 185,000 tons, westbound only 32,000."
+            },
+            {
+              "text": "Westbound was much larger",
+              "correct": false,
+              "why": "No. It was the other way around: eastbound cargo was far larger."
+            },
+            {
+              "text": "Almost nothing moved east",
+              "correct": false,
+              "why": "No. Most cargo moved east, including wheat, flour and lumber."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "The Erie Canal was a gamble because…",
+        "It paid off by…",
+        "The trade-offs were…"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Historical Context: Enlisting National Support",
+      "publisher": "Consider the Source (New York State Archives Partnership Trust)",
+      "url": "https://considerthesourceny.org/using-primary-sources/erie-canal-new-yorks-gift-nation/chapter-3-political-setting/historical-context-enlisting-national-support",
+      "supports": "New Yorkers hoped other states or Congress would finance the canal; commissioners opposed construction by private companies because 'too great a national interest is at stake'; feared cargo on Lake Ontario would 'generally, go to Montreal'; support from Massachusetts and Ohio; New Jersey, Connecticut, Vermont and Michigan Territory refused; commissioners sent to Congress rebuffed; War of 1812 halted efforts; 1817-1825 New York built the Erie Canal at its own expense; Congress passed a bill granting national aid, President Madison vetoed it on constitutional grounds; New York charged tolls."
+    },
+    {
+      "title": "Historical Context: Erie Canal Freight",
+      "publisher": "Consider the Source (New York State Archives Partnership Trust)",
+      "url": "https://considerthesourceny.org/using-primary-sources/erie-canal-new-yorks-gift-nation/chapter-5-freight-and-passenger-travel-erie-canal/historical-context-erie-canal-freight",
+      "supports": "Genesee Valley wheat took 20 days to reach Albany by wagon at $100 per ton; by canal a ton of wheat reached New York City in 10 days for $5; agricultural products east, manufactured goods west; 1825: 185,000 tons eastbound, 32,000 tons westbound; $7,500,000 construction cost; tolls from 1820; tolls 1820 $28,000; 1824 10,000 boats paying $300,000; state-owned waterway faced competition from privately owned railroads; legislature forbade Utica and Schenectady Railroad to carry freight, restrictions eliminated by 1850s; 1880 greatest year, 4,608,651 tons; tolls ended 1882, total nearly $121 million; paid off handsomely as an investment."
+    },
+    {
+      "title": "Native Americans",
+      "publisher": "Erie Canalway National Heritage Corridor",
+      "url": "https://eriecanalway.org/learn/history-culture/native-americans",
+      "supports": "New York's canal building boom and the urban explosion it triggered dramatically accelerated dispossession and disruption of Native Americans; coincided with state and federal policies promoting 'Indian removal'; Erie and other canals ran through Mohawk, Oneida, Onondaga, Cayuga and Seneca homelands; state condemned portions of the Seneca's Oil Spring Reservation between 1858 and 1871 to build Cuba Lake, a reservoir for the Genesee Valley Canal; first boat to transit the full length of the Erie Canal, carrying Governor DeWitt Clinton and dignitaries from Buffalo to New York Harbor for the 'Wedding of the Waters' ceremony in fall 1825, was called the Seneca Chief; 'only one of the ironies'."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "id": "history-erie-canal-kid",
+  "topic": "history",
+  "subject": "erie-canal",
+  "level": "kid",
+  "title": "The Big Ditch Across New York",
+  "emoji": "🛶",
+  "summary": "How New York dug a 363-mile canal from the Hudson River to Lake Erie, and why shipping got so much cheaper.",
+  "minutes": 6,
+  "date_added": "2026-12-11",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "Why did the Erie Canal make shipping goods so much cheaper?",
+      "answer": "Goods could travel by boat on water instead of by wagon on rough roads. Shipping costs dropped by 90 percent compared with ox-drawn wagons.",
+      "options": [
+        {
+          "text": "Goods went by boat on water instead of by wagon on rough roads",
+          "correct": true
+        },
+        {
+          "text": "Boats had steam engines from the start"
+        },
+        {
+          "text": "The canal was a shortcut to Europe"
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "How did a lock move a canal boat up or down a hill?",
+      "answer": "A lock is a box of water with gates at both ends. Water flows in to lift the boat, or flows out to lower it.",
+      "options": [
+        {
+          "text": "Water fills or empties a box with gates, lifting or lowering the boat",
+          "correct": true
+        },
+        {
+          "text": "Horses pulled the boat up a ramp"
+        },
+        {
+          "text": "Workers carried the boat around the hill"
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "Why did so many cities grow along the Erie Canal?",
+      "answer": "The canal brought boats full of goods and travelers. Towns grew where boats stopped, loaded, and traded.",
+      "options": [
+        {
+          "text": "Boats full of goods and travelers stopped and traded there",
+          "correct": true
+        },
+        {
+          "text": "The state gave free houses to anyone who moved there"
+        },
+        {
+          "text": "Gold was found along the canal"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🗺️",
+      "title": "A ditch across a whole state",
+      "text": "Long ago, moving goods across New York was slow and costly. Wagons bumped along rough roads. Then New York dug a giant ditch, 363 miles long, from the Hudson River to Lake Erie. It got the nickname \"Clinton's Ditch.\""
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "Before the canal, goods were hauled by ox-drawn wagons. After it opened, how much did shipping costs drop?",
+      "options": [
+        {
+          "text": "About 10 percent"
+        },
+        {
+          "text": "About half"
+        },
+        {
+          "text": "About 90 percent",
+          "correct": true
+        }
+      ],
+      "reveal": "About 90 percent! Shipping on the canal cost far less than hauling goods by ox-drawn wagon.",
+      "reveal_after": 4
+    },
+    {
+      "type": "idea",
+      "emoji": "⛏️",
+      "title": "Dug mostly by hand",
+      "text": "Workers built the canal from 1817 to 1825. They cut through fields, forests, rocky cliffs, and swamps. They worked with hand tools and animals, in wet, hot, and freezing weather. It was 40 feet wide and only 4 feet deep.",
+      "example": "The workers invented a machine to pull tree stumps out of the ground. They also made cement that could harden under water.",
+      "why": {
+        "q": "Why was the canal nicknamed \"Clinton's Ditch\"?",
+        "a": "DeWitt Clinton was the canal's biggest champion, and the canal was basically a huge ditch, so the nickname stuck."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🔒",
+      "title": "Locks: elevators for boats",
+      "text": "Buffalo is much higher than Albany, so the canal had to climb 571 feet. Locks did the climbing. A lock is a box of water with gates at both ends. A boat goes in, the gates close, and water flows in or out. The boat floats up or down.",
+      "example": "The first canal had 83 locks. At Lockport, five locks in a row were blasted through solid rock. Together they lift boats 49 feet."
+    },
+    {
+      "type": "idea",
+      "emoji": "🐴",
+      "title": "Pulled by horses and mules",
+      "text": "In the canal's early days, horses or mules pulled the boats. They walked along a path beside the canal, called a towpath, and pulled with a rope. A boat on water slides along easily, so animals could pull a lot of goods.",
+      "example": "Passenger boats called packet boats went from Albany to Buffalo in 5 days. A stagecoach took 2 weeks."
+    },
+    {
+      "type": "idea",
+      "emoji": "🌾",
+      "title": "Cheaper, faster, busier",
+      "text": "Shipping costs dropped by 90 percent compared with ox-drawn wagons. Freight boats carried crops from the Midwest to Albany. Most kept going down the Hudson River to New York City. Farmers and businesses far away could now sell to big markets.",
+      "example": "New York City became the country's main seaport. New York became known as the \"Empire State.\""
+    },
+    {
+      "type": "idea",
+      "emoji": "🏙️",
+      "title": "The \"Mother of Cities\"",
+      "text": "The canal was called the \"Mother of Cities\" because so many cities, towns, and villages grew along it. Albany, Syracuse, Rochester, and Buffalo all grew. The canal also carried people and new ideas across the state.",
+      "example": "People also moved west along the canal. It carried more westbound immigrants than any other canal crossing the Appalachian Mountains.",
+      "why": {
+        "q": "Why do you think towns grew along the canal?",
+        "a": "The canal brought boats full of goods and travelers. Towns grew where people loaded, unloaded, traded, and stopped to rest."
+      }
+    },
+    {
+      "type": "think",
+      "question": "The Erie Canal was nicknamed \"Clinton's Ditch,\" but it turned out to be a big success. Think of an idea that sounded strange at first. What would you want to know before you decided if it was really a bad idea?",
+      "nudges": [
+        "What problem was the idea trying to solve?",
+        "Who would it help? Who might it hurt?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "What pulled the boats along the Erie Canal?",
+          "options": [
+            {
+              "text": "Horses or mules walking on a towpath",
+              "correct": true,
+              "why": "Yes! They walked beside the canal and pulled the boats with a rope."
+            },
+            {
+              "text": "Steam engines inside every boat",
+              "correct": false,
+              "why": "Not on the first canal. Horses and mules pulled the boats."
+            },
+            {
+              "text": "The wind, using sails",
+              "correct": false,
+              "why": "Not quite. The boats were pulled by animals on the towpath."
+            }
+          ]
+        },
+        {
+          "q": "What does a lock do?",
+          "options": [
+            {
+              "text": "Lifts or lowers boats with water",
+              "correct": true,
+              "why": "Right! Water flows in to lift a boat and out to lower it."
+            },
+            {
+              "text": "Keeps strangers off the canal",
+              "correct": false,
+              "why": "Not this kind of lock. A canal lock moves boats up or down."
+            },
+            {
+              "text": "Stores goods from the boats",
+              "correct": false,
+              "why": "Not quite. A lock is a water elevator for boats."
+            }
+          ]
+        },
+        {
+          "q": "Why was the canal called the \"Mother of Cities\"?",
+          "options": [
+            {
+              "text": "So many cities and towns grew along it",
+              "correct": true,
+              "why": "Yes! Places like Syracuse, Rochester, and Buffalo grew along the canal."
+            },
+            {
+              "text": "It was named after a queen",
+              "correct": false,
+              "why": "Not quite. The name is about all the cities that grew along the canal."
+            },
+            {
+              "text": "It was the oldest canal in the world",
+              "correct": false,
+              "why": "Not quite. The name comes from the many cities that grew along it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "The Erie Canal was…",
+        "Locks helped boats…",
+        "The canal changed New York because…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "1lF-qK-aamE",
+    "title": "Locks on the Erie Canal",
+    "channel": "Liz and Dave Beebe Camillus Erie Canal Park",
+    "duration_sec": 210,
+    "start": 0,
+    "end": 155,
+    "why": "A canal park shows a working model of a lock, so you can watch water lift and lower a boat like an elevator. It stops before the credits at the end."
+  },
+  "sources": [
+    {
+      "title": "History and Culture",
+      "publisher": "Erie Canalway National Heritage Corridor",
+      "url": "https://eriecanalway.org/learn/history-culture",
+      "supports": "Built 1817-1825, original Erie Canal 363 miles from Albany to Buffalo; DeWitt Clinton the canal's most persistent champion; originally 4 feet deep and 40 feet wide; cut through fields, forests, rocky cliffs and swamps; crossed rivers on aqueducts; climbed hills by 83 lift locks; laborers endured wet, hot and freezing conditions, mostly with hand tools and animal power; invented equipment to remove stumps and developed hydraulic cement that hardened underwater; Lockport Flight, a staircase of five locks blasted through the solid rock of the Niagara Escarpment, raises and lowers boats 49 feet; packet boat passengers Albany to Buffalo in five days, less than half the time of a stagecoach; shipping costs dropped by 90 percent compared to hauling goods by ox-drawn wagon; freight boats carried Midwestern produce from Buffalo to Albany, most continuing to New York City's harbor down the Hudson; canal put New York on the map as the Empire State and transformed New York City into the country's principal seaport; called the 'Mother of Cities' because it gave rise to so many cities, towns and villages (Albany, Syracuse, Rochester, Buffalo); carried a steady flow of people and ideas."
+    },
+    {
+      "title": "Fast Facts",
+      "publisher": "Erie Canalway National Heritage Corridor",
+      "url": "https://eriecanalway.org/learn/history-culture/fast-facts",
+      "supports": "Start of construction 1817 in Rome, NY; grand opening 1825; length 363 miles; 83 locks in 1825; elevation change Albany to Buffalo 571 feet; travel time Albany to Buffalo 1825: 5 days; by stagecoach: 2 weeks."
+    },
+    {
+      "title": "Glossary",
+      "publisher": "Erie Canalway National Heritage Corridor",
+      "url": "https://eriecanalway.org/learn/history-culture/glossary",
+      "supports": "Clinton's Ditch: nickname for the original Erie Canal; lock: a device used to lift or lower boats from one water level to another, a chamber with gates at both ends, water added or released through valves until it reaches the level at the other end; towpath: a path alongside a canal used by horses or mules towing boats by means of a rope; prism essentially a large ditch, hence 'Clinton's Ditch'."
+    }
+  ]
+}

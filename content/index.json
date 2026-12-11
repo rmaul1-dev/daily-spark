@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "topics": [
   {
    "id": "history",
@@ -832,6 +832,17 @@
     "kid": "ideas-occams-razor-kid"
    },
    "dinner_question": "Think of a time you blamed something complicated and the real reason turned out to be simple, or the other way around. How could you have figured it out sooner?"
+  },
+  {
+   "date": "2026-12-19",
+   "topic": "history",
+   "title": "The Erie Canal: the big ditch that paid off",
+   "packs": {
+    "adult": "history-erie-canal-adult",
+    "teen": "history-erie-canal-teen",
+    "kid": "history-erie-canal-kid"
+   },
+   "dinner_question": "Many people doubted the Erie Canal before it was built, but it turned out to be a huge success. What is something worth doing even when other people think it won't work, and how do you decide when a bold idea is worth the risk?"
   }
  ],
  "series": [
@@ -1407,6 +1418,45 @@
    "summary": "The 1860 mail relay as a case study in buying speed, pricing a premium, betting on a contract, and being disrupted by the technology it carried.",
    "minutes": 8,
    "date_added": "2026-12-03",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "history-erie-canal-kid",
+   "topic": "history",
+   "level": "kid",
+   "title": "The Big Ditch Across New York",
+   "emoji": "🛶",
+   "subject": "erie-canal",
+   "summary": "How New York dug a 363-mile canal from the Hudson River to Lake Erie, and why shipping got so much cheaper.",
+   "minutes": 6,
+   "date_added": "2026-12-11",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "history-erie-canal-teen",
+   "topic": "history",
+   "level": "teen",
+   "title": "The Erie Canal: A Risky Bet That Paid Off",
+   "emoji": "🛶",
+   "subject": "erie-canal",
+   "summary": "How a state-funded, hand-dug canal cut freight costs by 90 percent, paid for itself, and built cities, until railroads caught up.",
+   "minutes": 7,
+   "date_added": "2026-12-11",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "history-erie-canal-adult",
+   "topic": "history",
+   "level": "adult",
+   "title": "The Erie Canal: A State Bet That Rewired a Nation",
+   "emoji": "🛶",
+   "subject": "erie-canal",
+   "summary": "How New York financed a canal others wouldn't fund, why cheap water transport reshaped trade, who paid the price, and how railroads came to compete with it.",
+   "minutes": 8,
+   "date_added": "2026-12-11",
    "cards": 10,
    "keys_count": 3
   },
