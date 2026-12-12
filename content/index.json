@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "topics": [
   {
    "id": "history",
@@ -843,6 +843,17 @@
     "kid": "history-erie-canal-kid"
    },
    "dinner_question": "Many people doubted the Erie Canal before it was built, but it turned out to be a huge success. What is something worth doing even when other people think it won't work, and how do you decide when a bold idea is worth the risk?"
+  },
+  {
+   "date": "2026-12-20",
+   "topic": "civics",
+   "title": "The Electoral College: how a president gets picked",
+   "packs": {
+    "adult": "civics-electoral-college-adult",
+    "teen": "civics-electoral-college-teen",
+    "kid": "civics-electoral-college-kid"
+   },
+   "dinner_question": "If you were designing a fair way to pick a leader for a big group made of smaller groups, like a school made of classes, would you count every single vote together or let each class pick a winner first? What could go wrong with each way?"
   }
  ],
  "series": [
@@ -2678,6 +2689,45 @@
    "summary": "How the 1787 deadlock over representing people versus states was broken, what each side traded, and why the result is nearly impossible to amend.",
    "minutes": 8,
    "date_added": "2026-12-04",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "civics-electoral-college-kid",
+   "topic": "civics",
+   "level": "kid",
+   "title": "How a President Gets Picked",
+   "emoji": "🗳️",
+   "subject": "electoral-college",
+   "summary": "You vote for a president, but 538 electors make it official. Here is how it works.",
+   "minutes": 6,
+   "date_added": "2026-12-12",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "civics-electoral-college-teen",
+   "topic": "civics",
+   "level": "teen",
+   "title": "Win the Votes, Lose the Race?",
+   "emoji": "🗳️",
+   "subject": "electoral-college",
+   "summary": "How 538 electors pick the president, why the vote leader can lose, and the case for and against.",
+   "minutes": 7,
+   "date_added": "2026-12-12",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "civics-electoral-college-adult",
+   "topic": "civics",
+   "level": "adult",
+   "title": "The Electoral College: Design, Math and the Reform Debate",
+   "emoji": "🗳️",
+   "subject": "electoral-college",
+   "summary": "What the framers built, why winner-take-all drives the popular/electoral split, and the real trade-offs in reform.",
+   "minutes": 8,
+   "date_added": "2026-12-12",
    "cards": 10,
    "keys_count": 3
   },

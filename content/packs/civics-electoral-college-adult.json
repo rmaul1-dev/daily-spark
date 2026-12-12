@@ -1,0 +1,226 @@
+{
+ "id": "civics-electoral-college-adult",
+ "topic": "civics",
+ "subject": "electoral-college",
+ "level": "adult",
+ "title": "The Electoral College: Design, Math and the Reform Debate",
+ "emoji": "🗳️",
+ "summary": "What the framers built, why winner-take-all drives the popular/electoral split, and the real trade-offs in reform.",
+ "minutes": 8,
+ "date_added": "2026-12-12",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "Why is winner-take-all, more than the Constitution's text, behind popular/electoral splits?",
+   "answer": "The Constitution lets each legislature choose how to appoint electors. 48 states and D.C. chose winner-take-all, so a state's surplus and losing votes add no electors."
+  },
+  {
+   "id": "k2",
+   "prompt": "What did the framers want the Electoral College to accomplish?",
+   "answer": "A president with a base independent of Congress and popular legitimacy, chosen by electors who (originally) had discretion to block a demagogue."
+  },
+  {
+   "id": "k3",
+   "prompt": "Why do small-state weight and big-state power point in opposite directions?",
+   "answer": "The 3-elector minimum gives small states more electors per person, but voting-power models like Banzhaf's credit big-state voters with more influence."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🧩",
+   "title": "A rule that isn't in the Constitution",
+   "text": "In 1824, 1876, 1888, 2000 and 2016, the national popular-vote leader lost the presidency. Nothing malfunctioned: the President is not chosen by a national popular vote at all. And the rule at the heart of it, statewide winner-take-all, appears nowhere in the Constitution. States chose it."
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "In 2016, Democratic presidential votes outnumbered Republican votes by about 3.5 million across California, Pennsylvania and Texas combined. How did those three states' 113 electors split?",
+   "options": [
+    {
+     "text": "Democrats, about 70–43"
+    },
+    {
+     "text": "Nearly even, 57–56 Democratic"
+    },
+    {
+     "text": "Republicans, 58–55",
+     "correct": true
+    },
+    {
+     "text": "Democrats, 113–0"
+    }
+   ],
+   "reveal": "Republicans 58–55. California's 55 went Democratic by a wide margin; narrower wins in Pennsylvania (20) and Texas (38) went Republican.",
+   "reveal_after": 2
+  },
+  {
+   "type": "idea",
+   "emoji": "⚙️",
+   "title": "The legislature decides the method",
+   "text": "Article II gives each state electors equal to its House seats plus two Senators and says each state shall appoint them \"in such Manner as the Legislature thereof may direct.\" In McPherson v. Blacker (1892) the Court said appointment belongs \"exclusively to the states.\" Today 48 states and D.C. use statewide winner-take-all; Maine and Nebraska award electors by congressional district.",
+   "example": "Fail-safe: if no one reaches 270 of 538, the House picks from the top three, one vote per state delegation, with 26 needed. Wyoming's delegation counts as much as California's.",
+   "why": {
+    "q": "Why could a state switch to a national-popular-vote rule without an amendment?",
+    "a": "Because the method of appointing electors is left to each legislature, a state could direct its electors to the national winner, as long as the law is set before Election Day."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "📊",
+   "title": "Winner-take-all amplifies margins",
+   "text": "Under winner-take-all, all 54 of California's electors go to the state winner even at 50.1% to 49.9%. Votes beyond the winning margin, and every vote for the state loser, add no electors. What matters is how efficiently a candidate's votes are spread across states, not the national total.",
+   "example": "2016: California 8,753,788 D vs 4,483,810 R gave 55 D electors; Pennsylvania 2,926,441 D vs 2,970,733 R gave 20 R; Texas 3,877,868 D vs 4,685,047 R gave 38 R. Totals: 15,658,117 D vs 12,139,590 R, but 55 vs 58 electors."
+  },
+  {
+   "type": "idea",
+   "emoji": "🏛️",
+   "title": "What the framers were solving",
+   "text": "Political scientist James Ceaser lists four aims: give the president a base independent of Congress (election by Congress risked a subservient executive), supply popular legitimacy, let electors use discretion to block a demagogue, and steer ambitious figures away from what Hamilton called \"the little arts of popularity.\" The discretion piece faded: electors now simply follow the returns.",
+   "example": "The original two-vote design broke fast. In 1800 Jefferson tied his own running mate Burr 73–73; the House took six days and 36 ballots. The Twelfth Amendment (1804) split the ballots for president and vice president."
+  },
+  {
+   "type": "idea",
+   "emoji": "⚖️",
+   "title": "Whose vote weighs more? It depends",
+   "text": "Every state gets at least 3 electors, so an electoral vote represents nearly four times as many people in California as in Wyoming. Yet John Banzhaf's 1968 power index argued the reverse on influence: a New York voter had, on average, 3.3 times the voting power of the average voter outside New York. Critics say his method treats votes like independent coin flips, and that empirical models favor small states.",
+   "example": "Campaign attention adds a third factor: candidates concentrate visits and TV money on the few populous states where polls show no clear favorite.",
+   "why": {
+    "q": "How can small states be over-weighted and big states more powerful at once?",
+    "a": "They measure different things: electors per resident versus a model of each voter's power over the result. Under winner-take-all, one big state hands over a huge bloc at once."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🔧",
+   "title": "Reform paths and their trade-offs",
+   "text": "Supporters credit the system with preserving state-based federalism and requiring nationwide support. Critics say it makes most states \"spectators,\" depresses turnout, and narrows the race to fewer than a dozen swing states. Direct-election amendments, some with a 40% run-off, have made little headway. The workaround is the National Popular Vote Interstate Compact.",
+   "example": "As of April 2026, 18 states plus D.C., with 222 electors, had joined; it activates only at 270. Opponents say it defeats the state-based design, couldn't be enforced if a state reneged, and some scholars argue it needs congressional consent under the Compact Clause."
+  },
+  {
+   "type": "think",
+   "question": "Designing from scratch, which failure would you most want to avoid: a popular-vote loser winning, campaigns ignoring most states, or a contest that loses its state-based character? Which design choice, the two Senate electors or winner-take-all, drives the outcome you dislike?",
+   "nudges": [
+    "Steelman the side you disagree with before you answer.",
+    "Could a state-level change, like Maine's and Nebraska's district method, fix it without an amendment? What new problems might it create?",
+    "Which effects would a national popular vote remove, and which new incentives would it create?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "Which change could happen without a constitutional amendment?",
+     "options": [
+      {
+       "text": "A state switching from winner-take-all to awarding electors by congressional district",
+       "correct": true,
+       "why": "Right. Each legislature sets the method of appointing electors; Maine and Nebraska already do this."
+      },
+      {
+       "text": "Eliminating the two Senate-based electors for every state",
+       "correct": false,
+       "why": "Elector counts come from Article II itself (House seats plus Senators), so that requires an amendment."
+      },
+      {
+       "text": "Having the House pick the president by one vote per member when no one has 270",
+       "correct": false,
+       "why": "The one-vote-per-state-delegation rule is constitutional; changing it needs an amendment."
+      },
+      {
+       "text": "Removing the 270-vote majority requirement",
+       "correct": false,
+       "why": "The majority rule is in the Constitution, so it would need an amendment."
+      }
+     ]
+    },
+    {
+     "q": "In 2016 Pennsylvania, Republicans won by about 44,000 votes out of nearly 5.9 million cast for the two parties. What did that margin buy?",
+     "options": [
+      {
+       "text": "All 20 of the state's electors",
+       "correct": true,
+       "why": "Yes. Under winner-take-all, a narrow plurality captures the entire slate."
+      },
+      {
+       "text": "About 10 of 20 electors, matching the near-even split",
+       "correct": false,
+       "why": "That would be a proportional system. Pennsylvania is winner-take-all."
+      },
+      {
+       "text": "Nothing until a mandatory recount",
+       "correct": false,
+       "why": "Not so. Under winner-take-all, the state's popular-vote winner gets the whole slate."
+      },
+      {
+       "text": "Electors split by congressional district",
+       "correct": false,
+       "why": "Only Maine and Nebraska use the district method."
+      }
+     ]
+    },
+    {
+     "q": "Which statement best captures the small-state vs. big-state power debate?",
+     "options": [
+      {
+       "text": "Small states get more electors per person, but some voting-power models credit big-state voters with more influence",
+       "correct": true,
+       "why": "Right. The two measures capture different things, which is why the debate persists."
+      },
+      {
+       "text": "Small states clearly have more power by every measure",
+       "correct": false,
+       "why": "Banzhaf's index pointed the other way for big states, though critics dispute his method."
+      },
+      {
+       "text": "Every voter has equal influence because electors track population",
+       "correct": false,
+       "why": "The 3-elector minimum and winner-take-all both break strict per-voter equality."
+      },
+      {
+       "text": "Big states have more electors per person",
+       "correct": false,
+       "why": "It's the reverse: an electoral vote covers nearly four times as many people in California as in Wyoming."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "The Constitution leaves the method to state legislatures, and 48 states chose…",
+    "That's why a candidate can win the most votes and still lose:…",
+    "The reform debate comes down to…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "e2OBxFZbi44",
+  "title": "Why didn’t the founders choose to select the president through a national popular vote?",
+  "channel": "National Constitution Center",
+  "duration_sec": 224,
+  "why": "A constitutional scholar explains why small states, skeptics of direct democracy and slave states sank a national vote in 1787, and the \"mini Congress\" that replaced it."
+ },
+ "sources": [
+  {
+   "title": "Electoral College: Frequently Asked Questions",
+   "publisher": "National Archives (Office of the Federal Register)",
+   "url": "https://www.archives.gov/electoral-college/faq",
+   "supports": "The President is not chosen by national popular vote; 48 states and D.C. are winner-take-all; all 54 of California's votes go to the state winner even at 50.1% to 49.9%; popular/electoral splits in 1824, 1876, 1888, 2000 and 2016; the 2016 California, Pennsylvania and Texas vote counts (15,658,117 Democratic vs 12,139,590 Republican) yielding 55 Democratic vs 58 Republican electors; state legislatures decide how electors are allocated; if no one gets 270, the House chooses among the top three with one vote per state (26 needed)."
+  },
+  {
+   "title": "Article II, Section 1, Clauses 2 and 3 (Common Interpretation; essays by James W. Ceaser and Jamin Raskin)",
+   "publisher": "National Constitution Center (Interactive Constitution)",
+   "url": "https://constitutioncenter.org/the-constitution/articles/article-ii/clauses/350",
+   "supports": "Text of Art. II, Sec. 1, Cl. 2; McPherson v. Blacker (1892) quote that appointment of electors belongs 'exclusively to the states'; the 1800 Jefferson–Burr 73–73 tie, six days and 36 House ballots, and the Twelfth Amendment (1804); Ceaser's four founding objectives (a base independent of Congress, popular legitimacy, electors' discretion to block a demagogue, channeling ambition away from 'the little arts of popularity'); electors now follow returns; winner-take-all is not in the Constitution; supporters' (federalism, nationwide support) and critics' (spectator states, lower turnout, fewer than a dozen swing states) arguments; direct-election amendments incl. 40% run-off versions made little headway; National Popular Vote plan and opponents' objections."
+  },
+  {
+   "title": "United States Electoral College",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/United_States_Electoral_College",
+   "supports": "An electoral vote represents nearly four times as many people in California as in Wyoming; Banzhaf's 1968 index argued a New York voter had on average 3.3 times the voting power of the average voter outside New York, and critics of that method say empirical models find sparsely populated states benefit; campaigns concentrate on swing states; as of April 2026, 18 states plus D.C. with 222 electors had joined the National Popular Vote Interstate Compact, which needs 270; the Compact Clause question."
+  }
+ ]
+}

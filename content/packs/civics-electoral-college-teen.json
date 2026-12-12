@@ -1,0 +1,215 @@
+{
+ "id": "civics-electoral-college-teen",
+ "topic": "civics",
+ "subject": "electoral-college",
+ "level": "teen",
+ "title": "Win the Votes, Lose the Race?",
+ "emoji": "🗳️",
+ "summary": "How 538 electors pick the president, why the vote leader can lose, and the case for and against.",
+ "minutes": 7,
+ "date_added": "2026-12-12",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "How is a state's number of electors set, and how many does a candidate need?",
+   "answer": "Its House seats plus two for its senators (D.C. gets 3). There are 538 in all, and 270 is a majority."
+  },
+  {
+   "id": "k2",
+   "prompt": "Why can the national popular-vote winner lose the election?",
+   "answer": "Most states give all their electors to the state winner, so extra votes in a state won big add no electors. States count, not national totals."
+  },
+  {
+   "id": "k3",
+   "prompt": "What is one argument for the Electoral College and one against it?",
+   "answer": "For: it keeps elections state-based and pushes presidents to win support across the country. Against: most states become spectators while campaigns chase a few swing states."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🧩",
+   "title": "More votes, no win",
+   "text": "In 2000 and again in 2016, the candidate with the most votes nationwide did not become president. That wasn't a glitch or a miscount. It comes from how the system is built. So how can fewer votes win?"
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "In all of U.S. history, how many times has the national popular-vote winner lost the presidency?",
+   "options": [
+    {
+     "text": "Only those two times"
+    },
+    {
+     "text": "Five times",
+     "correct": true
+    },
+    {
+     "text": "About 20 times"
+    },
+    {
+     "text": "Never before 2000"
+    }
+   ],
+   "reveal": "Five times: 1824, 1876, 1888, 2000 and 2016.",
+   "reveal_after": 3
+  },
+  {
+   "type": "idea",
+   "emoji": "🧮",
+   "title": "538 and the magic 270",
+   "text": "You don't vote for a candidate directly. You vote for a slate of electors pledged to that candidate. Each state gets one elector per House seat plus two for its senators, and D.C. gets 3. That makes 538 electors, and a majority, 270, wins.",
+   "example": "California has 54 electoral votes. A state with one House seat gets 3: one for the seat and two for its senators."
+  },
+  {
+   "type": "idea",
+   "emoji": "🏛️",
+   "title": "A compromise from 1787",
+   "text": "The framers argued over whether Congress or the voters should choose the president, and the Electoral College was a compromise between the two. At first each elector cast two votes: first place became president, second became vice president. In 1800, Thomas Jefferson and Aaron Burr tied 73–73.",
+   "example": "The tie went to the House, which needed 36 ballots to pick Jefferson. The Twelfth Amendment (1804) then made electors vote for president and vice president separately.",
+   "why": {
+    "q": "Why not just let Congress pick the president?",
+    "a": "Choosing the president by Congress risked making the president dependent on, even subservient to, Congress. The framers wanted the president to have a separate base of support."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "⚾",
+   "title": "Winner takes all",
+   "text": "In 48 states and D.C., whoever wins the state's popular vote gets all its electors, even by 50.1% to 49.9%. Maine and Nebraska split some electors by district. Piling up extra votes in a state you already win adds nothing. That is how the national vote leader has lost five times.",
+   "example": "Say Team A wins three games 10–0, 9–1 and 8–2, then loses four games 2–3. Team A outscores Team B 35–15 and still loses the series 3–4. Electoral votes work like games won, not total runs.",
+   "examples_by_interest": {
+    "soccer": "Say your team plays a best-of-three series. You win one game 6–0, then lose the next two 0–1. You outscore them 6–2 and still lose the series 1–2. States work like games, not goals."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🤝",
+   "title": "If nobody reaches 270",
+   "text": "If no candidate gets a majority of electors, the House of Representatives picks the president from the top three. Each state delegation gets just one vote, so California and Wyoming count the same, and a winner needs 26 states. The Senate picks the vice president.",
+   "example": "That is why a 269–269 electoral tie would not be settled by the national vote. It would go to the House."
+  },
+  {
+   "type": "idea",
+   "emoji": "⚖️",
+   "title": "The debate",
+   "text": "Supporters say the system keeps elections state-based and pushes presidents to build support across the whole country. Critics say most states become \"spectators\" while campaigns focus on fewer than a dozen swing states, which lowers turnout. Amendments for a direct national vote have made little headway.",
+   "example": "One workaround: a National Popular Vote plan where states pledge their electors to the national winner. Opponents say it undercuts the state-based design, couldn't be enforced and is unconstitutional."
+  },
+  {
+   "type": "think",
+   "question": "Should the president be chosen by a national vote, state by state as now, or some mix? Make the best case for the side you disagree with.",
+   "nudges": [
+    "What would a voter in a small state want? In a big state?",
+    "Think about where candidates would campaign under each system.",
+    "Is there a change, like Maine's or Nebraska's, that a state could make on its own?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "A state has 8 House seats. How many electoral votes does it have?",
+     "options": [
+      {
+       "text": "10",
+       "correct": true,
+       "why": "Right: 8 for its House seats plus 2 for its senators."
+      },
+      {
+       "text": "8",
+       "correct": false,
+       "why": "Close, but every state also gets 2 electors for its senators."
+      },
+      {
+       "text": "16",
+       "correct": false,
+       "why": "Not quite. It is House seats plus 2, not House seats doubled."
+      },
+      {
+       "text": "2",
+       "correct": false,
+       "why": "That is only the senators' share. Add one per House seat: 10."
+      }
+     ]
+    },
+    {
+     "q": "Say Candidate X wins one state by 1 million votes. Candidate Y wins two other states by 10,000 votes each, and those two carry more electors combined. What decides who gains more electoral votes here?",
+     "options": [
+      {
+       "text": "Which states each wins and how many electors they carry",
+       "correct": true,
+       "why": "Yes. Winner-take-all means the size of the win doesn't matter, only the electors attached to the state."
+      },
+      {
+       "text": "X's huge margin, since bigger wins earn bonus electors",
+       "correct": false,
+       "why": "There are no bonus electors. A win by 1 vote or 1 million gets the same electors."
+      },
+      {
+       "text": "The national vote total",
+       "correct": false,
+       "why": "The national total isn't used. Electors are awarded state by state."
+      }
+     ]
+    },
+    {
+     "q": "Which is an argument supporters make for the Electoral College?",
+     "options": [
+      {
+       "text": "It pushes presidents to build support across the whole country",
+       "correct": true,
+       "why": "Right. Supporters also say it keeps presidential elections state-based."
+      },
+      {
+       "text": "It makes every vote nationwide count exactly the same",
+       "correct": false,
+       "why": "That is usually the critics' goal for a national popular vote, not a claim supporters make."
+      },
+      {
+       "text": "It raises turnout in every state",
+       "correct": false,
+       "why": "Critics actually argue the opposite: that it lowers turnout in non-swing states."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "Each state gets electors equal to…",
+    "The popular-vote winner can lose because…",
+    "Supporters say…, while critics say…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "W9H3gvnN468",
+  "title": "Does your vote count? The Electoral College explained - Christina Greer",
+  "channel": "TED-Ed",
+  "duration_sec": 321,
+  "why": "An animated tour of 538, 270, winner-take-all and swing states. Made in 2012, so some state totals are old (California had 55 then; it has 54 now)."
+ },
+ "sources": [
+  {
+   "title": "Electoral College Fast Facts",
+   "publisher": "U.S. House of Representatives: History, Art & Archives",
+   "url": "https://history.house.gov/Institution/Electoral-College/Electoral-College/",
+   "supports": "Electors equal each state's Representatives plus Senators; D.C. has three electors (23rd Amendment, 1961); voters choose a slate of pledged electors; the Electoral College was originally a compromise between popular election and election by Congress; before 1804 the top vote-getter became President and the runner-up Vice President; in 1800 the House needed 36 ballots to break the Jefferson–Burr deadlock; the Twelfth Amendment (ratified 1804) made electors vote separately for President and Vice President; Maine and Nebraska use a district system; five times the popular-vote winner lost (1824, 1876, 1888, 2000, 2016)."
+  },
+  {
+   "title": "Electoral College: Frequently Asked Questions",
+   "publisher": "National Archives (Office of the Federal Register)",
+   "url": "https://www.archives.gov/electoral-college/faq",
+   "supports": "538 electoral votes, 270 needed; 48 states and D.C. are winner-take-all; all 54 of California's electoral votes go to the state winner even at 50.1% to 49.9%; how the electoral and national popular vote can differ (1824, 1876, 1888, 2000, 2016); if no one gets 270, the House picks from the top three with one vote per state delegation and 26 states needed, and the Senate picks the Vice President."
+  },
+  {
+   "title": "Article II, Section 1, Clauses 2 and 3: Common Interpretation",
+   "publisher": "National Constitution Center (Interactive Constitution)",
+   "url": "https://constitutioncenter.org/the-constitution/articles/article-ii/clauses/350",
+   "supports": "Jefferson and Burr tied 73–73 in 1800; supporters say the Electoral College preserves state-based federalism and ensures presidents have nationwide support; critics say it leaves most states as 'spectators', lowers turnout and narrows the race to fewer than a dozen swing states; direct-election amendments have made little headway; the National Popular Vote plan would pledge states' electors to the national winner, and opponents say it defeats the state-based design, couldn't be enforced and is unconstitutional; Ceaser: choosing the president by Congress risked making the executive subservient to the legislature."
+  }
+ ]
+}

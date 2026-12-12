@@ -1,0 +1,243 @@
+{
+ "id": "civics-electoral-college-kid",
+ "topic": "civics",
+ "subject": "electoral-college",
+ "level": "kid",
+ "title": "How a President Gets Picked",
+ "emoji": "🗳️",
+ "summary": "You vote for a president, but 538 electors make it official. Here is how it works.",
+ "minutes": 6,
+ "date_added": "2026-12-12",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "How many electoral votes does a candidate need to win?",
+   "answer": "270. That is more than half of all 538.",
+   "options": [
+    {
+     "text": "270",
+     "correct": true
+    },
+    {
+     "text": "538",
+     "correct": false
+    },
+    {
+     "text": "100",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "prompt": "How does a state get its number of electors?",
+   "answer": "One for each member it has in the House, plus two for its two senators.",
+   "options": [
+    {
+     "text": "Its House members plus its two senators",
+     "correct": true
+    },
+    {
+     "text": "How much land it has",
+     "correct": false
+    },
+    {
+     "text": "Every state gets the same number",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "prompt": "What does \"winner takes all\" mean in most states?",
+   "answer": "The candidate with the most votes in the state gets all of its electors.",
+   "options": [
+    {
+     "text": "The state's winner gets all its electors",
+     "correct": true
+    },
+    {
+     "text": "The electors are split evenly",
+     "correct": false
+    },
+    {
+     "text": "The governor picks the winner",
+     "correct": false
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🎒",
+   "title": "Not that kind of college",
+   "text": "Every four years, grown-ups talk about the Electoral College. It sounds like a school. But you can't visit it, and nobody takes classes there. So what is it?"
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "What do you think the Electoral College really is?",
+   "options": [
+    {
+     "text": "A school in Washington, D.C."
+    },
+    {
+     "text": "A building where people vote"
+    },
+    {
+     "text": "A set of steps, not a place",
+     "correct": true
+    }
+   ],
+   "reveal": "It is a process, not a place! It is the set of steps the country uses to pick a president.",
+   "reveal_after": 1
+  },
+  {
+   "type": "idea",
+   "emoji": "🗳️",
+   "title": "A process, not a place",
+   "text": "The Electoral College is a set of steps for picking the president. When people vote, they are really picking electors. Electors are the people who cast the official votes for president. There are 538 electors, and a candidate needs 270 to win.",
+   "example": "270 is more than half of 538. Half would be 269, and that could end in a tie.",
+   "why": {
+    "q": "Why does a candidate need 270 and not 269?",
+    "a": "270 is more than half of the 538 votes. If nobody gets 270, the House of Representatives picks the president."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🗺️",
+   "title": "How many electors?",
+   "text": "Each state gets one elector for each member it has in the House of Representatives. Then it gets two more for its two senators. Washington, D.C., gets 3. So states with more House members get more electors.",
+   "example": "Illinois has 19 electoral votes. Wyoming has 3. California has the most, with 54."
+  },
+  {
+   "type": "idea",
+   "emoji": "🏆",
+   "title": "Winner takes all",
+   "text": "In most states, the candidate with the most votes gets all of that state's electors. Maine and Nebraska split theirs in a different way. Because of this, a candidate can get the most votes in the whole country and still lose. That has happened five times.",
+   "example": "Say your soccer team wins one game 5–0, then loses two games 1–2. Your team scored 7 goals and the other team scored 4. But they won two games, so they win the series!",
+   "why": {
+    "q": "How can someone get more votes and still lose?",
+    "a": "Electors are won state by state. Winning a few states by a lot can count for less than winning more states by a little."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🤝",
+   "title": "Why the founders picked it",
+   "text": "The people who wrote the Constitution argued about how to choose a president. Some wanted Congress to choose. Others wanted the people to vote. The Electoral College was partly a mix of both ideas.",
+   "example": "Today, electors meet in their own states in December. Then Congress counts their votes on January 6."
+  },
+  {
+   "type": "think",
+   "question": "Should all the votes in the country be added up, or should each state pick its own winner? What is good about each way?",
+   "nudges": [
+    "Think about a sports series. Do games count, or total points?",
+    "What might a small state say? What might a big state say?",
+    "Can you think of a way to mix the two ideas?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "How many electoral votes does a candidate need to win?",
+     "options": [
+      {
+       "text": "270",
+       "correct": true,
+       "why": "Yes! 270 is more than half of 538."
+      },
+      {
+       "text": "538",
+       "correct": false,
+       "why": "Not quite. 538 is all the electors. You need just over half, which is 270."
+      },
+      {
+       "text": "50",
+       "correct": false,
+       "why": "Good guess, but there are 50 states, not 50 votes to win. You need 270."
+      }
+     ]
+    },
+    {
+     "q": "Wyoming has one House member. How many electors does it get?",
+     "options": [
+      {
+       "text": "3",
+       "correct": true,
+       "why": "Right! One for its House member, plus two for its senators."
+      },
+      {
+       "text": "1",
+       "correct": false,
+       "why": "Close! Don't forget the two extra electors for its two senators."
+      },
+      {
+       "text": "2",
+       "correct": false,
+       "why": "Almost. It gets two for its senators, plus one for its House member."
+      }
+     ]
+    },
+    {
+     "q": "A candidate wins a state by just a few votes. What happens in most states?",
+     "options": [
+      {
+       "text": "The candidate gets all of that state's electors",
+       "correct": true,
+       "why": "Yes! That is winner takes all. Even a small win gets all the electors."
+      },
+      {
+       "text": "The electors are split by how many votes each got",
+       "correct": false,
+       "why": "Not in most states. Only Maine and Nebraska split their electors."
+      },
+      {
+       "text": "The state has to vote again",
+       "correct": false,
+       "why": "Not quite. A small win still counts, and the winner gets all the electors."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "The Electoral College is not a place, it is…",
+    "Each state gets electors based on…",
+    "A candidate can get the most votes and still lose because…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "cs6zFMD2Z8A",
+  "title": "Why did the founders create the Electoral College?",
+  "channel": "National Constitution Center",
+  "duration_sec": 142,
+  "why": "A history expert tells how the founders got stuck on picking a president, and how a small group came up with the Electoral College while George Washington went fishing."
+ },
+ "sources": [
+  {
+   "title": "What is the Electoral College?",
+   "publisher": "National Archives (Office of the Federal Register)",
+   "url": "https://www.archives.gov/electoral-college/about",
+   "supports": "The Electoral College is a process, not a place; the Founders set it up partly as a compromise between election of the President by Congress and by popular vote; 538 electors, 270 needed to win; each state gets one elector per House member plus two for its Senators; D.C. gets 3; voting for a candidate means voting for that candidate's electors; most states are winner-take-all, Maine and Nebraska differ; electors meet in their states in December; Congress counts the votes on January 6."
+  },
+  {
+   "title": "Distribution of Electoral Votes",
+   "publisher": "National Archives (Office of the Federal Register)",
+   "url": "https://www.archives.gov/electoral-college/allocation",
+   "supports": "Each state's electoral votes equal its two Senators plus its House members; current allocations (based on the 2020 Census): Illinois 19, Wyoming 3, California 54; Maine and Nebraska split electors by congressional district."
+  },
+  {
+   "title": "Electoral College: Frequently Asked Questions",
+   "publisher": "National Archives (Office of the Federal Register)",
+   "url": "https://www.archives.gov/electoral-college/faq",
+   "supports": "All 54 of California's electoral votes go to the state winner even at 50.1% to 49.9%; the candidate with the most votes nationwide lost the electoral vote in 1824, 1876, 1888, 2000 and 2016 (five times); if no candidate gets 270, the House of Representatives picks the President with one vote per state."
+  }
+ ]
+}
