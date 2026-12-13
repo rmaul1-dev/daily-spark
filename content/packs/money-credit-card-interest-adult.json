@@ -1,0 +1,225 @@
+{
+ "id": "money-credit-card-interest-adult",
+ "topic": "money",
+ "subject": "credit-card-interest",
+ "level": "adult",
+ "title": "Revolving Debt: The Math and the Money Flows",
+ "emoji": "💳",
+ "summary": "APR versus effective rate, why near-interest payments take years, how rates are priced, and who funds card rewards.",
+ "minutes": 8,
+ "date_added": "2026-12-13",
+ "series": {
+  "id": "money-grows",
+  "part": 3,
+  "of": 3
+ },
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "Why is a card's effective annual rate higher than its APR?",
+   "answer": "APR is a nominal rate; cards compound daily or monthly, so interest is charged on earlier interest. 24% compounded monthly is about 26.82% effective."
+  },
+  {
+   "id": "k2",
+   "prompt": "Why does a payment just above the monthly interest take so long to clear a card balance?",
+   "answer": "Most of each early payment only covers that month's interest, so principal falls slowly and interest keeps compounding on what's left."
+  },
+  {
+   "id": "k3",
+   "prompt": "Who tends to fund credit card rewards, according to the Federal Reserve working paper?",
+   "answer": "Less sophisticated cardholders who carry balances and pay interest; it estimates about $15 billion a year flows to sophisticated users."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🧮",
+   "title": "Responsible, and still double",
+   "text": "Say you carry $5,000 on a card at 24% APR and pay a steady $125 every month without fail. It feels disciplined. Yet by the time the balance hits zero, you will have paid more in interest than you originally borrowed."
+  },
+  {
+   "type": "predict",
+   "mode": "estimate",
+   "question": "In this example, the card charges 2% a month (24% ÷ 12) and you pay $125 a month on $5,000. How many months until it's paid off?",
+   "estimate": {
+    "min": 0,
+    "max": 200,
+    "step": 1,
+    "unit": "months",
+    "answer": 82
+   },
+   "reveal": "82 months (6 years 10 months), with $5,159.38 of interest. Doubling the payment to $250 cuts it to 26 months and $1,449.37.",
+   "reveal_after": 2
+  },
+  {
+   "type": "idea",
+   "emoji": "📐",
+   "title": "APR understates the rate",
+   "text": "APR is a nominal rate. Most U.S. cards compound daily (sometimes monthly), so the effective annual rate (EAR) is higher: EAR = (1 + APR/n)^n − 1. At 24% compounded monthly, 1.02¹² − 1 ≈ 26.82%. A 29.99% APR compounded daily is 34.96% effective. The gap only matters if you revolve; pay in full and the rate never applies.",
+   "why": {
+    "q": "Why can a card advertise 24% when you'd actually pay closer to 27% on a balance held all year?",
+    "a": "APR is the periodic rate times the number of periods; it ignores interest charged on prior interest, which EAR includes."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🐌",
+   "title": "Amortization at 2% a month",
+   "text": "In this example, interest is 2% of whatever is left. On $5,000 that's $100, so the first $125 payment retires only $25 of principal. Pay exactly $100 and the balance never moves. At $125 a month it takes 82 months and $5,159.38 of interest; at $250, 26 months and $1,449.37.",
+   "why": {
+    "q": "Why does doubling the payment cut interest by about 72%, not 50%?",
+    "a": "Every extra dollar goes to principal, shrinking the base the 2% is charged on, so the saving compounds month after month."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🎯",
+   "title": "How the rate gets set",
+   "text": "Issuers price risk. A lender takes the expected loss rate for borrowers with similar credit scores and adds its target return; a high debt-to-income ratio marks a riskier borrower. Interest dominates the economics: at a typical UK issuer, 80–90% of cardholder-generated income comes from interest charges, with default fees making up about another 10%."
+  },
+  {
+   "type": "idea",
+   "emoji": "🎁",
+   "title": "Who pays for rewards?",
+   "text": "A 2023 Federal Reserve working paper compared reward and non-reward cards. It found that sophisticated cardholders profit from rewards at the expense of naive ones: reward cards induce more spending, leaving naive users with higher unpaid balances. It estimates about $15 billion a year redistributed. Banks also nudge people toward reward cards with lower rates than comparable cards.",
+   "example": "The test for any cardholder: do the rewards you earn exceed the interest and fees you pay? In the study, naive cardholders came out behind."
+  },
+  {
+   "type": "idea",
+   "emoji": "⚖️",
+   "title": "What the CARD Act did, and didn't",
+   "text": "The Credit CARD Act of 2009 (in force Feb 22, 2010) requires statements to show how long minimum payments would take and the payment to clear the balance in 36 months. Payments above the minimum go to the highest-rate balance first. It set no rate caps. A later CFPB report found average rates rose from 16.2% to 18.5% (2009–2012) while total cost of credit fell 2 points, and made no judgment on the law's role."
+  },
+  {
+   "type": "link",
+   "to": "money-compound-interest-adult",
+   "prompt": "In \"Compounding: The Arithmetic and the Leaks,\" a 1% fee cost about 25% of terminal wealth over 30 years. What is the same mechanism in a revolving card balance?",
+   "model": "A rate applied to a running balance compounds against you: unpaid interest is itself charged interest. In this pack's example, slow repayment roughly doubled the cost of the purchase."
+  },
+  {
+   "type": "think",
+   "question": "Is a 0% introductory balance transfer a smart tool or a trap? Make the strongest case for each side.",
+   "nudges": [
+    "What happens if the balance isn't cleared before the intro period ends?",
+    "Compare it with paying 24% on the same balance in the meantime.",
+    "Who is the product designed for, and who actually uses it?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "A card's APR is 24%, compounded monthly. What is the effective annual rate?",
+     "options": [
+      {
+       "text": "About 26.8%",
+       "correct": true,
+       "why": "Right: 1.02¹² − 1 ≈ 0.2682."
+      },
+      {
+       "text": "24%",
+       "correct": false,
+       "why": "That's the nominal rate. Monthly compounding pushes the effective rate higher."
+      },
+      {
+       "text": "About 28.8%",
+       "correct": false,
+       "why": "Too high. 1.02¹² ≈ 1.268, so about 26.8%."
+      },
+      {
+       "text": "About 2%",
+       "correct": false,
+       "why": "2% is the monthly rate, not the annual effective rate."
+      }
+     ]
+    },
+    {
+     "q": "You owe $5,000 at 2% a month. Which fixed monthly payment is the smallest that ever pays it off?",
+     "options": [
+      {
+       "text": "Anything above $100",
+       "correct": true,
+       "why": "Yes. $100 is exactly one month's interest; only dollars beyond it reduce principal."
+      },
+      {
+       "text": "$50",
+       "correct": false,
+       "why": "That doesn't even cover the $100 of monthly interest."
+      },
+      {
+       "text": "Exactly $100",
+       "correct": false,
+       "why": "$100 only covers the interest, so the balance never moves."
+      },
+      {
+       "text": "At least $250",
+       "correct": false,
+       "why": "$250 clears it in 26 months, but anything above $100 eventually works, just slowly."
+      }
+     ]
+    },
+    {
+     "q": "Under the CARD Act, where does a payment above the minimum go when balances carry different rates?",
+     "options": [
+      {
+       "text": "To the highest-rate balance first",
+       "correct": true,
+       "why": "Correct. That rule lowers the cardholder's interest cost."
+      },
+      {
+       "text": "To the oldest balance first",
+       "correct": false,
+       "why": "Age doesn't decide it; the law points excess payments at the highest rate."
+      },
+      {
+       "text": "To the lowest-rate balance first",
+       "correct": false,
+       "why": "That would favor the issuer. The Act requires the highest-rate balance first."
+      },
+      {
+       "text": "Split evenly across balances",
+       "correct": false,
+       "why": "No. The excess goes to the highest-rate balance first."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "APR understates the real cost because…",
+    "Paying just above the interest takes years because…",
+    "Card rewards aren't free: a Fed study found…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "RuPMsK0mQC8",
+  "title": "Annual Percentage Rate (APR) and effective APR | Finance & Capital Markets | Khan Academy",
+  "channel": "Khan Academy",
+  "duration_sec": 432,
+  "why": "Sal turns a 22.9% APR with a 0.06274% daily rate into a 25.7% effective rate, the same APR-versus-EAR gap as the first idea card."
+ },
+ "sources": [
+  {
+   "title": "Credit card interest",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Credit_card_interest",
+   "supports": "Most U.S. cards quote a nominal APR compounded daily or sometimes monthly; EAR = (1 + APR/n)^n − 1; a 29.99% APR is 34.96% effective with daily compounding; lenders add a desired return to the expected loss rate by credit score; debt-to-income ratio marks risk; at a typical UK issuer 80–90% of cardholder-generated income is interest, with a further 10% from default fees."
+  },
+  {
+   "title": "Credit CARD Act of 2009",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Credit_CARD_Act_of_2009",
+   "supports": "Signed May 22, 2009, effective Feb 22, 2010; statements must show minimum-payment payoff time and the payment and total interest to pay off in 36 months; payments above the minimum go to the highest-rate balances first; no price controls or rate caps; CFPB 2013 report: average rates rose from 16.2% to 18.5% (Q1 2009 to Dec 2012) while total cost of credit fell 2 percentage points, with no judgment on the Act's role."
+  },
+  {
+   "title": "Who Pays For Your Rewards? Redistribution in the Credit Card Market (FEDS 2023-007)",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/econres/feds/who-pays-for-your-rewards-redistribution-in-the-credit-card-market.htm",
+   "supports": "Agarwal, Presbitero, Silva and Wix (2023): sophisticated cardholders profit from reward cards at the expense of naive consumers; reward cards induce more spending and leave naive consumers with higher unpaid balances; banks offer lower interest rates on reward cards than comparable cards; estimated annual redistribution of $15 billion."
+  }
+ ]
+}

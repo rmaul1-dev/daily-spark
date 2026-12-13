@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "topics": [
   {
    "id": "history",
@@ -854,6 +854,17 @@
     "kid": "civics-electoral-college-kid"
    },
    "dinner_question": "If you were designing a fair way to pick a leader for a big group made of smaller groups, like a school made of classes, would you count every single vote together or let each class pick a winner first? What could go wrong with each way?"
+  },
+  {
+   "date": "2026-12-21",
+   "topic": "money",
+   "title": "Credit cards: when interest works against you",
+   "packs": {
+    "adult": "money-credit-card-interest-adult",
+    "teen": "money-credit-card-interest-teen",
+    "kid": "money-credit-card-interest-kid"
+   },
+   "dinner_question": "If you could borrow money today for something you want, but had to pay back extra later, what would be worth it to you, and what wouldn't be? Why?"
   }
  ],
  "series": [
@@ -866,7 +877,8 @@
    "level": "kid",
    "packs": [
     "money-profit-break-even-kid",
-    "money-compound-interest-kid"
+    "money-compound-interest-kid",
+    "money-credit-card-interest-kid"
    ]
   },
   {
@@ -878,7 +890,8 @@
    "level": "teen",
    "packs": [
     "money-profit-break-even-teen",
-    "money-compound-interest-teen"
+    "money-compound-interest-teen",
+    "money-credit-card-interest-teen"
    ]
   },
   {
@@ -890,7 +903,8 @@
    "level": "adult",
    "packs": [
     "money-profit-break-even-adult",
-    "money-compound-interest-adult"
+    "money-compound-interest-adult",
+    "money-credit-card-interest-adult"
    ]
   },
   {
@@ -2746,7 +2760,7 @@
    "series": {
     "id": "money-grows",
     "part": 2,
-    "of": 2
+    "of": 3
    }
   },
   {
@@ -2764,7 +2778,7 @@
    "series": {
     "id": "money-grows",
     "part": 2,
-    "of": 2
+    "of": 3
    }
   },
   {
@@ -2782,7 +2796,7 @@
    "series": {
     "id": "money-grows",
     "part": 2,
-    "of": 2
+    "of": 3
    }
   },
   {
@@ -2800,7 +2814,7 @@
    "series": {
     "id": "money-grows",
     "part": 1,
-    "of": 2
+    "of": 3
    }
   },
   {
@@ -2818,7 +2832,7 @@
    "series": {
     "id": "money-grows",
     "part": 1,
-    "of": 2
+    "of": 3
    }
   },
   {
@@ -2836,7 +2850,7 @@
    "series": {
     "id": "money-grows",
     "part": 1,
-    "of": 2
+    "of": 3
    }
   },
   {
@@ -3150,6 +3164,60 @@
    "date_added": "2026-12-05",
    "cards": 9,
    "keys_count": 3
+  },
+  {
+   "id": "money-credit-card-interest-kid",
+   "topic": "money",
+   "level": "kid",
+   "title": "The Card That Costs Extra",
+   "emoji": "💳",
+   "subject": "credit-card-interest",
+   "summary": "A credit card is really a loan. See why paying a little at a time costs extra, and how to pay no interest at all.",
+   "minutes": 6,
+   "date_added": "2026-12-13",
+   "cards": 10,
+   "keys_count": 3,
+   "series": {
+    "id": "money-grows",
+    "part": 3,
+    "of": 3
+   }
+  },
+  {
+   "id": "money-credit-card-interest-teen",
+   "topic": "money",
+   "level": "teen",
+   "title": "Compounding in Reverse",
+   "emoji": "🔄",
+   "subject": "credit-card-interest",
+   "summary": "How card interest works, why small payments stretch for years, and how to use a card without paying a cent of interest.",
+   "minutes": 7,
+   "date_added": "2026-12-13",
+   "cards": 11,
+   "keys_count": 3,
+   "series": {
+    "id": "money-grows",
+    "part": 3,
+    "of": 3
+   }
+  },
+  {
+   "id": "money-credit-card-interest-adult",
+   "topic": "money",
+   "level": "adult",
+   "title": "Revolving Debt: The Math and the Money Flows",
+   "emoji": "💳",
+   "subject": "credit-card-interest",
+   "summary": "APR versus effective rate, why near-interest payments take years, how rates are priced, and who funds card rewards.",
+   "minutes": 8,
+   "date_added": "2026-12-13",
+   "cards": 11,
+   "keys_count": 3,
+   "series": {
+    "id": "money-grows",
+    "part": 3,
+    "of": 3
+   }
   },
   {
    "id": "space-apollo-11-kid",

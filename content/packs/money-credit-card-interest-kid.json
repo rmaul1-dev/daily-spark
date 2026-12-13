@@ -1,0 +1,250 @@
+{
+ "id": "money-credit-card-interest-kid",
+ "topic": "money",
+ "subject": "credit-card-interest",
+ "level": "kid",
+ "title": "The Card That Costs Extra",
+ "emoji": "💳",
+ "summary": "A credit card is really a loan. See why paying a little at a time costs extra, and how to pay no interest at all.",
+ "minutes": 6,
+ "date_added": "2026-12-13",
+ "series": {
+  "id": "money-grows",
+  "part": 3,
+  "of": 3
+ },
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "What really happens when someone pays with a credit card?",
+   "answer": "The bank pays the store. The person has borrowed that money and must pay the bank back.",
+   "options": [
+    {
+     "text": "The bank pays the store, and the person pays the bank back later",
+     "correct": true
+    },
+    {
+     "text": "The store gives the things away for free",
+     "correct": false
+    },
+    {
+     "text": "The money comes out of a piggy bank right away",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "prompt": "Why does paying more each month cost less in the end?",
+   "answer": "You owe less, sooner. So less interest gets added to what you owe.",
+   "options": [
+    {
+     "text": "You owe less sooner, so less interest gets added",
+     "correct": true
+    },
+    {
+     "text": "Banks give a prize for big payments",
+     "correct": false
+    },
+    {
+     "text": "Interest is only added in the first month",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "prompt": "How can you pay no interest on things you buy with most credit cards?",
+   "answer": "Pay the whole bill by the due date, every month.",
+   "options": [
+    {
+     "text": "Pay the whole bill by the due date every month",
+     "correct": true
+    },
+    {
+     "text": "Pay a small part of the bill each month",
+     "correct": false
+    },
+    {
+     "text": "Use the card as much as you can",
+     "correct": false
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "💳",
+   "title": "Is it free money?",
+   "text": "Grown-ups tap a card and walk out with their stuff. No cash changes hands. So is a credit card free money? Not at all. Let's find out who pays, and when."
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "Say you owe $100 on a card. The card adds 2% interest each month. You pay $5 a month. How long until you owe nothing?",
+   "options": [
+    {
+     "text": "20 months"
+    },
+    {
+     "text": "26 months",
+     "correct": true
+    },
+    {
+     "text": "50 months"
+    }
+   ],
+   "reveal": "26 months! $100 ÷ $5 is 20. But interest keeps getting added, so it takes 6 more months. You pay $28.98 extra.",
+   "reveal_after": 3
+  },
+  {
+   "type": "idea",
+   "emoji": "🏦",
+   "title": "A card is a loan",
+   "text": "When someone pays with a credit card, the bank pays the store. Later, the person must pay the bank back. So using a credit card is really borrowing. Money you owe is called debt.",
+   "why": {
+    "q": "Why does the store get paid even if you don't have the cash yet?",
+    "a": "The bank pays the store for you. Then you owe the bank instead."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🏷️",
+   "title": "Borrowing has a price",
+   "text": "Interest is the price you pay to borrow money. Credit cards show it as a yearly rate. It is called the APR, which stands for annual percentage rate.",
+   "example": "Say you borrow $15 from a friend to buy a toy. You agree to pay back $20 later. The extra $5 is interest."
+  },
+  {
+   "type": "idea",
+   "emoji": "🐢",
+   "title": "Small payments take longer",
+   "text": "In our example, you owe $100 and the card adds 2% each month. Pay $5 a month and it takes 26 months. You pay $28.98 extra. Pay $10 a month and you are done in 12 months. You pay just $12.71 extra.",
+   "why": {
+    "q": "Why does paying more each month save money?",
+    "a": "You owe less, sooner. Less owed means less interest gets added each month."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "✅",
+   "title": "The no-interest trick",
+   "text": "On most cards, you can pay no interest on things you buy. Just pay the whole bill by the due date, every month. The bank must send the bill at least 21 days before it is due. That gives you time to pay it all."
+  },
+  {
+   "type": "link",
+   "to": "money-compound-interest-kid",
+   "prompt": "In \"Money That Grows Money,\" your savings earned interest on interest. What happens when you owe money instead?",
+   "model": "It works the same way, but against you. Interest gets added to what you owe. Then more interest grows on that."
+  },
+  {
+   "type": "think",
+   "question": "Is it ever a good idea to borrow money? When would it be worth paying a little extra?",
+   "nudges": [
+    "Think about something you need now, and something you just want.",
+    "What if you could pay it all back in one month?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "Who pays the store when someone uses a credit card?",
+     "options": [
+      {
+       "text": "The bank, and the person pays the bank back later",
+       "correct": true,
+       "why": "Yes! The bank pays first. Then the person owes the bank."
+      },
+      {
+       "text": "Nobody, because it is free",
+       "correct": false,
+       "why": "Not quite. The bank pays the store, and the person must pay the bank back."
+      },
+      {
+       "text": "The store pays itself",
+       "correct": false,
+       "why": "No. The bank pays the store, and then the person pays the bank."
+      }
+     ]
+    },
+    {
+     "q": "You owe $100. The card adds 2% each month. Which plan costs less?",
+     "options": [
+      {
+       "text": "Pay $10 a month",
+       "correct": true,
+       "why": "Right! You finish in 12 months and pay $12.71 extra."
+      },
+      {
+       "text": "Pay $5 a month",
+       "correct": false,
+       "why": "That works, but it takes 26 months and costs $28.98 extra."
+      },
+      {
+       "text": "They cost the same",
+       "correct": false,
+       "why": "They don't! Paying more each month means less interest gets added."
+      }
+     ]
+    },
+    {
+     "q": "How can you pay no interest on things you buy with most cards?",
+     "options": [
+      {
+       "text": "Pay the whole bill by the due date every month",
+       "correct": true,
+       "why": "Yes! Pay it all on time, and there is no interest on what you bought."
+      },
+      {
+       "text": "Pay just a little each month",
+       "correct": false,
+       "why": "Paying a little means you still owe money, and interest gets added to it."
+      },
+      {
+       "text": "Use the card more often",
+       "correct": false,
+       "why": "Using it more just means a bigger bill. Paying it all on time is the trick."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "A credit card is really…",
+    "Interest is…",
+    "To pay no interest, you…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "zdBrsvkhdeU",
+  "title": "What is credit? | Personal financial literacy | 3rd grade math (TX TEKS) | Khan Academy",
+  "channel": "Khan Academy",
+  "duration_sec": 288,
+  "why": "Sal tells a simple story: you borrow $15 for a toy and pay back $20. The extra $5 is interest, the price of borrowing."
+ },
+ "sources": [
+  {
+   "title": "Credit card",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Credit_card",
+   "supports": "A credit card lets people buy things on credit, so they owe a debt that must be repaid later; a third party (usually a bank) pays the seller and is paid back by the buyer; credit cards let people keep a balance that is charged interest."
+  },
+  {
+   "title": "What is a credit card interest rate? What does APR mean?",
+   "publisher": "Consumer Financial Protection Bureau",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-card-interest-rate-what-does-apr-mean-en-44/",
+   "supports": "A credit card's interest rate is the price you pay for borrowing money; it is stated as a yearly rate called the annual percentage rate (APR); on most cards you avoid interest on purchases by paying the balance in full each month by the due date."
+  },
+  {
+   "title": "What is a grace period for a credit card?",
+   "publisher": "Consumer Financial Protection Bureau",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+   "supports": "Bills must be mailed or delivered at least 21 days before the payment is due; paying the balance in full by the due date avoids interest on new purchases."
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "id": "money-credit-card-interest-teen",
+ "topic": "money",
+ "subject": "credit-card-interest",
+ "level": "teen",
+ "title": "Compounding in Reverse",
+ "emoji": "🔄",
+ "summary": "How card interest works, why small payments stretch for years, and how to use a card without paying a cent of interest.",
+ "minutes": 7,
+ "date_added": "2026-12-13",
+ "series": {
+  "id": "money-grows",
+  "part": 3,
+  "of": 3
+ },
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "Why does paying a small fixed amount on a card balance take much longer than balance ÷ payment?",
+   "answer": "Early payments mostly cover that month's interest, so only a small part shrinks the debt, and interest keeps being charged on what's left."
+  },
+  {
+   "id": "k2",
+   "prompt": "How can you use a credit card without paying interest on purchases?",
+   "answer": "Pay the full balance by the due date every month, so the grace period applies."
+  },
+  {
+   "id": "k3",
+   "prompt": "Why do riskier borrowers get charged higher interest rates?",
+   "answer": "Lenders lose money when borrowers don't repay, so they add the expected loss to the rate they charge."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "💻",
+   "title": "The $20-a-month laptop",
+   "text": "Say you buy a $600 laptop on a credit card with a 24% APR. The card company is happy to let you pay just $20 a month. That sounds easy. Here's the puzzle: why would a lender be glad you pay so little?"
+  },
+  {
+   "type": "predict",
+   "mode": "estimate",
+   "question": "In this example, the card adds 2% a month (24% a year ÷ 12). You owe $600 and pay $20 a month. How many months until it's paid off?",
+   "estimate": {
+    "min": 0,
+    "max": 120,
+    "step": 1,
+    "unit": "months",
+    "answer": 47
+   },
+   "reveal": "47 months, almost 4 years, and $325.40 in interest. $600 ÷ $20 is only 30, but early payments mostly cover interest.",
+   "reveal_after": 2
+  },
+  {
+   "type": "idea",
+   "emoji": "🏷️",
+   "title": "APR: the price tag on borrowing",
+   "text": "When you carry a balance, the bank charges interest for as long as the money stays borrowed. The rate is quoted as an APR, an annual percentage rate. In the U.S., typical card rates run from about 7% to 36%, depending largely on the borrower's credit history. Most cards compound daily, so the true yearly cost is a bit higher than the APR.",
+   "why": {
+    "q": "Why would a lender charge one person 12% and another 30%?",
+    "a": "Banks lose money when cardholders don't pay back. So for riskier borrowers, they add the expected loss rate to the return they want."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🔄",
+   "title": "Compounding, flipped",
+   "text": "In this example, the card adds 2% a month. On $600, month one's interest is $12. Pay $20, and only $8 actually shrinks the debt. Any interest you don't pay gets added to the balance and is charged interest too. That's why $20 a month takes 47 months, not 30."
+  },
+  {
+   "type": "idea",
+   "emoji": "📉",
+   "title": "Pay more, pay way less",
+   "text": "Same $600, same 2% a month. Paying $20 a month takes 47 months and costs $325.40 in interest. $30 a month: 26 months and $173.94. $60 a month: 12 months and $76.21. Tripling the payment cuts the interest by more than 75%.",
+   "why": {
+    "q": "Why does tripling the payment cut the interest by more than two-thirds?",
+    "a": "Extra dollars go straight to the debt. A smaller debt means less interest every month after that, so the savings build on each other."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🆓",
+   "title": "Using a card for free",
+   "text": "Most cards give a grace period: the gap between the end of a billing cycle and the due date. Pay the full balance by then and you pay no interest on purchases. Bills must be mailed or delivered at least 21 days before they're due. Skip paying in full one month, and you may lose the grace period for that month and the next."
+  },
+  {
+   "type": "idea",
+   "emoji": "🧾",
+   "title": "Rules for young borrowers",
+   "text": "The Credit CARD Act of 2009 changed the rules. If you're under 21, you need proof of independent income or a co-signer to get a card. Statements must show how long paying only the minimum would take, and what it would cost to pay off the balance in 36 months."
+  },
+  {
+   "type": "link",
+   "to": "money-compound-interest-teen",
+   "prompt": "In \"The Math of Compounding,\" $730 at 5% grew to $3,155.02 because growth multiplies. What changes when the balance is a debt at 24% a year?",
+   "model": "The same multiplying works against you: unpaid interest joins what you owe and gets charged interest too, at a much higher rate."
+  },
+  {
+   "type": "think",
+   "question": "Is it ever smart to carry a card balance on purpose? Make the best case for, then the best case against.",
+   "nudges": [
+    "Compare a 24% APR with what a savings account might earn.",
+    "What if it's an emergency, like a car repair someone needs to get to work?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "In this example, the card adds 2% a month. You owe $900 and pay $50. How much of the payment actually shrinks the debt?",
+     "options": [
+      {
+       "text": "$32",
+       "correct": true,
+       "why": "Right. Interest is 2% of $900 = $18, so $50 − $18 = $32 goes to the debt."
+      },
+      {
+       "text": "$50",
+       "correct": false,
+       "why": "Not all of it. First $18 (2% of $900) goes to interest."
+      },
+      {
+       "text": "$18",
+       "correct": false,
+       "why": "$18 is the interest. The rest, $32, shrinks the debt."
+      },
+      {
+       "text": "$48",
+       "correct": false,
+       "why": "That would mean only $2 of interest. 2% of $900 is $18, leaving $32."
+      }
+     ]
+    },
+    {
+     "q": "Which habit avoids interest on purchases with most cards?",
+     "options": [
+      {
+       "text": "Paying the full balance by the due date every month",
+       "correct": true,
+       "why": "Yes. That keeps the grace period, so purchases cost no interest."
+      },
+      {
+       "text": "Paying the minimum on time",
+       "correct": false,
+       "why": "On time avoids late trouble, but the unpaid part is still charged interest."
+      },
+      {
+       "text": "Paying in full every other month",
+       "correct": false,
+       "why": "Months you don't pay in full can cost you the grace period for that month and the next."
+      }
+     ]
+    },
+    {
+     "q": "Why does a $600 balance at $20 a month take 47 months instead of 30?",
+     "options": [
+      {
+       "text": "Part of each payment goes to interest, so the debt shrinks slowly",
+       "correct": true,
+       "why": "Exactly. In month one, $12 of the $20 is interest."
+      },
+      {
+       "text": "The card company adds a penalty every month",
+       "correct": false,
+       "why": "No penalty is needed. Plain interest explains the extra 17 months."
+      },
+      {
+       "text": "$600 ÷ $20 is actually 47",
+       "correct": false,
+       "why": "$600 ÷ $20 = 30. The extra months come from interest."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "Card interest is like compound interest, except…",
+    "Small payments take forever because…",
+    "You can use a card for free if…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "av3zdxYvCp8",
+  "title": "3 things to never do with a credit card",
+  "channel": "TED-Ed",
+  "duration_sec": 358,
+  "why": "TED-Ed on the classic traps: why minimum payments drag on for years, why APR matters, and why paying in full is how rewards actually pay off."
+ },
+ "sources": [
+  {
+   "title": "Credit card interest",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Credit_card_interest",
+   "supports": "Banks charge interest for as long as money stays borrowed and lose money when cardholders don't repay; lenders add a desired return to the expected loss rate; typical U.S. card rates between 7% and 36%, depending largely on the bank's risk methods and the borrower's credit history; most U.S. cards quote an APR compounded daily, so the effective annual rate is higher than the APR."
+  },
+  {
+   "title": "What is a grace period for a credit card?",
+   "publisher": "Consumer Financial Protection Bureau",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+   "supports": "Definition of the grace period; paying in full by the due date avoids interest on new purchases; bills must be mailed or delivered at least 21 days before the due date; paying in full some months but not others may lose the grace period for that month and the month after."
+  },
+  {
+   "title": "Credit CARD Act of 2009",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Credit_CARD_Act_of_2009",
+   "supports": "Credit CARD Act of 2009: applicants under 21 must show independent income or have a co-signer; statements must show how long paying only the minimum would take and the payment and total interest to pay off the balance in 36 months."
+  }
+ ]
+}
