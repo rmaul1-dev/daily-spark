@@ -1,0 +1,242 @@
+{
+  "id": "science-rainbows-kid",
+  "topic": "science",
+  "subject": "rainbows",
+  "level": "kid",
+  "title": "How Rainbows Happen",
+  "emoji": "🌈",
+  "summary": "Sunlight, raindrops, and you: the three things every rainbow needs.",
+  "minutes": 6,
+  "date_added": "2026-12-14",
+  "series": {
+    "id": "sunlight",
+    "part": 3,
+    "of": 3
+  },
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "How does a raindrop make a rainbow's colors?",
+      "answer": "Sunlight bends as it goes into the drop. Each color bends a different amount, so the colors spread apart.",
+      "options": [
+        {
+          "text": "It bends sunlight and splits the colors",
+          "correct": true
+        },
+        {
+          "text": "Raindrops have colors inside them"
+        },
+        {
+          "text": "Clouds paint the light"
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "Where must the Sun be for you to see a rainbow?",
+      "answer": "Behind you, with rain or mist in front of you.",
+      "options": [
+        {
+          "text": "Behind you",
+          "correct": true
+        },
+        {
+          "text": "In front of you"
+        },
+        {
+          "text": "Right over your head"
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "Why do we usually see only part of a rainbow?",
+      "answer": "A rainbow is really a full circle. From the ground, the bottom part is hidden below the horizon.",
+      "options": [
+        {
+          "text": "The bottom part is hidden below the horizon",
+          "correct": true
+        },
+        {
+          "text": "The rain stops halfway"
+        },
+        {
+          "text": "Rainbows are only half shapes"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🌈",
+      "title": "Your very own rainbow",
+      "text": "Here is a surprise. Two friends side by side never see the exact same rainbow. That's because a rainbow is not a thing sitting in the sky. It is light coming to your eyes from lots and lots of raindrops."
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "Where do you think the Sun has to be for you to see a rainbow?",
+      "options": [
+        {
+          "text": "Behind you",
+          "correct": true
+        },
+        {
+          "text": "In front of you"
+        },
+        {
+          "text": "Right over your head"
+        }
+      ],
+      "reveal": "Behind you! The Sun must be at your back, with the rain or mist in front of you.",
+      "reveal_after": 3
+    },
+    {
+      "type": "idea",
+      "emoji": "☀️",
+      "title": "Colors hiding in sunlight",
+      "text": "Sunlight looks white. But it is really a mix of many colors. When all the colors are mixed together, we see white.",
+      "example": "A rainbow just pulls those colors apart so you can see each one."
+    },
+    {
+      "type": "idea",
+      "emoji": "💧",
+      "title": "Bend, bounce, bend",
+      "text": "Sunlight goes into a raindrop and bends. Each color bends a little differently, so the colors spread apart. The light bounces off the back of the drop. Then it bends again on the way out.",
+      "svg": "<svg viewBox=\"0 0 300 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Sunlight bends into a raindrop, bounces off the back, and bends out as colors\"><circle cx=\"170\" cy=\"75\" r=\"55\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"3\"/><path d=\"M10 45 H140\" stroke=\"#f59e0b\" stroke-width=\"4\"/><path d=\"M140 45 L215 95\" stroke=\"#f59e0b\" stroke-width=\"3\"/><path d=\"M215 95 L135 105\" stroke=\"#f59e0b\" stroke-width=\"3\"/><path d=\"M135 105 L20 130\" stroke=\"#ef4444\" stroke-width=\"4\"/><path d=\"M135 105 L25 145\" stroke=\"#8b5cf6\" stroke-width=\"4\"/><text x=\"12\" y=\"38\" font-size=\"13\" fill=\"#92400e\">sunlight</text></svg>",
+      "why": {
+        "q": "Why do the colors spread apart inside the drop?",
+        "a": "Each color bends a different amount. Red bends the least, so the colors fan out."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🧍",
+      "title": "Sun at your back",
+      "text": "To see a rainbow, the Sun must be behind you. The rain or mist must be in front of you. The Sun also needs to be fairly low in the sky.",
+      "example": "You can make your own! On a sunny day, stand with your back to the Sun. Then spray a fine mist from a garden hose."
+    },
+    {
+      "type": "idea",
+      "emoji": "⭕",
+      "title": "Really a circle",
+      "text": "A rainbow is really a full circle. From the ground, the bottom part is hidden below the horizon. So we see an arch. From an airplane, people can sometimes see the whole circle!"
+    },
+    {
+      "type": "idea",
+      "emoji": "✨",
+      "title": "Double rainbows",
+      "text": "In a rainbow, red is on the outside and violet is on the inside. Sometimes a second, fainter rainbow shows up outside the first. Its colors are flipped! That happens when light bounces twice inside each drop."
+    },
+    {
+      "type": "link",
+      "to": "science-blue-sky-kid",
+      "prompt": "In \"Why Is the Sky Blue?\" air bounced blue light around to color the sky. In a rainbow, what pulls the colors apart instead?",
+      "model": "Raindrops. Light bends going into and out of each drop. Each color bends a different amount, so the colors fan out."
+    },
+    {
+      "type": "think",
+      "question": "Two friends stand side by side looking at a rainbow. Are they seeing the very same rainbow? Why or why not?",
+      "nudges": [
+        "Is a rainbow a thing in one spot, or light coming to each person's eyes?",
+        "What might change if you took a few steps?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "What splits sunlight into colors in a rainbow?",
+          "options": [
+            {
+              "text": "Raindrops bending the light",
+              "correct": true,
+              "why": "Yes! Each color bends a different amount in the drop."
+            },
+            {
+              "text": "Colored dust in the air",
+              "correct": false,
+              "why": "Not quite. The colors were in the sunlight all along."
+            },
+            {
+              "text": "The clouds",
+              "correct": false,
+              "why": "Clouds don't paint the colors. Raindrops bend sunlight into its colors."
+            }
+          ]
+        },
+        {
+          "q": "You want to see a rainbow. Where should the Sun be?",
+          "options": [
+            {
+              "text": "Behind you",
+              "correct": true,
+              "why": "Right. The rain needs to be in front of you."
+            },
+            {
+              "text": "In front of you",
+              "correct": false,
+              "why": "Good guess, but the Sun has to be at your back, with the drops in front."
+            },
+            {
+              "text": "Right over your head",
+              "correct": false,
+              "why": "When the Sun is very high, the rainbow ends up below the horizon."
+            }
+          ]
+        },
+        {
+          "q": "What is special about the second rainbow in a double rainbow?",
+          "options": [
+            {
+              "text": "Its colors are in the opposite order",
+              "correct": true,
+              "why": "Yes! It's fainter, and its colors are flipped."
+            },
+            {
+              "text": "It is brighter than the first one",
+              "correct": false,
+              "why": "It is actually fainter than the main rainbow."
+            },
+            {
+              "text": "It is inside the first one",
+              "correct": false,
+              "why": "It shows up outside the main rainbow."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Sunlight is really…",
+        "Inside a raindrop…",
+        "To see a rainbow…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "Cm9ZkYTnCNE",
+    "title": "How to Make a Rainbow",
+    "channel": "SciShow Kids",
+    "duration_sec": 197,
+    "why": "Make a rainbow with a glass of water, then learn the three things you need to spot one outside."
+  },
+  "sources": [
+    {
+      "title": "Rainbows: optical wonders",
+      "publisher": "Met Office",
+      "url": "https://weather.metoffice.gov.uk/learn-about/weather/optical-effects/rainbows",
+      "supports": "Sunlight is a mix of colors that looks white; light bends entering a drop, splits into colors, reflects off the inside and bends again leaving; the Sun must be behind you with drops in front; rainbows are full circles, seen whole from airplanes; double rainbows are fainter, outside the first, with colors reversed, from two reflections."
+    },
+    {
+      "title": "Rainbow",
+      "publisher": "Wikipedia (encyclopedia article with cited sources)",
+      "url": "https://en.wikipedia.org/wiki/Rainbow",
+      "supports": "Red bends less than blue; red on the outside and violet on the inside; the Sun must be low and behind you; no rainbow above the horizon when the Sun is higher than 42°; a garden-hose mist with your back to the Sun makes one; different observers never see exactly the same rainbow."
+    }
+  ]
+}

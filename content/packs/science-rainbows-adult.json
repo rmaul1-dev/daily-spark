@@ -1,0 +1,215 @@
+{
+  "id": "science-rainbows-adult",
+  "topic": "science",
+  "subject": "rainbows",
+  "level": "adult",
+  "title": "Rainbows: A Geometry of Light",
+  "emoji": "🌈",
+  "summary": "Two refractions, one reflection, a turning point near 42°, and centuries of partial models.",
+  "minutes": 8,
+  "date_added": "2026-12-14",
+  "series": {
+    "id": "sunlight",
+    "part": 3,
+    "of": 3
+  },
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "Why does returning light pile up near 42° instead of spreading evenly?",
+      "answer": "42° is a turning point: rays hitting near the drop's edge and near its center both return at smaller angles, so light concentrates near the maximum."
+    },
+    {
+      "id": "k2",
+      "prompt": "What sets a rainbow's radius, and what doesn't?",
+      "answer": "Water's refractive index sets it; drop size doesn't. Seawater's higher index makes sea-spray bows smaller."
+    },
+    {
+      "id": "k3",
+      "prompt": "Why does no one see exactly the same rainbow?",
+      "answer": "A rainbow is the set of drops at the right angle to your eye. Move, and a different set of drops does the job."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🔢",
+      "title": "One number, four facts",
+      "text": "A single angle, about 42°, explains a rainbow's shape, where it sits in the sky, when it can't appear at all, and why your two eyes each see a different one. Where does 42° come from, and what does it depend on?"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "What sets the rainbow's roughly 42° radius?",
+      "options": [
+        {
+          "text": "Water's refractive index",
+          "correct": true
+        },
+        {
+          "text": "Raindrop size"
+        },
+        {
+          "text": "How far away the rain is"
+        }
+      ],
+      "reveal": "The refractive index. The angle doesn't depend on drop size, and sea spray, with a higher index than rain, makes a slightly smaller bow.",
+      "reveal_after": 2
+    },
+    {
+      "type": "idea",
+      "emoji": "💧",
+      "title": "Two refractions, one reflection",
+      "text": "Light refracts entering a drop, reflects once off the back, and refracts again leaving. Water's refractive index varies with wavelength (dispersion): about 1.330 for red, 1.343 for blue. Red bends less, so it returns at about 42.5° from the antisolar point; blue at about 40.6°. The secondary bow adds a second internal reflection, which reverses the color order."
+    },
+    {
+      "type": "idea",
+      "emoji": "📈",
+      "title": "The turning point",
+      "text": "Rays strike a drop at every offset from its center, so you might expect light spread evenly from 0° to 42°. Instead, 42° is a turning point: rays near the edge and rays near the center both return at smaller angles, so light piles up near the maximum. The angle depends on refractive index, not on drop size.",
+      "example": "That's why bows in sea spray are slightly smaller than bows in rain: seawater's refractive index is higher.",
+      "why": {
+        "q": "Why is the sky inside a rainbow brighter than outside it?",
+        "a": "The drops send light back over the whole range from 0° to about 42°, so the inside of the bow gets light too. Beyond about 42°, the primary bow's light stops."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🎯",
+      "title": "A cone, not a thing",
+      "text": "The drops that send light to you at the right angle lie on a cone with your eye at the apex, centered on the antisolar point, where your head's shadow falls. Move, and a different set of drops does the job; your two eyes even see slightly different bows. Because the center is opposite the Sun, a Sun higher than 42° puts the whole primary bow below the horizon.",
+      "example": "In practice: rainbows show up in the western sky in the morning and the eastern sky in the early evening, and from an aircraft you can sometimes see the full circle."
+    },
+    {
+      "type": "idea",
+      "emoji": "📜",
+      "title": "Built in stages",
+      "text": "Roger Bacon (1268) was the first to calculate the bow's angular size. Theodoric of Freiberg (1307) and Kamāl al-Dīn al-Fārisī (1309) explained it with two refractions and one reflection, using water-filled glass spheres as model drops. Descartes (1637) calculated the angles of both bows but still treated color as a modification of white light. Newton showed white light is a mix of colors and that red refracts less than blue.",
+      "example": "Even Newton's account left a gap: it couldn't explain the faint supernumerary bands inside the bow. That took Thomas Young's insight that light can behave as a wave."
+    },
+    {
+      "type": "link",
+      "to": "science-blue-sky-adult",
+      "prompt": "In \"Rayleigh's Sky: A Model That Predicts\" a clean 1/λ⁴ law needed the eye and the right regime to match what we see. What plays those roles for the rainbow?",
+      "model": "Dispersion in water is the clean physics; the observer's position (the cone around the antisolar point) decides which drops you see; and regime matters: tiny fog droplets diffract light and wash the colors into a pale fogbow."
+    },
+    {
+      "type": "think",
+      "question": "A rainbow is real (you can photograph it) but has no fixed location; it's a relationship between the Sun, the drops and the observer. What important number in your work is like that: real and measurable, but defined by where you stand?",
+      "nudges": [
+        "Think of metrics that change with the benchmark, time window, or currency.",
+        "Who else is looking at the same data and seeing a different rainbow?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Why does a main rainbow show red on the outside?",
+          "options": [
+            {
+              "text": "Red refracts least, so it returns at the largest angle, about 42.5°",
+              "correct": true,
+              "why": "Right. Blue returns nearer 40.6°, inside the red."
+            },
+            {
+              "text": "Air scatters red light the most",
+              "correct": false,
+              "why": "Air scatters blue more than red, and scattering isn't the mechanism here."
+            },
+            {
+              "text": "Red light reflects twice",
+              "correct": false,
+              "why": "Two reflections make the secondary bow, where the order flips."
+            },
+            {
+              "text": "Red comes from larger drops",
+              "correct": false,
+              "why": "Drop size doesn't set the angle; refractive index does."
+            }
+          ]
+        },
+        {
+          "q": "The Sun is 60° above the horizon, it's raining in front of you, and the Sun is at your back. What do you see from level ground?",
+          "options": [
+            {
+              "text": "No primary rainbow above the horizon",
+              "correct": true,
+              "why": "The bow's center is 60° below the horizon, so a radius of about 42° never reaches above it."
+            },
+            {
+              "text": "A small, high arc",
+              "correct": false,
+              "why": "A high Sun lowers the bow; it doesn't raise it."
+            },
+            {
+              "text": "A full circle",
+              "correct": false,
+              "why": "A full circle needs a high vantage point, such as an aircraft."
+            },
+            {
+              "text": "A bow on the Sun's side of the sky",
+              "correct": false,
+              "why": "The primary bow is always centered opposite the Sun."
+            }
+          ]
+        },
+        {
+          "q": "A fine spray and a heavy shower make primary bows of about the same radius. Why?",
+          "options": [
+            {
+              "text": "The angle depends on refractive index, not drop size",
+              "correct": true,
+              "why": "Right. Same water, same index, same angle."
+            },
+            {
+              "text": "All drops have a refractive index of 1",
+              "correct": false,
+              "why": "Water's index is about 1.33; an index of 1 would mean no bending at all."
+            },
+            {
+              "text": "The eye corrects for drop size",
+              "correct": false,
+              "why": "The angle is set inside the drop, not by the eye."
+            },
+            {
+              "text": "Big drops break into small ones before light hits them",
+              "correct": false,
+              "why": "Not the reason; size simply doesn't enter the angle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Light refracts, reflects, and refracts again, so…",
+        "The 42° angle matters because…",
+        "No two people see the same rainbow since…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "5pYnC-ONdXQ",
+    "title": "The Science of Rainbows",
+    "channel": "Be Smart",
+    "duration_sec": 337,
+    "why": "Why the answer is 42°, why no one else sees your exact rainbow, and why seeing more of the spectrum wouldn't give a much wider bow."
+  },
+  "sources": [
+    {
+      "title": "Rainbows: optical wonders",
+      "publisher": "Met Office",
+      "url": "https://weather.metoffice.gov.uk/learn-about/weather/optical-effects/rainbows",
+      "supports": "Refraction in, internal reflection, refraction out; secondary bow from two reflections with reversed colors; full circles from aircraft; fogbows from small droplets that diffract and wash out the colors."
+    },
+    {
+      "title": "Rainbow",
+      "publisher": "Wikipedia (encyclopedia article with cited sources)",
+      "url": "https://en.wikipedia.org/wiki/Rainbow",
+      "supports": "Refractive indices 1.330 (red) and 1.343 (blue) with radii 42.5° and 40.6°; the 42° turning point and light returned over 0–42°; the angle is independent of drop size but depends on refractive index; seawater's smaller bow; brighter sky inside the bow; the cone around the antisolar point; no bow when the Sun is above 42°; morning/evening positions; each eye sees a different bow; Bacon 1268, Theodoric 1307, al-Fārisī 1309 and glass spheres, Descartes 1637, Newton, Young and supernumerary bows."
+    }
+  ]
+}

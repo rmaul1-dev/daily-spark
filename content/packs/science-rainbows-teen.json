@@ -1,0 +1,199 @@
+{
+  "id": "science-rainbows-teen",
+  "topic": "science",
+  "subject": "rainbows",
+  "level": "teen",
+  "title": "Rainbows: The 42° Rule",
+  "emoji": "🌈",
+  "summary": "Why a rainbow is a cone of light with you at the tip, and why the Sun can't be too high.",
+  "minutes": 7,
+  "date_added": "2026-12-14",
+  "series": {
+    "id": "sunlight",
+    "part": 3,
+    "of": 3
+  },
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "How does a raindrop split sunlight into a rainbow's colors?",
+      "answer": "Light refracts entering the drop, reflects off the back, and refracts again leaving. Each color bends a different amount, so they fan out."
+    },
+    {
+      "id": "k2",
+      "prompt": "Why is a rainbow a circle?",
+      "answer": "The drops that send you light at about 42° from the point opposite the Sun lie on a cone with your eye at the tip. Its base is a circle."
+    },
+    {
+      "id": "k3",
+      "prompt": "Why is there no rainbow above the horizon when the Sun is more than 42° up?",
+      "answer": "The bow is centered on the point opposite the Sun, below the horizon, so a high Sun pushes the whole circle out of sight."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🎯",
+      "title": "Your personal rainbow",
+      "text": "Two friends standing side by side never see exactly the same rainbow. Even your two eyes each see a slightly different one. So where is a rainbow, really?"
+    },
+    {
+      "type": "predict",
+      "mode": "estimate",
+      "question": "Standing on the ground, what's the highest the Sun can be above the horizon and still give you a rainbow?",
+      "estimate": {
+        "min": 0,
+        "max": 90,
+        "step": 1,
+        "unit": "°",
+        "answer": 42
+      },
+      "reveal": "About 42°. The bow is a circle about 42° around the point opposite the Sun. Once the Sun climbs past 42°, the whole circle is below the horizon.",
+      "reveal_after": 3
+    },
+    {
+      "type": "idea",
+      "emoji": "💧",
+      "title": "Bend, bounce, bend",
+      "text": "Light slows down and bends (refracts) as it enters a raindrop. It reflects off the inside back of the drop, then bends again on the way out. Water bends each color by a different amount, which is called dispersion. Red bends the least and violet the most, so white light fans out into a spectrum.",
+      "svg": "<svg viewBox=\"0 0 300 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Sunlight bends into a raindrop, bounces off the back, and bends out as colors\"><circle cx=\"170\" cy=\"75\" r=\"55\" fill=\"#bfdbfe\" stroke=\"#3b82f6\" stroke-width=\"3\"/><path d=\"M10 45 H140\" stroke=\"#f59e0b\" stroke-width=\"4\"/><path d=\"M140 45 L215 95\" stroke=\"#f59e0b\" stroke-width=\"3\"/><path d=\"M215 95 L135 105\" stroke=\"#f59e0b\" stroke-width=\"3\"/><path d=\"M135 105 L20 130\" stroke=\"#ef4444\" stroke-width=\"4\"/><path d=\"M135 105 L25 145\" stroke=\"#8b5cf6\" stroke-width=\"4\"/><text x=\"12\" y=\"38\" font-size=\"13\" fill=\"#92400e\">sunlight</text></svg>",
+      "why": {
+        "q": "Why is red always on the outside of a main rainbow?",
+        "a": "Red bends the least, so it leaves the drop at the widest angle, about 42°. Violet leaves at a smaller angle and lands on the inside."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "📐",
+      "title": "One drop, one color",
+      "text": "Red leaves a drop at about 42.5° from the incoming sunlight's direction; blue at about 40.6°. So only one color from any given drop lines up with your eye. Some drops send you red, drops a little closer to the bow's center send you blue. Your rainbow is built from millions of drops, each giving you one color."
+    },
+    {
+      "type": "idea",
+      "emoji": "🎯",
+      "title": "A cone with you at the tip",
+      "text": "The drops that send you light at the right angle all lie on a cone, with your eye at the tip. The cone's center is the antisolar point, right where your head's shadow falls. So a rainbow is a circle about 42° around your shadow. If the Sun is more than 42° up, that circle sits fully below the horizon.",
+      "example": "That's why rainbows usually show up in the western sky in the morning and the eastern sky in the early evening."
+    },
+    {
+      "type": "idea",
+      "emoji": "✈️",
+      "title": "Full circles and doubles",
+      "text": "From the ground, at least half the circle is below the horizon, but from an aircraft you can sometimes see the whole ring. A fainter second bow, about 10° outside the first, comes from two reflections inside each drop, so its colors are reversed. The darker sky between the bows is called Alexander's band."
+    },
+    {
+      "type": "link",
+      "to": "science-blue-sky-teen",
+      "prompt": "In \"Blue Sky Physics: Scattering\" air molecules sorted sunlight by wavelength. Raindrops sort it by wavelength too, but by a different process. What is it, and how is it different?",
+      "model": "Refraction with dispersion: each wavelength bends a slightly different amount, so colors leave the drop at different angles instead of being scattered in all directions."
+    },
+    {
+      "type": "think",
+      "question": "Seawater bends light a little more than rainwater, so a bow in sea spray is a bit smaller. Imagine a planet whose 'rain' bent light much more strongly. What would its rainbows look like?",
+      "nudges": [
+        "Would the circle get bigger or smaller?",
+        "What stays the same: the cone, the color order, the Sun at your back?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "What happens to light inside a raindrop to make a main rainbow?",
+          "options": [
+            {
+              "text": "It refracts going in, reflects off the back, and refracts going out",
+              "correct": true,
+              "why": "Right: two refractions and one reflection."
+            },
+            {
+              "text": "It only reflects off the front of the drop",
+              "correct": false,
+              "why": "Reflection alone doesn't split the colors. Refraction does that."
+            },
+            {
+              "text": "It refracts in and out with no reflection",
+              "correct": false,
+              "why": "The reflection off the back is what sends the light back toward you, with the Sun behind you."
+            },
+            {
+              "text": "It reflects twice with no refraction",
+              "correct": false,
+              "why": "Refraction spreads the colors. Two reflections make the fainter second bow, which still needs refraction."
+            }
+          ]
+        },
+        {
+          "q": "It's 8 a.m. and a shower is passing. Which way should you look for a rainbow?",
+          "options": [
+            {
+              "text": "West",
+              "correct": true,
+              "why": "Yes. The morning Sun is in the east, so the bow is on the opposite side of the sky."
+            },
+            {
+              "text": "East",
+              "correct": false,
+              "why": "That's toward the Sun. The bow is centered on the point opposite the Sun."
+            },
+            {
+              "text": "Straight up",
+              "correct": false,
+              "why": "The bow sits about 42° around the point opposite the Sun, not overhead."
+            }
+          ]
+        },
+        {
+          "q": "Why are a second rainbow's colors reversed?",
+          "options": [
+            {
+              "text": "Light reflects twice inside each drop",
+              "correct": true,
+              "why": "Right. The extra reflection flips the order."
+            },
+            {
+              "text": "It's made by a different kind of light",
+              "correct": false,
+              "why": "It's the same sunlight, with one extra reflection."
+            },
+            {
+              "text": "It forms in clouds, not rain",
+              "correct": false,
+              "why": "It forms in the same raindrops as the main bow."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Inside a raindrop, light…",
+        "A rainbow is a circle because…",
+        "When the Sun is high…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "5cVX3eq6NUQ",
+    "title": "How Do Rainbows Form?",
+    "channel": "SciShow",
+    "duration_sec": 164,
+    "why": "A quick tour of the 40–42° angles, one color per drop, and why every rainbow is really a circle around you."
+  },
+  "sources": [
+    {
+      "title": "Rainbows: optical wonders",
+      "publisher": "Met Office",
+      "url": "https://weather.metoffice.gov.uk/learn-about/weather/optical-effects/rainbows",
+      "supports": "Refraction going in, reflection off the inside, refraction going out; the Sun behind you and drops in front; full-circle rainbows from aircraft; the fainter secondary bow with reversed colors from two reflections; Alexander's band."
+    },
+    {
+      "title": "Rainbow",
+      "publisher": "Wikipedia (encyclopedia article with cited sources)",
+      "url": "https://en.wikipedia.org/wiki/Rainbow",
+      "supports": "Dispersion, with red refracted less than blue; red about 42.5° and blue about 40.6°; only some drops' light reaches each observer; the cone with its center at the antisolar point (the head's shadow); no bow when the Sun is above 42°; western sky in the morning, eastern in the early evening; secondary bow about 10° outside; observers and each eye see different rainbows; seawater's higher refractive index gives a smaller bow."
+    }
+  ]
+}
