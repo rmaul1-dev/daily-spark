@@ -1,0 +1,210 @@
+{
+  "id": "space-light-years-adult",
+  "topic": "space",
+  "subject": "light-years",
+  "level": "adult",
+  "title": "The Light-Year: A Distance, a Delay, and a Caveat",
+  "emoji": "🌌",
+  "summary": "How the light-year is defined, why astronomers prefer parsecs, what light-time means for Voyager 1, and why '13.4 billion light-years away' is misleading.",
+  "minutes": 8,
+  "date_added": "2026-12-15",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "How is the light-year defined, and why is it a distance rather than a time?",
+      "answer": "It's how far light travels in vacuum in one Julian year (365.25 days): exactly 9,460,730,472,580.8 km, about 5.88 trillion miles."
+    },
+    {
+      "id": "k2",
+      "prompt": "How does parallax turn an angle into a distance, and why do astronomers prefer the parsec?",
+      "answer": "Earth's orbit is the baseline; nearer stars shift more. Distance in parsecs is just 1 divided by the parallax in arcseconds (1 pc ≈ 3.26 ly)."
+    },
+    {
+      "id": "k3",
+      "prompt": "How can a galaxy seen as it was 13.4 billion years ago be about 32 billion light-years away now?",
+      "answer": "Space kept expanding while its light was in transit, so the light-travel distance and today's proper distance are different numbers."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🌌",
+      "title": "Farther than the clock allows",
+      "text": "Hubble's galaxy GN-z11 is often described as 13.4 billion light-years away, because we see it as it was 13.4 billion years ago, about 400 million years after the Big Bang. Yet its present distance is estimated at roughly 32 billion light-years. Nothing outran light. The word 'distance' is doing more work than it seems."
+    },
+    {
+      "type": "predict",
+      "mode": "estimate",
+      "question": "GN-z11's light traveled for about 13.4 billion years to reach us. Roughly how far away is the galaxy now, in billions of light-years?",
+      "estimate": {
+        "min": 0,
+        "max": 50,
+        "step": 1,
+        "unit": "billion ly",
+        "answer": 32
+      },
+      "reveal": "About 32 billion light-years. Space kept expanding while the light was on its way, so today's distance is far larger than the light-travel distance.",
+      "reveal_after": 4
+    },
+    {
+      "type": "idea",
+      "emoji": "📏",
+      "title": "Defined, not measured",
+      "text": "The International Astronomical Union defines the light-year as the distance light travels in vacuum in one Julian year of 365.25 days. With light's speed fixed at 299,792,458 m/s, that comes to exactly 9,460,730,472,580.8 km, about 5.88 trillion miles. It's mostly a popular-science unit: professionals usually use the parsec, about 3.26 light-years.",
+      "example": "The year is a convention. Use a Gregorian year (365.2425 days) and you get about 9.460536 × 10^15 m instead of 9.460730 × 10^15 m, which is why some references disagree in the fifth digit.",
+      "why": {
+        "q": "Why fix the definition to a Julian year rather than measure a 'real' year?",
+        "a": "A unit needs one exact value. The Julian year and the defined speed of light give a single exact length; other year lengths give slightly different numbers."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "📐",
+      "title": "Parallax: the triangle underneath",
+      "text": "Nearby stars shift slightly against distant ones as Earth orbits; the farther the star, the smaller the shift. In 1838 Friedrich Bessel measured 61 Cygni's parallax at 0.314 arcseconds, about 660,000 AU, and noted light takes 10.3 years to cross it. A parsec is the distance at which 1 AU spans one arcsecond, so distance in parsecs is simply 1 divided by the parallax.",
+      "example": "A parallax of 0.5 arcseconds means 2 parsecs, about 6.5 light-years. Bessel's 0.314 arcseconds gives about 3.2 parsecs, roughly 10.4 light-years, close to his 10.3.",
+      "why": {
+        "q": "Why did the parsec, not the light-year, win among professionals?",
+        "a": "It falls straight out of the measurement: 1 over the parallax angle. No trigonometric functions and no conversion through the speed of light."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🛰️",
+      "title": "Light-time as an operating constraint",
+      "text": "In November 2026, Voyager 1 reached about one light-day from Earth, roughly 16.1 billion miles. Every command now takes a day to arrive and every reply a day to return, so nothing is done in real time. And the scale gap is brutal: at its current 38,000 mph, Voyager would need about 17,500 years to cover a single light-year.",
+      "example": "Proxima Centauri, the nearest star after the Sun, is about 4.24 light-years away. At Voyager's pace that is on the order of 74,000 years."
+    },
+    {
+      "type": "idea",
+      "emoji": "🎈",
+      "title": "Where the simple picture breaks",
+      "text": "Nearby, light-travel distance and present distance are effectively the same. Across billions of years they aren't: space expands while light is in transit. GN-z11's 13.4 billion light-years is a light-travel distance; its present proper distance is about 32 billion. Quoting 13.4 billion without saying which distance is meant is a common shortcut that misleads.",
+      "example": "MoM-z14, the farthest confirmed galaxy as of 2025, is about 13.53 billion light-years by light travel and 33.8 billion by proper distance. The comoving radius of the observable universe is about 45.7 billion light-years."
+    },
+    {
+      "type": "think",
+      "question": "A headline says a galaxy is '13 billion light-years away.' What's the most honest one-line correction, and when is the simpler number actually the better one to give?",
+      "nudges": [
+        "What does the reader actually want to know: how old the light is, or where the galaxy is now?",
+        "Where else do you see a single number standing in for two different measurements?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "A star's measured parallax is 0.25 arcseconds. About how far away is it?",
+          "options": [
+            {
+              "text": "4 parsecs, about 13 light-years",
+              "correct": true,
+              "why": "Distance in parsecs = 1 / 0.25 = 4; 4 × 3.26 ≈ 13 light-years."
+            },
+            {
+              "text": "0.25 parsecs, under 1 light-year",
+              "correct": false,
+              "why": "Distance is the reciprocal of parallax, not the parallax itself. Smaller angles mean larger distances."
+            },
+            {
+              "text": "4 light-years",
+              "correct": false,
+              "why": "The reciprocal gives parsecs, not light-years. Multiply by about 3.26."
+            },
+            {
+              "text": "It can't be found without knowing the star's brightness",
+              "correct": false,
+              "why": "Parallax is pure geometry: the shift angle plus Earth's orbit as a baseline is all you need."
+            }
+          ]
+        },
+        {
+          "q": "Why does Voyager 1's team plan commands far in advance?",
+          "options": [
+            {
+              "text": "At one light-day away, any exchange takes about two days round trip",
+              "correct": true,
+              "why": "Right. Radio moves at light speed: a day out, a day back."
+            },
+            {
+              "text": "The spacecraft is moving faster than its radio signals",
+              "correct": false,
+              "why": "At about 38,000 mph it's vastly slower than light; the delay is purely distance."
+            },
+            {
+              "text": "Voyager is about one light-year away",
+              "correct": false,
+              "why": "It's about one light-day away. A light-year is about 365 times farther, and would take Voyager about 17,500 years to cross."
+            },
+            {
+              "text": "Radio waves slow down in interstellar space",
+              "correct": false,
+              "why": "Radio is light; the round-trip delay comes from the distance itself."
+            }
+          ]
+        },
+        {
+          "q": "GN-z11: 13.4 billion light-years by light travel, about 32 billion by proper distance. What best explains the gap?",
+          "options": [
+            {
+              "text": "Space expanded while the light was in transit",
+              "correct": true,
+              "why": "Yes. The light-travel figure tells you the light's age; proper distance is where the galaxy is now."
+            },
+            {
+              "text": "The galaxy moves through space faster than light",
+              "correct": false,
+              "why": "No object outran light here; the growth comes from expansion of space itself."
+            },
+            {
+              "text": "The light slowed down over its long trip",
+              "correct": false,
+              "why": "Light's speed in vacuum is fixed; it's the space between us and the galaxy that grew."
+            },
+            {
+              "text": "A measurement error that newer telescopes fixed",
+              "correct": false,
+              "why": "Both numbers are standard; they answer different questions about the same object."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "A light-year is a distance, defined as…",
+        "Astronomers measure nearby stars with parallax, which…",
+        "For very distant galaxies, '13 billion light-years' can mislead because…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "vIJTwYOZrGU",
+    "title": "If the universe is only 14 billion years old, how can it be 92 billion light years wide?",
+    "channel": "Fermilab",
+    "duration_sec": 586,
+    "why": "Fermilab's Don Lincoln on the last card's caveat: why expansion makes light-travel distance and today's distance diverge, out to the observable universe's edge."
+  },
+  "sources": [
+    {
+      "title": "Light-year",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Light-year",
+      "supports": "IAU definition: distance light travels in vacuum in one Julian year (365.25 days), exactly 9,460,730,472,580.8 km (about 5.88 trillion miles), speed of light 299,792,458 m/s; a unit of distance, not time; mostly used in popular science, with the parsec (about 3.26 ly) more common in professional astronomy; other year lengths give slightly different values; Bessel's 1838 parallax of 61 Cygni, 0.314 arcseconds, 660,000 AU, light takes 10.3 years; Voyager 1 about 1 light-day (~16.1 billion mi) as of November 2026, about 17,500 years to reach one light-year at about 38,000 mph; Proxima Centauri about 4.24 ly; MoM-z14 13.53 billion ly light-travel and 33.8 billion ly proper distance; comoving radius of the observable universe about 45.7 billion ly."
+    },
+    {
+      "title": "Parsec",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Parsec",
+      "supports": "A parsec is about 3.26 light-years, defined as the distance at which 1 au subtends one arcsecond; it follows naturally from Bessel's method because distance in parsecs is the reciprocal of the parallax in arcseconds (0.5 arcseconds = 2 pc); no trigonometric functions are required."
+    },
+    {
+      "title": "GN-z11",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/GN-z11",
+      "supports": "GN-z11, discovered by Hubble, is observed as it existed 13.4 billion years ago, about 400 million years after the Big Bang; its present proper distance is about 32 billion light-years; its distance is 'sometimes inappropriately' reported without qualification as 13.4 billion light-years, its light-travel distance."
+    }
+  ]
+}

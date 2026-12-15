@@ -1,0 +1,241 @@
+{
+  "id": "space-light-years-kid",
+  "topic": "space",
+  "subject": "light-years",
+  "level": "kid",
+  "title": "A Ruler Made of Light",
+  "emoji": "🔦",
+  "summary": "A light-year is a distance, not a time. And far-away light shows us the past.",
+  "minutes": 6,
+  "date_added": "2026-12-15",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What is a light-year?",
+      "answer": "It is a distance: how far light goes in one year. That is about 6 trillion miles.",
+      "options": [
+        {
+          "text": "How far light goes in one year",
+          "correct": true
+        },
+        {
+          "text": "How long light takes to reach the Moon",
+          "correct": false
+        },
+        {
+          "text": "One year on a planet far away",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "Why do we see far-away stars the way they looked in the past?",
+      "answer": "Their light takes a long time to reach us. So the light we see left them long ago.",
+      "options": [
+        {
+          "text": "Their light takes a long time to reach us",
+          "correct": true
+        },
+        {
+          "text": "Starlight slows down and stops on the way",
+          "correct": false
+        },
+        {
+          "text": "Telescopes only show old photos",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "Voyager 1 is now one light-day away. What does that mean?",
+      "answer": "A radio message from Earth takes a whole day to reach it.",
+      "options": [
+        {
+          "text": "A message from Earth takes a whole day to reach it",
+          "correct": true
+        },
+        {
+          "text": "It flew past the closest star",
+          "correct": false
+        },
+        {
+          "text": "It now moves as fast as light",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🔦",
+      "title": "Light from long ago",
+      "text": "Flip on a light, and the room lights up in a blink. Light is the fastest thing there is. But space is so big that even light needs years to cross it. Some starlight you see tonight left its star long before you were born!"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "Light is super fast. How long do you think sunlight takes to get from the Sun to Earth?",
+      "options": [
+        {
+          "text": "Less than one second"
+        },
+        {
+          "text": "About 8 minutes",
+          "correct": true
+        },
+        {
+          "text": "About one whole day"
+        }
+      ],
+      "reveal": "About 8 minutes! So we always see the Sun as it was about 8 minutes ago.",
+      "reveal_after": 2
+    },
+    {
+      "type": "idea",
+      "emoji": "📏",
+      "title": "A year that is really a distance",
+      "text": "Light zooms about 186,000 miles every second. A light-year is how far light goes in one year. It sounds like time, but it is a distance. One light-year is about 6 trillion miles. That is a 6 with 12 zeros after it!",
+      "example": "We use light-years because miles are just too small for space. It is like measuring a road trip in inches."
+    },
+    {
+      "type": "idea",
+      "emoji": "☀️",
+      "title": "Old news from the Sun",
+      "text": "The Sun is about 93 million miles away. Its light takes about 8 minutes to get here. So the Sun you see is the Sun from about 8 minutes ago. Light from far away is always a little bit old.",
+      "why": {
+        "q": "Why do we see the Sun as it was in the past?",
+        "a": "Its light needs about 8 minutes to cross space. So the light that reaches us left the Sun about 8 minutes ago."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "⭐",
+      "title": "Stars are years away",
+      "text": "The next closest star is about 4.3 light-years away. So its light left the star more than 4 years ago. Other stars you can see are much farther. Some are thousands of light-years away!",
+      "example": "Say you look at that close star on your 11th birthday. The light you see left it when you were about 7."
+    },
+    {
+      "type": "idea",
+      "emoji": "🛰️",
+      "title": "Voyager 1's big day",
+      "text": "In 1977, NASA sent a spacecraft called Voyager 1 out into space. On November 18, 2026, it got one light-day away from Earth. That means a radio message takes a whole day to reach it. No spacecraft ever went that far before!",
+      "why": {
+        "q": "Why does a message to Voyager 1 take so long?",
+        "a": "Radio waves go at the speed of light, and Voyager 1 is now as far as light goes in a whole day."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🔭",
+      "title": "Telescopes look into the past",
+      "text": "Andromeda is the closest big galaxy. It is about 2.5 million light-years away. So we see it the way it was 2.5 million years ago. The Hubble telescope even saw a galaxy as it was 13.4 billion years ago!",
+      "example": "Looking far away with a telescope is a bit like looking at a very old photo."
+    },
+    {
+      "type": "think",
+      "question": "Say you could send a hello to the star that is 4.3 light-years away. Its answer would take more than 8 years to come back. What would you say, and how old would you be when the answer came?",
+      "nudges": [
+        "How long does your message take to get there? How long does the answer take to come back?",
+        "What might change in your life while you wait?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "What does a light-year measure?",
+          "options": [
+            {
+              "text": "A distance",
+              "correct": true,
+              "why": "Yes! It is how far light goes in one year."
+            },
+            {
+              "text": "An amount of time",
+              "correct": false,
+              "why": "It has the word year in it, so this is a common mix-up. But it measures how far, not how long."
+            },
+            {
+              "text": "How bright a star is",
+              "correct": false,
+              "why": "Brightness is something else. A light-year tells how far away something is."
+            }
+          ]
+        },
+        {
+          "q": "Sunlight is warming your face. When did that light leave the Sun?",
+          "options": [
+            {
+              "text": "About 8 minutes ago",
+              "correct": true,
+              "why": "Right. Sunlight takes about 8 minutes to reach Earth."
+            },
+            {
+              "text": "Just this second",
+              "correct": false,
+              "why": "Light is fast, but the Sun is 93 million miles away. The trip takes about 8 minutes."
+            },
+            {
+              "text": "About a year ago",
+              "correct": false,
+              "why": "That is way too long. The next closest star is years away, but the Sun is only about 8 light-minutes away."
+            }
+          ]
+        },
+        {
+          "q": "A galaxy is 2.5 million light-years away. What do we see when we look at it?",
+          "options": [
+            {
+              "text": "How it looked 2.5 million years ago",
+              "correct": true,
+              "why": "Yes! Its light took 2.5 million years to get here."
+            },
+            {
+              "text": "How it looks right now",
+              "correct": false,
+              "why": "Its light is very old by the time it reaches us, so we see the past."
+            },
+            {
+              "text": "How it will look in the future",
+              "correct": false,
+              "why": "Light can only bring us news from the past, never the future."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "A light-year is…",
+        "When we look at the Sun or the stars, we see the past because…",
+        "Voyager 1 just reached…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "c0q1p4toRa8",
+    "title": "Looking into the Past with Telescopes",
+    "channel": "Smithsonian National Air and Space Museum",
+    "duration_sec": 322,
+    "why": "A team from the Smithsonian's space museum shows how far a light-year is and why telescopes see the past. Watch for the dinosaurs!"
+  },
+  "sources": [
+    {
+      "title": "What Is a Light-Year?",
+      "publisher": "NASA Space Place",
+      "url": "https://spaceplace.nasa.gov/light-year/en/",
+      "supports": "A light-year is the distance light travels in one Earth year, about 6 trillion miles (a 6 with 12 zeros); light travels 186,000 miles per second; looking at distant objects is looking back in time; the Sun is about 93 million miles away and its light takes about 8.3 minutes to reach us; the next closest star is about 4.3 light-years away; other stars we can see are farther, some thousands of light-years; Andromeda is 2.5 million light-years away, so we see it as it was 2.5 million years ago; Hubble saw galaxy GN-z11 as it was 13.4 billion years ago."
+    },
+    {
+      "title": "Voyager 1: What Is a Light-Day?",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/",
+      "supports": "Voyager 1, in flight since 1977, reached one light-day from Earth on Nov. 18, 2026, a mile marker reached by no other human-made object; a light-day is how far light travels in 24 hours; a radio signal now takes an entire day to reach the spacecraft; nothing travels faster than light, and radio waves travel at the same speed; sunlight takes about 8 minutes 20 seconds to reach Earth."
+    }
+  ]
+}

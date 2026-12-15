@@ -1,0 +1,204 @@
+{
+  "id": "space-light-years-teen",
+  "topic": "space",
+  "subject": "light-years",
+  "level": "teen",
+  "title": "Light-Years: Space's Time Machine",
+  "emoji": "🔭",
+  "summary": "Why a light-year is a distance, what Voyager 1's one light-day means, and how parallax measures the stars.",
+  "minutes": 7,
+  "date_added": "2026-12-15",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What does a light-year measure, and about how big is it?",
+      "answer": "A distance: how far light travels in one year, about 5.88 trillion miles (9.46 trillion km)."
+    },
+    {
+      "id": "k2",
+      "prompt": "Why does looking far into space mean looking back in time?",
+      "answer": "Light takes time to travel. The light you see left the object long ago, so you see it as it was then."
+    },
+    {
+      "id": "k3",
+      "prompt": "How does parallax tell us how far away a star is?",
+      "answer": "As Earth orbits the Sun, a nearby star seems to shift against far-away stars. The smaller the shift, the farther the star."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🛰️",
+      "title": "49 years for one day",
+      "text": "On November 18, 2026, NASA's Voyager 1 became the first human-made object to reach one light-day from Earth. It launched in 1977 and now cruises at nearly 38,000 mph. After 49 years, it has gone as far as light goes in a single day."
+    },
+    {
+      "type": "predict",
+      "mode": "estimate",
+      "question": "Voyager 1 cruises at about 38,000 mph. At that speed, about how many years would it need to cover one light-year?",
+      "estimate": {
+        "min": 0,
+        "max": 50000,
+        "step": 500,
+        "unit": "years",
+        "answer": 17500
+      },
+      "reveal": "About 17,500 years. Light does the same trip in one year.",
+      "reveal_after": 2
+    },
+    {
+      "type": "idea",
+      "emoji": "📏",
+      "title": "A unit of distance, not time",
+      "text": "Light moves about 186,000 miles (300,000 km) per second. A light-year is how far it goes in a year: about 5.88 trillion miles, or 9.46 trillion km. Despite the word year, it measures distance. The same trick works for smaller units: light-seconds, light-minutes, light-hours and light-days.",
+      "example": "The Moon is about 1.3 light-seconds away. The Sun is about 8.3 light-minutes away. Neptune is about 4 light-hours and 10 light-minutes away."
+    },
+    {
+      "type": "idea",
+      "emoji": "🛰️",
+      "title": "Voyager's one light-day",
+      "text": "A light-day is about 16.1 billion miles. Voyager 1 needed 49 years, two months and 11 days to get that far. Now a radio command from Earth takes a full day to reach it, and the reply needs another day to come back. At its current speed, one light-year would take it about 17,500 years.",
+      "why": {
+        "q": "Why can't engineers steer Voyager 1 in real time?",
+        "a": "Radio travels at light speed, and Voyager is one light-day out. A command takes a day to arrive and the reply a day to return."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "⏳",
+      "title": "Every view is a delay",
+      "text": "Because light takes time to arrive, you always see objects as they were when the light left. Proxima Centauri, the closest star after the Sun, is about 4.24 light-years away. So you see it as it was about 4.24 years ago. The Andromeda galaxy is about 2.5 million light-years away, so its light is 2.5 million years old.",
+      "example": "Say Proxima Centauri changed in some way today. Nobody on Earth could know for about 4.24 years."
+    },
+    {
+      "type": "idea",
+      "emoji": "📐",
+      "title": "Parallax: measuring with a triangle",
+      "text": "Hold up a finger and blink one eye, then the other. The finger seems to jump. Stars do this too. As Earth circles the Sun, a nearby star seems to shift a tiny bit against far-away stars. The shift is biggest six months apart, from opposite sides of the orbit. A smaller shift means a farther star.",
+      "example": "In 1838, Friedrich Bessel measured the shift of the star 61 Cygni. He worked out that its light takes about 10.3 years to reach us.",
+      "why": {
+        "q": "Why measure six months apart instead of on the same night?",
+        "a": "Six months apart, Earth is on the other side of the Sun, about 2 AU away. That wide baseline makes the tiny shift big enough to measure."
+      }
+    },
+    {
+      "type": "think",
+      "question": "A star is 1,000 light-years away. If it exploded 500 years ago, would anyone on Earth know yet? What does that tell you about the night sky you're looking at?",
+      "nudges": [
+        "How long does the news of the explosion take to reach us?",
+        "Is the sky you see a picture of one moment, or of many different moments?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "A star is 20 light-years away. The light reaching your eye tonight left it…",
+          "options": [
+            {
+              "text": "About 20 years ago",
+              "correct": true,
+              "why": "Right. A light-year is the distance light covers in a year, so 20 light-years means a 20-year trip."
+            },
+            {
+              "text": "Tonight, because light arrives instantly",
+              "correct": false,
+              "why": "Light is fast, but not instant. Even sunlight needs about 8 minutes."
+            },
+            {
+              "text": "About 2 years ago",
+              "correct": false,
+              "why": "Each light-year takes light one year. Twenty light-years takes twenty years."
+            },
+            {
+              "text": "About 200 years ago",
+              "correct": false,
+              "why": "That would be a star about 200 light-years away. This one is closer."
+            }
+          ]
+        },
+        {
+          "q": "Mission control sends Voyager 1 a command right now. About when is the soonest they could hear its reply?",
+          "options": [
+            {
+              "text": "In about 2 days",
+              "correct": true,
+              "why": "Yes. One day for the command to get there, one day for the reply to come back."
+            },
+            {
+              "text": "In about 1 day",
+              "correct": false,
+              "why": "That is only one way. The reply also needs a day to come home."
+            },
+            {
+              "text": "In a few seconds",
+              "correct": false,
+              "why": "That works for the Moon, about 1.3 light-seconds away. Voyager 1 is one light-day away."
+            },
+            {
+              "text": "In about one year",
+              "correct": false,
+              "why": "Voyager 1 is one light-day away, not a light-year. A light-year would take it about 17,500 years to cross."
+            }
+          ]
+        },
+        {
+          "q": "Star A shifts more than Star B when measured six months apart. What can you conclude?",
+          "options": [
+            {
+              "text": "Star A is closer than Star B",
+              "correct": true,
+              "why": "Right. Nearby things shift more, like your finger compared with a far wall."
+            },
+            {
+              "text": "Star A is farther than Star B",
+              "correct": false,
+              "why": "It's the other way around. A smaller shift means a farther star."
+            },
+            {
+              "text": "Star A is brighter than Star B",
+              "correct": false,
+              "why": "Parallax measures distance, not brightness."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "A light-year isn't a time, it's…",
+        "Voyager 1 just reached one light-day, which means…",
+        "Astronomers measure the distance to nearby stars by…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "Op3AYaJc0Xw",
+    "title": "Light seconds, light years, light centuries: How to measure extreme distances - Yuan-Sen Ting",
+    "channel": "TED-Ed",
+    "duration_sec": 329,
+    "why": "A TED-Ed lesson on light-years, the finger-blink parallax trick and how astronomers measure even farther, plus why the universe is a time machine."
+  },
+  "sources": [
+    {
+      "title": "Voyager 1: What Is a Light-Day?",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/",
+      "supports": "Voyager 1 reached one light-day from Earth on Nov. 18, 2026, the first human-made object to do so; in flight since 1977 at nearly 38,000 mph; took 49 years, two months and 11 days; a light-day is about 16 billion miles and a radio signal takes an entire day to reach it; light moves about 186,000 miles per second; Moon 1.3 light-seconds, Sun about 8.3 light-minutes, Neptune four light-hours and 10 light-minutes; a light-year is about 5.88 trillion miles (9.46 trillion km); Proxima Centauri about 4.24 light-years; Andromeda about 2.5 million light-years."
+    },
+    {
+      "title": "Light-year",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Light-year",
+      "supports": "A light-year is a unit of distance, not time, about 9.46 trillion km or 5.88 trillion miles; Voyager 1 about 1 light-day (about 16.1 billion miles) from Earth as of November 2026; at its current speed of about 38,000 mph it would take about 17,500 years to reach one light-year; Bessel measured the parallax of 61 Cygni in 1838 and noted light takes 10.3 years to cross that distance."
+    },
+    {
+      "title": "Stellar parallax",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Stellar_parallax",
+      "supports": "Stellar parallax is the apparent shift of a nearby star against the background of distant stars as Earth orbits; the shift is largest about six months apart, when Earth is on opposite sides of the Sun, giving a baseline of about two astronomical units; it is used to find distance by trigonometry; the more distant an object is, the smaller its parallax; Bessel was among the first to measure it (61 Cygni, 1838)."
+    }
+  ]
+}

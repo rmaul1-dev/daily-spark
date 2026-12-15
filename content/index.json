@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "topics": [
   {
    "id": "history",
@@ -876,6 +876,17 @@
     "kid": "science-rainbows-kid"
    },
    "dinner_question": "If you could stand anywhere to watch a rainbow, like on a mountain, in a plane, or next to a waterfall, where would you go, and what do you think you would see?"
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "space",
+   "title": "Light-years: seeing the past",
+   "packs": {
+    "adult": "space-light-years-adult",
+    "teen": "space-light-years-teen",
+    "kid": "space-light-years-kid"
+   },
+   "dinner_question": "If you could see Earth from a planet 50 light-years away, you'd see it as it was 50 years ago. What moment from the past would you most want to watch, and why?"
   }
  ],
  "series": [
@@ -3690,6 +3701,45 @@
    "minutes": 8,
    "date_added": "2026-12-07",
    "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "space-light-years-kid",
+   "topic": "space",
+   "level": "kid",
+   "title": "A Ruler Made of Light",
+   "emoji": "🔦",
+   "subject": "light-years",
+   "summary": "A light-year is a distance, not a time. And far-away light shows us the past.",
+   "minutes": 6,
+   "date_added": "2026-12-15",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "space-light-years-teen",
+   "topic": "space",
+   "level": "teen",
+   "title": "Light-Years: Space's Time Machine",
+   "emoji": "🔭",
+   "subject": "light-years",
+   "summary": "Why a light-year is a distance, what Voyager 1's one light-day means, and how parallax measures the stars.",
+   "minutes": 7,
+   "date_added": "2026-12-15",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "space-light-years-adult",
+   "topic": "space",
+   "level": "adult",
+   "title": "The Light-Year: A Distance, a Delay, and a Caveat",
+   "emoji": "🌌",
+   "subject": "light-years",
+   "summary": "How the light-year is defined, why astronomers prefer parsecs, what light-time means for Voyager 1, and why '13.4 billion light-years away' is misleading.",
+   "minutes": 8,
+   "date_added": "2026-12-15",
+   "cards": 9,
    "keys_count": 3
   },
   {
