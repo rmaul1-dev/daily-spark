@@ -1,0 +1,236 @@
+{
+  "id": "tech-microwave-ovens-kid",
+  "topic": "tech",
+  "subject": "microwave-ovens",
+  "level": "kid",
+  "title": "The Melted Candy Bar That Made the Microwave",
+  "emoji": "🍿",
+  "summary": "How a melted candy bar led to the microwave oven, and how tiny wiggles in your food make it hot.",
+  "minutes": 6,
+  "date_added": "2026-12-16",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "How does a microwave oven make food hot?",
+      "answer": "Microwaves make the water in food wiggle very fast. All that wiggling makes heat.",
+      "options": [
+        {
+          "text": "It makes the water in food wiggle, and the wiggling makes heat",
+          "correct": true
+        },
+        {
+          "text": "It blows very hot air all around the food"
+        },
+        {
+          "text": "It heats the plate, and the plate heats the food"
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "Does a microwave cook food from the inside out?",
+      "answer": "No. Microwaves heat the outer part of thick food. The heat then moves slowly to the middle.",
+      "options": [
+        {
+          "text": "No. It heats the outer part, and the heat moves to the middle",
+          "correct": true
+        },
+        {
+          "text": "Yes. The middle always gets hot first"
+        },
+        {
+          "text": "No. Only the plate gets hot, never the food"
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "Why can you see into a microwave but the microwaves stay inside?",
+      "answer": "The door has a metal screen with tiny holes. Light fits through the holes, but the much bigger microwaves can't.",
+      "options": [
+        {
+          "text": "The holes in the door's metal screen are too small for microwaves",
+          "correct": true
+        },
+        {
+          "text": "The glass in the door soaks up all the microwaves"
+        },
+        {
+          "text": "Microwaves can't move when the light is on"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🍫",
+      "title": "A gooey pocket",
+      "text": "Imagine you reach into your pocket for a candy bar. It has melted into goo! That really happened to a man named Percy Spencer in 1945. He was standing near a machine for radar. What melted his candy?"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "After his candy melted, Percy tried cooking food with the machine on purpose. What was the first food he cooked?",
+      "options": [
+        {
+          "text": "Popcorn",
+          "correct": true
+        },
+        {
+          "text": "A slice of pizza"
+        },
+        {
+          "text": "A hot dog"
+        }
+      ],
+      "reveal": "Popcorn! The kernels popped. Next he tried an egg, and it exploded.",
+      "reveal_after": 1
+    },
+    {
+      "type": "idea",
+      "emoji": "💡",
+      "title": "A happy accident",
+      "text": "Percy worked for a company called Raytheon. It built radar machines that made strong waves called microwaves. Percy saw that the microwaves had melted his candy. So he tested other foods. Popcorn popped. An egg exploded on a coworker!",
+      "example": "Next, Percy put the microwaves inside a metal box so they could not get out. Food in the box got hot fast. This idea led to the first microwave ovens."
+    },
+    {
+      "type": "idea",
+      "emoji": "💧",
+      "title": "Tiny wiggles make heat",
+      "text": "Food has lots of water in it. Microwaves make the water wiggle back and forth very fast. All that wiggling turns into heat, and the heat cooks the food. Foods with lots of water, like fresh vegetables, cook quickly.",
+      "example": "It's a bit like rubbing your hands together fast to warm them up. Fast motion makes heat.",
+      "why": {
+        "q": "Why do fresh vegetables cook faster than dry crackers?",
+        "a": "Vegetables have lots of water. The microwaves make that water wiggle, and the wiggling makes heat."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🥧",
+      "title": "Outside first",
+      "text": "Many people think microwaves cook from the inside out. They don't! In thick food, the microwaves heat the outer part. Then that heat moves slowly to the middle.",
+      "example": "That's why a big frozen meal can be hot on the edges but still icy in the middle. The defrost setting uses low power so heat has time to move inside.",
+      "why": {
+        "q": "Why does the defrost setting use low power?",
+        "a": "Low power gives the heat time to move from the outside to the frozen middle, so the edges don't cook first."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "📦",
+      "title": "A metal box with a window",
+      "text": "Microwaves bounce off metal, so the metal walls keep them inside. They pass right through glass, paper and plastic. The door has a metal screen with tiny holes. Light can get through those holes, but microwaves are too big.",
+      "example": "Open the door and the oven stops making microwaves right away. The rules say every oven must have two switches that do this."
+    },
+    {
+      "type": "think",
+      "question": "Percy found something new because he noticed a melted candy bar and asked why. What is something small you've noticed that made you wonder how it works?",
+      "nudges": [
+        "Think about things at home or school that you use every day.",
+        "What questions could you test, like Percy did with popcorn?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "What made Percy Spencer's candy bar melt?",
+          "options": [
+            {
+              "text": "Microwaves from a radar machine",
+              "correct": true,
+              "why": "Yes! He was standing near a radar machine that made microwaves."
+            },
+            {
+              "text": "The hot sun outside",
+              "correct": false,
+              "why": "Good guess, but he was working near a radar machine, and its microwaves melted it."
+            },
+            {
+              "text": "A warm oven in the kitchen",
+              "correct": false,
+              "why": "He wasn't in a kitchen. He was working near a radar machine, and its microwaves melted it."
+            }
+          ]
+        },
+        {
+          "q": "What do microwaves make the water in food do?",
+          "options": [
+            {
+              "text": "Wiggle fast, which makes heat",
+              "correct": true,
+              "why": "Right! The fast wiggling turns into heat that cooks the food."
+            },
+            {
+              "text": "Freeze into ice",
+              "correct": false,
+              "why": "Not quite. Microwaves warm food up. They make water wiggle, and that makes heat."
+            },
+            {
+              "text": "Glow like a light bulb",
+              "correct": false,
+              "why": "Nope. The water doesn't glow. It wiggles, and the wiggling makes heat."
+            }
+          ]
+        },
+        {
+          "q": "Why is a big frozen meal sometimes hot outside but icy inside?",
+          "options": [
+            {
+              "text": "Microwaves heat the outer part first, and heat takes time to reach the middle",
+              "correct": true,
+              "why": "Yes! The heat moves inward slowly."
+            },
+            {
+              "text": "Microwaves only heat the middle",
+              "correct": false,
+              "why": "It's the other way around. They heat the outer part, and heat moves in."
+            },
+            {
+              "text": "The plate keeps the middle cold",
+              "correct": false,
+              "why": "The plate isn't the reason. Heat just needs time to move from the outside in."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "The microwave oven was invented when…",
+        "Microwaves heat food by…",
+        "A microwave doesn't cook from the inside out because…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "ZExGV6jSuBw",
+    "title": "Why can't you put metal in a microwave? - Aaron Slepkov",
+    "channel": "TED-Ed",
+    "duration_sec": 349,
+    "why": "See how a melted candy bar led to the microwave oven, and watch tiny water molecules spin as microwaves heat food. It also shows why some metal makes sparks."
+  },
+  "sources": [
+    {
+      "title": "Microwave oven",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+      "supports": "Percy Spencer at Raytheon, 1945; candy bar melted near an active radar set; first food cooked on purpose was popcorn, second an egg that exploded; metal box test; first ovens; edges can cook while the inside is still frozen; defrost uses low power so heat can spread; door screen holes are smaller than the microwaves' wavelength, so light passes but microwaves don't."
+    },
+    {
+      "title": "Microwave Ovens",
+      "publisher": "U.S. Food and Drug Administration (FDA)",
+      "url": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+      "supports": "Microwaves make water molecules in food vibrate, producing heat; foods high in water like fresh vegetables cook faster; microwaves reflect off metal and pass through glass, paper and plastic; ovens do not cook from the inside out, outer layers heat first and the inside is heated by conduction; two independent interlocks stop microwaves when the door opens."
+    },
+    {
+      "title": "Microwaves",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/ems/06_microwaves/",
+      "supports": "Microwave ovens make water and fat molecules in food rotate, and this creates heat."
+    }
+  ]
+}

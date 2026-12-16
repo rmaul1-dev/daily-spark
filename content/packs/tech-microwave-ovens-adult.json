@@ -1,0 +1,228 @@
+{
+  "id": "tech-microwave-ovens-adult",
+  "topic": "tech",
+  "subject": "microwave-ovens",
+  "level": "adult",
+  "title": "Microwave Ovens: Wartime Radar, Kitchen Physics",
+  "emoji": "📡",
+  "summary": "From the cavity magnetron to dielectric heating: how microwave ovens work, why they heat unevenly, how the safety rules are set, and what the trade-offs are.",
+  "minutes": 8,
+  "date_added": "2026-12-16",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What is the mechanism of microwave heating, and what is the common misconception?",
+      "answer": "Polar molecules rotate to follow a rapidly alternating field (dielectric heating). It isn't a special water resonance; polar molecules absorb over a wide frequency range."
+    },
+    {
+      "id": "k2",
+      "prompt": "Why do microwaves heat thick or frozen food unevenly?",
+      "answer": "They mainly heat outer layers, the middle warms by conduction, ice absorbs less than liquid water, and energy in the cavity is uneven, hence turntables, stirrers and low-power defrost."
+    },
+    {
+      "id": "k3",
+      "prompt": "How does a microwave oven keep the radiation inside?",
+      "answer": "A metal cavity reflects it, door mesh holes are far smaller than the 12.2 cm wavelength, and two independent interlocks stop microwaves when the door opens, with a monitor as backup."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🍫",
+      "title": "A candy bar and a secret tube",
+      "text": "In 1940 a British team built the cavity magnetron, a source of high-power microwaves that was crucial to wartime radar; an American historian later called it \"the most valuable cargo ever brought to our shores.\" Five years later, a Raytheon engineer noticed that microwaves from an active radar set he was working on had melted the candy bar in his pocket. By 1947 the same technology was on sale as a cooking appliance, in a 340 kg cabinet."
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "FDA caps microwave oven leakage at a level measured about 2 inches from the surface. Measured 20 inches away, roughly how much of that leakage would remain?",
+      "options": [
+        {
+          "text": "About half"
+        },
+        {
+          "text": "About one tenth"
+        },
+        {
+          "text": "About one hundredth",
+          "correct": true
+        },
+        {
+          "text": "About the same"
+        }
+      ],
+      "reveal": "About 1/100, per FDA. Ten times the distance, 10² = 100 times weaker: consistent with intensity falling with the square of distance.",
+      "reveal_after": 4
+    },
+    {
+      "type": "idea",
+      "emoji": "📡",
+      "title": "From radar to the Radarange",
+      "text": "Randall and Boot's 1940 cavity magnetron prototype produced pulses at a 10 cm wavelength, unprecedented at the time. Britain handed it to the U.S. in 1940, and Raytheon won contracts to mass-produce it. In 1945 Percy Spencer, a self-taught Raytheon engineer, noticed the heating effect, confirmed it by feeding microwaves into a closed metal box, and Raytheon filed a patent application that October.",
+      "example": "The 1947 Radarange stood almost 1.8 m tall, weighed 340 kg, drew 3 kW and was water-cooled. Because Raytheon kept refining it, early units were leased to hotels and restaurants at $5 a day rather than sold."
+    },
+    {
+      "type": "idea",
+      "emoji": "🔄",
+      "title": "Dielectric heating, not resonance",
+      "text": "Water, fats and many other food molecules are dipoles. In an alternating field they rotate as they try to align with it, and that energy becomes heat. Popular accounts say 2.45 GHz hits a special water resonance; it doesn't. All polar molecules take part, over a wide range of frequencies. Home ovens use about 2.45 GHz (12.2 cm) inside an ISM band reserved so they don't interfere with vital radio services.",
+      "example": "Fats and sugars absorb microwaves too, but less efficiently than water; ice absorbs less well than liquid water because its molecules are less free to move.",
+      "why": {
+        "q": "If water has no special resonance at 2.45 GHz, why that frequency?",
+        "a": "It sits in an ISM band set aside for industrial, scientific and medical use, so ovens don't interfere with vital radio services."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🧊",
+      "title": "Why heating is uneven",
+      "text": "Heat is made directly in the food, but not from the inside out: in thick items the outer layers absorb the microwaves and the center warms by conduction. Energy is also unevenly distributed in the cavity, which stirrers and turntables only partly fix, and different parts of a dish absorb at different rates. Lower frequencies penetrate deeper; large commercial ovens often use 915 MHz (32.8 cm).",
+      "example": "Defrost uses low power, or cycles power on and off, so heat can conduct into still-frozen regions; on a turntable, placing food off-center heats it more evenly.",
+      "why": {
+        "q": "Why can berries in a muffin get far hotter than the bread around them?",
+        "a": "Wet berries absorb more energy than the drier bread, and the bread conducts heat poorly, so the heat stays trapped in the berries."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🛡️",
+      "title": "Containment by design",
+      "text": "The cavity reflects microwaves like a Faraday cage; the door mesh has holes far smaller than 12.2 cm, so microwaves are blocked while visible light passes. FDA, regulating ovens since 1971, caps lifetime leakage at 5 mW/cm² about 2 inches from the surface, far below the level known to harm people, and requires two independent interlocks plus a monitor that stops the oven if they fail. Microwaves are non-ionizing and don't make food radioactive.",
+      "example": "Distance helps: FDA says a reading 20 inches from an oven is about 1/100 of the reading at 2 inches. Most microwave injuries are ordinary heat burns from hot containers, overheated food or superheated water, not radiation."
+    },
+    {
+      "type": "idea",
+      "emoji": "⚖️",
+      "title": "The trade-offs",
+      "text": "Microwave ovens convert as little as 50% of electricity into microwaves, over 64% in efficient models; stovetops range from 40% to 90%. But the energy goes into the food, not the whole oven, and FDA says nutrient loss is no worse than conventional cooking, possibly better, since cooking is fast and needs no added water. The catch is flavor: boiling-range temperatures don't brown, so professional kitchens use them sparingly.",
+      "example": "An average home microwave uses only about 72 kWh a year because it runs so little. Frozen foods use a susceptor, a thin aluminium film that gets very hot, to crisp and brown."
+    },
+    {
+      "type": "think",
+      "question": "The magnetron was a military secret, shared under wartime pressure and mass-produced on government contracts, then turned into a consumer product by a private firm. How much credit for the microwave oven goes to public investment versus private initiative? Make the strongest case for each.",
+      "nudges": [
+        "Would Spencer have noticed anything without radar-grade magnetrons on his bench?",
+        "What did Raytheon risk in building, leasing and refining the Radarange?",
+        "Can you name other everyday technologies with a similar path?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "A colleague says microwave ovens work because 2.45 GHz matches water's resonant frequency. What's the best correction?",
+          "options": [
+            {
+              "text": "Polar molecules absorb over a wide frequency range; 2.45 GHz is chosen to sit in an ISM band",
+              "correct": true,
+              "why": "Right. Dielectric heating isn't a sharp resonance, and the band choice is about avoiding interference."
+            },
+            {
+              "text": "Correct; other frequencies wouldn't heat water at all",
+              "correct": false,
+              "why": "Commercial ovens heat food well at 915 MHz, so it can't be a single magic frequency."
+            },
+            {
+              "text": "Microwaves heat food by making it slightly radioactive",
+              "correct": false,
+              "why": "FDA is explicit: microwave energy becomes heat and does not make food radioactive."
+            },
+            {
+              "text": "Microwaves heat the air in the oven, which heats the food",
+              "correct": false,
+              "why": "The energy is absorbed in the food; FDA notes it heats only the food, not the whole oven compartment."
+            }
+          ]
+        },
+        {
+          "q": "A frozen lasagna comes out boiling at the edges and frozen in the center. Which fix best addresses the cause?",
+          "options": [
+            {
+              "text": "Use defrost or lower power for longer so heat can conduct inward",
+              "correct": true,
+              "why": "Yes. The center heats by conduction, and ice absorbs poorly, so time beats power here."
+            },
+            {
+              "text": "Raise the power so microwaves reach the center sooner",
+              "correct": false,
+              "why": "More power mostly overheats the outer layers that are already absorbing the energy."
+            },
+            {
+              "text": "Cover it with aluminium foil",
+              "correct": false,
+              "why": "Metal reflects microwaves; large foil coverage would block heating and can cause arcing. FDA advises against it generally."
+            },
+            {
+              "text": "Put it in the exact center of the turntable",
+              "correct": false,
+              "why": "The center of a turntable can get uneven energy; off-center placement tends to heat more evenly."
+            }
+          ]
+        },
+        {
+          "q": "Why can you see through a microwave door while the microwaves stay inside?",
+          "options": [
+            {
+              "text": "The mesh holes are much smaller than the 12.2 cm wavelength, but larger than visible light's",
+              "correct": true,
+              "why": "Right. Whether a wave passes depends on its wavelength versus the hole size."
+            },
+            {
+              "text": "The glass absorbs microwaves",
+              "correct": false,
+              "why": "FDA notes microwaves pass through glass; the metal mesh does the shielding."
+            },
+            {
+              "text": "The interlocks block microwaves at the window",
+              "correct": false,
+              "why": "Interlocks shut off the magnetron when the door opens; they don't shield the window."
+            },
+            {
+              "text": "Microwaves can't travel through air",
+              "correct": false,
+              "why": "They cross the air inside the oven easily; the metal mesh is what stops them at the door."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "The microwave oven grew out of wartime radar because…",
+        "It heats food by…, not because of a special water resonance.",
+        "It heats unevenly, and the fix is…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "kp33ZprO0Ck",
+    "title": "How a Microwave Oven Works",
+    "channel": "engineerguy",
+    "duration_sec": 311,
+    "start": 102,
+    "end": 311,
+    "why": "Clipped to the physics: Bill Hammack shows the field rocking water molecules, estimates the wavelength from melted-cheese hot spots, and opens up a magnetron."
+  },
+  "sources": [
+    {
+      "title": "Microwave oven",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+      "supports": "Randall and Boot's 1940 cavity magnetron at 10 cm; given to the U.S. in September 1940; Baxter quote; Raytheon mass production; Spencer, self-taught, 1945 candy bar near active radar set; metal box test; October 8, 1945 patent application; 1947 Radarange ~1.8 m, 340 kg, 3 kW, water-cooled, leased at $5/day; dipole rotation (dielectric heating); resonance misconception; ISM bands; 2.45 GHz/12.2 cm and 915 MHz/32.8 cm, lower frequencies penetrate deeper; fats/sugars less efficient; ice less efficient, defrost at low power; uneven distribution, stirrers, turntables, off-center placement; berries in baked goods; Faraday-cage cavity and door mesh; magnetron efficiency 50%–64%+, stovetop 40%–90%; 72 kWh/year; no browning, limited professional role; susceptors."
+    },
+    {
+      "title": "Microwave Ovens",
+      "publisher": "U.S. Food and Drug Administration (FDA)",
+      "url": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+      "supports": "Regulated since 1971; magnetron; reflection by metal, passage through glass/paper/plastic; outer layers cooked by microwaves, inside by conduction; not radioactive; non-ionizing; energy heats only the food; nutritional value no worse, may keep more vitamins; avoid metal pans and foil; leakage limit 5 mW/cm² at ~2 inches over lifetime, far below harmful levels; 20 inches ≈ 1/100 of 2 inches; two independent interlocks plus monitoring system; most injuries are heat burns, superheated water."
+    },
+    {
+      "title": "Microwaves",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/ems/06_microwaves/",
+      "supports": "Microwave ovens use microwaves about 12 centimeters long that make water and fat molecules rotate, creating heat."
+    }
+  ]
+}

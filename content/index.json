@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "topics": [
   {
    "id": "history",
@@ -887,6 +887,17 @@
     "kid": "space-light-years-kid"
    },
    "dinner_question": "If you could see Earth from a planet 50 light-years away, you'd see it as it was 50 years ago. What moment from the past would you most want to watch, and why?"
+  },
+  {
+   "date": "2026-12-24",
+   "topic": "tech",
+   "title": "Microwave ovens: radar in the kitchen",
+   "packs": {
+    "adult": "tech-microwave-ovens-adult",
+    "teen": "tech-microwave-ovens-teen",
+    "kid": "tech-microwave-ovens-kid"
+   },
+   "dinner_question": "Percy Spencer invented the microwave oven because he noticed a melted candy bar and asked why. What everyday thing have you noticed that you'd love to figure out how it works?"
   }
  ],
  "series": [
@@ -2371,6 +2382,45 @@
    "summary": "Why blue stalled LED lighting for three decades, how gallium nitride was tamed, and how to read the efficiency and lifetime numbers.",
    "minutes": 8,
    "date_added": "2026-12-08",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "tech-microwave-ovens-kid",
+   "topic": "tech",
+   "level": "kid",
+   "title": "The Melted Candy Bar That Made the Microwave",
+   "emoji": "🍿",
+   "subject": "microwave-ovens",
+   "summary": "How a melted candy bar led to the microwave oven, and how tiny wiggles in your food make it hot.",
+   "minutes": 6,
+   "date_added": "2026-12-16",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "tech-microwave-ovens-teen",
+   "topic": "tech",
+   "level": "teen",
+   "title": "Microwave Ovens: Radar in Your Kitchen",
+   "emoji": "📡",
+   "subject": "microwave-ovens",
+   "summary": "A self-taught engineer, a melted candy bar and a wartime radar tube: how microwave ovens spin molecules to heat food, and how they keep the waves inside.",
+   "minutes": 7,
+   "date_added": "2026-12-16",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "tech-microwave-ovens-adult",
+   "topic": "tech",
+   "level": "adult",
+   "title": "Microwave Ovens: Wartime Radar, Kitchen Physics",
+   "emoji": "📡",
+   "subject": "microwave-ovens",
+   "summary": "From the cavity magnetron to dielectric heating: how microwave ovens work, why they heat unevenly, how the safety rules are set, and what the trade-offs are.",
+   "minutes": 8,
+   "date_added": "2026-12-16",
    "cards": 10,
    "keys_count": 3
   },

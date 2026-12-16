@@ -1,0 +1,221 @@
+{
+  "id": "tech-microwave-ovens-teen",
+  "topic": "tech",
+  "subject": "microwave-ovens",
+  "level": "teen",
+  "title": "Microwave Ovens: Radar in Your Kitchen",
+  "emoji": "📡",
+  "summary": "A self-taught engineer, a melted candy bar and a wartime radar tube: how microwave ovens spin molecules to heat food, and how they keep the waves inside.",
+  "minutes": 7,
+  "date_added": "2026-12-16",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "How do microwaves heat food?",
+      "answer": "Water and other polar molecules have a + end and a − end. The rapidly flipping electric field makes them rotate, and that motion becomes heat."
+    },
+    {
+      "id": "k2",
+      "prompt": "Why doesn't a microwave cook thick food from the inside out?",
+      "answer": "Microwaves mainly heat the outer layers; the center warms as heat conducts inward from those hot layers."
+    },
+    {
+      "id": "k3",
+      "prompt": "How can a microwave door have a window yet block the microwaves?",
+      "answer": "Its metal mesh has holes much smaller than the 12.2 cm wavelength, so microwaves are blocked while short-wavelength visible light passes."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🍫",
+      "title": "The engineer with a melted candy bar",
+      "text": "Percy Spencer was a self-taught engineer from Howland, Maine. In 1945, working on radar at Raytheon, he noticed the candy bar in his pocket had melted near an active radar set. Most people would just be annoyed. Spencer started testing food instead, and that curiosity became the microwave oven."
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "A home microwave oven's waves flip direction about 2.45 billion times per second. How long do you think one wave is?",
+      "options": [
+        {
+          "text": "About the width of a human hair"
+        },
+        {
+          "text": "About 12 centimeters",
+          "correct": true
+        },
+        {
+          "text": "About 12 meters"
+        }
+      ],
+      "reveal": "About 12.2 cm. That long wavelength is also why the holes in the door's metal mesh can block them.",
+      "reveal_after": 2
+    },
+    {
+      "type": "idea",
+      "emoji": "📡",
+      "title": "From radar to popcorn",
+      "text": "In 1940, British scientists Randall and Boot built a working cavity magnetron, a tube that made powerful microwaves for radar. Britain shared it with the U.S., and Raytheon mass-produced it. After his candy melted, Spencer cooked popcorn on purpose; an egg exploded on a coworker. He then fed microwaves into a metal box they couldn't escape, and food inside heated fast.",
+      "example": "Raytheon filed a patent application for Spencer's cooking process on October 8, 1945."
+    },
+    {
+      "type": "idea",
+      "emoji": "🔄",
+      "title": "Spinning molecules",
+      "text": "Water molecules are polar: one end is slightly positive, the other slightly negative. A microwave's electric field flips direction billions of times a second, and the molecules keep rotating to line up with it. That motion becomes heat. It's not a special water \"resonance,\" a common myth: all polar molecules take part. Fats and sugars absorb too, just less efficiently.",
+      "example": "Home ovens use about 2.45 GHz, a wavelength of 12.2 cm.",
+      "why": {
+        "q": "Why do foods with lots of water, like fresh vegetables, cook so fast?",
+        "a": "Water molecules are polar, so the flipping field keeps rotating them. More water means more molecules turning energy into heat."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🧊",
+      "title": "Outside in, not inside out",
+      "text": "Microwaves make heat right in the food, but they don't cook from the inside out. In thick food, the outer layers heat directly, and the middle warms as heat conducts inward. Ice is harder to heat than liquid water because its molecules can't move as freely. So defrost uses low power, giving heat time to spread.",
+      "example": "Say you microwave a frozen burrito on high. The edges can cook while the middle is still frozen.",
+      "why": {
+        "q": "Why would running the oven on low power for longer defrost food more evenly?",
+        "a": "Heat needs time to conduct inward. Lower power lets the middle catch up before the outer layers overheat."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🛡️",
+      "title": "A metal box with a window",
+      "text": "Microwaves reflect off metal, so the walls keep them in, but they pass through glass, paper and plastic. The door's metal mesh has holes far smaller than 12.2 cm, so microwaves can't get through, yet visible light, with a far shorter wavelength, can. Two independent switches cut the microwaves the instant the door opens.",
+      "example": "The FDA limits leakage to 5 milliwatts per square centimeter about 2 inches from the oven, over its whole lifetime, far below the level known to harm people."
+    },
+    {
+      "type": "idea",
+      "emoji": "🏭",
+      "title": "From 340 kilograms to the countertop",
+      "text": "Raytheon's 1947 Radarange was almost 1.8 m tall, weighed 340 kg and was water-cooled. Raytheon kept improving it, so at first it leased the ovens to hotels and restaurants at $5 a day instead of selling them. In 1967, Raytheon's Amana brand launched a popular countertop model for $495.",
+      "example": "By March 1948, about 100 Radaranges were in use in the U.S.",
+      "examples_by_interest": {
+        "business": "Say you ran a diner in 1947. Leasing at $5 a day ($150 a month) meant no big upfront cost, and if Raytheon improved the machine, you weren't stuck owning an outdated one."
+      }
+    },
+    {
+      "type": "think",
+      "question": "Spencer's discovery came from noticing something weird and following up. Was the microwave oven mostly luck, or mostly the skill to notice and test? Argue both sides.",
+      "nudges": [
+        "Lots of people stood near radar sets. Why did Spencer act on it?",
+        "What did he do after the candy bar to turn a hunch into a product?",
+        "Could the oven have come without the wartime magnetron?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Why does a microwave oven heat water-rich foods well?",
+          "options": [
+            {
+              "text": "Water molecules are polar, so the flipping field keeps rotating them",
+              "correct": true,
+              "why": "Right. The rotation turns field energy into heat."
+            },
+            {
+              "text": "2.45 GHz is the one exact frequency where water resonates",
+              "correct": false,
+              "why": "That's a common myth. Polar molecules absorb over a wide range of frequencies."
+            },
+            {
+              "text": "Water reflects microwaves and bounces them into the food",
+              "correct": false,
+              "why": "Metal reflects microwaves. Water absorbs them, and that's why it heats."
+            },
+            {
+              "text": "The oven blows hot air at the food",
+              "correct": false,
+              "why": "No hot air needed. The energy heats the food itself, not the whole oven."
+            }
+          ]
+        },
+        {
+          "q": "A thick, frozen casserole comes out with hot edges and an icy middle. What's the best explanation?",
+          "options": [
+            {
+              "text": "Microwaves heat the outer layers; heat conducts inward slowly, and ice absorbs less well",
+              "correct": true,
+              "why": "Yes. That's why defrost uses lower power: to give heat time to spread."
+            },
+            {
+              "text": "Microwaves cook from the inside out, so the oven broke",
+              "correct": false,
+              "why": "Microwaves don't cook from the inside out. Hot edges and a cold center are normal for thick food."
+            },
+            {
+              "text": "The dish blocked the microwaves",
+              "correct": false,
+              "why": "Glass and ceramic dishes let microwaves pass. The uneven heat comes from the food itself."
+            }
+          ]
+        },
+        {
+          "q": "The holes in the door mesh are much smaller than 12.2 cm. What does that do?",
+          "options": [
+            {
+              "text": "Blocks the microwaves but lets visible light through",
+              "correct": true,
+              "why": "Right. Light's wavelength is far shorter, so it fits; the 12.2 cm microwaves don't."
+            },
+            {
+              "text": "Lets microwaves out so the oven doesn't overheat",
+              "correct": false,
+              "why": "The mesh is there to keep microwaves in, not let them out."
+            },
+            {
+              "text": "Blocks both light and microwaves",
+              "correct": false,
+              "why": "You can see your food, so light gets through. Only the microwaves are blocked."
+            },
+            {
+              "text": "Lets air in to cool the food",
+              "correct": false,
+              "why": "The mesh's job is shielding. It stops the long microwaves while light passes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "The microwave oven came from radar when…",
+        "Microwaves heat food by…",
+        "You can see through the door but microwaves can't get out because…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "ZExGV6jSuBw",
+    "title": "Why can't you put metal in a microwave? - Aaron Slepkov",
+    "channel": "TED-Ed",
+    "duration_sec": 349,
+    "why": "TED-Ed tells Spencer's story, animates polar molecules being pushed around by microwaves, and explains why metal edges can spark while a spoon in soup usually doesn't."
+  },
+  "sources": [
+    {
+      "title": "Microwave oven",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+      "supports": "Spencer self-taught, from Howland, Maine, at Raytheon in 1945; candy bar melted near an active radar set; popcorn, then an exploding egg; metal box test; October 8, 1945 patent application; Randall and Boot's 1940 cavity magnetron, shared with the U.S., mass-produced by Raytheon; polar molecules rotate in the alternating field; resonance myth; fats and sugars heat less efficiently; 2.45 GHz and 12.2 cm; ice heats less efficiently, defrost uses low power; mesh holes smaller than the wavelength block microwaves but pass visible light; 1947 Radarange ~1.8 m, 340 kg, water-cooled, leased at $5/day ($150/month); about 100 in use by March 1948; 1967 Amana countertop model at $495."
+    },
+    {
+      "title": "Microwave Ovens",
+      "publisher": "U.S. Food and Drug Administration (FDA)",
+      "url": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+      "supports": "Microwaves vibrate water molecules to make heat; water-rich foods like fresh vegetables cook faster; microwaves reflect off metal and pass through glass, paper and plastic; not inside-out cooking, outer layers heat first and the inside by conduction; two independent interlocks; leakage limit of 5 mW/cm² at about 2 inches over the oven's lifetime, far below harmful levels."
+    },
+    {
+      "title": "Microwaves",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/ems/06_microwaves/",
+      "supports": "Microwave ovens use microwaves about 12 centimeters long to make water and fat molecules rotate, creating heat."
+    }
+  ]
+}
