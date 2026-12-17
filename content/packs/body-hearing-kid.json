@@ -1,0 +1,239 @@
+{
+  "id": "body-hearing-kid",
+  "topic": "body",
+  "subject": "hearing",
+  "level": "kid",
+  "title": "How Your Ears Hear",
+  "emoji": "👂",
+  "summary": "Follow a sound from the air to your brain: a drum, three tiny bones, a snail-shaped tube and tiny hair cells.",
+  "minutes": 6,
+  "date_added": "2026-12-17",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What does your eardrum do when a sound reaches it?",
+      "answer": "It shakes, and it passes the shaking on to three tiny bones in your middle ear.",
+      "options": [
+        {
+          "text": "It shakes and moves three tiny bones",
+          "correct": true
+        },
+        {
+          "text": "It makes earwax to block the sound"
+        },
+        {
+          "text": "It sends words straight to your brain"
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "Where in your ear do sounds turn into signals for your brain?",
+      "answer": "In the cochlea, a snail-shaped tube full of liquid. Tiny hair cells there make the signals.",
+      "options": [
+        {
+          "text": "In the cochlea, with tiny hair cells",
+          "correct": true
+        },
+        {
+          "text": "In the outer ear that you can see"
+        },
+        {
+          "text": "In the ear canal, with earwax"
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "Why should you protect your ears from very loud sounds?",
+      "answer": "Loud sounds can hurt your hair cells. In people, hair cells that die don't grow back.",
+      "options": [
+        {
+          "text": "Hair cells can get hurt, and they don't grow back",
+          "correct": true
+        },
+        {
+          "text": "Loud sounds make your ear bones grow too big"
+        },
+        {
+          "text": "Loud sounds fill your ears with earwax"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🫰",
+      "title": "Snap!",
+      "text": "Snap your fingers next to your ear. You heard it right away. But that sound took a big trip. It went past a drum, three tiny bones and a tube shaped like a snail. Only then did your brain know. Let's follow it!"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "Where is the smallest bone in your whole body?",
+      "options": [
+        {
+          "text": "In your ear",
+          "correct": true
+        },
+        {
+          "text": "In your little toe"
+        },
+        {
+          "text": "In your pinky finger"
+        }
+      ],
+      "reveal": "In your ear! The stirrup is one of three tiny bones in your middle ear. It is the smallest bone in your body.",
+      "reveal_after": 2
+    },
+    {
+      "type": "idea",
+      "emoji": "🔊",
+      "title": "Catch the sound",
+      "text": "Sound moves through the air as waves. The part of your ear you can see is called the pinna. It works like a funnel. It gathers sound waves and sends them into a tube called the ear canal.",
+      "example": "Your ear canal makes earwax. It may look gross, but it helps clean out dirt and keep germs away."
+    },
+    {
+      "type": "idea",
+      "emoji": "🥁",
+      "title": "A drum and three tiny bones",
+      "text": "At the end of the ear canal is your eardrum. It is thin and stretched tight, like the top of a drum. Sound waves make it shake. The shaking moves three tiny bones: the hammer, the anvil and the stirrup. They make the shaking stronger.",
+      "example": "The stirrup is the smallest bone in your body. It is attached to the anvil, and the anvil is attached to the hammer."
+    },
+    {
+      "type": "idea",
+      "emoji": "🐌",
+      "title": "A snail full of liquid",
+      "text": "The bones pass the shaking to the cochlea. It is a tube shaped like a snail, and it is full of liquid. The shaking makes the liquid ripple in a wave. Tiny hair cells ride the wave. When their tips bend, they make an electric signal.",
+      "example": "Hair cells at the wide end pick up high sounds, like a baby crying. Hair cells near the middle pick up low sounds, like a big dog barking."
+    },
+    {
+      "type": "idea",
+      "emoji": "🧠",
+      "title": "Your brain does the rest",
+      "text": "A nerve called the auditory nerve carries the signals to your brain. Your brain turns them into sounds you know and understand. Your ears catch the sound. Your brain figures out what it is.",
+      "example": "A friend calls your name across the playground. Your ears catch it, and your brain knows the voice."
+    },
+    {
+      "type": "idea",
+      "emoji": "🎧",
+      "title": "Keep your hair cells safe",
+      "text": "Very loud sounds can hurt your hair cells. In people, hair cells that die don't grow back. So turn down the volume on earbuds. Wear earplugs at very loud places, like a concert or a car race.",
+      "example": "Music in headphones at full volume can be as loud as a concert. A fireworks show can be even louder.",
+      "why": {
+        "q": "Why is hearing loss from loud noise usually forever?",
+        "a": "The hair cells get hurt and can die. Birds and frogs can grow new ones, but people can't."
+      }
+    },
+    {
+      "type": "think",
+      "question": "Your ears catch sounds all day long. Which sound in your day would you miss the most if it went quiet? Why?",
+      "nudges": [
+        "Think about home, school and outside.",
+        "Which sounds keep you safe? Which ones make you happy?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "What does your eardrum do?",
+          "options": [
+            {
+              "text": "It shakes when sound waves hit it",
+              "correct": true,
+              "why": "Yes! Then it moves the three tiny bones."
+            },
+            {
+              "text": "It makes earwax",
+              "correct": false,
+              "why": "Your ear canal makes earwax. The eardrum shakes."
+            },
+            {
+              "text": "It sends signals to your brain",
+              "correct": false,
+              "why": "That's the job of the auditory nerve. The eardrum shakes first."
+            }
+          ]
+        },
+        {
+          "q": "What is inside the cochlea?",
+          "options": [
+            {
+              "text": "Liquid and tiny hair cells",
+              "correct": true,
+              "why": "Right! The hair cells ride waves in the liquid."
+            },
+            {
+              "text": "Air and earwax",
+              "correct": false,
+              "why": "The cochlea is full of liquid, not air."
+            },
+            {
+              "text": "The hammer, anvil and stirrup",
+              "correct": false,
+              "why": "Those bones are in the middle ear. They pass the shaking to the cochlea."
+            }
+          ]
+        },
+        {
+          "q": "Why is it smart to turn down loud earbuds?",
+          "options": [
+            {
+              "text": "Loud sounds can hurt hair cells, and they don't grow back",
+              "correct": true,
+              "why": "Yes! Protecting them now helps you hear well later."
+            },
+            {
+              "text": "Loud sounds can break the pinna",
+              "correct": false,
+              "why": "The pinna is the outside part. Loud sounds hurt the tiny hair cells inside."
+            },
+            {
+              "text": "Earbuds make your ear bones fall off",
+              "correct": false,
+              "why": "Not true. The worry is the tiny hair cells in the cochlea."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Sound makes your eardrum…",
+        "Three tiny bones pass the shaking to…",
+        "Tiny hair cells in the cochlea…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "eQEaiZ2j9oc",
+    "title": "Journey of Sound to the Brain",
+    "channel": "National Institutes of Health (NIH)",
+    "duration_sec": 147,
+    "why": "A short animation that follows a trumpet's sound through your ear canal, eardrum, tiny bones and cochlea to your brain."
+  },
+  "sources": [
+    {
+      "title": "How Do We Hear?",
+      "publisher": "NIDCD (National Institutes of Health)",
+      "url": "https://www.nidcd.nih.gov/health/how-do-we-hear",
+      "supports": "Sound waves enter the outer ear and travel through the ear canal to the eardrum; the eardrum vibrates and sends the vibrations to three tiny bones in the middle ear, which amplify (increase) them and send them to the cochlea, a snail-shaped structure filled with fluid; the fluid ripples and a traveling wave forms; hair cells ride the wave; hair cells near the wide end detect higher-pitched sounds such as an infant crying, those closer to the center detect lower-pitched sounds such as a large dog barking; bending of the tiny projections on top opens channels and creates an electrical signal; the auditory nerve carries it to the brain, which turns it into a sound we recognize and understand."
+    },
+    {
+      "title": "Your Ears",
+      "publisher": "Nemours KidsHealth",
+      "url": "https://www.nemours.org/kidshealth/parents/articles/ears.html",
+      "supports": "The pinna is the part of the ear you see; its main job is to gather sounds and funnel them to the ear canal; earwax protects the canal by cleaning out dirt and helping to prevent infections; the eardrum is a thin piece of tissue stretched tight across the ear canal; the three ossicles are the malleus (hammer) attached to the eardrum, the incus (anvil) attached to the malleus, and the stapes (stirrup) attached to the incus, the smallest bone in the body; turn down the volume, especially with earbuds, and wear earplugs at loud places like a concert or car race."
+    },
+    {
+      "title": "Noise-Induced Hearing Loss",
+      "publisher": "NIDCD (National Institutes of Health)",
+      "url": "https://www.nidcd.nih.gov/health/noise-induced-hearing-loss",
+      "supports": "Loud sounds can damage sensitive structures in the inner ear; most noise-induced hearing loss is caused by the damage and eventual death of hair cells, and unlike bird and amphibian hair cells, human hair cells don't grow back; music through headphones at maximum volume and concerts are 94–110 dBA, a fireworks show 140–160 dBA."
+    }
+  ]
+}

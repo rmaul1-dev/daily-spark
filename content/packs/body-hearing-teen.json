@@ -1,0 +1,218 @@
+{
+  "id": "body-hearing-teen",
+  "topic": "body",
+  "subject": "hearing",
+  "level": "teen",
+  "title": "Hearing: Your Ear's Engineering Tricks",
+  "emoji": "👂",
+  "summary": "Your ear solves two hard problems: getting sound from air into fluid, and sorting every sound by pitch.",
+  "minutes": 7,
+  "date_added": "2026-12-17",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "Why does the middle ear boost sound pressure before it reaches the cochlea?",
+      "answer": "The cochlea is filled with fluid, and moving sound through it takes more pressure than air. The bones focus the force on a smaller area, about 20× more pressure."
+    },
+    {
+      "id": "k2",
+      "prompt": "How does the cochlea tell high and low pitches apart?",
+      "answer": "Different places along the basilar membrane respond to different pitches: high near the wide base, low toward the center. This map is called tonotopy."
+    },
+    {
+      "id": "k3",
+      "prompt": "How does a hair cell turn motion into an electrical signal?",
+      "answer": "Its stereocilia bend, which opens tiny channels at their tips. Chemicals rush in and create an electrical signal that the auditory nerve carries to the brain."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🧩",
+      "title": "An engineering problem",
+      "text": "Sound travels as pressure waves in air. But the part of your ear that senses it, the cochlea, is filled with fluid, and pushing sound through fluid takes more pressure than pushing it through air. So how does a quiet whisper get through? Your ear solves it with three tiny bones and some clever math."
+    },
+    {
+      "type": "predict",
+      "mode": "estimate",
+      "question": "Your middle ear takes the push collected by the eardrum and focuses it onto the cochlea's much smaller oval window. About how many times does that multiply the pressure?",
+      "estimate": {
+        "min": 1,
+        "max": 100,
+        "step": 1,
+        "unit": "×",
+        "answer": 20
+      },
+      "reveal": "About 20 times. The force lands on an area about 20 times smaller, and pressure = force ÷ area.",
+      "reveal_after": 1
+    },
+    {
+      "type": "idea",
+      "emoji": "🔨",
+      "title": "The pressure booster",
+      "text": "Sound waves travel down the ear canal and make the eardrum vibrate. Three tiny bones, the malleus, incus and stapes, pass the vibration to the cochlea's oval window. That window's area is about 20 times smaller than the eardrum's. Since pressure = force ÷ area, the pressure rises about 20 times. This is called impedance matching.",
+      "example": "Say you press a thumbtack into a corkboard. Your thumb's force gets focused onto one tiny point, so it presses much harder there. Same idea.",
+      "why": {
+        "q": "Why can't the sound just go straight from the air into the fluid?",
+        "a": "Moving sound through the cochlea's fluid takes more pressure than moving it through air. The pressure boost makes the hand-off from air to fluid efficient."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🌊",
+      "title": "A wave inside a snail",
+      "text": "The stapes pushes on the fluid inside the cochlea, a snail-shaped tube. An elastic strip called the basilar membrane runs its whole length, splitting it into an upper and a lower part. When the fluid ripples, a traveling wave moves along that membrane. Hair cells sitting on top of it ride the wave.",
+      "example": "Picture a long trampoline inside a coiled tube. Push the water at one end, and a wave rolls along the trampoline."
+    },
+    {
+      "type": "idea",
+      "emoji": "🎹",
+      "title": "A pitch map",
+      "text": "Different places on the basilar membrane respond to different pitches. Hair cells near the wide end, the base, detect high sounds like a baby crying. Those toward the center detect low sounds like a big dog barking. Scientists call this place-by-pitch layout tonotopy.",
+      "example": "It works like a piano in reverse. On a piano, each key makes its own note. In your cochlea, each note 'presses' its own spot."
+    },
+    {
+      "type": "idea",
+      "emoji": "⚡",
+      "title": "Bend, open, signal",
+      "text": "On top of each hair cell sit tiny hair-like projections called stereocilia. As the cell rides the wave, they bump against a structure above them and bend. Bending opens pore-like channels at their tips. Chemicals rush in and create an electrical signal. The auditory nerve carries it to the brain, which turns it into a sound you recognize.",
+      "why": {
+        "q": "Why is the bending the key step?",
+        "a": "Bending is what opens the channels. That turns a movement into an electrical signal, which is what the nerve and brain can use."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🎧",
+      "title": "A part you can't replace",
+      "text": "Most noise-induced hearing loss comes from damage to hair cells and their eventual death. Birds and amphibians can regrow hair cells; humans can't. Sounds at or below 70 dBA are unlikely to cause hearing loss, but long or repeated exposure at 85 dBA or more can. The louder the sound, the faster damage happens.",
+      "example": "Normal conversation is about 60–70 dBA. Headphones at max volume, sporting events and concerts can hit 94–110 dBA. Researchers estimated that as many as 17% of teens showed hearing-test signs of noise damage (2005–2006 data)."
+    },
+    {
+      "type": "think",
+      "question": "In 2009, MIT engineers built a chip that copies the cochlea to analyze radio signals using a fraction of the usual power. If you could build a gadget using one trick from your ear, which would you pick, and what would it do?",
+      "nudges": [
+        "The pressure booster? The pitch map? The bend-to-signal switch?",
+        "What problem would your gadget solve, and for whom?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "The eardrum's area is about 20 times the oval window's. If the same force is passed along, what happens to the pressure?",
+          "options": [
+            {
+              "text": "It rises about 20 times",
+              "correct": true,
+              "why": "Right. Pressure = force ÷ area, so 1/20 the area means about 20× the pressure."
+            },
+            {
+              "text": "It drops to about 1/20",
+              "correct": false,
+              "why": "That would happen if the area got bigger. Here the area shrinks."
+            },
+            {
+              "text": "It stays the same",
+              "correct": false,
+              "why": "Same force on a smaller area means more pressure."
+            },
+            {
+              "text": "It rises about 400 times",
+              "correct": false,
+              "why": "That's 20 × 20. The area shrinks once, by about 20, so the pressure rises about 20 times."
+            }
+          ]
+        },
+        {
+          "q": "Hair cells near the base of someone's cochlea are damaged. Which sound will be hardest for them to hear?",
+          "options": [
+            {
+              "text": "A high-pitched sound, like a baby crying",
+              "correct": true,
+              "why": "Yes. Hair cells near the wide base detect high pitches."
+            },
+            {
+              "text": "A low-pitched sound, like a big dog barking",
+              "correct": false,
+              "why": "Low pitches are detected toward the center of the spiral, not the base."
+            },
+            {
+              "text": "All sounds equally",
+              "correct": false,
+              "why": "Each place handles certain pitches, so damage in one place hits some pitches more."
+            },
+            {
+              "text": "Only very loud sounds",
+              "correct": false,
+              "why": "The place on the membrane matches pitch, not loudness."
+            }
+          ]
+        },
+        {
+          "q": "What directly creates the electrical signal in a hair cell?",
+          "options": [
+            {
+              "text": "Channels at the stereocilia tips open as they bend, and chemicals rush in",
+              "correct": true,
+              "why": "Exactly. Bending opens the channels."
+            },
+            {
+              "text": "The eardrum makes electricity when it vibrates",
+              "correct": false,
+              "why": "The eardrum only vibrates. The signal starts in the hair cells."
+            },
+            {
+              "text": "The stapes sends a spark into the fluid",
+              "correct": false,
+              "why": "The stapes pushes on fluid. It doesn't make electricity."
+            },
+            {
+              "text": "The auditory nerve vibrates with the sound",
+              "correct": false,
+              "why": "The nerve carries the signal after the hair cells make it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "The middle ear boosts pressure because…",
+        "The cochlea sorts pitch by…",
+        "Hair cells make a signal when…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "Ie2j7GpC4JU",
+    "title": "Hearing & Balance: Crash Course Anatomy & Physiology #17",
+    "channel": "CrashCourse",
+    "duration_sec": 640,
+    "start": 0,
+    "end": 455,
+    "why": "The hearing half of the episode (first 7.5 minutes): why the middle ear has to amplify sound for fluid, and how the basilar membrane sorts pitch like harp strings."
+  },
+  "sources": [
+    {
+      "title": "How Do We Hear?",
+      "publisher": "NIDCD (National Institutes of Health)",
+      "url": "https://www.nidcd.nih.gov/health/how-do-we-hear",
+      "supports": "Sound waves travel through the ear canal to the eardrum, which vibrates and sends vibrations to the malleus, incus and stapes; the cochlea is snail-shaped and filled with fluid; the basilar membrane is an elastic partition running from beginning to end of the cochlea, splitting it into upper and lower parts; rippling fluid forms a traveling wave along it; hair cells sitting on top ride the wave; hair cells near the wide end detect higher-pitched sounds (infant crying), those closer to the center lower-pitched sounds (large dog barking); stereocilia bump against an overlying structure and bend, opening pore-like channels at their tips; chemicals rush in, creating an electrical signal the auditory nerve carries to the brain, which turns it into a sound we recognize."
+    },
+    {
+      "title": "Cochlea",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cochlea",
+      "supports": "The cochlea is a fluid–membrane system and it takes more pressure to move sound through it than through air; the ossicles are essential for efficient coupling; the area ratio from eardrum to oval window is reduced by 20, giving a pressure gain of about 20 times (pressure = force/area), a form of impedance matching; the spatial arrangement of sound reception is called tonotopy; in 2009 MIT engineers created a chip that analyzes a large range of radio frequencies using a fraction of the power, designed to mimic a cochlea."
+    },
+    {
+      "title": "Noise-Induced Hearing Loss",
+      "publisher": "NIDCD (National Institutes of Health)",
+      "url": "https://www.nidcd.nih.gov/health/noise-induced-hearing-loss",
+      "supports": "Most noise-induced hearing loss is caused by damage and eventual death of hair cells; unlike bird and amphibian hair cells, human hair cells don't grow back; sounds at or below 70 dBA are unlikely to cause hearing loss, long or repeated exposure at or above 85 dBA can; the louder the sound, the shorter the time to damage; normal conversation 60–70 dBA; headphones at maximum volume, sporting events and concerts 94–110 dBA; as many as 17 percent of teens (12–19) had hearing-test features suggestive of noise-induced hearing loss, based on 2005–2006 data."
+    }
+  ]
+}

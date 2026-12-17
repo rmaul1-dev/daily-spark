@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "topics": [
   {
    "id": "history",
@@ -898,6 +898,17 @@
     "kid": "tech-microwave-ovens-kid"
    },
    "dinner_question": "Percy Spencer invented the microwave oven because he noticed a melted candy bar and asked why. What everyday thing have you noticed that you'd love to figure out how it works?"
+  },
+  {
+   "date": "2026-12-25",
+   "topic": "body",
+   "title": "Hearing: from air to brain",
+   "packs": {
+    "adult": "body-hearing-adult",
+    "teen": "body-hearing-teen",
+    "kid": "body-hearing-kid"
+   },
+   "dinner_question": "Which everyday sound would you miss the most if you couldn't hear it anymore, and why?"
   }
  ],
  "series": [
@@ -4179,6 +4190,45 @@
    "summary": "How an all-or-none voltage spike carries every nerve message, why myelin buys speed and saves energy, and how synapses turn spikes back into chemistry.",
    "minutes": 8,
    "date_added": "2026-12-09",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "body-hearing-kid",
+   "topic": "body",
+   "level": "kid",
+   "title": "How Your Ears Hear",
+   "emoji": "👂",
+   "subject": "hearing",
+   "summary": "Follow a sound from the air to your brain: a drum, three tiny bones, a snail-shaped tube and tiny hair cells.",
+   "minutes": 6,
+   "date_added": "2026-12-17",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "body-hearing-teen",
+   "topic": "body",
+   "level": "teen",
+   "title": "Hearing: Your Ear's Engineering Tricks",
+   "emoji": "👂",
+   "subject": "hearing",
+   "summary": "Your ear solves two hard problems: getting sound from air into fluid, and sorting every sound by pitch.",
+   "minutes": 7,
+   "date_added": "2026-12-17",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "body-hearing-adult",
+   "topic": "body",
+   "level": "adult",
+   "title": "Hearing: A Powered Amplifier You Can't Repair",
+   "emoji": "👂",
+   "subject": "hearing",
+   "summary": "Impedance matching, a frequency map, and a built-in amplifier run by a small stock of hair cells that humans never regrow.",
+   "minutes": 8,
+   "date_added": "2026-12-17",
    "cards": 10,
    "keys_count": 3
   },

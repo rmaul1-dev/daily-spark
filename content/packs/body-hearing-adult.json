@@ -1,0 +1,219 @@
+{
+  "id": "body-hearing-adult",
+  "topic": "body",
+  "subject": "hearing",
+  "level": "adult",
+  "title": "Hearing: A Powered Amplifier You Can't Repair",
+  "emoji": "👂",
+  "summary": "Impedance matching, a frequency map, and a built-in amplifier run by a small stock of hair cells that humans never regrow.",
+  "minutes": 8,
+  "date_added": "2026-12-17",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What problem do the middle-ear bones solve, and how?",
+      "answer": "Impedance matching: sound needs more pressure to move through cochlear fluid than air, so the ossicles deliver force to a ~20× smaller area for ~20× the pressure."
+    },
+    {
+      "id": "k2",
+      "prompt": "How do outer hair cells differ in job from inner hair cells?",
+      "answer": "Inner hair cells provide the main neural output. Outer hair cells amplify faint sounds by moving (via prestin), boosting quiet sounds more than loud ones."
+    },
+    {
+      "id": "k3",
+      "prompt": "Why is noise-induced hearing loss usually permanent?",
+      "answer": "It mostly comes from hair-cell damage and death, and human hair cells don't regrow, unlike those of birds and amphibians."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "📣",
+      "title": "Ears that make sound",
+      "text": "A healthy ear doesn't only receive sound; it emits it. A microphone in the ear canal can pick up faint vibrations traveling back out of the cochlea, through the middle ear and eardrum. These otoacoustic emissions are used in some hearing tests. They are the by-product of a powered amplifier built into your inner ear."
+    },
+    {
+      "type": "predict",
+      "mode": "estimate",
+      "question": "That amplifier, and all of hearing, runs on sensory hair cells. Roughly how many does one human cochlea have at birth?",
+      "estimate": {
+        "min": 0,
+        "max": 100000,
+        "step": 500,
+        "answer": 15500
+      },
+      "reveal": "Roughly 15,500: on the order of 3,500 inner and 12,000 outer hair cells. Humans can't regrow them.",
+      "reveal_after": 3
+    },
+    {
+      "type": "idea",
+      "emoji": "⚖️",
+      "title": "Air to fluid: an impedance problem",
+      "text": "Sound arrives as pressure waves in air, but the cochlea is a fluid–membrane system, and moving sound through it takes more pressure. The ossicles (malleus, incus, stapes) bridge the gap: force collected by the eardrum is delivered to the oval window, whose area is about 20 times smaller. Because pressure = force ÷ area, that yields a pressure gain of about 20 times, a form of impedance matching.",
+      "example": "Run the numbers: same force, 1/20 the area, about 20× the pressure.",
+      "why": {
+        "q": "Why not let sound hit the cochlear fluid directly?",
+        "a": "Moving sound through fluid takes more pressure than moving it through air. The ossicles' pressure gain is what makes the coupling from air into the cochlea efficient."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "📏",
+      "title": "A frequency map in 2.75 turns",
+      "text": "Stapes motion sets off a traveling wave along the basilar membrane. Hair cells are organized tonotopically: those at the base respond best to high frequencies, those at the apex to low, and their stereocilia are shorter at the base and taller at the apex. The human cochlea coils 2.75 turns, and the coiling has been shown to enhance low-frequency vibrations.",
+      "example": "Engineers have borrowed the design: in 2009 MIT built a chip that mimics the cochlea to analyze a very wide range of radio frequencies using a fraction of the power of existing technology."
+    },
+    {
+      "type": "idea",
+      "emoji": "🔌",
+      "title": "Inner cells report, outer cells push",
+      "text": "When stereocilia bend, channels at their tips open, chemicals rush in, and the cell generates an electrical signal for the auditory nerve. Hair cells sit in four rows: one inner, three outer. Inner hair cells provide the cochlea's main neural output. Outer hair cells mainly receive input from the brain, which influences their motility. Each cochlea starts with roughly 3,500 inner and 12,000 outer hair cells.",
+      "example": "So the cells that actually report sound to the brain number only in the low thousands per ear."
+    },
+    {
+      "type": "idea",
+      "emoji": "📈",
+      "title": "A built-in compressor",
+      "text": "Outer hair cells run in reverse, converting electrical signals into movement through a motor protein called prestin. That force feeds back into the traveling wave, a positive feedback loop that lets you hear faint sounds that would otherwise be inaudible. It amplifies quiet sounds more than loud ones, squeezing a wide range of sound pressures into a much smaller range of hair-bundle movement.",
+      "example": "Otoacoustic emissions are present when the cochlea is working well and weaker when outer hair cell activity is lost, which is why hearing tests can use them.",
+      "why": {
+        "q": "Why is it useful to amplify quiet sounds more than loud ones?",
+        "a": "It compresses a wide range of sound pressures into a much smaller range of hair-bundle movement, so faint and loud sounds both stay within what the cells can handle."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🔇",
+      "title": "A non-renewable stock",
+      "text": "Most noise-induced hearing loss comes from hair-cell damage and eventual death, and unlike bird and amphibian hair cells, ours don't grow back. Outer hair cells are more susceptible, and losing them can reduce sensitivity to weak sounds. Risk is dose-based: sound at or below 70 dBA is unlikely to harm even after long exposure, long or repeated exposure at 85 dBA or more can, and the louder it is, the faster damage comes.",
+      "example": "Conversation runs 60–70 dBA; a movie theater 74–104; headphones at max volume and concerts 94–110; fireworks 140–160. CDC hearing tests from 2011–2012 suggest at least 10 million U.S. adults under 70, perhaps 40 million, show signs of noise-related loss."
+    },
+    {
+      "type": "think",
+      "question": "Your hair cells are a fixed stock that only depletes. How do you weigh loud experiences (concerts, power tools, max-volume headphones) against an irreversible cost that may not show up for decades?",
+      "nudges": [
+        "How do you treat other slow, irreversible costs?",
+        "Which cheap fixes, like distance, shorter exposure or earplugs, change the trade-off most?",
+        "Does damage you can't notice yet change how you decide?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "A person's middle ear works normally, but their otoacoustic emissions are weak. What is the most likely issue?",
+          "options": [
+            {
+              "text": "Lost outer hair cell activity",
+              "correct": true,
+              "why": "Right. The emissions come from the outer hair cells' active amplifier."
+            },
+            {
+              "text": "Damage to the auditory cortex",
+              "correct": false,
+              "why": "The emissions are made in the cochlea, so the brain isn't the first suspect."
+            },
+            {
+              "text": "Too much pressure gain in the ossicles",
+              "correct": false,
+              "why": "The middle ear is normal here, and pressure gain isn't what generates emissions."
+            },
+            {
+              "text": "Inner hair cells regrowing",
+              "correct": false,
+              "why": "Human hair cells don't regrow, and inner hair cells mainly provide neural output, not amplification."
+            }
+          ]
+        },
+        {
+          "q": "Why does the middle ear concentrate force onto the much smaller oval window?",
+          "options": [
+            {
+              "text": "To raise pressure about 20× so sound can drive the fluid-filled cochlea",
+              "correct": true,
+              "why": "Yes. That's impedance matching between air and fluid."
+            },
+            {
+              "text": "To make sounds quieter and protect the cochlea",
+              "correct": false,
+              "why": "The area change raises pressure; it doesn't reduce it."
+            },
+            {
+              "text": "To filter out high frequencies",
+              "correct": false,
+              "why": "Pitch is sorted along the basilar membrane, not by the area ratio."
+            },
+            {
+              "text": "To turn sound into electrical signals",
+              "correct": false,
+              "why": "That happens in the hair cells, after the fluid moves."
+            }
+          ]
+        },
+        {
+          "q": "Based on NIDCD's guidance, which exposure is least likely to cause hearing loss?",
+          "options": [
+            {
+              "text": "Many hours at 70 dBA",
+              "correct": true,
+              "why": "Right. At or below 70 dBA is unlikely to cause loss, even with long exposure."
+            },
+            {
+              "text": "Repeated exposure above 85 dBA",
+              "correct": false,
+              "why": "Long or repeated exposure at or above 85 dBA can cause hearing loss."
+            },
+            {
+              "text": "A fireworks show at 140–160 dBA",
+              "correct": false,
+              "why": "Very loud sounds can damage hearing quickly; the louder the sound, the shorter the time."
+            },
+            {
+              "text": "Daily headphones at maximum volume",
+              "correct": false,
+              "why": "That can reach 94–110 dBA, well above the 85 dBA threshold."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "The middle ear solves an air-to-fluid problem by…",
+        "Outer hair cells act as an amplifier that…",
+        "Noise damage is permanent because…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "LkGOGzpbrCk",
+    "title": "The science of hearing - Douglas L. Oliver",
+    "channel": "TED-Ed",
+    "duration_sec": 317,
+    "start": 0,
+    "end": 248,
+    "why": "First four minutes: how the eardrum and ossicles turn air waves into fluid waves, how the basilar membrane maps pitch, and how the brain locates a sound."
+  },
+  "sources": [
+    {
+      "title": "Cochlea",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cochlea",
+      "supports": "The cochlea makes 2.75 turns in humans; coiling has been shown to enhance low-frequency vibrations; it is a fluid–membrane system needing more pressure than air; area ratio from eardrum to oval window reduced by 20 gives about a 20× pressure gain (impedance matching); hair cells sit in four rows, three outer and one inner; inner hair cells provide the main neural output, outer hair cells mainly receive neural input from the brain, which influences their motility; outer hair cells convert electrical signals back into movement via the motor protein prestin, a positive feedback loop that lets the ear hear very faint sounds; otoacoustic emissions travel back out through the middle ear and eardrum and can be picked up by a microphone; they are used in some hearing tests, present when the cochlea works well and less so with loss of outer hair cell activity; outer hair cells are more susceptible to damage, reducing sensitivity to weak sounds; 2009 MIT chip mimicking a cochlea."
+    },
+    {
+      "title": "Hair cell",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hair_cell",
+      "supports": "The human cochlea contains on the order of 3,500 inner hair cells and 12,000 outer hair cells at birth; outer hair cells mechanically amplify low-level sound; the cochlear amplifier amplifies quiet sounds more than loud ones, reducing a wide range of sound pressures to a much smaller range of hair displacements; hair cells are organized tonotopically, base for high frequencies and apex for low, with taller cilia at the apex and shorter at the base; human inner-ear hair cells cannot regenerate, while birds' can."
+    },
+    {
+      "title": "Noise-Induced Hearing Loss",
+      "publisher": "NIDCD (National Institutes of Health)",
+      "url": "https://www.nidcd.nih.gov/health/noise-induced-hearing-loss",
+      "supports": "Bending of stereocilia opens channels at their tips, chemicals rush in creating an electrical signal carried by the auditory nerve; most noise-induced hearing loss is caused by damage and eventual death of hair cells; unlike bird and amphibian hair cells, human hair cells don't grow back; at or below 70 dBA unlikely to cause loss even after long exposure, long or repeated exposure at or above 85 dBA can, the louder the sound the shorter the time; conversation 60–70, movie theater 74–104, headphones at max/sporting events/concerts 94–110, fireworks 140–160 dBA; 2011–2012 CDC study: at least 10 million (6%) and perhaps 40 million (24%) U.S. adults under 70 have hearing-test features suggesting noise-induced loss."
+    }
+  ]
+}
