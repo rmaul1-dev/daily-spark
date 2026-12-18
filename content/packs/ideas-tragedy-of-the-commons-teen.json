@@ -1,0 +1,209 @@
+{
+  "id": "ideas-tragedy-of-the-commons-teen",
+  "topic": "ideas",
+  "subject": "tragedy-of-the-commons",
+  "level": "teen",
+  "title": "Tragedy of the Commons: When Self-Interest Backfires",
+  "emoji": "🐄",
+  "summary": "Why rational people acting alone can drain a shared resource—and how Nobel winner Elinor Ostrom proved ruin isn't automatic.",
+  "minutes": 7,
+  "date_added": "2026-12-18",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What drives the tragedy of the commons?",
+      "answer": "Each user captures the full benefit of taking more from a shared resource, while the damage is spread across the whole group."
+    },
+    {
+      "id": "k2",
+      "prompt": "What are the two classic top-down fixes for an overused commons?",
+      "answer": "Privatization (dividing it among owners) and government regulation (such as limits or permits)."
+    },
+    {
+      "id": "k3",
+      "prompt": "How did Elinor Ostrom challenge Garrett Hardin's 1968 argument?",
+      "answer": "Her field studies showed local users often govern shared resources themselves using clear boundaries, monitoring, and fair, graduated penalties."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🎣",
+      "title": "The Open-Access Trap",
+      "text": "Imagine a lake open to anyone with a boat. If you hold back and catch fewer fish to let the lake recover, someone else might scoop up the fish you left behind. So even people who care about the lake feel pushed to grab more today. How do smart, rational people end up wrecking a resource they all need?"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "In 2009, Elinor Ostrom won the Nobel Memorial Prize in Economic Sciences for studying how real communities govern shared resources. What historic milestone did she set?",
+      "options": [
+        {
+          "text": "She was the youngest winner ever"
+        },
+        {
+          "text": "She was the first woman to win the Nobel Prize in Economics",
+          "correct": true
+        },
+        {
+          "text": "She won the prize twice in two different fields"
+        }
+      ],
+      "reveal": "She became the first woman to win the Nobel Memorial Prize in Economic Sciences—and she was trained as a political scientist.",
+      "reveal_after": 4
+    },
+    {
+      "type": "idea",
+      "emoji": "⚖️",
+      "title": "Private Gain, Shared Cost",
+      "text": "In 1833, English economist William Forster Lloyd described cattle herders sharing a common pasture. Adding one extra cow gave that herder all the extra profit, while the overgrazing cost was split among every herder. In 1968, ecologist Garrett Hardin popularized the idea in the journal Science as \"The Tragedy of the Commons.\"",
+      "example": "Say 5 student clubs share a $500 printing budget with no limits. If one club prints $150 of flyers, it gets 100% of the publicity while all 5 clubs share the shrinking budget.",
+      "examples_by_interest": {
+        "business": "Say 10 food trucks share one free power hookup at a weekend market. If one truck plugs in an extra freezer, it gets more cold storage while everyone shares the risk of tripping the breaker.",
+        "golf": "Say golfers share a public course with no one fixing divots or ball marks. Skipping repair saves one golfer 10 seconds, while hundreds of players deal with a torn-up green."
+      },
+      "why": {
+        "q": "Why doesn't goodwill alone usually fix an open-access commons?",
+        "a": "If you restrain yourself while others don't, you lose out and the resource still gets depleted."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🌐",
+      "title": "From Pastures to Oceans and Air",
+      "text": "Even Aristotle noted in Politics that \"That which is common to the greatest number has the least care bestowed upon it.\" Today the same pattern shows up whenever a resource is open to many users and can be used up or degraded—like ocean fisheries, groundwater, shared Wi-Fi bandwidth, and clean air.",
+      "example": "When hundreds of boats fish an unregulated stretch of ocean, each captain has an incentive to haul in as much as possible before rival fleets do, driving down the fish population for everyone."
+    },
+    {
+      "type": "idea",
+      "emoji": "🏛️",
+      "title": "The Two Classic Fixes—and Their Limits",
+      "text": "For decades, economists saw only two ways out. Option one: privatize the resource, so an owner has a direct reason to protect its future value. Option two: government regulation, like setting catch limits, selling permits, or taxing pollution. Both can work, yet neither fits every situation cleanly.",
+      "example": "You can fence off a pasture or sell fishing permits, but you can't easily draw private property lines across the atmosphere—and distant regulators sometimes miss local realities."
+    },
+    {
+      "type": "idea",
+      "emoji": "🏆",
+      "title": "Ostrom's Third Way: Self-Governance",
+      "text": "Political scientist Elinor Ostrom—the first woman to win the Nobel Memorial Prize in Economic Sciences (2009)—disproved the claim that commons are doomed without privatization or state control. Studying pastures, forests in Nepal, and fisheries in Maine and Indonesia, she found communities that managed commons for centuries, including Swiss Alps farmers since 1517.",
+      "example": "In Governing the Commons, Ostrom identified 8 design principles in lasting systems, including clear boundaries on who can use the resource, user-chosen rules, active monitoring, and graduated sanctions that start small and get tougher for repeat violators.",
+      "why": {
+        "q": "Why do graduated sanctions work better than one harsh punishment?",
+        "a": "A small first penalty warns someone who made an honest mistake without turning them into an enemy, while tougher penalties stop repeat rule-breakers."
+      }
+    },
+    {
+      "type": "think",
+      "question": "Pick a shared resource you use—like a school's Wi-Fi, a neighborhood park, or a group project's shared doc. Would you manage it with privatization, top-down rules, or Ostrom-style group rules?",
+      "nudges": [
+        "Which option is easiest to monitor fairly?",
+        "What happens if an outsider can jump in without following the group's rules?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "What makes a shared resource vulnerable to the tragedy of the commons?",
+          "options": [
+            {
+              "text": "One person gets the full benefit of taking more, while everyone shares the cost",
+              "correct": true,
+              "why": "Exactly. That lopsided payoff pushes rational individuals toward overuse."
+            },
+            {
+              "text": "Nobody wants to use the resource because it is free",
+              "correct": false,
+              "why": "The problem is the opposite: too much use, not too little."
+            },
+            {
+              "text": "The resource grows back faster the more people use it",
+              "correct": false,
+              "why": "A commons tragedy happens when use outpaces the resource's ability to recover."
+            },
+            {
+              "text": "Only one company owns the resource",
+              "correct": false,
+              "why": "A single private owner bears the future cost of depletion, unlike an open-access commons."
+            }
+          ]
+        },
+        {
+          "q": "Who first illustrated the overgrazed common pasture in an 1833 pamphlet?",
+          "options": [
+            {
+              "text": "William Forster Lloyd",
+              "correct": true,
+              "why": "Right! Garrett Hardin later revived Lloyd's 1833 pasture example in his 1968 Science essay."
+            },
+            {
+              "text": "Elinor Ostrom",
+              "correct": false,
+              "why": "Ostrom came much later and won the 2009 Nobel Prize for showing how communities avoid the tragedy."
+            },
+            {
+              "text": "Aristotle",
+              "correct": false,
+              "why": "Aristotle noted that shared things get less care, but Lloyd wrote the 1833 cattle pasture example."
+            }
+          ]
+        },
+        {
+          "q": "Which of these is one of Elinor Ostrom's design principles for lasting community-run commons?",
+          "options": [
+            {
+              "text": "Clear boundaries on who can use the resource and local monitoring",
+              "correct": true,
+              "why": "Yes! Knowing who belongs and checking compliance keeps rules credible."
+            },
+            {
+              "text": "No rules at all, relying purely on everyone's good mood",
+              "correct": false,
+              "why": "Ostrom's successful communities weren't free-for-alls—they had clear rules and enforcement."
+            },
+            {
+              "text": "Letting a single distant authority make every local decision",
+              "correct": false,
+              "why": "Ostrom favored letting the people affected help shape the rules close to home."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "The tragedy of the commons happens when…",
+        "Even rational people overuse a shared resource because…",
+        "Elinor Ostrom won a Nobel Prize for showing that…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "0b2Tl0x-niw",
+    "title": "Tragedy of the commons | Consumer and producer surplus | Microeconomics | Khan Academy",
+    "channel": "Khan Academy",
+    "duration_sec": 397,
+    "why": "Sal Khan compares private fish ponds with an open public pond to show why rational actors overuse shared resources and how permits change the incentives."
+  },
+  "sources": [
+    {
+      "title": "Elinor Ostrom – Facts",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/facts/",
+      "supports": "Elinor Ostrom's 2009 Nobel Prize in Economic Sciences, UCLA PhD in political science, and her field studies of local commons governance."
+    },
+    {
+      "title": "Tragedy of the commons",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tragedy_of_the_commons",
+      "supports": "Aristotle's Politics quote, William Forster Lloyd's 1833 pasture pamphlet, Garrett Hardin's 1968 Science essay, privatization/regulation solutions, and the Swiss Alps commons operating since 1517."
+    },
+    {
+      "title": "Elinor Ostrom",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Elinor_Ostrom",
+      "supports": "First woman to win the Nobel Memorial Prize in Economic Sciences, Governing the Commons, her 8 design principles (boundaries, monitoring, graduated sanctions), and field studies in Maine, Indonesia, and Nepal."
+    }
+  ]
+}

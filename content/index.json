@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "topics": [
   {
    "id": "history",
@@ -909,6 +909,17 @@
     "kid": "body-hearing-kid"
    },
    "dinner_question": "Which everyday sound would you miss the most if you couldn't hear it anymore, and why?"
+  },
+  {
+   "date": "2026-12-26",
+   "topic": "ideas",
+   "title": "The tragedy of the commons: why sharing needs rules",
+   "packs": {
+    "adult": "ideas-tragedy-of-the-commons-adult",
+    "teen": "ideas-tragedy-of-the-commons-teen",
+    "kid": "ideas-tragedy-of-the-commons-kid"
+   },
+   "dinner_question": "What is something our family, school, or neighborhood shares where everyone's small choices add up—and what rule helps keep it fair?"
   }
  ],
  "series": [
@@ -4665,6 +4676,45 @@
    "minutes": 8,
    "date_added": "2026-12-10",
    "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "ideas-tragedy-of-the-commons-kid",
+   "topic": "ideas",
+   "level": "kid",
+   "title": "Why Sharing Needs Rules",
+   "emoji": "🐄",
+   "subject": "tragedy-of-the-commons",
+   "summary": "What happens when everyone shares a field or a pond with no rules, and how real towns keep shared things healthy.",
+   "minutes": 6,
+   "date_added": "2026-12-18",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "ideas-tragedy-of-the-commons-teen",
+   "topic": "ideas",
+   "level": "teen",
+   "title": "Tragedy of the Commons: When Self-Interest Backfires",
+   "emoji": "🐄",
+   "subject": "tragedy-of-the-commons",
+   "summary": "Why rational people acting alone can drain a shared resource—and how Nobel winner Elinor Ostrom proved ruin isn't automatic.",
+   "minutes": 7,
+   "date_added": "2026-12-18",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "ideas-tragedy-of-the-commons-adult",
+   "topic": "ideas",
+   "level": "adult",
+   "title": "The Tragedy of the Commons—and Ostrom's Rebuttal",
+   "emoji": "🐄",
+   "subject": "tragedy-of-the-commons",
+   "summary": "How asymmetric incentives drain open-access resources, why Hardin's binary choice fell short, and the institutional design principles that sustain real-world commons.",
+   "minutes": 8,
+   "date_added": "2026-12-18",
+   "cards": 9,
    "keys_count": 3
   }
  ]

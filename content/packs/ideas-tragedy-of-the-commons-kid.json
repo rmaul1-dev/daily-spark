@@ -1,0 +1,240 @@
+{
+  "id": "ideas-tragedy-of-the-commons-kid",
+  "topic": "ideas",
+  "subject": "tragedy-of-the-commons",
+  "level": "kid",
+  "title": "Why Sharing Needs Rules",
+  "emoji": "🐄",
+  "summary": "What happens when everyone shares a field or a pond with no rules, and how real towns keep shared things healthy.",
+  "minutes": 6,
+  "date_added": "2026-12-18",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What is the tragedy of the commons?",
+      "answer": "It happens when everyone uses a shared thing as much as they want, and it gets used up for all.",
+      "options": [
+        {
+          "text": "People overuse a shared thing until it runs out",
+          "correct": true
+        },
+        {
+          "text": "One person buys a whole field for themselves"
+        },
+        {
+          "text": "Nobody wants to use a shared park or pond"
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "Why might one person take too much from a shared field or pond?",
+      "answer": "They get all the gain from taking more, while the harm is split across everyone.",
+      "options": [
+        {
+          "text": "They get the full gain, while everyone shares the harm",
+          "correct": true
+        },
+        {
+          "text": "They do not know how to count their cows"
+        },
+        {
+          "text": "Shared grass always grows back overnight"
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "What did Elinor Ostrom find when she studied real towns?",
+      "answer": "People who share land, water, or woods can make fair rules together and keep them healthy.",
+      "options": [
+        {
+          "text": "Local people can make fair rules to protect shared things",
+          "correct": true
+        },
+        {
+          "text": "Shared land always dies no matter what people do"
+        },
+        {
+          "text": "Only one big boss far away can protect a pond"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🍕",
+      "title": "The Last Slices",
+      "text": "Picture a big box of pizza on a table for ten kids. There are no rules about how many slices you can take. If you take just one, will there be any left later? If everyone grabs three right away, the box is empty fast. Shared things in nature face this same puzzle."
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "A village of farmers in the Swiss Alps has shared one mountain pasture for a very long time. About how long has their group kept it going?",
+      "options": [
+        {
+          "text": "About 20 years"
+        },
+        {
+          "text": "About 100 years"
+        },
+        {
+          "text": "More than 500 years",
+          "correct": true
+        }
+      ],
+      "reveal": "More than 500 years! Farmers there have run their shared pasture together since 1517.",
+      "reveal_after": 4
+    },
+    {
+      "type": "idea",
+      "emoji": "🌾",
+      "title": "The Shared Field",
+      "text": "In 1833, a writer named William Forster Lloyd pictured farmers who all shared one grassy field for their cows. Each farmer could add one more cow and get extra milk for themselves. The wear on the grass was split among all the farmers.",
+      "example": "Say 4 kids share a bowl of 12 markers that dry out if left open. If one kid rushes and leaves caps off, they save a few seconds, but all 4 kids lose good markers.",
+      "why": {
+        "q": "Why does adding one more cow seem smart to one farmer?",
+        "a": "That farmer keeps all the gain from the extra cow, while the whole group shares the harm to the grass."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "📉",
+      "title": "When Everyone Does It",
+      "text": "If one farmer adds an extra cow, the grass might be fine. If every farmer thinks the same way, too many cows eat the field bare. In 1968, a scientist named Garrett Hardin called this the tragedy of the commons.",
+      "example": "Say a town shares a pond with 12 fish. If each person takes 1 fish a day, new fish can grow back. If everyone grabs 3 fish before others do, the pond soon has zero fish.",
+      "examples_by_interest": {
+        "gaming": "Say 5 friends share one chest of supplies in a game. If everyone grabs extra gear just in case others take it first, the chest is empty right when the team needs it.",
+        "soccer": "Say 20 kids share one soccer ball rack at recess. If everyone hides a ball so they won't miss out, nobody has enough balls for a real game."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🌍",
+      "title": "Not Just Cows",
+      "text": "A commons is anything many people share that can run low or get spoiled. Ocean fish, clean air, and forest wood are all commons. Even long ago, the Greek thinker Aristotle noticed that things shared by all often get the least care.",
+      "example": "A busy road is a commons too. When too many cars jump on at the same time, the road fills up and everyone slows down."
+    },
+    {
+      "type": "idea",
+      "emoji": "🤝",
+      "title": "People Can Make Fair Rules",
+      "text": "For years, experts thought shared land would always get ruined. Then Elinor Ostrom studied real towns with shared woods, fish, and fields. She won a Nobel Prize in 2009. Her work proved groups can make fair rules and stick to them. Farmers in the Swiss Alps have shared one pasture since 1517!",
+      "example": "Ostrom found a clear pattern. Groups do best when everyone knows who can use the resource. Users help pick the rules and check on each other. If someone breaks a rule, penalties start small.",
+      "why": {
+        "q": "Why does it help when local users help make the rules?",
+        "a": "They know the place well and care about it. People follow rules better when they help pick them."
+      }
+    },
+    {
+      "type": "think",
+      "question": "Think of something you share at home or school, like a family charger, a playground, or art supplies. What one rule makes it work better for everyone?",
+      "nudges": [
+        "What happens if nobody follows that rule?",
+        "How would your group handle someone who forgets the rule?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "In William Forster Lloyd's 1833 pasture story, why did the grass get eaten bare?",
+          "options": [
+            {
+              "text": "Each farmer gained from adding cows, while everyone shared the harm",
+              "correct": true,
+              "why": "Spot on. Each person got the full gain of an extra cow, and the whole group paid the cost."
+            },
+            {
+              "text": "The cows refused to eat grass on shared land",
+              "correct": false,
+              "why": "The cows ate plenty! The problem was too many cows on one field."
+            },
+            {
+              "text": "No rain fell on the village for ten years",
+              "correct": false,
+              "why": "Lloyd's story was about choices and sharing, not bad weather."
+            }
+          ]
+        },
+        {
+          "q": "Which of these is the best example of a commons?",
+          "options": [
+            {
+              "text": "A fishing bay that anyone in town can use",
+              "correct": true,
+              "why": "Yes! Many people share it, and taking too many fish hurts everyone."
+            },
+            {
+              "text": "Your own pair of sneakers in your closet",
+              "correct": false,
+              "why": "Only you use your sneakers, so they are private, not shared."
+            },
+            {
+              "text": "A math fact like 2 + 2 = 4",
+              "correct": false,
+              "why": "Using a math fact does not use it up for anyone else."
+            }
+          ]
+        },
+        {
+          "q": "What did Elinor Ostrom prove about shared natural resources?",
+          "options": [
+            {
+              "text": "Local groups can build fair rules to care for them",
+              "correct": true,
+              "why": "Right! Her field studies showed towns around the world do this well."
+            },
+            {
+              "text": "Shared resources are always ruined within five years",
+              "correct": false,
+              "why": "She disproved that idea. Some shared pastures have lasted for centuries."
+            },
+            {
+              "text": "People should never share anything with neighbors",
+              "correct": false,
+              "why": "Ostrom showed sharing works great when people set clear, fair rules."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "The tragedy of the commons happens when…",
+        "One person might take too much because…",
+        "Elinor Ostrom showed that groups can fix this by…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "CxC161GvMPc",
+    "title": "What is the tragedy of the commons? - Nicholas Amendolare",
+    "channel": "TED-Ed",
+    "duration_sec": 298,
+    "why": "A fun 5-minute cartoon starts with a 12-fish pond puzzle and shows why sharing needs fair agreements."
+  },
+  "sources": [
+    {
+      "title": "Elinor Ostrom – Facts",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/facts/",
+      "supports": "Elinor Ostrom's 2009 Nobel Prize in Economic Sciences and her field studies showing local communities can manage shared pastures, fishing waters, and forests sustainably."
+    },
+    {
+      "title": "Tragedy of the commons",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tragedy_of_the_commons",
+      "supports": "Aristotle's observation on shared property, William Forster Lloyd's 1833 cattle pasture example, Garrett Hardin's 1968 essay, and the Swiss Alps farmers' commons operating since 1517."
+    },
+    {
+      "title": "Elinor Ostrom",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Elinor_Ostrom",
+      "supports": "Ostrom's design principles for lasting community-run commons: clear boundaries, user participation in rules, monitoring, and graduated sanctions."
+    }
+  ]
+}
