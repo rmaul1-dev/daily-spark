@@ -1,0 +1,228 @@
+{
+  "id": "history-penicillin-teen",
+  "topic": "history",
+  "subject": "penicillin",
+  "level": "teen",
+  "title": "Penicillin: From Lab Accident to Wartime Factory",
+  "emoji": "🧪",
+  "summary": "Why Alexander Fleming's 1928 discovery sat on the shelf for a decade—and how Oxford and Illinois teams scaled it for the world.",
+  "minutes": 7,
+  "date_added": "2026-12-19",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "Why did penicillin sit unused for a decade after Alexander Fleming discovered it in 1928?",
+      "answer": "The active compound was very unstable, and Fleming lacked a chemistry team to purify, stabilize, and produce it in usable amounts."
+    },
+    {
+      "id": "k2",
+      "prompt": "What two breakthroughs in Peoria, Illinois made mass production of penicillin possible?",
+      "answer": "Adding corn-steep liquor boosted yields tenfold, and a mold strain from a Peoria cantaloupe thrived in deep, aerated fermentation tanks."
+    },
+    {
+      "id": "k3",
+      "prompt": "Why did Fleming warn in 1945 against taking too small a dose of penicillin?",
+      "answer": "Exposing microbes to non-lethal doses lets them adapt and become resistant, making the drug fail when it is needed later."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🧩",
+      "title": "The breakthrough that paused for ten years",
+      "text": "Alexander Fleming spotted penicillin in 1928, yet for an entire decade his discovery did not save a single patient. Why? Because finding a promising molecule in a petri dish is only step one. Turning a fragile lab curiosity into a reliable, affordable medicine is an engineering problem."
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "In 1943, 100,000 units of penicillin cost $20. By 1949, after mass production scaled up, about how much did that same amount cost?",
+      "options": [
+        {
+          "text": "About $10"
+        },
+        {
+          "text": "About $2"
+        },
+        {
+          "text": "Less than 10 cents",
+          "correct": true
+        }
+      ],
+      "reveal": "Less than 10 cents! Industrial fermentation slashed the price by more than 99 percent in six years.",
+      "reveal_after": 4
+    },
+    {
+      "type": "idea",
+      "emoji": "🔬",
+      "title": "1928: a lucky eye, then a wall",
+      "text": "Returning from holiday on September 3, 1928, bacteriologist Alexander Fleming checked petri dishes of Staphylococcus at St. Mary's Hospital in London. One dish had a blob of Penicillium notatum mold surrounded by a clear, bacteria-free zone. Fleming named the \"mold juice\" penicillin and published in June 1929—but his assistants could not purify the unstable compound.",
+      "example": "Before antibiotics, a minor cut or scratch could trigger fatal blood poisoning, and doctors could only wait and hope.",
+      "examples_by_interest": {
+        "business": "Say you invent a great sports drink in your kitchen, but it spoils in an hour and costs $30 a bottle to make. Until you solve stability and manufacturing, you don't have a product yet."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🧪",
+      "title": "Oxford turns a lab into a pilot plant",
+      "text": "In 1939, Howard Florey, Ernst Chain, Norman Heatley, and Edward Abraham at Oxford tackled purification. To process up to 500 liters of mold broth a week, they grew mold in baths, bedpans, milk churns, and custom vessels, then purified it using chemical extraction and chromatography. In 1940, it protected mice from deadly Streptococci.",
+      "example": "On February 12, 1941, policeman Albert Alexander—infected after scratching his mouth pruning roses—recovered dramatically for days, then died when the tiny supply ran out.",
+      "why": {
+        "q": "Why was Albert Alexander's case both a breakthrough and a wake-up call?",
+        "a": "It proved penicillin could treat a severe human infection, but showed that lab-scale batches were nowhere near enough."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🌽",
+      "title": "Peoria's corn-water and cantaloupe leaps",
+      "text": "With British plants tied up in World War II, Florey and Heatley went to the USDA's lab in Peoria, Illinois, in summer 1941. Andrew Moyer swapped sugars and added corn-steep liquor (a corn-milling by-product), raising yields tenfold. To grow mold inside deep aerated tanks instead of flat trays, Kenneth Raper's team searched globally—and found the winner on a moldy cantaloupe at a Peoria fruit market.",
+      "example": "Scientists at the Carnegie Institution and the University of Wisconsin later used X-rays and ultraviolet light on the cantaloupe strain to boost yields even higher.",
+      "examples_by_interest": {
+        "cooking": "Say you only bake batter on flat cookie sheets—you can only use the surface. Switching to deep aerated tanks was like using the entire volume of a giant vat instead of just the top skin."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🏭",
+      "title": "Scaling from flasks to 10,000-gallon tanks",
+      "text": "U.S. agencies coordinated 21 companies—including Merck, Pfizer, Squibb, Lederle, and Abbott—to scale up submerged fermentation. Engineers solved severe foaming, tank cooling, and vacuum freeze-drying; Pfizer opened the first commercial deep-tank plant in Brooklyn on March 1, 1944. U.S. output jumped from 21 billion units (1943) to 1,663 billion (1944) to over 6.8 trillion (1945).",
+      "example": "Manufacturing moved from 1-liter flasks at under 1 percent yield to 10,000-gallon tanks at 80 to 90 percent yield, cutting the price from $20 per 100,000 units in 1943 to under 10 cents by 1949.",
+      "why": {
+        "q": "Why did rival drug companies share research during the war?",
+        "a": "Government coordination and wartime urgency—getting enough penicillin ready for D-Day in June 1944—outweighed keeping every process secret."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "⚠️",
+      "title": "A Nobel Prize—and a 1945 warning",
+      "text": "Penicillin reached U.S. corner pharmacies on March 15, 1945, and Fleming, Florey, and Chain shared that year's Nobel Prize in Physiology or Medicine. Yet in his December 11, 1945 Nobel lecture, Fleming warned that underdosing exposes microbes to non-lethal amounts and trains them to resist the drug.",
+      "example": "Fleming ended his warning with a crisp rule: \"Moral: If you use penicillin, use enough.\" Today, antibiotic resistance remains one of medicine's biggest challenges."
+    },
+    {
+      "type": "think",
+      "question": "Most people remember Alexander Fleming as the discoverer of penicillin, while Florey, Chain, Heatley, Moyer, and chemical engineers are far less famous. How should credit be shared between a first discovery and the team that scales it?",
+      "nudges": [
+        "Would the Oxford and Peoria teams have started without Fleming's 1929 paper?",
+        "Would Fleming's 1928 dish have saved lives without the chemical engineers?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Why couldn't Fleming's lab turn penicillin into a hospital drug in 1929?",
+          "options": [
+            {
+              "text": "The mold only killed harmless bacteria",
+              "correct": false,
+              "why": "Fleming showed it killed dangerous bacteria like streptococcus, meningococcus, and diphtheria."
+            },
+            {
+              "text": "Penicillin was too unstable for his small team to purify and concentrate",
+              "correct": true,
+              "why": "Correct. As a bacteriologist without a full chemistry team, Fleming could only make crude, unstable solutions."
+            },
+            {
+              "text": "Hospitals already had plenty of other antibiotics",
+              "correct": false,
+              "why": "Before penicillin, there was no effective antibiotic for infections like pneumonia or blood poisoning."
+            },
+            {
+              "text": "Fleming never published his findings",
+              "correct": false,
+              "why": "He published in June 1929, which is how Florey and Chain found the clue ten years later."
+            }
+          ]
+        },
+        {
+          "q": "Why was the Peoria cantaloupe mold strain so valuable?",
+          "options": [
+            {
+              "text": "It produced high yields in deep, submerged fermentation tanks",
+              "correct": true,
+              "why": "Yes! Florey's original strain made only traces in submerged culture, while the cantaloupe strain thrived in deep tanks."
+            },
+            {
+              "text": "It could be eaten directly as fruit without purification",
+              "correct": false,
+              "why": "The drug still had to be extracted, purified, and freeze-dried for sterile medical use."
+            },
+            {
+              "text": "It didn't need any air to grow",
+              "correct": false,
+              "why": "Penicillium needed sterile air bubbled through the tanks, which even caused foaming engineers had to solve."
+            },
+            {
+              "text": "It prevented bacteria from ever developing resistance",
+              "correct": false,
+              "why": "Resistance happens whenever microbes adapt to non-lethal doses, regardless of the mold strain."
+            }
+          ]
+        },
+        {
+          "q": "U.S. penicillin output grew from 21 billion units in 1943 to over 6.8 trillion units in 1945. Roughly how many times larger was 1945 output than 1943?",
+          "options": [
+            {
+              "text": "About 3 times larger",
+              "correct": false,
+              "why": "Notice the units changed from billions to trillions—1 trillion is 1,000 billion."
+            },
+            {
+              "text": "About 30 times larger",
+              "correct": false,
+              "why": "6,800 billion divided by 21 billion is much more than 30."
+            },
+            {
+              "text": "More than 300 times larger",
+              "correct": true,
+              "why": "Right! 6,800 billion ÷ 21 billion is about 324—a massive industrial scale-up in just two years."
+            },
+            {
+              "text": "About 3,000 times larger",
+              "correct": false,
+              "why": "3,000 × 21 billion would be 63 trillion, which is nearly ten times higher than 6.8 trillion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Fleming discovered penicillin in 1928, but it stalled for ten years because…",
+        "The big production leaps happened in Oxford and Peoria when…",
+        "Even in 1945, Fleming warned that…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "UuSoiWcckgc",
+    "title": "Almanac: The discovery of penicillin",
+    "channel": "CBS Sunday Morning",
+    "duration_sec": 109,
+    "why": "A crisp two-minute overview of Fleming's accident, wartime mass production, and rising bacterial resistance."
+  },
+  "sources": [
+    {
+      "title": "Discovery and Development of Penicillin",
+      "publisher": "American Chemical Society",
+      "url": "https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html",
+      "supports": "Sept 3, 1928 discovery; June 1929 publication; 1939 Oxford team (Florey, Chain, Heatley, Abraham); 500 L/week in bedpans and milk churns; 1940 mice; Feb 12, 1941 Albert Alexander; summer 1941 Peoria NRRL; Andrew Moyer ten-fold corn-steep liquor jump; Kenneth Raper submerged culture; Peoria cantaloupe strain + Carnegie X-rays + Wisconsin UV; 21 companies; Brooklyn plant March 1, 1944; 21B (1943) -> 1,663B (1944) -> 6.8T+ (1945); 1-L flasks (<1%) to 10,000-gal tanks (80-90%); $20/100k units (1943) to <10 cents (1949); US pharmacies March 15, 1945; D-Day."
+    },
+    {
+      "title": "The Nobel Prize in Physiology or Medicine 1945",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/medicine/1945/summary/",
+      "supports": "1945 Nobel Prize in Physiology or Medicine awarded jointly to Alexander Fleming, Ernst Boris Chain, and Howard Walter Florey."
+    },
+    {
+      "title": "Sir Alexander Fleming – Nobel Lecture: Penicillin (December 11, 1945)",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/uploads/2018/06/fleming-lecture.pdf",
+      "supports": "Dec 11, 1945 Nobel lecture warning on underdosage exposing microbes to non-lethal quantities and making them resistant; exact quote 'Moral: If you use penicillin, use enough.'"
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "id": "history-penicillin-adult",
+  "topic": "history",
+  "subject": "penicillin",
+  "level": "adult",
+  "title": "Penicillin: The Myth of the Lone Genius",
+  "emoji": "🔬",
+  "summary": "How an accidental 1928 observation sat dormant for a decade until Oxford biochemists, Illinois USDA researchers, and wartime U.S. chemical engineers solved industrial scale-up.",
+  "minutes": 8,
+  "date_added": "2026-12-19",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "Why did Alexander Fleming's 1928 discovery take more than a decade to become a clinical medicine?",
+      "answer": "Penicillin was chemically unstable, and Fleming lacked a chemistry team to isolate, purify, and stabilize it; it stayed mainly a lab reagent until Oxford's team revived it in 1939."
+    },
+    {
+      "id": "k2",
+      "prompt": "How did the USDA's Peoria lab and U.S. drug firms break the production bottleneck?",
+      "answer": "Corn-steep liquor raised yields tenfold, a Peoria cantaloupe strain thrived in deep aerated tanks, and 21 coordinated firms engineered foaming, cooling, and vacuum freeze-drying."
+    },
+    {
+      "id": "k3",
+      "prompt": "What resistance mechanism did Fleming warn about in his 1945 Nobel lecture?",
+      "answer": "He warned that underdosing exposes microbes to non-lethal concentrations, educating them to resist penicillin so later treatments fail—including in other people they infect."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "⚗️",
+      "title": "The ten-year gap",
+      "text": "The popular story of penicillin is a neat tale of serendipity: Alexander Fleming returns from vacation in 1928, spots mold killing bacteria, and launches the antibiotic age. The reality is sharper. For a full decade after Fleming's paper, penicillin cured nobody. Turning a fragile biological observation into a global drug required chemistry, agricultural microbiology, chemical engineering, and wartime industrial coordination."
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "U.S. penicillin output was 21 billion units in 1943. By 1945, after deep-tank fermentation scaled up, roughly how large was annual U.S. production?",
+      "options": [
+        {
+          "text": "About 50 billion units (2.4×)"
+        },
+        {
+          "text": "About 200 billion units (10×)"
+        },
+        {
+          "text": "About 1.5 trillion units (70×)"
+        },
+        {
+          "text": "Over 6.8 trillion units (320×)",
+          "correct": true
+        }
+      ],
+      "reveal": "More than 6.8 trillion units in 1945—over 320 times the 1943 level, achieved in just two years.",
+      "reveal_after": 4
+    },
+    {
+      "type": "idea",
+      "emoji": "🧫",
+      "title": "Observation is not translation (1928–1939)",
+      "text": "On September 3, 1928, at St. Mary's Hospital in London, Fleming noticed Penicillium notatum inhibiting Staphylococcus on a forgotten petri dish. His assistants Stuart Craddock and Frederick Ridley could not isolate the unstable compound, and Fleming's June 1929 paper gave only a passing nod to clinical therapy. In his 1945 Nobel banquet speech, Fleming was candid: he \"had not the team, especially the chemical team, necessary to concentrate and stabilise the penicillin.\"",
+      "example": "Biochemist Harold Raistrick later tried to purify penicillin and also failed. The bottleneck was not noticing the effect—it was isolating an unstable molecule from dilute broth."
+    },
+    {
+      "type": "idea",
+      "emoji": "🏥",
+      "title": "Oxford proves clinical value—and hits a wall",
+      "text": "In 1939, Howard Florey, Ernst Chain, Norman Heatley, and Edward Abraham at Oxford turned a pathology lab into a 500-liter-per-week pilot plant using bedpans, milk churns, countercurrent amyl acetate extraction, and alumina column chromatography. After protecting mice from lethal Streptococci in 1940, they treated policeman Albert Alexander on February 12, 1941. He rallied dramatically—then died when supplies ran out.",
+      "example": "Even extracting penicillin from 500 liters of broth a week could not sustain one adult patient with a severe systemic infection.",
+      "why": {
+        "q": "Why did Florey and Heatley travel to the United States in summer 1941?",
+        "a": "Britain's chemical industry was already stretched to capacity by the war effort, making domestic industrial scale-up impractical."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🌽",
+      "title": "Peoria: feedstock, deep tanks, and a cantaloupe",
+      "text": "At the USDA's Northern Regional Research Laboratory in Peoria, Illinois, Andrew Moyer substituted lactose for sucrose and added corn-steep liquor (a corn wet-milling by-product), increasing yields tenfold. Surface trays could not scale, so Kenneth Raper's team screened strains for submerged, aerated tank fermentation. Amid a global soil search, the winning strain came from a moldy cantaloupe at a Peoria fruit market—later boosted with X-rays (Carnegie Institution) and UV radiation (University of Wisconsin).",
+      "example": "Back at Oxford, Dorothy Hodgkin's X-ray crystallography helped establish penicillin's fragile four-membered beta-lactam ring in 1945, explaining why early heat and chemical steps destroyed up to two-thirds of the drug."
+    },
+    {
+      "type": "idea",
+      "emoji": "🏭",
+      "title": "Wartime coordination and chemical engineering",
+      "text": "Under OSRD's Alfred Newton Richards and the War Production Board—which vetted 175+ firms and chose 21, led by Merck, Pfizer, Squibb, Lederle, and Abbott—public research paired with private plants and top material priorities. Pfizer's John L. Smith called the mold \"as temperamental as an opera singer... the extraction is murder, the purification invites disaster.\" Engineers solved foaming (Squibb's anti-foaming agent), cooling, and vacuum freeze-drying; Pfizer opened the first commercial deep-tank plant in Brooklyn on March 1, 1944.",
+      "example": "U.S. output jumped from 21 billion units (1943) to 1,663 billion (1944) to over 6.8 trillion (1945), shifting from 1-liter flasks (<1% yield) to 10,000-gallon tanks (80–90% yield) and cutting cost from $20 per 100,000 units (1943) to under 10 cents (1949).",
+      "why": {
+        "q": "Why did pharmaceutical executives hesitate at first despite penicillin's clinical promise?",
+        "a": "They risked sinking capital into fermentation plants that a cheaper chemical synthesis could quickly make obsolete."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "⚖️",
+      "title": "Rationing, D-Day, and Fleming's prescient warning",
+      "text": "Before 1944's surge, Dr. Chester Keefer rationed civilian penicillin strictly by medical dossier while prioritizing military casualties; Florey later wrote that without U.S. manufacturers there would not have been enough penicillin for D-Day in June 1944. U.S. restrictions ended March 15, 1945, and Fleming, Florey, and Chain shared the 1945 Nobel Prize. Yet in his December 11, 1945 Nobel lecture, Fleming warned that underdosing exposes microbes to non-lethal quantities and educates them to resist the drug.",
+      "example": "Fleming illustrated the externality with a hypothetical \"Mr. X\" who underdoses a sore throat, breeds resistant streptococci, and infects his wife—concluding: \"Moral: If you use penicillin, use enough.\""
+    },
+    {
+      "type": "think",
+      "question": "Penicillin scaled in under four years through government-coordinated research sharing, priority materials, and rival firms solving engineering bottlenecks in parallel. Where does that public-private model fit modern challenges—like developing new antibiotics whose low prices and stewardship limit commercial returns—and what are its trade-offs?",
+      "nudges": [
+        "Consider why private firms today often underinvest in new antibiotics that doctors deliberately save as last-resort drugs.",
+        "Think about what wartime urgency can mobilize—and what it can distort in peacetime."
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "In his 1945 Nobel banquet speech, why did Fleming say he couldn't turn his 1928 finding into a medicine himself?",
+          "options": [
+            {
+              "text": "He believed penicillin was too toxic to human blood cells",
+              "correct": false,
+              "why": "Fleming found it was remarkably non-poisonous to animals and human blood cells; stability and purification were the hurdle."
+            },
+            {
+              "text": "He lacked the chemical team needed to concentrate and stabilize it",
+              "correct": true,
+              "why": "Exactly. Fleming was a bacteriologist and credited Florey and Chain's multidisciplinary Oxford team for solving the chemistry."
+            },
+            {
+              "text": "British authorities banned human trials until World War II",
+              "correct": false,
+              "why": "There was no ban; the compound simply broke down before it could be purified in usable quantities."
+            },
+            {
+              "text": "He lost the original mold culture before publishing in 1929",
+              "correct": false,
+              "why": "He kept and shared the culture, and others like Harold Raistrick tried to purify it without success."
+            }
+          ]
+        },
+        {
+          "q": "Why was Pfizer's John L. Smith's observation—and Squibb's anti-foaming agent—central to the 1943–1945 output surge?",
+          "options": [
+            {
+              "text": "Deep-tank submerged fermentation needed sterile aeration, cooling, anti-foaming, and low-temperature vacuum freeze-drying to scale without losing yield",
+              "correct": true,
+              "why": "Right. Biological strain gains only paid off once chemical engineers solved foaming, mixing, heat sensitivity, and recovery at 10,000-gallon scale."
+            },
+            {
+              "text": "They replaced mold fermentation completely with synthetic chemistry by 1944",
+              "correct": false,
+              "why": "Commercial penicillin came from deep-tank biological fermentation, not chemical synthesis."
+            },
+            {
+              "text": "They eliminated the need for corn-steep liquor in the culture medium",
+              "correct": false,
+              "why": "Corn-steep liquor actually caused the severe foaming when aerated, which Squibb's anti-foaming agent solved."
+            },
+            {
+              "text": "They allowed penicillin to be sold without clinical trials",
+              "correct": false,
+              "why": "Extensive military and civilian clinical trials ran alongside scale-up under the OSRD and Dr. Chester Keefer."
+            }
+          ]
+        },
+        {
+          "q": "What public-health externality did Fleming highlight with his hypothetical 'Mr. X' in his 1945 Nobel lecture?",
+          "options": [
+            {
+              "text": "Overdosing penicillin immediately poisons the patient's liver",
+              "correct": false,
+              "why": "Fleming specifically contrasted overdose with the greater danger of underdosage."
+            },
+            {
+              "text": "Underdosing selects for resistant microbes that can then spread to someone else and cause a fatal, untreatable infection",
+              "correct": true,
+              "why": "Correct. One person's negligent underdosing changes the microbe itself, imposing a deadly cost on others."
+            },
+            {
+              "text": "Storing penicillin in pharmacies makes it explode if warmed",
+              "correct": false,
+              "why": "Heat degraded penicillin during extraction, but Fleming's warning was about microbial resistance from non-lethal doses."
+            },
+            {
+              "text": "Sharing penicillin across countries would exhaust the world's corn supply",
+              "correct": false,
+              "why": "Corn-steep liquor was an abundant by-product; Fleming's concern was evolutionary resistance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Fleming spotted penicillin in 1928, but the real bottleneck was…",
+        "Turning it into a wartime medicine took Oxford's chemistry plus Peoria's…",
+        "Even when accepting the 1945 Nobel Prize, Fleming warned that…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "vsC4ajGLxCk",
+    "title": "Extra Life | How a Messy Desk Led Alexander Fleming to a Major Scientific Breakthrough | PBS",
+    "channel": "PBS",
+    "duration_sec": 322,
+    "why": "PBS's Extra Life unpacks why Fleming's messy desk was only the opening act—and why networks of specialists turned it into medicine."
+  },
+  "sources": [
+    {
+      "title": "Discovery and Development of Penicillin",
+      "publisher": "American Chemical Society",
+      "url": "https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html",
+      "supports": "Sept 3, 1928 discovery; Craddock/Ridley; June 1929 paper; Raistrick; 1939 Oxford team (Florey, Chain, Heatley, Abraham); 500 L/week; 1940 mice; Feb 12, 1941 Albert Alexander; summer 1941 US trip; Peoria NRRL (Moyer lactose + corn-steep liquor ten-fold jump, Raper submerged culture, Peoria cantaloupe strain, Carnegie X-rays, Wisconsin UV); Dorothy Hodgkin 1945 beta-lactam structure; OSRD/Richards & WPB 21 of 175+ firms; John L. Smith quote; Squibb anti-foaming; vacuum freeze-drying; Brooklyn plant March 1, 1944; 21B -> 1,663B -> 6.8T+ units; 1-L (<1%) to 10,000-gal (80-90%); $20/100k units to <10 cents; Keefer rationing; Florey's D-Day tribute; US March 15, 1945."
+    },
+    {
+      "title": "Sir Alexander Fleming – Banquet speech",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/medicine/1945/fleming/speech/",
+      "supports": "1945 Nobel Prize shared by Fleming, Florey, and Chain; Fleming's exact quote that he 'had not the team, especially the chemical team, necessary to concentrate and stabilise the penicillin.'"
+    },
+    {
+      "title": "Sir Alexander Fleming – Nobel Lecture: Penicillin (December 11, 1945)",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/uploads/2018/06/fleming-lecture.pdf",
+      "supports": "Dec 11, 1945 Nobel lecture: non-poisonous to animals/human blood cells; underdosage danger; hypothetical Mr. X and Mrs. X; exact quote 'Moral: If you use penicillin, use enough.'"
+    }
+  ]
+}

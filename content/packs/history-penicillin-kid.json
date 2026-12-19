@@ -1,0 +1,237 @@
+{
+  "id": "history-penicillin-kid",
+  "topic": "history",
+  "subject": "penicillin",
+  "level": "kid",
+  "title": "The Mold That Saved Millions",
+  "emoji": "🧫",
+  "summary": "How a fuzzy blob of mold on a lab dish became the world's first true antibiotic.",
+  "minutes": 6,
+  "date_added": "2026-12-19",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What did Alexander Fleming spot on his messy dish in 1928?",
+      "answer": "A blob of mold had a clear ring around it where no germs grew. The mold was killing the germs.",
+      "options": [
+        {
+          "text": "A blob of mold with a clear ring where no germs grew",
+          "correct": true
+        },
+        {
+          "text": "A new kind of glass that kept germs out"
+        },
+        {
+          "text": "A germ that turned bright blue in the sun"
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "Why did it take more than ten years to turn mold juice into medicine?",
+      "answer": "Penicillin broke down fast and was hard to make in big batches. Teams of helpers had to figure it out.",
+      "options": [
+        {
+          "text": "It broke down fast and was hard to make in big batches",
+          "correct": true
+        },
+        {
+          "text": "Nobody believed germs could make people sick"
+        },
+        {
+          "text": "The mold could only grow on the Moon"
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "Where did scientists find the best mold for making lots of penicillin?",
+      "answer": "They found it on a moldy cantaloupe at a fruit market in Peoria, Illinois.",
+      "options": [
+        {
+          "text": "On a moldy cantaloupe at a fruit market in Illinois",
+          "correct": true
+        },
+        {
+          "text": "Deep inside a coal mine in London"
+        },
+        {
+          "text": "On the hull of a sunken ship"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🔍",
+      "title": "A fuzzy surprise",
+      "text": "Imagine coming back from a trip and finding mold on a dish you left behind. Most people would toss it in the trash. In 1928, a doctor named Alexander Fleming took a closer look. What he saw changed medicine forever."
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "Years later, teams tested soil from all over the world to find a stronger mold for making medicine. Where did they find the winner?",
+      "options": [
+        {
+          "text": "Deep inside a mountain cave"
+        },
+        {
+          "text": "On a moldy cantaloupe at a fruit market",
+          "correct": true
+        },
+        {
+          "text": "On the bottom of the ocean"
+        }
+      ],
+      "reveal": "On a moldy cantaloupe from a fruit market in Peoria, Illinois! It beat soil samples from around the world.",
+      "reveal_after": 4
+    },
+    {
+      "type": "idea",
+      "emoji": "🧫",
+      "title": "A clear ring around the mold",
+      "text": "On September 3, 1928, Fleming came back from holiday to his London lab. He checked dishes full of germs. On one dish, a blob of mold had grown. Right around the mold, the dish was clear. The mold was making a juice that stopped the germs.",
+      "example": "Before this medicine, even a small cut or scratch could turn into a deadly infection. Doctors had little they could do.",
+      "why": {
+        "q": "Why did Fleming stop instead of tossing the moldy dish?",
+        "a": "He noticed the clear ring around the mold and asked what was killing the germs."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "⏳",
+      "title": "A clue that was hard to use",
+      "text": "Fleming called the liquid \"mold juice\" and named the germ fighter penicillin. His helpers tried to pull pure penicillin out of the liquid. It broke down way too fast. For ten years, penicillin stayed in labs instead of hospitals.",
+      "example": "Say you invent a great soup, but it spoils in ten minutes. Until you learn how to keep it fresh, you cannot share it."
+    },
+    {
+      "type": "idea",
+      "emoji": "🛁",
+      "title": "The Oxford team steps in",
+      "text": "In 1939, Howard Florey, Ernst Chain, and their team at Oxford took on the problem. They grew mold in baths, bedpans, milk churns, and food tins. They cleaned the liquid so it was safe to test. In 1940, it saved sick mice.",
+      "example": "In 1941, a policeman named Albert Alexander got the first shots. He began to get well fast, but the team ran out of penicillin."
+    },
+    {
+      "type": "idea",
+      "emoji": "🍈",
+      "title": "Corn water and a Peoria melon",
+      "text": "To make enough for the world, Florey and Norman Heatley went to a lab in Peoria, Illinois. There, Andrew Moyer added corn-steep liquor, a leftover liquid from corn milling. Yields jumped ten times! Then the lab found a super mold on a moldy cantaloupe at a Peoria fruit market.",
+      "example": "That melon mold grew well inside giant liquid tanks. Factories no longer had to grow mold only on flat trays.",
+      "why": {
+        "q": "Why did growing mold in deep tanks help so much?",
+        "a": "Deep tanks used all the space inside giant vats, so factories could make huge batches at once."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🏥",
+      "title": "Ready for the world",
+      "text": "Drug makers in the United States built huge tanks to make penicillin during World War II. By June 1944, there was enough to treat hurt soldiers on D-Day. In March 1945, everyday people could get it at corner drugstores. That year, Fleming, Florey, and Chain shared the Nobel Prize.",
+      "example": "In 1943, U.S. plants made 21 billion units of penicillin. By 1945, they made more than 6.8 trillion units."
+    },
+    {
+      "type": "think",
+      "question": "Fleming spotted a lucky clue, but it took teams of scientists and factory workers to turn it into medicine. Which job do you think was harder, and why?",
+      "nudges": [
+        "Think about what happens if nobody notices the clue.",
+        "Think about what happens if nobody figures out how to make enough."
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "What proved to Fleming that the mold on his dish was special?",
+          "options": [
+            {
+              "text": "The mold glowed in the dark",
+              "correct": false,
+              "why": "It did not glow. What caught Fleming's eye was what happened to the germs next to it."
+            },
+            {
+              "text": "No germs grew in a clear ring around the mold",
+              "correct": true,
+              "why": "Yes! That clear ring showed the mold was making something that stopped the germs."
+            },
+            {
+              "text": "The mold smelled like fresh bread",
+              "correct": false,
+              "why": "It was the clear, germ-free zone around the mold that gave Fleming his clue."
+            }
+          ]
+        },
+        {
+          "q": "What happened to policeman Albert Alexander in 1941?",
+          "options": [
+            {
+              "text": "He started to recover, but the team ran out of penicillin",
+              "correct": true,
+              "why": "Right. His case showed penicillin worked, and also showed the team had to make much more of it."
+            },
+            {
+              "text": "Penicillin did not help his infection at all",
+              "correct": false,
+              "why": "Penicillin helped him improve within days, until the small supply ran out."
+            },
+            {
+              "text": "He found the moldy cantaloupe in Peoria",
+              "correct": false,
+              "why": "Albert Alexander was the first patient treated in Oxford. The melon came later in Peoria, Illinois."
+            }
+          ]
+        },
+        {
+          "q": "How did adding corn-steep liquor in Peoria help penicillin makers?",
+          "options": [
+            {
+              "text": "It made the medicine taste sweet",
+              "correct": false,
+              "why": "Corn-steep liquor fed the mold in the lab; it was not a flavoring."
+            },
+            {
+              "text": "It helped the mold make ten times more penicillin",
+              "correct": true,
+              "why": "Yes! Andrew Moyer's test with corn-steep liquor gave a ten-fold jump in yield."
+            },
+            {
+              "text": "It turned glass dishes into metal tanks",
+              "correct": false,
+              "why": "Corn-steep liquor was a food mix for the mold, not a building material."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "In 1928, Alexander Fleming spotted…",
+        "It took more than ten years to use because…",
+        "A team in Oxford and a lab in Peoria helped by…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "0ZWjzcsTd5M",
+    "title": "Alexander Fleming and the Accidental Mould Juice – The Serendipity of Science (2/3)",
+    "channel": "OpenLearn from The Open University",
+    "duration_sec": 104,
+    "why": "A quick animated story of how Fleming spotted his \"mould juice\" and why it mattered."
+  },
+  "sources": [
+    {
+      "title": "Discovery and Development of Penicillin",
+      "publisher": "American Chemical Society",
+      "url": "https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html",
+      "supports": "Sept 3, 1928 discovery at St. Mary's Hospital in London; clear zone around mold; 'mold juice'; unstable for a decade; 1939 Oxford team (Florey, Chain) using baths, bedpans, milk churns, food tins; 1940 mice test; 1941 policeman Albert Alexander; Peoria lab, Heatley, Andrew Moyer's ten-fold jump with corn-steep liquor; moldy cantaloupe from Peoria fruit market; deep tanks; D-Day 1944; US corner pharmacies March 15, 1945; 21 billion units (1943) to 6.8+ trillion units (1945)."
+    },
+    {
+      "title": "The Nobel Prize in Physiology or Medicine 1945",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/medicine/1945/summary/",
+      "supports": "1945 Nobel Prize in Physiology or Medicine awarded jointly to Alexander Fleming, Ernst Chain, and Howard Florey."
+    }
+  ]
+}
