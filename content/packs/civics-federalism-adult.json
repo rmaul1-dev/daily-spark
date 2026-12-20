@@ -1,0 +1,219 @@
+{
+ "id": "civics-federalism-adult",
+ "topic": "civics",
+ "subject": "federalism",
+ "level": "adult",
+ "title": "Federalism: The Architecture of Divided Sovereignty",
+ "emoji": "🏛️",
+ "summary": "How the Constitution split sovereignty between the Union and the states—and the structural trade-offs that still drive American law.",
+ "minutes": 8,
+ "date_added": "2026-12-20",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "What constitutional mechanism balances national authority with state autonomy?",
+   "answer": "Article I, Section 8 enumerates federal powers and Article VI makes valid federal law supreme, while the Tenth Amendment reserves all other unprohibited powers to the states or the people."
+  },
+  {
+   "id": "k2",
+   "prompt": "How did McCulloch v. Maryland (1819) shape the scope of federal power?",
+   "answer": "The unanimous Marshall Court upheld implied federal authority under the Necessary and Proper Clause and barred states from taxing a legitimate federal institution."
+  },
+  {
+   "id": "k3",
+   "prompt": "What is the core institutional trade-off of federalism?",
+   "answer": "Decentralization enables local tailoring and 'laboratories of democracy,' while centralization reduces interstate friction and enforces uniform national standards and rights."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "⚖️",
+   "title": "A compromise between 13 sovereigns and one nation",
+   "text": "Under the Articles of Confederation, Congress could declare war and sign treaties, yet could not levy taxes to fund an army, and major decisions required unanimous consent. Meanwhile, states erected protectionist trade barriers against each other, and Shays' Rebellion (1786–1787) exposed the center's paralysis. In 1787, the Framers invented a hybrid: neither a loose league of sovereign states nor a unitary national state, but divided sovereignty."
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "When the Framers drafted the Constitution in 1787, where did they place the explicit rule that unlisted powers belong to the states or the people?",
+   "options": [
+    {
+     "text": "In Article I, right after Congress's powers"
+    },
+    {
+     "text": "In the Preamble"
+    },
+    {
+     "text": "It wasn't in the original 1787 text—it was added in 1791 as the Tenth Amendment",
+     "correct": true
+    },
+    {
+     "text": "In Article IV alongside state-to-state rules"
+    }
+   ],
+   "reveal": "It wasn't in the 1787 text at all! Ratification skeptics demanded an explicit boundary, which became the Tenth Amendment in the Bill of Rights on December 15, 1791.",
+   "reveal_after": 1
+  },
+  {
+   "type": "idea",
+   "emoji": "📜",
+   "title": "Enumeration, supremacy, and reservation",
+   "text": "The vertical balance rests on three pillars. Article I, Section 8 enumerates Congress's powers—taxation, interstate commerce, coining money, post offices, war, and laws 'necessary and proper' to execute them—while Section 10 bars states from treaties or coining money. Article VI makes the Constitution and valid federal laws 'the supreme Law of the Land.' Then the Tenth Amendment (1791) sets the default: powers not delegated to the United States, nor prohibited to the states, 'are reserved to the States respectively, or to the people.'",
+   "example": "In practice, that creates three zones: exclusive federal powers (currency, foreign treaties), reserved state powers (general police power and most day-to-day governance), and concurrent powers (taxation, courts)."
+  },
+  {
+   "type": "idea",
+   "emoji": "🏛️",
+   "title": "Implied powers and the anti-obstruction rule",
+   "text": "Text alone didn't settle how broadly Congress's powers stretch. In McCulloch v. Maryland (1819), the Supreme Court unanimously held that states could not tax a legitimate federal institution—confirming both that the Necessary and Proper Clause supports implied federal powers and that the Supremacy Clause prevents a single state from obstructing lawful national policy.",
+   "example": "Marshall's Court drew a durable line: states can tax their own citizens and property, but one state's legislature cannot use taxation to undermine an institution created for the entire Union.",
+   "why": {
+    "q": "Why would allowing a state to tax a federal institution break the constitutional design?",
+    "a": "State voters elect only their own state's legislature, not the voters of the other states—so letting one state tax a national institution would let one state burden or veto policy for the whole country."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🔄",
+   "title": "How the center of gravity shifted: dual to cooperative",
+   "text": "Political scientists trace U.S. federalism from 'dual federalism' (a 'layer cake' with relatively separate federal and state spheres) toward 'cooperative federalism' (a 'marble cake' of overlapping responsibilities). Power shifted decisively toward Washington after the Civil War and expanded further through the 20th century—often not by stripping states of formal authority, but by attaching conditions to federal grants-in-aid in areas like highways, health care, and education.",
+   "example": "States still legally run public schools and most roads, yet federal funding tied to national standards lets Congress shape policy in areas the Tenth Amendment leaves to the states."
+  },
+  {
+   "type": "idea",
+   "emoji": "🧪",
+   "title": "Laboratories of democracy vs. uniformity",
+   "text": "In New State Ice Co. v. Liebmann (1932), Justice Louis Brandeis wrote that 'a single courageous State may, if its citizens choose, serve as a laboratory; and try novel social and economic experiments without risk to the rest of the country.' Massachusetts's 2006 health-care law modeled the 2010 Affordable Care Act; Colorado legalized marijuana despite federal prohibition. The counter-argument is equally real: 50 rulebooks raise compliance costs and can leave basic rights uneven across state lines.",
+   "example": "Businesses operating nationwide face this trade-off directly—complying with 50 state privacy, licensing, or tax regimes is costly, yet a single federal rule locks the entire country into one design if it gets the incentives wrong.",
+   "why": {
+    "q": "Why does the federalism debate rarely stay aligned with one political party?",
+    "a": "Because whichever coalition holds national power tends to favor uniform federal solutions, while whichever coalition is out of power in Washington tends to value state autonomy as a check and a testing ground."
+   }
+  },
+  {
+   "type": "think",
+   "question": "Where should the line sit today on an emerging domain like AI regulation or data privacy—a single federal standard that cuts compliance friction, or 50 state laboratories that test competing approaches first?",
+   "nudges": [
+    "What is the strongest economic and constitutional case for federal preemption?",
+    "What is the strongest case for letting states experiment before locking in a national rule?",
+    "How would your answer change if you expected the opposite political coalition to write the federal rule?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "Which combination of clauses establishes both federal supremacy and the default reservation of unlisted powers?",
+     "options": [
+      {
+       "text": "Article VI (Supremacy Clause) and the Tenth Amendment",
+       "correct": true,
+       "why": "Correct! Article VI makes valid federal law supreme, while the Tenth Amendment reserves undelegated, unprohibited powers to the states or the people."
+      },
+      {
+       "text": "Article I, Section 10 and the First Amendment",
+       "correct": false,
+       "why": "Article I, Section 10 limits states, and the First Amendment protects speech, religion, press, assembly, and petition."
+      },
+      {
+       "text": "The Preamble and the Twelfth Amendment",
+       "correct": false,
+       "why": "The Twelfth Amendment redesigned Electoral College voting for president and vice president."
+      },
+      {
+       "text": "Article II and the Seventh Amendment",
+       "correct": false,
+       "why": "Article II covers the executive branch, and the Seventh Amendment covers civil jury trials."
+      }
+     ]
+    },
+    {
+     "q": "What core principle of federalism did the unanimous Supreme Court establish in McCulloch v. Maryland (1819)?",
+     "options": [
+      {
+       "text": "States cannot tax a legitimate federal institution, reinforcing implied federal powers and federal supremacy",
+       "correct": true,
+       "why": "Yes—the Marshall Court upheld Congress's implied authority and barred Maryland from taxing the federal bank."
+      },
+      {
+       "text": "States may coin their own currency if Congress fails to act",
+       "correct": false,
+       "why": "Article I, Section 10 explicitly bars states from coining money."
+      },
+      {
+       "text": "The Supreme Court cannot review acts of Congress",
+       "correct": false,
+       "why": "Judicial review of federal statutes was already established in Marbury v. Madison (1803)."
+      },
+      {
+       "text": "Federal grants may never carry policy conditions",
+       "correct": false,
+       "why": "Conditional grants were not the issue in McCulloch."
+      }
+     ]
+    },
+    {
+     "q": "How does 'cooperative federalism' (marble cake) most commonly extend federal influence into areas reserved to the states?",
+     "options": [
+      {
+       "text": "By offering federal grants with policy conditions attached, alongside overlapping programs",
+       "correct": true,
+       "why": "Right! Conditional funding lets Washington influence state-run domains like education or roads without formally seizing them."
+      },
+      {
+       "text": "By abolishing state legislatures and replacing governors with federal appointees",
+       "correct": false,
+       "why": "States retain their own elected legislatures, governors, and courts."
+      },
+      {
+       "text": "By repealing Article I, Section 8 so states take over foreign policy",
+       "correct": false,
+       "why": "Foreign policy remains an exclusive federal power."
+      },
+      {
+       "text": "By requiring unanimous state approval for every act of Congress",
+       "correct": false,
+       "why": "That was a weakness of the Articles of Confederation, not cooperative federalism."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "American federalism splits sovereignty between Washington and the states through three rules:…",
+    "Over time it shifted from separate layers to overlapping 'marble cake' governance, especially through…",
+    "The lasting trade-off is between uniform national standards and…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "3FpYdxkKRow",
+  "title": "Federalism | Hon. Jeffrey S. Sutton",
+  "channel": "National Constitution Center",
+  "duration_sec": 353,
+  "why": "Chief Judge Jeffrey Sutton traces 1787's split sovereignty, how amendments shifted power nationally, and Brandeis's 'laboratories' in action."
+ },
+ "sources": [
+  {
+   "title": "The Constitution of the United States: A Transcription",
+   "publisher": "National Archives",
+   "url": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "supports": "Article I, Section 8 (enumerated powers including taxes, interstate commerce, coining money, post offices, declaring war, and the Necessary and Proper Clause); Article I, Section 10 (prohibiting states from coining money or entering into treaties); Article VI Supremacy Clause ('the supreme Law of the Land')."
+  },
+  {
+   "title": "Federalism in the United States",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Federalism_in_the_United_States",
+   "supports": "Constitutional division of power between state and federal governments; Articles of Confederation weaknesses (could declare war and sign treaties, could not raise taxes, unanimous vote for major decisions), Shays' Rebellion (1786–1787), and state trade barriers; Tenth Amendment ratified December 15, 1791; McCulloch v. Maryland (1819) unanimous Marshall Court ruling that states cannot tax a legitimate federal institution; post-Civil War shift and dual ('layer cake') vs. cooperative ('marble cake') federalism and federal grants."
+  },
+  {
+   "title": "Laboratories of democracy",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Laboratories_of_democracy",
+   "supports": "Justice Louis Brandeis's 1932 dissent in New State Ice Co. v. Liebmann ('a single courageous State may, if its citizens choose, serve as a laboratory; and try novel social and economic experiments without risk to the rest of the country'); Tenth Amendment reserving undelegated, unprohibited powers to the states or the people and day-to-day state governance; 2006 Massachusetts health-care law inspiring the 2010 Affordable Care Act; Colorado marijuana legalization despite federal illegality."
+  }
+ ]
+}

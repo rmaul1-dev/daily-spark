@@ -1,0 +1,245 @@
+{
+ "id": "civics-federalism-kid",
+ "topic": "civics",
+ "subject": "federalism",
+ "level": "kid",
+ "title": "Who Makes Which Rules?",
+ "emoji": "🏛️",
+ "summary": "The United States splits power between the national government and 50 states. Here is how they share the job.",
+ "minutes": 6,
+ "date_added": "2026-12-20",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "What is federalism?",
+   "answer": "A system that splits power between one national government and the 50 states.",
+   "options": [
+    {
+     "text": "Splitting power between the national government and the states",
+     "correct": true
+    },
+    {
+     "text": "Letting the president write every town's rules",
+     "correct": false
+    },
+    {
+     "text": "Letting each state print its own kind of dollar bills",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "prompt": "What does the Tenth Amendment say about powers not listed for the U.S. government?",
+   "answer": "Those powers stay with the states or with the people.",
+   "options": [
+    {
+     "text": "They stay with the states or the people",
+     "correct": true
+    },
+    {
+     "text": "They go straight to the president",
+     "correct": false
+    },
+    {
+     "text": "Nobody is allowed to use them",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "prompt": "What happens if a state law and a valid U.S. law disagree?",
+   "answer": "The U.S. law wins. The Constitution calls it the supreme law of the land.",
+   "options": [
+    {
+     "text": "The U.S. law wins",
+     "correct": true
+    },
+    {
+     "text": "The state law always wins",
+     "correct": false
+    },
+    {
+     "text": "Both laws are canceled",
+     "correct": false
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🗺️",
+   "title": "Same country, different rules",
+   "text": "Cross a state line and things can change. Speed limits can change. School rules can change. Even the age to get a driver's license can change. Yet your dollar bills and stamps work in all 50 states. Why?"
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "Under the U.S. Constitution, who is allowed to make dollar bills and coins?",
+   "options": [
+    {
+     "text": "Only the U.S. government",
+     "correct": true
+    },
+    {
+     "text": "Each of the 50 states"
+    },
+    {
+     "text": "Every city and town"
+    }
+   ],
+   "reveal": "Only the U.S. government! The Constitution forbids states from coining their own money.",
+   "reveal_after": 1
+  },
+  {
+   "type": "idea",
+   "emoji": "🏛️",
+   "title": "Two levels share the job",
+   "text": "The U.S. uses federalism. Power is split between one big U.S. government and 50 state ones. The Constitution gives big jobs to the U.S. government. It coins money, runs post offices, and can declare war.",
+   "example": "Only the U.S. government can coin money. That is why your quarter works in Illinois, Texas, and Maine.",
+   "why": {
+    "q": "Why did the Constitution stop states from making their own money?",
+    "a": "Before 1787, states put up trade walls against each other. One U.S. money made buying and selling across states much easier."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "📜",
+   "title": "What stays with the states",
+   "text": "What about jobs not given to the U.S. government? The Tenth Amendment (1791) sets the rule. Any power not given to the U.S., and not banned for states, stays with the states or the people.",
+   "example": "States run local towns and counties. They also handle most day-to-day rules, like schools, local roads, and driver's licenses."
+  },
+  {
+   "type": "idea",
+   "emoji": "🤝",
+   "title": "Shared jobs and a tiebreaker",
+   "text": "Both levels share some jobs. Both can collect taxes and run courts. What if a state law clashes with a valid U.S. law? The Constitution has a tiebreaker. U.S. law is the supreme law of the land.",
+   "example": "Say your family pays both a U.S. tax and a state tax. Both levels can tax, but a state law cannot break the U.S. Constitution.",
+   "why": {
+    "q": "Why do we need a tiebreaker when laws disagree?",
+    "a": "Without one clear winner, people would not know which law to follow when two rules say opposite things."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🧪",
+   "title": "Fifty places to test ideas",
+   "text": "In 1932, Justice Louis Brandeis called a state a \"laboratory.\" One state can test a new idea without putting the whole country at risk. If it works, other states can copy it. The trade-off is that rules differ from place to place.",
+   "example": "If one state tries a new health or school plan and it works, other states can learn from it. If it flops, only one state has to fix it."
+  },
+  {
+   "type": "think",
+   "question": "Think about the age to get a driver's license. Should it be the same in all 50 states, or up to each state?",
+   "nudges": [
+    "Give one good reason for the same rule in all 50 states.",
+    "Give one good reason to let each state pick its own rule.",
+    "Try arguing for the side you did not pick first."
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "Which job belongs ONLY to the U.S. government?",
+     "options": [
+      {
+       "text": "Coining money",
+       "correct": true,
+       "why": "Right! The Constitution gives Congress the power to coin money and bans states from doing it."
+      },
+      {
+       "text": "Collecting taxes",
+       "correct": false,
+       "why": "Both the U.S. government and state governments can collect taxes."
+      },
+      {
+       "text": "Running courts",
+       "correct": false,
+       "why": "Both the U.S. government and state governments run their own courts."
+      }
+     ]
+    },
+    {
+     "q": "What does the Tenth Amendment say about powers not listed for the U.S. government?",
+     "options": [
+      {
+       "text": "They stay with the states or the people",
+       "correct": true,
+       "why": "Yes! Unless the Constitution bans states from a power, it stays with the states or the people."
+      },
+      {
+       "text": "They go right to Congress",
+       "correct": false,
+       "why": "The Tenth Amendment says the opposite: unlisted powers stay with the states or the people."
+      },
+      {
+       "text": "They end after ten years",
+       "correct": false,
+       "why": "The Tenth Amendment does not put a time limit on powers."
+      }
+     ]
+    },
+    {
+     "q": "Why did Justice Brandeis call a state a \"laboratory\"?",
+     "options": [
+      {
+       "text": "It can test a new idea without risking the whole country",
+       "correct": true,
+       "why": "Spot on! Other states can watch how the test goes and copy what works."
+      },
+      {
+       "text": "Every state must build a science lab",
+       "correct": false,
+       "why": "He meant testing new laws, not a real science building."
+      },
+      {
+       "text": "States cannot pass new laws",
+       "correct": false,
+       "why": "States can pass new laws. That is how they test ideas!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "Federalism splits power between…",
+    "The U.S. government handles big jobs like…, while states…",
+    "If a state law and a U.S. law clash, the winner is…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "vHm_b7QOc7U",
+  "title": "What Is Federalism? | Things Explained",
+  "channel": "GPB Education",
+  "duration_sec": 365,
+  "start": 0,
+  "end": 352,
+  "why": "Pictures city, county, state, and U.S. government like nesting dolls and shows which jobs fit each layer (stops before credits)."
+ },
+ "sources": [
+  {
+   "title": "The Constitution of the United States: A Transcription",
+   "publisher": "National Archives",
+   "url": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "supports": "Article I, Section 8 (enumerated powers including taxes, interstate commerce, coining money, post offices, declaring war, and the Necessary and Proper Clause); Article I, Section 10 (prohibiting states from coining money or entering into treaties); Article VI Supremacy Clause ('the supreme Law of the Land')."
+  },
+  {
+   "title": "Federalism in the United States",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Federalism_in_the_United_States",
+   "supports": "Constitutional division of power between state and federal governments; Articles of Confederation weaknesses (could declare war and sign treaties, could not raise taxes, unanimous vote for major decisions), Shays' Rebellion (1786–1787), and state trade barriers; Tenth Amendment ratified December 15, 1791; McCulloch v. Maryland (1819) unanimous Marshall Court ruling that states cannot tax a legitimate federal institution; post-Civil War shift and dual ('layer cake') vs. cooperative ('marble cake') federalism and federal grants."
+  },
+  {
+   "title": "Laboratories of democracy",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Laboratories_of_democracy",
+   "supports": "Justice Louis Brandeis's 1932 dissent in New State Ice Co. v. Liebmann ('a single courageous State may, if its citizens choose, serve as a laboratory; and try novel social and economic experiments without risk to the rest of the country'); Tenth Amendment reserving undelegated, unprohibited powers to the states or the people and day-to-day state governance; 2006 Massachusetts health-care law inspiring the 2010 Affordable Care Act; Colorado marijuana legalization despite federal illegality."
+  }
+ ]
+}

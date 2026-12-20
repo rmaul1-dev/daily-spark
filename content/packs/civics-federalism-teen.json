@@ -1,0 +1,222 @@
+{
+ "id": "civics-federalism-teen",
+ "topic": "civics",
+ "subject": "federalism",
+ "level": "teen",
+ "title": "Federalism: Why One Country Has 51 Sets of Rules",
+ "emoji": "🏛️",
+ "summary": "How the Constitution divides power between Washington and the states—and why the boundary still sparks debate.",
+ "minutes": 7,
+ "date_added": "2026-12-20",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "How does the Constitution divide power into enumerated, reserved, and concurrent powers?",
+   "answer": "Enumerated powers are listed for the national government, reserved powers stay with states or the people under the 10th Amendment, and concurrent powers are shared by both."
+  },
+  {
+   "id": "k2",
+   "prompt": "What does the Supremacy Clause do when a state law clashes with a valid federal law?",
+   "answer": "It makes the Constitution and valid federal laws the supreme law of the land, so the federal law overrides the conflicting state law."
+  },
+  {
+   "id": "k3",
+   "prompt": "What is the main trade-off between national rules and state-by-state rules?",
+   "answer": "National rules give everyone uniform standards, while state rules let communities tailor policies and test new ideas as 'laboratories of democracy'."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "⚖️",
+   "title": "Too weak, then too strong?",
+   "text": "America's first government under the Articles of Confederation could declare war and sign treaties—but couldn't collect taxes to pay an army, and major decisions needed all 13 states to agree. In 1787, the Framers had to fix that without creating a king. Their solution: split power vertically, not just horizontally."
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "Which of these powers does the Constitution explicitly ban state governments from using?",
+   "options": [
+    {
+     "text": "Coining money or signing foreign treaties",
+     "correct": true
+    },
+    {
+     "text": "Collecting state taxes"
+    },
+    {
+     "text": "Running state courts"
+    },
+    {
+     "text": "Setting up city and county governments"
+    }
+   ],
+   "reveal": "Coining money and signing treaties! Article I, Section 10 explicitly prohibits states from doing either.",
+   "reveal_after": 1
+  },
+  {
+   "type": "idea",
+   "emoji": "📋",
+   "title": "Three buckets of power",
+   "text": "Federalism splits power into three buckets. Enumerated powers (Article I, Section 8) go to Congress: coining money, declaring war, post offices, and interstate commerce. Reserved powers stay with states or the people under the Tenth Amendment (1791), covering most day-to-day governance. Concurrent powers—like taxes and courts—belong to both.",
+   "example": "If you start a small business, you register with your state, pay both state and federal taxes, and rely on federal postal and interstate-commerce rules to ship nationwide.",
+   "examples_by_interest": {
+    "business": "Say you launch an online gear shop in Illinois. Your state handles your business license, Congress regulates interstate commerce across state lines, and both levels can tax your profits."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🏛️",
+   "title": "The tiebreaker—and the stretch",
+   "text": "Article VI's Supremacy Clause makes the Constitution and valid federal laws 'the supreme Law of the Land,' overriding conflicting state laws. And the Necessary and Proper Clause lets Congress pass laws needed to carry out its listed powers. In McCulloch v. Maryland (1819), the Supreme Court ruled unanimously that Maryland could not tax a legitimate federal bank.",
+   "example": "Letting one state tax a national institution would let a single state undermine a lawful policy made for the whole country.",
+   "why": {
+    "q": "Why did McCulloch v. Maryland matter so much for federalism?",
+    "a": "It confirmed that Congress has implied powers beyond the exact words of Article I, Section 8, and that states cannot use their own laws to block valid federal institutions."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🍰",
+   "title": "From layer cake to marble cake",
+   "text": "Early U.S. federalism looked like a 'layer cake,' with national and state governments handling mostly separate jobs. Over time—especially after the Civil War and in the 20th century—it became a 'marble cake' of overlapping powers. Even in state-run areas like highways or schools, Washington influences policy by offering federal grants with conditions attached.",
+   "example": "States run public schools, but the federal government can offer extra funding to states that adopt certain standards—giving states a strong financial incentive to cooperate."
+  },
+  {
+   "type": "idea",
+   "emoji": "🧪",
+   "title": "Laboratories of democracy—and the catch",
+   "text": "In 1932, Justice Louis Brandeis wrote that federalism lets 'a single courageous State' act as a laboratory and test novel policies without risking the whole country. Massachusetts's 2006 health-care law helped model the national Affordable Care Act in 2010. The catch? Fifty rulebooks can confuse people and businesses, and state experiments can leave rules uneven.",
+   "example": "Colorado legalized marijuana under state law even though it remained illegal federally—showing both how much room states have to experiment and how messy overlapping authority can get.",
+   "why": {
+    "q": "When is a single national rule better than 50 state experiments?",
+    "a": "When the problem crosses state borders—like currency, defense, or interstate trade—or when the country decides a basic right should not depend on which state you live in."
+   }
+  },
+  {
+   "type": "think",
+   "question": "Think of a modern issue—like rules for artificial intelligence, data privacy, or minimum wage. Should Congress set one national rule, or should each state decide for itself?",
+   "nudges": [
+    "What is the strongest case for letting states experiment first?",
+    "What is the strongest case for one uniform national standard?",
+    "Argue the opposite side from your first instinct."
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "Which of these is a concurrent power shared by both the federal government and state governments?",
+     "options": [
+      {
+       "text": "Collecting taxes and running court systems",
+       "correct": true,
+       "why": "Correct! Both levels levy taxes and operate their own courts."
+      },
+      {
+       "text": "Declaring war",
+       "correct": false,
+       "why": "Declaring war is an enumerated power belonging exclusively to Congress."
+      },
+      {
+       "text": "Coining money",
+       "correct": false,
+       "why": "Article I, Section 10 explicitly prohibits states from coining money."
+      },
+      {
+       "text": "Signing treaties with foreign countries",
+       "correct": false,
+       "why": "Foreign treaties are an exclusive federal power; states are barred from making them."
+      }
+     ]
+    },
+    {
+     "q": "In McCulloch v. Maryland (1819), what did the Supreme Court decide about Maryland taxing a federal institution?",
+     "options": [
+      {
+       "text": "Maryland could not tax it, because federal law is supreme over conflicting state action",
+       "correct": true,
+       "why": "Right! The unanimous Marshall Court held that states cannot tax a legitimate federal institution."
+      },
+      {
+       "text": "Maryland could tax it as long as the rate stayed below 5%",
+       "correct": false,
+       "why": "The Court struck down the state tax completely—it wasn't about the tax rate."
+      },
+      {
+       "text": "States may override any act of Congress inside their borders",
+       "correct": false,
+       "why": "The Supremacy Clause says the opposite: valid federal law overrides conflicting state law."
+      },
+      {
+       "text": "Only the president could decide whether states may tax federal banks",
+       "correct": false,
+       "why": "The Supreme Court resolved the dispute by interpreting the Constitution."
+      }
+     ]
+    },
+    {
+     "q": "Why do political scientists compare modern U.S. federalism to a 'marble cake' instead of a 'layer cake'?",
+     "options": [
+      {
+       "text": "Federal and state powers overlap and mix, often through shared programs and federal grants",
+       "correct": true,
+       "why": "Exactly! Instead of cleanly separated layers, both levels frequently work on the same issues."
+      },
+      {
+       "text": "States no longer have any independent authority",
+       "correct": false,
+       "why": "States still hold huge authority over day-to-day governance, policing, schools, and local laws."
+      },
+      {
+       "text": "The Tenth Amendment was repealed in the 20th century",
+       "correct": false,
+       "why": "The Tenth Amendment is still part of the Constitution."
+      },
+      {
+       "text": "Every state must copy the exact same laws as its neighbors",
+       "correct": false,
+       "why": "States still pass very different laws—that's why people still call them laboratories of democracy."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "Federalism divides power into three buckets: enumerated powers for…, reserved powers for…, and…",
+    "When state and federal laws clash, the Supremacy Clause…",
+    "The big trade-off is between uniform national standards and…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "y6tljCXVSdc",
+  "title": "Federalism in the United States | US government and civics | Khan Academy",
+  "channel": "Khan Academy",
+  "duration_sec": 364,
+  "why": "Maps exclusive and concurrent powers in a Venn diagram, explains the 'layer cake' to 'marble cake' shift, and shows how federal grants reach into state-run schools."
+ },
+ "sources": [
+  {
+   "title": "The Constitution of the United States: A Transcription",
+   "publisher": "National Archives",
+   "url": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "supports": "Article I, Section 8 (enumerated powers including taxes, interstate commerce, coining money, post offices, declaring war, and the Necessary and Proper Clause); Article I, Section 10 (prohibiting states from coining money or entering into treaties); Article VI Supremacy Clause ('the supreme Law of the Land')."
+  },
+  {
+   "title": "Federalism in the United States",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Federalism_in_the_United_States",
+   "supports": "Constitutional division of power between state and federal governments; Articles of Confederation weaknesses (could declare war and sign treaties, could not raise taxes, unanimous vote for major decisions), Shays' Rebellion (1786–1787), and state trade barriers; Tenth Amendment ratified December 15, 1791; McCulloch v. Maryland (1819) unanimous Marshall Court ruling that states cannot tax a legitimate federal institution; post-Civil War shift and dual ('layer cake') vs. cooperative ('marble cake') federalism and federal grants."
+  },
+  {
+   "title": "Laboratories of democracy",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Laboratories_of_democracy",
+   "supports": "Justice Louis Brandeis's 1932 dissent in New State Ice Co. v. Liebmann ('a single courageous State may, if its citizens choose, serve as a laboratory; and try novel social and economic experiments without risk to the rest of the country'); Tenth Amendment reserving undelegated, unprohibited powers to the states or the people and day-to-day state governance; 2006 Massachusetts health-care law inspiring the 2010 Affordable Care Act; Colorado marijuana legalization despite federal illegality."
+  }
+ ]
+}
