@@ -1,0 +1,238 @@
+{
+ "id": "money-tax-brackets-kid",
+ "topic": "money",
+ "subject": "tax-brackets",
+ "level": "kid",
+ "title": "Tax Buckets: Why a Raise Always Helps",
+ "emoji": "🪣",
+ "summary": "Income tax fills up one bucket at a time. See why earning more money never leaves you with less to keep.",
+ "minutes": 6,
+ "date_added": "2026-12-21",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "How do tax brackets work?",
+   "answer": "Your pay fills up layers one by one. A higher tax rate only hits the money in the new layer.",
+   "options": [
+    {
+     "text": "Your pay fills layers one by one, and a higher rate only hits the new layer",
+     "correct": true
+    },
+    {
+     "text": "One higher rate hits all the money you earned that year",
+     "correct": false
+    },
+    {
+     "text": "Everyone pays the exact same dollar amount in tax",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "prompt": "Can a raise make you take home less pay because of a higher tax bracket?",
+   "answer": "No. Only the extra dollars in the higher layer get taxed at the higher rate, so you still keep more.",
+   "options": [
+    {
+     "text": "No, because only the extra dollars in the new layer get the higher rate",
+     "correct": true
+    },
+    {
+     "text": "Yes, because the higher rate takes away more than the raise gave you",
+     "correct": false
+    },
+    {
+     "text": "Only if you earn money from two different jobs",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "prompt": "What does the standard deduction do?",
+   "answer": "It lets you take a set dollar amount off your pay before income tax is figured out.",
+   "options": [
+    {
+     "text": "It takes a set amount off your pay before income tax is figured out",
+     "correct": true
+    },
+    {
+     "text": "It adds a bonus to your tax bill each spring",
+     "correct": false
+    },
+    {
+     "text": "It puts all of your pay into the highest tax bucket",
+     "correct": false
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🪣",
+   "title": "Would you turn down a raise?",
+   "text": "Some grown-ups worry that a raise will bump them into a higher tax bracket and leave them with less cash. Could earning more money really leave you with less? Let's test it with buckets."
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "Say a town taxes your first $100 at 10%, and money over $100 at 20%. At $100, you pay $10 tax. Now you earn $110. How much total tax do you pay?",
+   "options": [
+    {
+     "text": "$12",
+     "correct": true
+    },
+    {
+     "text": "$22"
+    },
+    {
+     "text": "$20"
+    }
+   ],
+   "reveal": "$12! You pay 10% on the first $100 ($10) and 20% only on the extra $10 ($2). You keep $98, not $88.",
+   "reveal_after": 2
+  },
+  {
+   "type": "idea",
+   "emoji": "🪜",
+   "title": "Pay fills up layers",
+   "text": "In the U.S., federal income tax works in layers called tax brackets. Each layer has its own percent. In 2026, there are seven rates, from 10% at the bottom up to 37% at the top. You fill the first layer before any money spills into the next one.",
+   "example": "Picture a row of buckets. The first bucket holds your first dollars at 10%. Only the dollars left over spill into the 12% bucket.",
+   "why": {
+    "q": "Why does the IRS call tax brackets 'layers'?",
+    "a": "Because your pay is split into stacked slices, and each slice gets its own rate."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "💧",
+   "title": "Only the spill-over pays more",
+   "text": "When your pay crosses into a new bucket, the old bucket does not change. You only pay the higher rate on the new dollars that spilled over. That is why a raise always leaves you with more cash to keep.",
+   "example": "In our $110 town example, the first $100 still pays $10. Only the extra $10 pays 20%, which is $2. Total tax is $12, so you keep $98 instead of $90.",
+   "examples_by_interest": {
+    "business": "Say your lawn-care job earns $100 and you pay $10 tax, keeping $90. One more yard earns $10 in the 20% bucket. You pay $2 tax on that yard and keep $8 more, for $98 total."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "✂️",
+   "title": "A tax-free starter slice",
+   "text": "Before your pay even enters the first bucket, most people take off a set amount called the standard deduction. You do not pay federal income tax on that starter slice. In 2026, a single worker takes $16,100 off their pay first.",
+   "example": "Say a high schooler earns $4,000 at a summer job. Because $4,000 is less than $16,100, their federal income tax is $0."
+  },
+  {
+   "type": "idea",
+   "emoji": "🥣",
+   "title": "Your real rate is a blend",
+   "text": "Even if your top dollars reach the 22% bucket, you do not pay 22% on everything. Your starter slice paid 0%, your first bucket paid 10%, and your next bucket paid 12%. When you blend them all together, your real tax share is much lower.",
+   "example": "Say a single worker in 2026 earns $70,000 and takes the $16,100 standard deduction. Only $3,500 hits the 22% bucket. Their total tax is $6,570, which is under 10% of $70,000.",
+   "why": {
+    "q": "Why is a worker's total tax share lower than their top bracket?",
+    "a": "Because all the earlier slices of their pay were taxed at lower rates, or at 0%."
+   }
+  },
+  {
+   "type": "think",
+   "question": "Why do you think so many people believe a raise can leave them with less money? How would you show a friend how buckets work?",
+   "nudges": [
+    "Think about what people picture when they hear 'you moved into the 22% bracket.'",
+    "Try drawing two cups or jars to show what spills over."
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "You cross into a higher tax bracket after a raise. Which dollars get taxed at the higher rate?",
+     "options": [
+      {
+       "text": "Only the dollars inside the new, higher bracket",
+       "correct": true,
+       "why": "Right! Earlier buckets keep their lower rates."
+      },
+      {
+       "text": "Every dollar you earned all year",
+       "correct": false,
+       "why": "That is the common mix-up. Higher rates only hit the top slice."
+      },
+      {
+       "text": "Only the first $100 you earned",
+       "correct": false,
+       "why": "Your first dollars stay in the lowest bucket."
+      }
+     ]
+    },
+    {
+     "q": "In a town with 10% tax up to $100 and 20% over $100, you earn $120. How much tax do you pay?",
+     "options": [
+      {
+       "text": "$14",
+       "correct": true,
+       "why": "Spot on: 10% of $100 is $10, plus 20% of the extra $20 is $4. $10 + $4 = $14."
+      },
+      {
+       "text": "$24",
+       "correct": false,
+       "why": "That would tax the whole $120 at 20%. The first $100 still pays 10%."
+      },
+      {
+       "text": "$12",
+       "correct": false,
+       "why": "That would tax all $120 at 10%. The extra $20 over $100 pays 20% ($4)."
+      }
+     ]
+    },
+    {
+     "q": "In 2026, a single worker takes the $16,100 standard deduction. What does that do?",
+     "options": [
+      {
+       "text": "It lowers the pay that gets taxed by $16,100",
+       "correct": true,
+       "why": "Yes! That starter slice is taken off before the tax buckets begin."
+      },
+      {
+       "text": "It cuts their tax bill by $16,100 in cash",
+       "correct": false,
+       "why": "It lowers the pay that gets taxed, not the tax bill dollar for dollar."
+      },
+      {
+       "text": "It moves them into the 37% bracket",
+       "correct": false,
+       "why": "A deduction lowers taxable pay; it never pushes you up."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "Tax brackets work like stacked buckets because…",
+    "A raise never leaves you with less take-home pay because…",
+    "Before the buckets even start, the standard deduction…"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Federal income tax rates and brackets",
+   "publisher": "Internal Revenue Service (IRS)",
+   "url": "https://www.irs.gov/filing/federal-income-tax-rates-and-brackets",
+   "supports": "Tax brackets work in layers; crossing into a higher bracket taxes only the part in the new bracket; seven federal rates from 10% to 37%."
+  },
+  {
+   "title": "IRS releases tax inflation adjustments for tax year 2026 (IR-2025-103)",
+   "publisher": "Internal Revenue Service (IRS)",
+   "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+   "supports": "2026 single standard deduction of $16,100 and 2026 single tax bracket cutoffs ($12,400 at 10%, $50,400 at 12%, above $50,400 at 22%)."
+  },
+  {
+   "title": "Topic no. 551, Standard deduction",
+   "publisher": "Internal Revenue Service (IRS)",
+   "url": "https://www.irs.gov/taxtopics/tc551",
+   "supports": "The standard deduction is a set dollar amount that reduces the income on which you are taxed."
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "id": "money-tax-brackets-teen",
+ "topic": "money",
+ "subject": "tax-brackets",
+ "level": "teen",
+ "title": "The Raise Myth: How Tax Brackets Work",
+ "emoji": "📊",
+ "summary": "Why crossing into a higher tax bracket never shrinks your paycheck, and how marginal and effective rates differ.",
+ "minutes": 7,
+ "date_added": "2026-12-21",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "What is the difference between your marginal tax rate and your effective tax rate?",
+   "answer": "Your marginal rate is the rate on your last slice of taxable income. Your effective rate is your total tax divided by your total income, which is always lower."
+  },
+  {
+   "id": "k2",
+   "prompt": "Why does crossing into a higher federal tax bracket never shrink your take-home pay?",
+   "answer": "The higher rate applies only to the dollars above the bracket cutoff, not to the income you already earned in lower brackets."
+  },
+  {
+   "id": "k3",
+   "prompt": "How does the standard deduction change your taxable income?",
+   "answer": "It subtracts a flat amount ($16,100 for a single filer in 2026) from your income before any tax brackets apply."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "💸",
+   "title": "The raise people fear",
+   "text": "You will hear adults say, \"Don't work overtime — it'll bump you into the next tax bracket and you'll take home less.\" It sounds like street-smart math. It is actually completely wrong."
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "In 2026, a single filer's 12% bracket ends at $50,400 of taxable income, and 22% starts above it. Say your taxable income rises by $1,000, from $50,400 to $51,400. How much of that extra $1,000 do you keep after federal income tax?",
+   "options": [
+    {
+     "text": "$780",
+     "correct": true
+    },
+    {
+     "text": "$0 — you actually lose money"
+    },
+    {
+     "text": "$880"
+    }
+   ],
+   "reveal": "$780. Only the $1,000 above $50,400 is taxed at 22% ($220). Your first $50,400 keeps its 10% and 12% rates.",
+   "reveal_after": 2
+  },
+  {
+   "type": "idea",
+   "emoji": "🪜",
+   "title": "Brackets are layers, not cliffs",
+   "text": "The U.S. uses a progressive federal income tax with seven rates: 10%, 12%, 22%, 24%, 32%, 35%, and 37%. As the IRS explains, you pay tax in layers. When your income crosses into a higher bracket, only the dollars inside that new layer face the higher rate.",
+   "example": "In 2026, a single filer pays 10% on taxable income up to $12,400, 12% on income from $12,400 to $50,400, and 22% only on income above $50,400.",
+   "why": {
+    "q": "Why does the myth about losing money on a raise stick around?",
+    "a": "People hear 'I'm in the 22% bracket' and assume 22% applies to their whole paycheck instead of just the top slice."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🧮",
+   "title": "Doing the raise math",
+   "text": "Check the 2026 single-filer numbers. At $50,400 of taxable income, you pay 10% on $12,400 ($1,240) plus 12% on $38,000 ($4,560), for $5,800 total. Raise taxable income by $1,000 to $51,400, and only that new $1,000 hits 22% ($220). Total tax is $6,020 — so you still keep $780 more.",
+   "example": "No matter which bracket you cross, every top rate is under 100%, so earning another dollar always leaves you with more after federal income tax.",
+   "examples_by_interest": {
+    "business": "Say your side business grows and pushes your taxable profit from $50,400 to $51,400. You owe $220 in federal income tax on that extra $1,000 and keep $780 more."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "✂️",
+   "title": "The standard deduction comes first",
+   "text": "Tax brackets apply to taxable income, not your raw paycheck. Most people first subtract the standard deduction — a flat amount set by filing status and adjusted for inflation each year. For 2026, it is $16,100 for a single filer and $32,200 for a married couple filing jointly.",
+   "example": "Say a teen earns $6,000 working a summer job and coaching youth sports. Because $6,000 is below the $16,100 standard deduction, their federal income tax is $0."
+  },
+  {
+   "type": "idea",
+   "emoji": "📉",
+   "title": "Marginal rate vs. effective rate",
+   "text": "Your marginal rate is the bracket of your next dollar earned. Your effective (average) rate is your total tax divided by your total income. Because earlier slices are taxed at 0%, 10%, and 12%, your effective rate is always lower than your marginal bracket.",
+   "example": "Say a single filer in 2026 earns $70,000 gross. Subtract $16,100 to get $53,900 taxable. Tax is $1,240 + $4,560 + $770 = $6,570. Their marginal bracket is 22%, yet their effective rate is 12.2% of taxable income — and just 9.4% of $70,000.",
+   "why": {
+    "q": "When is your marginal rate the more useful number to know?",
+    "a": "When you are deciding about extra income — like overtime or a bonus — because those new dollars get taxed at your marginal rate."
+   }
+  },
+  {
+   "type": "think",
+   "question": "Some people favor a flat tax where everyone pays the same percent; others favor progressive brackets where higher layers pay higher rates. What is the strongest argument for each side?",
+   "nudges": [
+    "Compare simplicity and work incentives with ability to pay.",
+    "Try arguing the side you did not pick first."
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "In 2026, a single filer earns $70,000 gross and takes the $16,100 standard deduction ($53,900 taxable). Which statement is true?",
+     "options": [
+      {
+       "text": "Their marginal bracket is 22%, and their effective rate on $70,000 is about 9.4%",
+       "correct": true,
+       "why": "Correct: $6,570 ÷ $70,000 ≈ 9.4%, even though the top $3,500 is in the 22% bracket."
+      },
+      {
+       "text": "They pay 22% on the entire $70,000 ($15,400)",
+       "correct": false,
+       "why": "That skips the standard deduction and taxes all earlier layers at 22%."
+      },
+      {
+       "text": "They pay 22% on the entire $53,900 ($11,858)",
+       "correct": false,
+       "why": "Only the $3,500 above $50,400 is taxed at 22%."
+      },
+      {
+       "text": "Their effective rate is higher than their marginal rate",
+       "correct": false,
+       "why": "In a progressive bracket system, the effective rate is always below the top marginal rate."
+      }
+     ]
+    },
+    {
+     "q": "Suppose a system taxes $1–$10,000 at 10%, $10,001–$20,000 at 20%, and income over $20,000 at 30%. What is the tax on $25,000?",
+     "options": [
+      {
+       "text": "$4,500 (an 18% average rate)",
+       "correct": true,
+       "why": "Exact: $1,000 (10% of $10k) + $2,000 (20% of $10k) + $1,500 (30% of $5k) = $4,500."
+      },
+      {
+       "text": "$7,500 (30% of $25,000)",
+       "correct": false,
+       "why": "Only the last $5,000 is taxed at 30%, not the whole $25,000."
+      },
+      {
+       "text": "$5,000 (20% of $25,000)",
+       "correct": false,
+       "why": "You have to calculate each layer separately: 10%, 20%, then 30%."
+      },
+      {
+       "text": "$2,500 (10% of $25,000)",
+       "correct": false,
+       "why": "Only the first $10,000 stays in the 10% bracket."
+      }
+     ]
+    },
+    {
+     "q": "Why does the IRS raise the standard deduction and bracket cutoffs slightly each year?",
+     "options": [
+      {
+       "text": "To adjust for inflation so rising prices do not push steady real pay into higher tax brackets",
+       "correct": true,
+       "why": "Yes! The IRS adjusts over 60 tax provisions annually for inflation."
+      },
+      {
+       "text": "Because tax rates double every year",
+       "correct": false,
+       "why": "The seven rate percentages stayed 10% through 37%; the dollar cutoffs move for inflation."
+      },
+      {
+       "text": "To make sure everyone lands in the 37% bracket",
+       "correct": false,
+       "why": "Raising cutoffs actually keeps more income in lower brackets."
+      },
+      {
+       "text": "Because deductions only apply to people over 65",
+       "correct": false,
+       "why": "Most filers can take the basic standard deduction regardless of age."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "People think a raise can shrink your paycheck, but in reality…",
+    "The difference between your marginal rate and your effective rate is…",
+    "Before the brackets even start, the standard deduction…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "kYeZko1WKHQ",
+  "title": "How Do Tax Brackets Work? | TaxEDU Explainers",
+  "channel": "Tax Foundation",
+  "duration_sec": 92,
+  "why": "A crisp 90-second animation showing how $50,000 of taxable income splits across the 10%, 12%, and 22% layers."
+ },
+ "sources": [
+  {
+   "title": "Federal income tax rates and brackets",
+   "publisher": "Internal Revenue Service (IRS)",
+   "url": "https://www.irs.gov/filing/federal-income-tax-rates-and-brackets",
+   "supports": "Progressive layered brackets; higher rates apply only to income in the new bracket; seven rates from 10% to 37%."
+  },
+  {
+   "title": "IRS releases tax inflation adjustments for tax year 2026 (IR-2025-103)",
+   "publisher": "Internal Revenue Service (IRS)",
+   "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+   "supports": "2026 standard deductions ($16,100 single, $32,200 married filing jointly), 2026 bracket cutoffs, and annual inflation adjustments for over 60 provisions."
+  },
+  {
+   "title": "Tax bracket",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tax_bracket",
+   "supports": "Progressive tax bracket cutoffs and the worked 10%/20%/30% example ($25,000 income yields $4,500 tax, an 18% average rate)."
+  }
+ ]
+}

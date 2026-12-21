@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "topics": [
   {
    "id": "history",
@@ -942,6 +942,17 @@
     "kid": "civics-federalism-kid"
    },
    "dinner_question": "If you could pick one rule that should be the exact same in all 50 states, and one rule that each state should decide for itself, which two would you pick and why?"
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "money",
+   "title": "Tax brackets: why a raise always helps",
+   "packs": {
+    "adult": "money-tax-brackets-adult",
+    "teen": "money-tax-brackets-teen",
+    "kid": "money-tax-brackets-kid"
+   },
+   "dinner_question": "Why do so many people think a raise into a higher tax bracket can leave you with less money — and how would you explain the bucket rule in one sentence?"
   }
  ],
  "series": [
@@ -3469,6 +3480,45 @@
     "part": 3,
     "of": 3
    }
+  },
+  {
+   "id": "money-tax-brackets-kid",
+   "topic": "money",
+   "level": "kid",
+   "title": "Tax Buckets: Why a Raise Always Helps",
+   "emoji": "🪣",
+   "subject": "tax-brackets",
+   "summary": "Income tax fills up one bucket at a time. See why earning more money never leaves you with less to keep.",
+   "minutes": 6,
+   "date_added": "2026-12-21",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "money-tax-brackets-teen",
+   "topic": "money",
+   "level": "teen",
+   "title": "The Raise Myth: How Tax Brackets Work",
+   "emoji": "📊",
+   "subject": "tax-brackets",
+   "summary": "Why crossing into a higher tax bracket never shrinks your paycheck, and how marginal and effective rates differ.",
+   "minutes": 7,
+   "date_added": "2026-12-21",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "money-tax-brackets-adult",
+   "topic": "money",
+   "level": "adult",
+   "title": "Marginal vs. Effective: How Tax Brackets Work",
+   "emoji": "📐",
+   "subject": "tax-brackets",
+   "summary": "Graduated U.S. brackets, why marginal and effective rates drive different decisions, bracket creep, and tax-design trade-offs.",
+   "minutes": 8,
+   "date_added": "2026-12-21",
+   "cards": 10,
+   "keys_count": 3
   },
   {
    "id": "space-apollo-11-kid",

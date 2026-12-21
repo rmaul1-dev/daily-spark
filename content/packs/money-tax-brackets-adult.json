@@ -1,0 +1,219 @@
+{
+ "id": "money-tax-brackets-adult",
+ "topic": "money",
+ "subject": "tax-brackets",
+ "level": "adult",
+ "title": "Marginal vs. Effective: How Tax Brackets Work",
+ "emoji": "📐",
+ "summary": "Graduated U.S. brackets, why marginal and effective rates drive different decisions, bracket creep, and tax-design trade-offs.",
+ "minutes": 8,
+ "date_added": "2026-12-21",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "Why is a taxpayer's effective federal income tax rate always below their top marginal bracket?",
+   "answer": "Each bracket rate applies only to income inside that slice, after the standard or itemized deduction, so earlier slices are taxed at 0% and lower rates."
+  },
+  {
+   "id": "k2",
+   "prompt": "Which rate governs an incremental financial decision like a bonus or pre-tax deduction, and why?",
+   "answer": "The marginal rate, because an extra dollar of income is taxed — and an extra dollar of deduction saves tax — at the rate on the top slice of taxable income."
+  },
+  {
+   "id": "k3",
+   "prompt": "What is bracket creep, and how does the IRS counteract it?",
+   "answer": "Inflation lifts nominal wages faster than fixed thresholds, raising real effective tax rates. The IRS indexes brackets and over 60 provisions for inflation each year."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "📐",
+   "title": "The 22% bracket that costs 9.4%",
+   "text": "A single filer earning $70,000 in 2026 lands in the 22% federal income tax bracket. Yet their federal income tax bill is $6,570 — just 9.4% of gross pay. Confusing marginal and effective rates distorts everything from overtime choices to retirement planning."
+  },
+  {
+   "type": "predict",
+   "mode": "estimate",
+   "question": "In 2026, a single filer earns $70,000 gross and takes the $16,100 standard deduction ($53,900 taxable). Brackets are 10% to $12,400, 12% to $50,400, and 22% above $50,400. About what percent of $70,000 gross pay goes to federal income tax?",
+   "estimate": {
+    "min": 0,
+    "max": 30,
+    "step": 0.5,
+    "unit": "%",
+    "answer": 9.4
+   },
+   "reveal": "9.4% ($6,570 ÷ $70,000). Only $3,500 is taxed at 22% ($770); the rest sits at 0%, 10%, and 12%.",
+   "reveal_after": 2
+  },
+  {
+   "type": "idea",
+   "emoji": "🪜",
+   "title": "Graduated layers, not cliffs",
+   "text": "U.S. federal income tax uses seven graduated statutory rates: 10%, 12%, 22%, 24%, 32%, 35%, and 37%. For 2026 single filers, those cutoffs start at $0, $12,400, $50,400, $105,700, $201,775, $256,225, and $640,600 (married filing jointly doubles them through 35%, with 37% above $768,700). Crossing a threshold taxes only the dollars above it.",
+   "example": "At $50,400 taxable (single, 2026), tax is $5,800. Adding $1,000 into the 22% bracket adds $220 of tax — you keep $780 more. Pure bracket math never produces a net pay cut."
+  },
+  {
+   "type": "idea",
+   "emoji": "📊",
+   "title": "Deduction first, then effective vs. marginal",
+   "text": "Brackets apply to taxable income after deductions. In 2026, the basic standard deduction is $16,100 (single) or $32,200 (married filing jointly). On $70,000 gross (single), taxable income is $53,900: $1,240 at 10%, $4,560 at 12%, and $770 at 22% = $6,570 total. That is 12.2% of taxable income and 9.4% of gross.",
+   "example": "As income climbs, the average (effective) tax rate rises smoothly toward the top statutory rate of 37% without ever reaching it.",
+   "why": {
+    "q": "Why do two people both 'in the 22% bracket' often pay very different effective rates?",
+    "a": "Someone barely over $50,400 taxable has almost all their income in the 0%, 10%, and 12% layers; someone near $105,700 has over half in the 22% layer."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🎯",
+   "title": "Which rate drives decisions",
+   "text": "Effective rate tells you your overall tax burden; marginal rate tells you the tax impact of the next dollar. Evaluating a bonus, consulting income, or a pre-tax deduction depends on the marginal rate, because those dollars sit on top of existing taxable income.",
+   "example": "In the 24% bracket, an extra $1,000 of ordinary income adds $240 in federal income tax, while an extra $1,000 of deductible contribution trims $240 off the bill — unless it crosses a bracket boundary.",
+   "why": {
+    "q": "Why is using your effective rate to estimate tax on a year-end bonus a mistake?",
+    "a": "Your lower brackets are already full, so the bonus lands in your top marginal bracket (or spills into the next one), not at your average rate."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "📈",
+   "title": "Bracket creep and inflation indexing",
+   "text": "If inflation lifts nominal wages while tax thresholds stay frozen, taxpayers pay a higher real share of income even with zero real raise — a phenomenon called bracket creep. Even without crossing into a higher marginal bracket, a larger fraction of income sits above lower cutoffs, raising the average rate.",
+   "example": "To prevent automatic inflation-driven tax hikes, the IRS adjusts over 60 provisions annually. Between 2025 and 2026, the single standard deduction rose from $15,750 to $16,100, and the 10% cap rose from $11,925 to $12,400."
+  },
+  {
+   "type": "idea",
+   "emoji": "⚖️",
+   "title": "Design trade-offs of graduated rates",
+   "text": "Tax systems come in three structural shapes: regressive (effective rate falls as income rises, like sales tax on essentials), proportional or flat (one rate for all income), and progressive (marginal rates rise with income). Each trades off different goals.",
+   "example": "Proponents of flatter rates emphasize simplicity and lower marginal disincentives on extra earnings; proponents of progressive brackets emphasize ability to pay and offsetting regressive consumption taxes."
+  },
+  {
+   "type": "think",
+   "question": "Where would you set the balance between a simpler code with fewer brackets and a more finely graduated schedule? Try building the strongest case for the opposite view.",
+   "nudges": [
+    "Consider how marginal rates affect work and investment choices versus how effective rates distribute the tax burden.",
+    "Notice how deductions and credits already complicate even a simple rate table."
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "A single filer in 2026 has $103,900 of taxable income ($120,000 gross minus $16,100 standard deduction; 22% bracket ends at $105,700, 24% starts above it). They earn a $10,000 bonus. How much federal income tax does the bonus add?",
+     "options": [
+      {
+       "text": "$2,364 ($1,800 at 22% + $8,200 at 24%)",
+       "correct": true,
+       "why": "Exact: $1,800 fills the rest of the 22% bracket ($396), and the remaining $8,200 is taxed at 24% ($1,968). $396 + $1,968 = $2,364."
+      },
+      {
+       "text": "$2,400 (24% on the entire $10,000)",
+       "correct": false,
+       "why": "The first $1,800 of the bonus still fits inside the 22% bracket before crossing $105,700."
+      },
+      {
+       "text": "$1,464 (their ~14.6% effective rate on $10,000)",
+       "correct": false,
+       "why": "Incremental income sits on top of existing taxable income, so it is taxed at marginal rates, not the effective rate."
+      },
+      {
+       "text": "$2,200 (22% on the entire $10,000)",
+       "correct": false,
+       "why": "Only $1,800 remains in the 22% bracket; the rest spills into 24%."
+      }
+     ]
+    },
+    {
+     "q": "Can bracket creep raise a worker's effective tax rate even if they never cross into a higher marginal bracket?",
+     "options": [
+      {
+       "text": "Yes — with fixed thresholds, inflation pushes a larger share of income into their current bracket",
+       "correct": true,
+       "why": "Right! For example, with $5,000 exempt and 20% above, a 5% inflation raise from $20,000 to $21,000 lifts the average rate from 15.0% to 15.2%."
+      },
+      {
+       "text": "No — bracket creep only occurs when crossing into a higher statutory bracket",
+       "correct": false,
+       "why": "Even inside one bracket, fixed exemptions/cutoffs mean a higher proportion of real income gets taxed."
+      },
+      {
+       "text": "No — inflation always lowers effective tax rates",
+       "correct": false,
+       "why": "Without indexing, inflation raises real effective tax rates."
+      },
+      {
+       "text": "Only for taxpayers in the 37% bracket",
+       "correct": false,
+       "why": "Unindexed thresholds affect taxpayers across brackets, including middle and lower tiers."
+      }
+     ]
+    },
+    {
+     "q": "Which statement correctly distinguishes marginal and effective federal income tax rates in a progressive system?",
+     "options": [
+      {
+       "text": "Effective rate equals total tax divided by total income and stays below the top marginal rate",
+       "correct": true,
+       "why": "Correct: earlier income layers are taxed at 0% (deduction) and lower rates, pulling the average below the top bracket."
+      },
+      {
+       "text": "Effective rate is the rate on the next dollar earned",
+       "correct": false,
+       "why": "That is the marginal rate."
+      },
+      {
+       "text": "Marginal rate is always lower than effective rate once income exceeds $100,000",
+       "correct": false,
+       "why": "In a progressive system, the top marginal rate is always above the average/effective rate."
+      },
+      {
+       "text": "Marginal and effective rates are identical whenever you take the standard deduction",
+       "correct": false,
+       "why": "The standard deduction creates a 0% layer, which actually widens the gap between marginal and effective rates."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "The reason a 22% bracket can mean a 9% effective tax rate is…",
+    "You use your marginal rate for decisions about extra income because…",
+    "Without yearly inflation indexing, bracket creep quietly…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "6cRg9bnSnvg",
+  "title": "How Do Tax Brackets Actually Work?",
+  "channel": "Two Cents",
+  "duration_sec": 415,
+  "start": 0,
+  "end": 390,
+  "why": "PBS's Two Cents traces U.S. tax history, shows marginal vs. effective math (2019 cutoffs), and weighs flat vs. progressive rates (clipped before end plug)."
+ },
+ "sources": [
+  {
+   "title": "Federal income tax rates and brackets",
+   "publisher": "Internal Revenue Service (IRS)",
+   "url": "https://www.irs.gov/filing/federal-income-tax-rates-and-brackets",
+   "supports": "Layered progressive tax brackets, seven federal rates (10%–37%), and 2025 single 10% threshold ($11,925)."
+  },
+  {
+   "title": "IRS releases tax inflation adjustments for tax year 2026 (IR-2025-103)",
+   "publisher": "Internal Revenue Service (IRS)",
+   "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+   "supports": "2026 single and married-filing-jointly brackets, 2025/2026 standard deductions ($15,750 to $16,100 single; $32,200 MFJ), and annual inflation indexing across 60+ provisions."
+  },
+  {
+   "title": "Bracket creep",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bracket_creep",
+   "supports": "Definition of bracket creep and the $20,000 to $21,000 (15.0% to 15.2%) example showing average rate rises with inflation even inside a single bracket."
+  }
+ ]
+}
