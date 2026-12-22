@@ -1,0 +1,221 @@
+{
+ "id": "science-earthquakes-adult",
+ "topic": "science",
+ "subject": "earthquakes",
+ "level": "adult",
+ "title": "Earthquakes: Moment Magnitude, Wave Arbitrage, and Risk",
+ "emoji": "🌐",
+ "summary": "Why seismologists retired the Richter scale, how magnitude compresses three orders of energy into two digits, and why mitigation beats prediction.",
+ "minutes": 8,
+ "date_added": "2026-12-22",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "What physical quantities determine an earthquake's seismic moment (M0)?",
+   "answer": "Rigidity of the fault rock × area of the fault that slipped × slip distance. Stronger rock, larger rupture area, or bigger slip all raise moment magnitude."
+  },
+  {
+   "id": "k2",
+   "prompt": "How do magnitude and shaking intensity differ?",
+   "answer": "An earthquake has one magnitude (overall source size), while shaking intensity varies by location based on distance, surface material, and other factors."
+  },
+  {
+   "id": "k3",
+   "prompt": "Why does the USGS invest in early warning and building safety rather than short-term prediction?",
+   "answer": "No reliable precursor exists to predict date, place, and size. Early warning exploits the P-wave/S-wave speed gap, while hazard maps and safer structures cut real losses."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🌐",
+   "title": "Why we still can't call the date",
+   "text": "Modern science forecasts hurricanes days in advance, yet neither the USGS nor any other scientist has ever predicted a major earthquake. Understanding how quakes are measured, detected, and mitigated reveals why engineering beats prophecy."
+  },
+  {
+   "type": "predict",
+   "question": "A magnitude 5.0 and a magnitude 7.0 differ by 2.0 units. Roughly how many times more energy does the 7.0 release?",
+   "mode": "choice",
+   "options": [
+    {
+     "text": "About 20×"
+    },
+    {
+     "text": "About 100×"
+    },
+    {
+     "text": "About 1,000×",
+     "correct": true
+    },
+    {
+     "text": "About 10,000×"
+    }
+   ],
+   "reveal": "Roughly 1,000× (32 × 32 ≈ 1,024). Amplitude grows 10× per step (100× over two steps), while radiated energy grows ~32× per step.",
+   "reveal_after": 2
+  },
+  {
+   "type": "idea",
+   "emoji": "📐",
+   "title": "From Richter (1935) to Moment Magnitude (Mw)",
+   "text": "Charles F. Richter introduced earthquake magnitude at Caltech in 1935 using peak wave amplitude on California seismographs within 600 km. But amplitude-only scales can underestimate very large ruptures. Today seismologists use Moment Magnitude (Mw), derived from physical fault moment: M0 = rigidity × fault area × slip.",
+   "example": "Stronger rock, a larger slipped fault area, or greater slip distance each increase M0—giving a physical measure of earthquake size that stays accurate even for giant quakes.",
+   "why": {
+    "q": "Why did Richter's original formula skip focal depth corrections?",
+    "a": "Most California earthquakes occur within the top 16 km of the crust, so Richter treated depth variation as minor for local California quakes."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "📊",
+   "title": "32× energy per step—and magnitude vs. intensity",
+   "text": "Because magnitude is logarithmic, each whole-number step means 10× larger recorded wave amplitude and about 32× more energy released. Crucially, every earthquake has a single magnitude, whereas shaking intensity varies dramatically from place to place depending on distance and local surface material.",
+   "example": "A magnitude 7.0 releases ~32 × 32 ≈ 1,024× the energy of a 5.0. Yet local damage depends on shaking intensity where people actually live, not just the headline number.",
+   "examples_by_interest": {
+    "business": "Say an insurer underwrites catastrophe risk: a single magnitude number is like headline revenue without margin. Two M6.5 quakes can cause wildly different losses depending on distance to dense cities and local ground material."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "⚡",
+   "title": "Early warning: arbitrage on wave speed",
+   "text": "Earthquake early warning is not prediction—it is speed arbitrage after rupture begins. Compressional P-waves travel roughly 3.7 miles per second with milder shaking, while slower, more damaging S-waves and surface waves trail near 2.5 miles per second.",
+   "example": "USGS's ShakeAlert network (with nearly 1,700 sensors anticipated across the West Coast) detects P-waves and sends data alerts far faster than rock waves move—prompting Drop, Cover, and Hold On, slowing trains, and closing valves before peak shaking hits.",
+   "why": {
+    "q": "What is the unavoidable trade-off built into early warning?",
+    "a": "Places farthest from the epicenter get more lead time as slower S-waves lag further behind, while locations closest to the origin get the shortest warning."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🏗️",
+   "title": "Probabilistic hazard over false certainty",
+   "text": "A valid prediction must specify three elements: date and time, location, and magnitude. Apparent precursors—earthquake swarms, radon changes, or animal behavior—frequently occur without a major quake, and most large quakes have no precursors at all. So USGS focuses on probability hazard maps and safer structures.",
+   "example": "Decades ago, a forecast in China based on small quakes and animal behavior spared many lives when people slept outdoors—yet the next large earthquake there arrived with no precursors and killed thousands."
+  },
+  {
+   "type": "think",
+   "question": "When rare, high-impact risks cannot be timed in advance—whether faults, markets, or infrastructure—what makes people underinvest in boring resilience until after a disaster?",
+   "nudges": [
+    "Compare the visible upfront cost of retrofitting buildings against an invisible probability over decades.",
+    "Where do tail-risk systems rely on robustness rather than forecasting?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "Why did seismologists largely replace the 1935 Richter scale with Moment Magnitude (Mw) for moderate-to-large quakes?",
+     "options": [
+      {
+       "text": "Amplitude-based scales can underestimate very large quakes, whereas Mw captures physical fault rigidity, area, and slip",
+       "correct": true,
+       "why": "Exact. Seismic moment (rigidity × area × slip) reflects the true physical scale of large ruptures."
+      },
+      {
+       "text": "The Richter scale only worked for underwater earthquakes",
+       "correct": false,
+       "why": "Richter actually defined his scale for local California earthquakes within 600 km."
+      },
+      {
+       "text": "Moment Magnitude is linear instead of logarithmic",
+       "correct": false,
+       "why": "Mw is still logarithmic, designed to align with Richter where they overlap."
+      },
+      {
+       "text": "Moment Magnitude measures local building damage instead of source size",
+       "correct": false,
+       "why": "Local shaking varies by place and is measured by shaking intensity, not Mw."
+      }
+     ]
+    },
+    {
+     "q": "Two cities sit 15 miles and 80 miles from the same M6.8 earthquake. Which statement is accurate?",
+     "options": [
+      {
+       "text": "Both share one earthquake magnitude, experience different shaking intensities, and the 80-mile city gets more ShakeAlert lead time",
+       "correct": true,
+       "why": "Yes: one magnitude per event, location-dependent intensity, and wider P-to-S lead time at greater distance."
+      },
+      {
+       "text": "Each city assigns the earthquake a different Moment Magnitude",
+       "correct": false,
+       "why": "An earthquake has a single magnitude; intensity is what varies by location."
+      },
+      {
+       "text": "The 15-mile city gets the longest ShakeAlert lead time because sensors are closer",
+       "correct": false,
+       "why": "Because S-waves arrive almost immediately near the epicenter, nearby areas get the shortest warning."
+      },
+      {
+       "text": "S-waves reach the 80-mile city before P-waves because surface waves accelerate",
+       "correct": false,
+       "why": "P-waves (~3.7 mi/s) always outrun S-waves and surface waves (~2.5 mi/s)."
+      }
+     ]
+    },
+    {
+     "q": "Why does the USGS treat most viral 'earthquake predictions' as non-scientific failures?",
+     "options": [
+      {
+       "text": "They omit required elements (date/time, location, magnitude) or stay so vague that background seismicity guarantees a match",
+       "correct": true,
+       "why": "Right—claiming 'an M4 in the U.S. within 30 days' exploits normal background rates, not predictive skill."
+      },
+      {
+       "text": "Because USGS only accepts predictions based on cloud formations",
+       "correct": false,
+       "why": "USGS specifically notes earthquakes have nothing to do with clouds."
+      },
+      {
+       "text": "Because earthquakes are purely random and never allow probability mapping",
+       "correct": false,
+       "why": "USGS produces long-term probabilistic hazard maps even though short-term timing cannot be predicted."
+      },
+      {
+       "text": "Because every major earthquake is preceded by identical radon and animal signals",
+       "correct": false,
+       "why": "Most large earthquakes have no precursory events whatsoever."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "Seismologists measure earthquakes with Moment Magnitude because…",
+    "Magnitude is logarithmic—about 32× more energy per step—and differs from intensity because…",
+    "Since we can't predict the date, real protection comes from…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "WNvAic8KLb0",
+  "title": "Earthquakes Explained: Crash Course Geology #14",
+  "channel": "CrashCourse",
+  "duration_sec": 667,
+  "why": "A crisp 11-minute tour of fault stress, P- and S-waves, seismographs, why prediction stays elusive, and how seismic engineering cuts risk."
+ },
+ "sources": [
+  {
+   "title": "Earthquake Magnitude, Energy Release, and Shaking Intensity",
+   "publisher": "U.S. Geological Survey (USGS)",
+   "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity",
+   "supports": "Richter (1935, Caltech, 600 km, top 16 km), Moment Magnitude Mw and M0 = rigidity × area × slip, 10× amplitude and ~32× energy per whole step, and magnitude vs intensity."
+  },
+  {
+   "title": "Earthquake Early Warning - Overview",
+   "publisher": "U.S. Geological Survey (USGS)",
+   "url": "https://www.usgs.gov/programs/earthquake-hazards/science/earthquake-early-warning-overview",
+   "supports": "ShakeAlert network (~1,700 anticipated West Coast sensors), P-wave (~3.7 mi/s) vs S-wave/surface wave (~2.5 mi/s) speeds, automated actions, and longer warning farther from origin."
+  },
+  {
+   "title": "Can you predict earthquakes?",
+   "publisher": "U.S. Geological Survey (USGS)",
+   "url": "https://www.usgs.gov/faqs/can-you-predict-earthquakes",
+   "supports": "No major earthquake ever predicted, 3 required prediction elements, precursor limits including the China example, probability hazard maps, and focus on safer structures."
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "id": "science-earthquakes-kid",
+ "topic": "science",
+ "subject": "earthquakes",
+ "level": "kid",
+ "title": "Why the Ground Shakes",
+ "emoji": "🌍",
+ "summary": "Giant rock slabs get stuck, build up push, and suddenly slip. See how waves race through rock to tell us where it happened.",
+ "minutes": 6,
+ "date_added": "2026-12-22",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "Why do tectonic plates cause earthquakes when they move?",
+   "answer": "Their rough edges get stuck while the rest of the plate keeps moving. When they finally slip, stored energy shakes the ground.",
+   "options": [
+    {
+     "text": "Rough edges get stuck, build up push, and then suddenly slip",
+     "correct": true
+    },
+    {
+     "text": "The plates melt into water every winter and refreeze",
+     "correct": false
+    },
+    {
+     "text": "Strong ocean winds push the top of the ground sideways",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "prompt": "Why do scientists need three listening stations to find an earthquake?",
+   "answer": "Each station draws one circle for how far away the quake was. Three circles meet at one exact spot on the map.",
+   "options": [
+    {
+     "text": "Three distance circles meet at one exact spot on the map",
+     "correct": true
+    },
+    {
+     "text": "One station can only hear earthquakes that happen at night",
+     "correct": false
+    },
+    {
+     "text": "Each station only listens to one kind of rock",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "prompt": "How does an earthquake warning arrive before the big shaking?",
+   "answer": "Fast first waves reach sensors first, and internet alerts race ahead of the slower, stronger waves.",
+   "options": [
+    {
+     "text": "Fast waves hit sensors first, and alerts race ahead of slower waves",
+     "correct": true
+    },
+    {
+     "text": "Sensors can guess the exact day a quake will start next month",
+     "correct": false
+    },
+    {
+     "text": "Weather satellites spot special earthquake clouds in the sky",
+     "correct": false
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🌍",
+   "title": "The ground is a giant puzzle",
+   "text": "The dirt and rock under your feet feel solid and still. Yet Earth's top layer is broken into giant moving pieces, like puzzle pieces that slowly slide past each other. So why do we only feel them move once in a while?"
+  },
+  {
+   "type": "predict",
+   "question": "How many earthquake listening stations does it take to pinpoint the exact spot where a quake started?",
+   "mode": "choice",
+   "options": [
+    {
+     "text": "1 station"
+    },
+    {
+     "text": "2 stations"
+    },
+    {
+     "text": "3 stations",
+     "correct": true
+    }
+   ],
+   "reveal": "It takes 3 stations! Each station draws a distance circle, and 3 circles cross at just one point.",
+   "reveal_after": 3
+  },
+  {
+   "type": "idea",
+   "emoji": "🧩",
+   "title": "Stuck edges, sudden snap",
+   "text": "Earth's top puzzle pieces are called tectonic plates, and the cracks where they meet are called faults. Because rock edges are jagged and rough, they get stuck while the rest of the plate keeps moving. Energy builds up until the rock slips all at once.",
+   "example": "Try pushing a sticky drawer. Nothing moves at first as you push harder. Then it suddenly jerks open all at once. A fault slips in a similar way!",
+   "why": {
+    "q": "Why doesn't the ground just glide smoothly all the time?",
+    "a": "Rough, jagged rock edges create friction that locks the fault in place until the push grows strong enough to break it free."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "⚡",
+   "title": "Fast waves and slow waves",
+   "text": "When a fault slips, energy spreads out in seismic waves like ripples on a pond. P-waves travel fast—about 3.7 miles per second—and push and pull the rock. S-waves follow slower at about 2.5 miles per second, shaking the ground side to side.",
+   "example": "It works like lightning and thunder! You see fast lightning first, then hear slower thunder later. The longer the gap, the farther away the storm is.",
+   "examples_by_interest": {
+    "soccer": "Say two teammates race down a soccer field. The faster runner reaches the goal first, and the gap between them grows bigger the farther they run. P-waves and S-waves spread apart the same way."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "📍",
+   "title": "Three circles find the spot",
+   "text": "Machines called seismographs record the ground's wiggles. By timing the gap between the fast P-wave and the slower S-wave, scientists know how far away the quake started. They draw a circle at that distance around three different stations.",
+   "example": "One circle only tells you the quake is somewhere on that ring. Two circles cross at two spots. Adding a third circle leaves just one crossing point—the epicenter! Scientists call this triangulation."
+  },
+  {
+   "type": "idea",
+   "emoji": "📱",
+   "title": "Quick alerts, not guesses",
+   "text": "No one can guess the exact day a quake will start. Instead, a tool called ShakeAlert spots fast P-waves right after a quake begins. Phone signals race much faster than rock waves. That lets an alert beat the big shaking.",
+   "example": "Even a few seconds helps! People can drop, cover, and hold on. Smart systems can also slow down trains or shut off pipes in time.",
+   "why": {
+    "q": "Why do people farther away get more warning time?",
+    "a": "Slow waves have a longer trip to make. That gives the fast alert a bigger head start."
+   }
+  },
+  {
+   "type": "think",
+   "question": "Suppose your phone buzzed with 10 seconds of warning before shaking started. What would you do first? Which city machines should stop right away?",
+   "nudges": [
+    "Look around for heavy things that could fall.",
+    "Think about trains, elevators, or gas pipes."
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "What happens at a fault right before an earthquake?",
+     "options": [
+      {
+       "text": "Rough rock edges stick while the plates keep pushing, storing up energy",
+       "correct": true,
+       "why": "Yes! When the push beats friction, the stuck rock snaps forward and shakes the ground."
+      },
+      {
+       "text": "The rock turns soft like mud so the plates drift apart",
+       "correct": false,
+       "why": "Not quite—hard, rough rock locks up and stores energy before slipping."
+      },
+      {
+       "text": "The tectonic plates stop moving completely for a whole year",
+       "correct": false,
+       "why": "Actually, the plates keep slowly moving even while their edges are stuck."
+      }
+     ]
+    },
+    {
+     "q": "A seismograph records a P-wave, and then an S-wave arrives 20 seconds later. What does a bigger gap mean?",
+     "options": [
+      {
+       "text": "The earthquake started farther away from that station",
+       "correct": true,
+       "why": "Right! Just like lightning and thunder, the faster wave gets farther ahead over a longer trip."
+      },
+      {
+       "text": "The earthquake started right underneath that station",
+       "correct": false,
+       "why": "If it were right underneath, both waves would arrive almost back to back."
+      },
+      {
+       "text": "The S-wave was moving faster than the P-wave",
+       "correct": false,
+       "why": "P-waves are always faster than S-waves, so they always win the race."
+      }
+     ]
+    },
+    {
+     "q": "Can ShakeAlert predict an earthquake days before it begins?",
+     "options": [
+      {
+       "text": "No—it spots a quake that already started and races ahead of the slow waves",
+       "correct": true,
+       "why": "Spot on! Fast sensors and internet signals beat the slower, stronger shaking."
+      },
+      {
+       "text": "Yes—it tells cities the exact day and hour a week early",
+       "correct": false,
+       "why": "Scientists still cannot predict the exact date and time of an earthquake ahead of time."
+      },
+      {
+       "text": "Yes—it watches the sky for special earthquake weather",
+       "correct": false,
+       "why": "ShakeAlert listens to ground sensors, not the weather."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "Earth's top rock layer is made of moving pieces that…",
+    "When a stuck fault slips, two kinds of waves race out like…",
+    "Scientists find the exact spot and send quick alerts by…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "AArne-wh_Uc",
+  "title": "What Causes Earthquakes?",
+  "channel": "SciShow Kids",
+  "duration_sec": 226,
+  "why": "See how Earth's moving puzzle pieces get stuck at a fault, build up pressure like a stuck door, and suddenly shake the ground."
+ },
+ "sources": [
+  {
+   "title": "The Science of Earthquakes",
+   "publisher": "U.S. Geological Survey (USGS)",
+   "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+   "supports": "Tectonic plates, rough fault edges sticking and slipping, seismic waves, P-waves vs S-waves like lightning and thunder, seismographs, triangulation with 3 stations, and why scientists cannot predict earthquakes."
+  },
+  {
+   "title": "Earthquake Early Warning - Overview",
+   "publisher": "U.S. Geological Survey (USGS)",
+   "url": "https://www.usgs.gov/programs/earthquake-hazards/science/earthquake-early-warning-overview",
+   "supports": "P-wave speed (~3.7 miles/sec), S-wave speed (~2.5 miles/sec), ShakeAlert detecting quakes after they start, Drop/Cover/Hold On, slowing trains, closing valves, and longer warning times farther from the origin."
+  }
+ ]
+}

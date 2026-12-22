@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "topics": [
   {
    "id": "history",
@@ -953,6 +953,17 @@
     "kid": "money-tax-brackets-kid"
    },
    "dinner_question": "Why do so many people think a raise into a higher tax bracket can leave you with less money — and how would you explain the bucket rule in one sentence?"
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "science",
+   "title": "How earthquakes work",
+   "packs": {
+    "adult": "science-earthquakes-adult",
+    "teen": "science-earthquakes-teen",
+    "kid": "science-earthquakes-kid"
+   },
+   "dinner_question": "Since scientists can't predict the exact day an earthquake will hit, what's the smartest way a city can prepare—and why do seconds of early warning still matter?"
   }
  ],
  "series": [
@@ -2088,6 +2099,45 @@
     "part": 3,
     "of": 3
    }
+  },
+  {
+   "id": "science-earthquakes-kid",
+   "topic": "science",
+   "level": "kid",
+   "title": "Why the Ground Shakes",
+   "emoji": "🌍",
+   "subject": "earthquakes",
+   "summary": "Giant rock slabs get stuck, build up push, and suddenly slip. See how waves race through rock to tell us where it happened.",
+   "minutes": 6,
+   "date_added": "2026-12-22",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "science-earthquakes-teen",
+   "topic": "science",
+   "level": "teen",
+   "title": "Earthquakes: Stored Stress and the 32× Scale",
+   "emoji": "📈",
+   "subject": "earthquakes",
+   "summary": "Locked faults store massive energy, magnitude scales multiply by 32 per step, and early warning beats shaking with physics—not prediction.",
+   "minutes": 7,
+   "date_added": "2026-12-22",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "science-earthquakes-adult",
+   "topic": "science",
+   "level": "adult",
+   "title": "Earthquakes: Moment Magnitude, Wave Arbitrage, and Risk",
+   "emoji": "🌐",
+   "subject": "earthquakes",
+   "summary": "Why seismologists retired the Richter scale, how magnitude compresses three orders of energy into two digits, and why mitigation beats prediction.",
+   "minutes": 8,
+   "date_added": "2026-12-22",
+   "cards": 9,
+   "keys_count": 3
   },
   {
    "id": "tech-how-ai-learns-kid",

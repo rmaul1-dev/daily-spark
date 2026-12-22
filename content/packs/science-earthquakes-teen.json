@@ -1,0 +1,211 @@
+{
+ "id": "science-earthquakes-teen",
+ "topic": "science",
+ "subject": "earthquakes",
+ "level": "teen",
+ "title": "Earthquakes: Stored Stress and the 32× Scale",
+ "emoji": "📈",
+ "summary": "Locked faults store massive energy, magnitude scales multiply by 32 per step, and early warning beats shaking with physics—not prediction.",
+ "minutes": 7,
+ "date_added": "2026-12-22",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "Why do earthquakes release energy in sudden bursts instead of constantly?",
+   "answer": "Rough plate edges lock together by friction while the rest of each plate keeps moving, storing energy until the fault suddenly unsticks."
+  },
+  {
+   "id": "k2",
+   "prompt": "How much more energy does a magnitude 7.0 quake release than a magnitude 5.0?",
+   "answer": "Each whole step multiplies energy by about 32. Two steps up (5.0 to 7.0) means roughly 32 × 32, or about 1,000 times more energy."
+  },
+  {
+   "id": "k3",
+   "prompt": "How does ShakeAlert warn people before strong shaking without predicting earthquakes?",
+   "answer": "It detects fast P-waves right after a quake starts and sends electronic alerts that outrun slower, more damaging S-waves and surface waves."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "📈",
+   "title": "A 7.0 is not 'just 2 bigger' than a 5.0",
+   "text": "When news reports call one quake a 5.0 and another a 7.0, the numbers look close. In reality, the 7.0 unleashes roughly a thousand times more energy. Why does a two-point jump hide such a massive gap?"
+  },
+  {
+   "type": "predict",
+   "question": "Each whole number up on the magnitude scale (say, from 5.0 to 6.0) multiplies the energy released by about how much?",
+   "mode": "choice",
+   "options": [
+    {
+     "text": "2 times"
+    },
+    {
+     "text": "10 times"
+    },
+    {
+     "text": "32 times",
+     "correct": true
+    },
+    {
+     "text": "100 times"
+    }
+   ],
+   "reveal": "About 32 times more energy! Wave amplitude jumps 10× per step, while energy jumps about 32×.",
+   "reveal_after": 2
+  },
+  {
+   "type": "idea",
+   "emoji": "🪨",
+   "title": "Locked faults store energy until they snap",
+   "text": "Earth's crust and upper mantle form moving tectonic plates whose rough edges meet at faults. While jagged edges stay stuck by friction, the rest of the plate keeps moving and stores up energy. When force beats friction, the fault unsticks and radiates seismic waves.",
+   "example": "A big quake (mainshock) always triggers smaller aftershocks in the same area—sometimes for weeks, months, or even years—and scientists can only spot a foreshock after a bigger quake follows.",
+   "why": {
+    "q": "Why can't scientists tell right away if a small quake is a foreshock?",
+    "a": "Foreshocks look like ordinary small quakes; you only know one was a foreshock if a larger mainshock happens in the same place afterward."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "📊",
+   "title": "Logarithmic magnitude: 10× wave, 32× energy",
+   "text": "Because quakes span huge sizes, scientists use a logarithmic scale. Each whole-number increase means 10 times bigger wave amplitude on a seismogram and about 32 times more energy released. Today, seismologists mainly use Moment Magnitude (Mw), based on rock rigidity, fault area, and slip distance.",
+   "example": "Going from 5.0 to 6.0 is ~32× the energy. Going from 5.0 to 7.0 is 32 × 32 ≈ 1,024×—roughly a thousand times the energy, not 40% more.",
+   "examples_by_interest": {
+    "business": "Say a startup grows revenue 32× in year one (from $1,000 to $32,000) and 32× again in year two (to $1,024,000). A normal chart breaks, so you use a log scale—the exact reason earthquake magnitudes look small."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "📍",
+   "title": "P-waves, S-waves, and triangulation",
+   "text": "A slipping fault sends out two main waves. Faster P-waves (~3.7 miles/sec) compress and stretch rock along their path. Slower S-waves and surface waves (~2.5 miles/sec) shake rock side to side and cause heavier damage. Just like lightning and thunder, the gap between them reveals distance.",
+   "example": "One seismograph gives distance as a circle on a map, not direction. Draw distance circles around three stations, and they intersect at one exact point—the epicenter. That method is called triangulation.",
+   "why": {
+    "q": "Why does one earthquake have only one magnitude, yet many shaking intensities?",
+    "a": "Magnitude measures the quake's overall size at the source, while shaking intensity varies from place to place based on distance and local surface material."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "📡",
+   "title": "Early warning races the rock—it isn't prediction",
+   "text": "Scientists still cannot predict when an earthquake will start. Instead, USGS's ShakeAlert network detects P-waves right after rupture begins and sends electronic alerts over data networks that move far faster than rock waves.",
+   "example": "Those extra seconds let people drop, cover, and hold on—and let automated systems slow trains or close valves before S-waves arrive. People farther from the epicenter get longer warning times."
+  },
+  {
+   "type": "think",
+   "question": "Suppose you run a coastal city near a major fault with a fixed safety budget. How would you split funding between stronger building codes, early-warning sensors, and better public drills?",
+   "nudges": [
+    "Which investment still saves lives if a quake starts right under the city with zero seconds of warning?",
+    "What can 10 seconds of automated warning protect that concrete alone cannot?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "What causes the ground to suddenly shake during an earthquake?",
+     "options": [
+      {
+       "text": "Stored energy releases as seismic waves when moving plates overcome friction on a stuck fault",
+       "correct": true,
+       "why": "Correct! Rough fault edges lock while plates move, storing energy until the fault suddenly unsticks."
+      },
+      {
+       "text": "Tectonic plates glide smoothly every day with zero friction",
+       "correct": false,
+       "why": "Smooth gliding wouldn't trap energy; stuck, jagged fault edges are what build up force."
+      },
+      {
+       "text": "Earth's crust shrinks every winter from cold weather",
+       "correct": false,
+       "why": "Earthquakes come from moving tectonic plates and fault friction, not seasonal temperatures."
+      }
+     ]
+    },
+    {
+     "q": "Roughly how much more energy does a magnitude 8.0 quake release compared to a magnitude 6.0?",
+     "options": [
+      {
+       "text": "About 1,000 times more (roughly 32 × 32)",
+       "correct": true,
+       "why": "Yes! Two full steps on the magnitude scale multiply energy by about 32 twice."
+      },
+      {
+       "text": "About 20 times more (2 × 10)",
+       "correct": false,
+       "why": "Logarithmic scales multiply rather than add—even wave amplitude jumps 10 × 10 = 100×."
+      },
+      {
+       "text": "About 64 times more (32 + 32)",
+       "correct": false,
+       "why": "Each whole step multiplies by ~32, so two steps is 32 × 32, not 32 + 32."
+      },
+      {
+       "text": "About 2 times more",
+       "correct": false,
+       "why": "A two-point jump on a log scale is vastly larger than doubling."
+      }
+     ]
+    },
+    {
+     "q": "Why does ShakeAlert give more warning time to someone 60 miles from an epicenter than someone 10 miles away?",
+     "options": [
+      {
+       "text": "Slower damaging waves take longer to reach 60 miles, widening their gap behind the fast electronic alert",
+       "correct": true,
+       "why": "Exactly—data networks outrun rock waves, so greater distance buys extra warning seconds."
+      },
+      {
+       "text": "Sensors are only placed 60 miles away from faults",
+       "correct": false,
+       "why": "Sensors are placed across fault zones so they catch P-waves right after rupture starts."
+      },
+      {
+       "text": "Earthquakes slow down to a stop after 10 miles",
+       "correct": false,
+       "why": "Seismic waves keep traveling across wide regions; they just move far slower than internet signals."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "Earthquakes happen along stuck faults when…",
+    "A magnitude 7.0 is way bigger than a 5.0 because…",
+    "We can't predict quakes days ahead, so early warning works by…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "jhRuUoTnA6g",
+  "title": "Why are earthquakes so hard to predict? - Jean-Baptiste P. Koehl",
+  "channel": "TED-Ed",
+  "duration_sec": 294,
+  "why": "From an ancient Chinese seismoscope to modern fault physics, see why hidden underground variables make exact prediction so hard."
+ },
+ "sources": [
+  {
+   "title": "The Science of Earthquakes",
+   "publisher": "U.S. Geological Survey (USGS)",
+   "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+   "supports": "Tectonic plates, rough fault edges sticking and slipping, foreshocks/mainshock/aftershocks, P-waves vs S-waves like lightning and thunder, 3-station triangulation, and why scientists cannot predict earthquakes."
+  },
+  {
+   "title": "Earthquake Magnitude, Energy Release, and Shaking Intensity",
+   "publisher": "U.S. Geological Survey (USGS)",
+   "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity",
+   "supports": "Logarithmic magnitude scale (10× amplitude, ~32× energy per whole step), Moment Magnitude (Mw) using rigidity/area/slip, and single magnitude vs varying shaking intensity."
+  },
+  {
+   "title": "Earthquake Early Warning - Overview",
+   "publisher": "U.S. Geological Survey (USGS)",
+   "url": "https://www.usgs.gov/programs/earthquake-hazards/science/earthquake-early-warning-overview",
+   "supports": "P-wave (~3.7 mi/s) vs S-wave/surface wave (~2.5 mi/s) speeds, ShakeAlert detecting quakes after rupture begins, automated actions (slowing trains, closing valves), and longer warning farther from origin."
+  }
+ ]
+}
