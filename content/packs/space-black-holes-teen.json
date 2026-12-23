@@ -1,0 +1,222 @@
+{
+  "id": "space-black-holes-teen",
+  "topic": "space",
+  "subject": "black-holes",
+  "level": "teen",
+  "title": "Black Holes: Gravity's Point of No Return",
+  "emoji": "🕳️",
+  "summary": "Packed mass, glowing accretion disks, and how scientists photographed something that traps light.",
+  "minutes": 7,
+  "date_added": "2026-12-23",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What actually happens at a black hole's event horizon?",
+      "answer": "Inside that boundary, the speed needed to escape gravity exceeds the speed of light, so nothing—not even light—can get out."
+    },
+    {
+      "id": "k2",
+      "prompt": "Why don't black holes act like cosmic vacuum cleaners?",
+      "answer": "From far enough away, a black hole's gravity behaves just like any other object of the same mass—it doesn't reach out and suck in everything."
+    },
+    {
+      "id": "k3",
+      "prompt": "How did the Event Horizon Telescope capture the first image of a black hole's shadow?",
+      "answer": "It linked eight ground-based radio telescopes around the globe so they worked together like one Earth-sized telescope aimed at galaxy M87."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🕳️",
+      "title": "How do you photograph the invisible?",
+      "text": "A black hole emits no light and reflects no light. By definition, you cannot see it directly. Yet in 2019, astronomers revealed the first-ever picture of a black hole's shadow 55 million light-years away. How do you take a photo of something that traps every photon that touches it?"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "To capture the first image of the black hole shadow in galaxy M87, how wide a telescope did scientists need?",
+      "options": [
+        {
+          "text": "As wide as a football field"
+        },
+        {
+          "text": "As wide as the United States"
+        },
+        {
+          "text": "As wide as the entire Earth",
+          "correct": true
+        },
+        {
+          "text": "As wide as the Moon's orbit"
+        }
+      ],
+      "reveal": "As wide as Earth! Scientists linked eight ground-based radio telescopes across the globe so they acted like one planet-sized instrument.",
+      "reveal_after": 4
+    },
+    {
+      "type": "idea",
+      "emoji": "🌌",
+      "title": "Dense matter, not an empty hole",
+      "text": "Black holes aren't holes or portals—they are huge amounts of matter packed into tiny spaces. Their boundary, the event horizon, is not a solid surface like Earth's. It is the point where the velocity needed to escape gravity exceeds the speed of light. Because nothing can travel faster than light, anything that crosses it stays inside forever.",
+      "example": "Say you toss a ball upward: throw harder and it climbs higher until it could escape Earth's pull. Inside an event horizon, even light isn't fast enough to escape.",
+      "examples_by_interest": {
+        "golf": "Say you hit a golf ball straight up; gravity slows it down and pulls it back. Inside an event horizon, even a shot moving at the speed of light could never clear the rim.",
+        "soccer": "Say you kick a soccer ball high into the air; gravity always pulls it back down unless you kick fast enough to escape. Inside an event horizon, even light can't kick fast enough to leave."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🌀",
+      "title": "No vacuum cleaner—until you get close",
+      "text": "Black holes don't roam around sucking up galaxies. Far away, a black hole's gravity behaves just like any other object of the same mass: swap our Sun for a black hole of equal mass and Earth's orbit would stay unchanged (though we would freeze). Up close, though, gravity changes so sharply over short distances that it squeezes matter sideways and stretches it vertically—spaghettification.",
+      "example": "The nearest known black hole, Gaia BH1, is about 1,500 light-years away—far too distant to pull on anything in our solar system.",
+      "why": {
+        "q": "Why wouldn't Earth fall into a Sun-mass black hole?",
+        "a": "At Earth's distance, gravitational pull depends on total mass, and a black hole of the same mass exerts the same pull as the Sun."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "💥",
+      "title": "From dead stars to galactic monsters",
+      "text": "Black holes come in wildly different sizes. One type forms when a massive star runs out of fuel and explodes in a supernova. The lightest known black hole is just 3.8 times the Sun's mass. At the other extreme, most Milky Way-sized galaxies hold monster black holes at their centers.",
+      "example": "Our Milky Way's center holds Sagittarius A*, at 4 million times the Sun's mass. The biggest observed, TON 618, tips the scales at 66 billion solar masses."
+    },
+    {
+      "type": "idea",
+      "emoji": "🔭",
+      "title": "Reading the glow around the dark",
+      "text": "Astronomers spot black holes by their surroundings: hot accretion disks shining in X-rays, orbiting stars (which won the 2020 Nobel Prize), gravitational waves, and light-bending lensing. In 2019, the Event Horizon Telescope linked eight radio telescopes across Earth to image M87's 6.5-billion-solar-mass shadow, 55 million light-years away.",
+      "example": "Because the disk spins near light speed, the side moving toward us looks brighter and bluer while the side moving away looks dimmer and redder—like a passing siren.",
+      "why": {
+        "q": "Why did astronomers combine eight radio telescopes around the world?",
+        "a": "Operating them together like one Earth-sized telescope gave the sharpness needed to resolve a black hole shadow 55 million light-years away."
+      }
+    },
+    {
+      "type": "think",
+      "question": "Scientists still don't know what matter looks like inside an event horizon, because no light or signal can leave. How do you test an idea in science when you can't look directly inside?",
+      "nudges": [
+        "Think about how astronomers proved Sagittarius A* exists without seeing it directly.",
+        "What clues outside the boundary—like orbits, light bending, or ripples in space-time—can test predictions?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Why is a black hole's event horizon called a point of no return?",
+          "options": [
+            {
+              "text": "Inside it, the speed needed to escape gravity exceeds the speed of light",
+              "correct": true,
+              "why": "Exactly. Since nothing can outrun light, nothing inside can send a signal or escape back out."
+            },
+            {
+              "text": "It is a thick magnetic wall that blocks rockets",
+              "correct": false,
+              "why": "It's not a physical wall; it's a gravitational boundary in space-time."
+            },
+            {
+              "text": "It is a wormhole leading to another universe",
+              "correct": false,
+              "why": "NASA notes black holes are not wormholes or portals to other universes."
+            },
+            {
+              "text": "All the gas around it freezes solid",
+              "correct": false,
+              "why": "Gas in an accretion disk is actually superheated and glows brightly."
+            }
+          ]
+        },
+        {
+          "q": "If our Sun magically shrank into a black hole with the exact same mass, what would happen to Earth's orbit?",
+          "options": [
+            {
+              "text": "Earth would stay in the same orbit, though the solar system would get very cold",
+              "correct": true,
+              "why": "Yes—far from the horizon, gravity depends on mass, which hasn't changed."
+            },
+            {
+              "text": "Earth would be pulled in within hours",
+              "correct": false,
+              "why": "Black holes aren't cosmic vacuum cleaners; equal mass means equal gravitational pull at Earth's distance."
+            },
+            {
+              "text": "Earth would immediately spin faster and leave the solar system",
+              "correct": false,
+              "why": "Without a change in mass, Earth's orbital path stays the same."
+            },
+            {
+              "text": "The Moon would leave Earth's orbit",
+              "correct": false,
+              "why": "Neither Earth's nor the Sun's mass changed, so orbits stay intact."
+            }
+          ]
+        },
+        {
+          "q": "How did astronomers earn the 2020 Nobel Prize for proving a supermassive black hole sits at the center of our Milky Way?",
+          "options": [
+            {
+              "text": "By tracking the orbits of stars whipping around an invisible, massive center",
+              "correct": true,
+              "why": "Right! The stars' speeds and paths revealed a dark, 4-million-solar-mass body: Sagittarius A*."
+            },
+            {
+              "text": "By flying a spacecraft into Sagittarius A*",
+              "correct": false,
+              "why": "No spacecraft has ever come close to a black hole—even the nearest known one is 1,500 light-years away."
+            },
+            {
+              "text": "By catching light reflected off the black hole's solid surface",
+              "correct": false,
+              "why": "Black holes neither emit nor reflect light and have no solid surface."
+            },
+            {
+              "text": "By watching the black hole suck up the entire Milky Way",
+              "correct": false,
+              "why": "Black holes aren't cosmic vacuum cleaners; from far away, their gravity acts like any other equal-mass object."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "A black hole isn't an empty hole; it's…",
+        "Even though it traps light, astronomers can detect it because…",
+        "To photograph M87's black hole shadow, scientists…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "S_GVbuddri8",
+    "title": "First Image of a Black Hole!",
+    "channel": "Veritasium",
+    "duration_sec": 328,
+    "why": "Veritasium breaks down the 2019 M87* image: why one side glows brighter, how lensing bends light, and why eight telescopes acted as one Earth-sized dish."
+  },
+  "sources": [
+    {
+      "title": "Black Holes",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/universe/black-holes/",
+      "supports": "Not really holes, huge concentrations of matter packed into tiny spaces; event horizon is a boundary, not a surface; neither emit nor reflect light; accretion disks emit across wavelengths including X-rays; tracking stars near Milky Way center won 2020 Nobel Prize; gravitational waves and gravitational lensing; not wormholes or cosmic vacuum cleaners; swapping Sun for equal-mass black hole leaves planets in orbit though colder; Gaia BH1 at ~1,500 light-years; lightest known 3.8 solar masses; TON 618 at 66 billion solar masses; Sagittarius A* at 4 million solar masses; spaghettification squeezes horizontally and stretches vertically."
+    },
+    {
+      "title": "Black Hole Anatomy",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/universe/black-holes/anatomy/",
+      "supports": "Inside the event horizon, escape velocity exceeds the speed of light; accretion disks of hot spinning gas; relativistic brightening where the side spinning toward us appears brighter and bluer and the side rotating away appears dimmer and redder, like an acoustic siren."
+    },
+    {
+      "title": "Black Hole Image Makes History; NASA Telescopes Coordinated Observations",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/universe/black-holes/black-hole-image-makes-history-nasa-telescopes-coordinated-observations/",
+      "supports": "First-ever image of a black hole and its shadow by the Event Horizon Telescope (2019); supermassive black hole at the center of Messier 87 (M87), 55 million light-years from Earth, 6.5 billion times the mass of the Sun; eight ground-based radio telescopes around the globe operating together as one Earth-sized telescope."
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "id": "space-black-holes-kid",
+  "topic": "space",
+  "subject": "black-holes",
+  "level": "kid",
+  "title": "The Darkest Spots in Space",
+  "emoji": "🕳️",
+  "summary": "A black hole is not an empty hole. It is a tiny, super-packed spot where gravity traps even light.",
+  "minutes": 6,
+  "date_added": "2026-12-23",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What makes a black hole look black?",
+      "answer": "Its gravity is so strong inside its event horizon that not even light can get out.",
+      "options": [
+        {
+          "text": "Its gravity traps even light inside its event horizon",
+          "correct": true
+        },
+        {
+          "text": "It is covered in thick black dust",
+          "correct": false
+        },
+        {
+          "text": "It is an empty hole with nothing in it",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "What would happen to Earth's orbit if the Sun turned into a black hole of the same mass?",
+      "answer": "Earth would stay in the same orbit, though it would get very cold and dark.",
+      "options": [
+        {
+          "text": "Earth would stay in the same orbit",
+          "correct": true
+        },
+        {
+          "text": "Earth would get sucked right in",
+          "correct": false
+        },
+        {
+          "text": "Earth would fly straight out into deep space",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "How do scientists find black holes if they give off no light?",
+      "answer": "They watch bright, hot gas swirling around them and track stars moving around them.",
+      "options": [
+        {
+          "text": "They watch glowing gas and nearby stars moving around them",
+          "correct": true
+        },
+        {
+          "text": "They shine giant flashlights at them from Earth",
+          "correct": false
+        },
+        {
+          "text": "They send astronauts inside to take photos",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🕳️",
+      "title": "Darker than the night sky",
+      "text": "Space is dark, yet stars still shine across it. A black hole is darker than anything else. Even if you shined a bright beam of light from inside it, the light could never get out. How can something in space trap light itself?"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "Suppose the Sun turned into a black hole with the exact same mass. What would happen to Earth's orbit?",
+      "options": [
+        {
+          "text": "Earth would get sucked right in"
+        },
+        {
+          "text": "Earth would keep going around in the same orbit",
+          "correct": true
+        },
+        {
+          "text": "Earth would fly away into deep space"
+        }
+      ],
+      "reveal": "Earth would stay in the same orbit! It would get very cold and dark without sunlight, but the gravity pull would stay the same.",
+      "reveal_after": 2
+    },
+    {
+      "type": "idea",
+      "emoji": "🪨",
+      "title": "Not really a hole",
+      "text": "A black hole is not an empty hole at all. It is a huge pile of matter packed into a tiny spot. All that packed mass makes gravity super strong. Around it sits a border called the event horizon. Once anything crosses that line, even light, it cannot escape.",
+      "example": "Say you squeeze a giant pile of clay into a tiny marble. It takes up less room, but it still weighs the same.",
+      "why": {
+        "q": "Why does a black hole look black?",
+        "a": "Inside its event horizon, gravity traps light, and the black hole does not bounce light back."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🌀",
+      "title": "Not a space vacuum",
+      "text": "Many people think black holes suck up everything in space like a vacuum. They do not! From far away, a black hole pulls just like a star with the same mass. If you swapped our Sun for a black hole of the same mass, the planets would stay in their orbits. They would just get very cold.",
+      "example": "The closest known black hole, Gaia BH1, is about 1,500 light-years away. That is way too far to pull on Earth."
+    },
+    {
+      "type": "idea",
+      "emoji": "💥",
+      "title": "Born from giant stars",
+      "text": "Some black holes are born when a huge star runs out of fuel and blows up in a supernova. The star's center crushes down into a tiny spot. Our Sun will never become a black hole because it is not heavy enough. A star needs about 20 times the Sun's mass or more to leave a black hole behind.",
+      "example": "Giant black holes also sit at the centers of most big galaxies. Our Milky Way has one called Sagittarius A*, with 4 million times the Sun's mass."
+    },
+    {
+      "type": "idea",
+      "emoji": "🔭",
+      "title": "Spotting the invisible",
+      "text": "Because black holes give off no light, scientists look at what happens around them. Gas and dust spin around a black hole in a bright, hot ring called an accretion disk. Scientists also watch stars swing fast around a dark spot. If an object gets too close, gravity pulls harder on the near side and stretches it thin like a noodle.",
+      "example": "You cannot see the wind, yet you can see leaves spinning in the air. Scientists spot black holes by watching what spins around them.",
+      "why": {
+        "q": "What do scientists call that noodle-stretching effect?",
+        "a": "They really call it spaghettification, because gravity squeezes you sideways and stretches you long like spaghetti."
+      }
+    },
+    {
+      "type": "think",
+      "question": "Suppose you could send a safe robot camera near a black hole. What would you check first?",
+      "nudges": [
+        "Would you look at the glowing ring of hot gas? Or watch stars move?",
+        "What clue would prove a black hole is there?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "What is the event horizon of a black hole?",
+          "options": [
+            {
+              "text": "The line where not even light can escape",
+              "correct": true,
+              "why": "Yes! Once anything passes the event horizon, gravity is too strong to get back out."
+            },
+            {
+              "text": "The bright ring of hot gas far outside the black hole",
+              "correct": false,
+              "why": "That bright ring is called the accretion disk, and light from it can still reach us."
+            },
+            {
+              "text": "A hard rocky crust like Earth's ground",
+              "correct": false,
+              "why": "The event horizon is a gravity border, not a solid surface you could stand on."
+            }
+          ]
+        },
+        {
+          "q": "Will our Sun ever turn into a black hole?",
+          "options": [
+            {
+              "text": "No, our Sun does not have enough mass",
+              "correct": true,
+              "why": "Right. Only much bigger stars, around 20 times the Sun's mass or more, collapse into black holes."
+            },
+            {
+              "text": "Yes, in a few hundred years",
+              "correct": false,
+              "why": "Our Sun is not heavy enough to explode in a supernova and make a black hole."
+            },
+            {
+              "text": "Yes, every star turns into a black hole",
+              "correct": false,
+              "why": "Only the heaviest stars become black holes when they run out of fuel."
+            }
+          ]
+        },
+        {
+          "q": "Why do scientists say black holes are NOT space vacuum cleaners?",
+          "options": [
+            {
+              "text": "From far away, their gravity pulls just like a normal star of the same mass",
+              "correct": true,
+              "why": "Yes! Planets would keep orbiting normally if the Sun were swapped for an equal-mass black hole."
+            },
+            {
+              "text": "Black holes have no gravity at all",
+              "correct": false,
+              "why": "Black holes have huge gravity, especially close up, but they do not reach out and suck in whole galaxies."
+            },
+            {
+              "text": "Black holes push planets away",
+              "correct": false,
+              "why": "Gravity pulls things together; it does not push them away."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "A black hole is not an empty hole; it is…",
+        "Inside its event horizon, gravity is so strong that…",
+        "Scientists can still find black holes by watching…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "OfMExgr_vzY",
+    "title": "What is a Black Hole?",
+    "channel": "NASA Space Place",
+    "duration_sec": 180,
+    "why": "A short NASA Space Place video that shows how a star collapses into a black hole, what the event horizon is, and how spaghettification works."
+  },
+  "sources": [
+    {
+      "title": "What Is a Black Hole?",
+      "publisher": "NASA Space Place",
+      "url": "https://spaceplace.nasa.gov/black-holes/en/",
+      "supports": "A black hole is an area of immense gravity where nothing, not even light, can escape; forms at the end of some stars' lives when the star collapses and explodes; event horizon as the boundary where nothing escapes; spaghettification stretching an approaching spacecraft like spaghetti because gravity is much stronger on the closer side."
+    },
+    {
+      "title": "Black Holes",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/universe/black-holes/",
+      "supports": "Black holes are not really holes, they are huge concentrations of matter packed into very tiny spaces; event horizon is a boundary, not a surface like Earth's; black holes neither emit nor reflect light; accretion disks of gas and dust; not cosmic vacuum cleaners, and replacing the Sun with a black hole of the same mass would leave planets in their orbits though colder; Gaia BH1 is the nearest known black hole at about 1,500 light-years away; Sagittarius A* at the Milky Way's center is 4 million times the Sun's mass; spaghettification squeezes horizontally and stretches vertically like a noodle."
+    },
+    {
+      "title": "Types of Black Holes",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/universe/black-holes/types/",
+      "supports": "A star with around 20 times the Sun's mass or more collapses into a stellar-mass black hole after a supernova; almost every large galaxy has a supermassive black hole at its center."
+    }
+  ]
+}
