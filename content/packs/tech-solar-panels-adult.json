@@ -1,0 +1,206 @@
+{
+  "id": "tech-solar-panels-adult",
+  "topic": "tech",
+  "subject": "solar-panels",
+  "level": "adult",
+  "title": "Solar Photovoltaics: Band-Gap Physics to Grid Economics",
+  "emoji": "☀️",
+  "summary": "How silicon p-n junctions convert photons, why the Shockley–Queisser limit caps efficiency near 32%, and why the duck curve changes power-market economics.",
+  "minutes": 8,
+  "date_added": "2026-12-24",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What creates the fundamental band-gap trade-off in the Shockley–Queisser limit?",
+      "answer": "A wider band gap captures higher voltage per photon but misses more low-energy photons; a narrower band gap absorbs more photons but wastes more excess energy as heat."
+    },
+    {
+      "id": "k2",
+      "prompt": "How close are commercial silicon solar modules to their single-junction theoretical ceiling?",
+      "answer": "State-of-the-art commercial modules approach 24–25% efficiency, closing in on silicon's ~32% single-junction Shockley–Queisser limit; further big jumps require multi-junction stacks."
+    },
+    {
+      "id": "k3",
+      "prompt": "Beyond technical ramping, what economic problem does a deep 'duck curve' create for the grid?",
+      "answer": "High midday solar reduces operating hours and revenues for dispatchable plants, risking early retirements before enough storage or firm capacity exists to cover evening ramps."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "⚡",
+      "title": "A 48,000-fold scale-up with a hard physics ceiling",
+      "text": "Between 2004 and 2025, U.S. utility-scale solar photovoltaic generation climbed from 6 million kWh to roughly 292 billion kWh—plus another 93 billion kWh from small-scale rooftop systems. Yet even the best commercial silicon panels convert under a quarter of incoming sunlight. Why is that ceiling so stubborn, and what happens when a zero-marginal-cost daytime source dominates a grid?"
+    },
+    {
+      "type": "predict",
+      "mode": "estimate",
+      "question": "Under standard sunlight (1,000 W/m²), what is the maximum theoretical efficiency of a single-junction silicon solar cell (the Shockley–Queisser limit for silicon)?",
+      "estimate": {
+        "min": 10,
+        "max": 90,
+        "step": 2,
+        "unit": "%",
+        "answer": 32
+      },
+      "reveal": "About 32% for silicon's 1.1 eV band gap (33.16%–33.7% for an ideal 1.34 eV single-junction material). Spectrum losses alone eliminate over half of incoming solar energy.",
+      "reveal_after": 2
+    },
+    {
+      "type": "idea",
+      "emoji": "🔬",
+      "title": "The p-n junction and photoexcitation",
+      "text": "A silicon PV cell joins n-type silicon (doped for extra free electrons) and p-type silicon (doped for electron vacancies, or 'holes'). Diffusion across the boundary creates a depletion region—the p-n junction—with a built-in potential barrier of about 0.6 to 0.7 volts. When an absorbed photon promotes an electron across the band gap, that internal field separates the charge carriers and drives DC current through an external load.",
+      "example": "Individual cells produce only 1–2 watts, so systems scale modularly from cells to weather-tight panels to utility arrays, with inverters converting DC output to grid-synchronized AC."
+    },
+    {
+      "type": "idea",
+      "emoji": "📊",
+      "title": "The Shockley–Queisser limit: why 32% is the wall",
+      "text": "In 1961, William Shockley and Hans-Joachim Queisser calculated the thermodynamic ceiling for a single p-n junction. The biggest losses are spectral: in silicon (1.1 eV band gap), roughly 19% of AM 1.5 sunlight carries too little energy to free an electron and passes through, while higher-energy photons—blue light has roughly twice red's energy—shed all excess energy above 1.1 eV as heat (~33% of sunlight).",
+      "example": "Commercial panels have climbed from under 10% efficiency in the mid-1980s to ~15% in 2015 and ~24–25% today. Surpassing ~32% requires stacking multiple junctions tuned to different wavelengths (niche satellite cells near 50%; infinite-layer limit 68.7% unconcentrated).",
+      "why": {
+        "q": "Why can't engineers simply pick a material with a tiny band gap to capture every photon?",
+        "a": "A smaller band gap absorbs more infrared photons, but each electron is extracted at lower voltage and more visible-light energy is wasted as heat. 1.1–1.34 eV sits near the optimum trade-off."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🦆",
+      "title": "The duck curve: technical stress meets power-market economics",
+      "text": "Because PV output peaks at midday and vanishes at sunset just as residential demand climbs, high-solar grids like California's (CAISO) develop a 'duck curve' in net load. That creates two distinct problems: operational stress (dispatchable gas plants must ramp steeply at dusk, and surplus midday solar gets curtailed) and economic erosion (conventional plants run fewer hours, shrinking revenues needed to stay viable).",
+      "example": "In an electricity market, retiring dispatchable plants before firm replacements exist leaves the grid exposed during steep evening ramps—even when midday power is abundant.",
+      "examples_by_interest": {
+        "business": "Say a peaking gas plant earns most of its margin during afternoon demand spikes. As midday solar collapses those afternoon prices and hours, the plant's economics deteriorate even though the grid still needs its fast-ramping capacity at 6 p.m."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🔋",
+      "title": "Storage and system-level trade-offs",
+      "text": "Once module efficiency nears silicon's practical ceiling, the binding constraint shifts from cell physics to system integration: pairing intermittent generation with storage, transmission, or dispatchable capacity. Grid-scale batteries arbitrage the duck curve directly—absorbing surplus midday generation to flatten the belly and discharging at sunset to shorten the evening neck.",
+      "example": "California's utility-scale battery capacity rose from 0.2 GW in 2018 to 4.9 GW by April 2023—turning a midday curtailment problem into shiftable evening supply.",
+      "why": {
+        "q": "Why do most PV installations still use fixed south-facing panels (in the northern hemisphere) rather than sun-tracking systems?",
+        "a": "Tracking boosts generation by keeping panels perpendicular to the sun, but adds capital and maintenance cost; fixed tilt optimizes the combined physical and economic return on most sites."
+      }
+    },
+    {
+      "type": "think",
+      "question": "As single-junction silicon approaches its practical efficiency ceiling (~25% vs. ~32% theoretical), where do you think the highest-leverage returns lie over the next decade: multi-junction cell breakthroughs, cheaper battery storage, or grid/market redesign?",
+      "nudges": [
+        "Consider which bottleneck actually limits solar's share of total electricity today.",
+        "Think about the difference between lowering the cost of a midday kilowatt-hour vs. making power reliable at 7 p.m. in winter."
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "In a silicon solar cell (1.1 eV band gap), what accounts for the two largest spectrum losses under AM 1.5 sunlight?",
+          "options": [
+            {
+              "text": "Sub-band-gap photons passing through (~19%) and above-band-gap excess energy lost as heat (~33%)",
+              "correct": true,
+              "why": "Exactly—those two spectral effects alone cap silicon near 48% before blackbody radiation, recombination, and practical reflection/wire losses."
+            },
+            {
+              "text": "Inverter DC-to-AC conversion losses (~40%) and wire resistance (~20%)",
+              "correct": false,
+              "why": "Inverter and wiring losses are much smaller; the main wall is quantum/spectral physics inside the junction."
+            },
+            {
+              "text": "Atmospheric clouds blocking 50% of all photons before they reach Earth",
+              "correct": false,
+              "why": "The Shockley–Queisser limit is calculated on the 1,000 W/m² of sunlight already hitting the cell."
+            },
+            {
+              "text": "Mechanical friction in the cell's moving parts",
+              "correct": false,
+              "why": "PV cells are nonmechanical solid-state devices with no moving parts."
+            }
+          ]
+        },
+        {
+          "q": "How can specialized space-satellite solar cells approach 50% efficiency despite the ~33% Shockley–Queisser limit?",
+          "options": [
+            {
+              "text": "They stack multiple junctions with different band gaps to capture more of the solar spectrum",
+              "correct": true,
+              "why": "Yes! The ~33% limit applies only to a single p-n junction; multi-junction cells split the spectrum across tuned layers."
+            },
+            {
+              "text": "They convert DC electricity directly into AC inside the silicon",
+              "correct": false,
+              "why": "AC/DC conversion happens in external inverters, not in the semiconductor junction."
+            },
+            {
+              "text": "They eliminate the need for photons by harvesting cosmic rays",
+              "correct": false,
+              "why": "Space PV cells still convert sunlight photons—just across multiple stacked band gaps."
+            },
+            {
+              "text": "They use fixed south-facing mounts instead of trackers",
+              "correct": false,
+              "why": "Mount orientation affects total sunlight intercepted, not a cell's conversion efficiency limit."
+            }
+          ]
+        },
+        {
+          "q": "According to the EIA's analysis of California's duck curve, what is the second (economic) risk of deepening midday net-load dips?",
+          "options": [
+            {
+              "text": "Conventional dispatchable plants run fewer hours, lose revenue, and may retire without a dispatchable replacement",
+              "correct": true,
+              "why": "Right—reducing firm capacity makes it even harder for grid operators to meet steep evening ramps."
+            },
+            {
+              "text": "Solar panels stop producing DC electricity when net load falls",
+              "correct": false,
+              "why": "Panels keep producing in sunlight unless grid operators deliberately curtail them."
+            },
+            {
+              "text": "Rooftop panels can no longer connect to inverters",
+              "correct": false,
+              "why": "Inverter operation isn't the issue; grid-level supply/demand balance and plant economics are."
+            },
+            {
+              "text": "Utility-scale batteries become unable to charge during midday",
+              "correct": false,
+              "why": "In fact, midday surplus creates the exact arbitrage opportunity that encourages battery deployment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "A silicon solar cell turns light into current by…",
+        "The reason panels plateau around 25% efficiency is…",
+        "Once solar scales on a grid, the real challenge shifts from making power to…"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Photovoltaics and electricity",
+      "publisher": "U.S. Energy Information Administration (EIA)",
+      "url": "https://www.eia.gov/energyexplained/solar/photovoltaics-and-electricity.php",
+      "supports": "U.S. utility-scale PV generation rose from 6 million kWh in 2004 to ~292 billion kWh in 2025, plus ~93 billion kWh from small-scale PV in 2025; individual cells produce 1–2 watts, wired into panels and arrays; inverters convert DC to AC; commercial panel efficiency rose from <10% in mid-1980s to ~15% in 2015 and approaching 25% today; experimental/satellite cells nearly 50%; fixed panels usually face south in the northern hemisphere to optimize physical and economic performance vs. expensive tracking systems."
+    },
+    {
+      "title": "Shockley–Queisser limit",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shockley%E2%80%93Queisser_limit",
+      "supports": "Calculated by William Shockley and Hans-Joachim Queisser in 1961; maximum single-junction efficiency is 33.16%–33.7% at 1.34 eV under AM 1.5 (1,000 W/m²), and ~32% for silicon's 1.1 eV band gap; commercial monocrystalline cells reach ~24%; n-type and p-type silicon form a p-n junction with a ~0.6–0.7 V potential barrier; ~19% of AM 1.5 sunlight is below 1.1 eV and passes through; ~33% is lost as heat from excess photon energy (blue light has ~2x red light's energy); band-gap trade-off; multi-junction infinite-layer limit is 68.7% unconcentrated (86.8% concentrated)."
+    },
+    {
+      "title": "As solar capacity grows, duck curves are getting deeper in California",
+      "publisher": "U.S. Energy Information Administration (EIA)",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=56880",
+      "supports": "CAISO duck curve: midday net-load dip and steep evening ramp; two challenges: grid stress (rapid evening ramping of conventional plants, midday curtailment) and economics (reduced operating hours and revenues risking retirement of dispatchable plants without replacement); grid batteries flatten the belly and shorten the neck; California battery capacity grew from 0.2 GW in 2018 to 4.9 GW by April 2023."
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "id": "tech-solar-panels-kid",
+  "topic": "tech",
+  "subject": "solar-panels",
+  "level": "kid",
+  "title": "How Solar Panels Catch Sunlight",
+  "emoji": "☀️",
+  "summary": "Turn sunlight straight into power with no moving parts: photons, silicon, wires and a smart helper box.",
+  "minutes": 6,
+  "date_added": "2026-12-24",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "How does a solar cell make electricity from sunlight?",
+      "answer": "Tiny bits of light knock electrons loose inside silicon. Wires carry those moving electrons as electricity.",
+      "options": [
+        {
+          "text": "Light knocks electrons loose so they flow through wires",
+          "correct": true
+        },
+        {
+          "text": "Sunlight boils water to spin a tiny fan inside"
+        },
+        {
+          "text": "Panels soak up heat and turn it into hot air"
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "Why do solar panels have so many small cells wired together?",
+      "answer": "One small solar cell only makes 1 or 2 watts of power. Linking many cells makes enough power for a home.",
+      "options": [
+        {
+          "text": "One cell makes very little power, so many must work together",
+          "correct": true
+        },
+        {
+          "text": "Each cell only works for one hour a day"
+        },
+        {
+          "text": "Extra cells are just backups in case of rain"
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "What job does an inverter do in a home solar system?",
+      "answer": "It changes the panels' one-way power (DC) into the back-and-forth power (AC) that wall outlets use.",
+      "options": [
+        {
+          "text": "It changes panel power (DC) into home outlet power (AC)",
+          "correct": true
+        },
+        {
+          "text": "It tilts the roof panels to follow the sun"
+        },
+        {
+          "text": "It stores extra sunlight for winter"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🔆",
+      "title": "Power with no moving parts",
+      "text": "Most power plants spin giant wheels to make electricity. A solar panel just sits on a roof. Nothing spins. Nothing burns. Yet light hits the glass, and your lights turn on. How does it work?"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "Where were early solar cells first put to big work in the late 1950s?",
+      "options": [
+        {
+          "text": "On space satellites",
+          "correct": true
+        },
+        {
+          "text": "On school roofs"
+        },
+        {
+          "text": "On electric cars"
+        }
+      ],
+      "reveal": "On space satellites! There are no power lines in space, so satellites needed a way to make power from sunlight.",
+      "reveal_after": 4
+    },
+    {
+      "type": "idea",
+      "emoji": "✨",
+      "title": "Light bumps electrons loose",
+      "text": "Sunlight is made of tiny packets of energy called photons. A solar cell is made of a material called silicon. When photons hit the silicon, some are soaked up. They knock tiny bits called electrons loose from their atoms.",
+      "example": "Think of a pool ball hitting another ball. The light packet gives its energy to the electron and gets it moving."
+    },
+    {
+      "type": "idea",
+      "emoji": "⚡",
+      "title": "An electric push",
+      "text": "Makers treat the front of each solar cell in a special way. That pulls the loose electrons to the front. Now the front and back act like the two ends of a battery. Connect a wire, and the electrons flow as electricity!",
+      "example": "A solar-powered calculator uses this flow to run without a single battery swap.",
+      "why": {
+        "q": "Why don't the loose electrons just wander in circles?",
+        "a": "The cell has a built-in electric push that sends them to one side, just like a battery."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🧩",
+      "title": "From one cell to a roof",
+      "text": "One solar cell is small—about half an inch to four inches wide. It only makes 1 or 2 watts of power. That can run a watch, not a fridge. So makers wire many cells into a panel, and link panels into a big group called an array.",
+      "example": "Say one cell makes 2 watts. You would need 30 cells working together just to match a 60-watt lamp."
+    },
+    {
+      "type": "idea",
+      "emoji": "🔌",
+      "title": "Changing DC to AC",
+      "text": "Solar cells make direct current (DC), which flows one way. Almost all power lines and wall outlets use alternating current (AC). A box called an inverter turns the panels' DC power into AC power your home can use.",
+      "example": "Bell Telephone workers built the first useful solar cell in 1954. By the late 1950s, solar cells powered U.S. space satellites. Today, millions of U.S. homes and plants send solar power to the grid."
+    },
+    {
+      "type": "idea",
+      "emoji": "🔋",
+      "title": "What happens at night?",
+      "text": "Panels make the most power when they face the sun. In the northern half of Earth, fixed panels usually face south. At night, panels stop making power. So homes use batteries or draw power from the electric grid.",
+      "example": "A battery charges up while the sun shines. After sunset, it keeps your lights and fridge running.",
+      "why": {
+        "q": "Why don't most home roofs have motors that turn panels to follow the sun?",
+        "a": "Sun-tracking systems work well, but they cost a lot more than fixed panels."
+      }
+    },
+    {
+      "type": "think",
+      "question": "Solar panels have no moving parts, so they are quiet and need little fixing. Where in your town would you put solar panels first, and why?",
+      "nudges": [
+        "Think of big flat places that get lots of sun.",
+        "Could panels also give shade to people or cars?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "What are the tiny packets of energy in sunlight called?",
+          "options": [
+            {
+              "text": "Photons",
+              "correct": true,
+              "why": "Yes! Absorbed photons knock electrons loose inside the solar cell."
+            },
+            {
+              "text": "Inverters",
+              "correct": false,
+              "why": "An inverter is the box that changes DC power into AC power."
+            },
+            {
+              "text": "Arrays",
+              "correct": false,
+              "why": "An array is a group of solar panels linked together."
+            }
+          ]
+        },
+        {
+          "q": "About how much power does one single solar cell make?",
+          "options": [
+            {
+              "text": "1 or 2 watts",
+              "correct": true,
+              "why": "Right! That is why many cells are wired together into a panel."
+            },
+            {
+              "text": "Enough for a whole house",
+              "correct": false,
+              "why": "One cell can only run a small thing like a watch or calculator."
+            },
+            {
+              "text": "Enough for a whole city",
+              "correct": false,
+              "why": "Even a whole panel is too small for a city—you need huge arrays."
+            }
+          ]
+        },
+        {
+          "q": "Why do most solar homes stay connected to batteries or the power grid?",
+          "options": [
+            {
+              "text": "Solar panels only make power when light shines on them",
+              "correct": true,
+              "why": "Yes! Batteries or the grid keep the lights on after dark."
+            },
+            {
+              "text": "Solar panels only work in winter",
+              "correct": false,
+              "why": "Panels work all year whenever sunlight hits them."
+            },
+            {
+              "text": "Solar panels need batteries to spin their wheels",
+              "correct": false,
+              "why": "Solar panels have no moving parts or wheels at all!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "When sunlight hits a solar cell…",
+        "Because one cell only makes a little power…",
+        "An inverter and a battery or grid help by…"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Photovoltaics and electricity",
+      "publisher": "U.S. Energy Information Administration (EIA)",
+      "url": "https://www.eia.gov/energyexplained/solar/photovoltaics-and-electricity.php",
+      "supports": "A photovoltaic (PV) cell is a nonmechanical device that converts sunlight directly into electricity; sunlight is composed of photons; absorbed photons dislodge electrons in a semiconductor; special surface treatment makes free electrons migrate to the front, creating a voltage like a battery; individual cells are 0.5 to 4.0 inches across and produce 1 or 2 watts (enough for calculators or wristwatches); cells form panels (modules) and panels form arrays; PV cells make DC and inverters convert DC to AC; fixed panels in the northern hemisphere usually face south; tracking systems are expensive; batteries or the power grid supply electricity when the sun isn't shining; first practical PV cell was developed in 1954 by Bell Telephone researchers, used on U.S. space satellites starting in the late 1950s, and millions of grid-connected PV systems are now installed in the U.S."
+    },
+    {
+      "title": "How Does Solar Energy Work?",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/cmei/systems/how-does-solar-energy-work",
+      "supports": "Photovoltaics (PV) are used in solar panels; when sunlight shines on a panel, PV cells absorb energy from sunlight, creating electrical charges that move in response to an internal electrical field in the cell, causing electricity to flow."
+    }
+  ]
+}

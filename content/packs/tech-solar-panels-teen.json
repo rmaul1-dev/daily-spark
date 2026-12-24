@@ -1,0 +1,218 @@
+{
+  "id": "tech-solar-panels-teen",
+  "topic": "tech",
+  "subject": "solar-panels",
+  "level": "teen",
+  "title": "Solar Panels: Turning Photons Into Current",
+  "emoji": "☀️",
+  "summary": "Inside a silicon p-n junction, why panels convert under a quarter of sunlight, and how solar reshapes the grid.",
+  "minutes": 7,
+  "date_added": "2026-12-24",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "How does a silicon solar cell turn sunlight into an electric current?",
+      "answer": "Absorbed photons knock electrons loose in silicon, and the internal electric field at the p-n junction pushes them one way through an external circuit."
+    },
+    {
+      "id": "k2",
+      "prompt": "Why can't a standard single-layer silicon solar cell convert 100% of sunlight into electricity?",
+      "answer": "Low-energy photons pass right through without freeing electrons, and high-energy photons lose their extra energy as heat, capping silicon near 32% in theory."
+    },
+    {
+      "id": "k3",
+      "prompt": "What is the 'duck curve' on an electric grid with lots of solar power?",
+      "answer": "Midday solar drops demand on conventional power plants, then sunset forces a steep evening ramp-up—a graph shaped like a duck that batteries help flatten."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🛰️",
+      "title": "From space satellites to rooftops",
+      "text": "In 1954, Bell Telephone researchers built the first practical solar cell. At first, solar cells were so specialized that their big job was powering U.S. space satellites. Today, U.S. utility-scale solar makes over 48,000 times more electricity than it did in 2004. How does a flat slab of silicon pull current straight out of light?"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "What share of incoming sunlight do today's top commercial solar panels turn into electricity?",
+      "options": [
+        {
+          "text": "About 20% to 25%",
+          "correct": true
+        },
+        {
+          "text": "About 60% to 70%"
+        },
+        {
+          "text": "About 85% to 90%"
+        }
+      ],
+      "reveal": "Commercial panel efficiency rose from under 10% in the mid-1980s to around 15% in 2015, and is now approaching 25% for state-of-the-art modules.",
+      "reveal_after": 3
+    },
+    {
+      "type": "idea",
+      "emoji": "⚛️",
+      "title": "The p-n junction: a one-way street",
+      "text": "A silicon solar cell sandwiches two doped layers: n-type silicon (with extra free electrons) and p-type silicon (missing electrons, called 'holes'). Where they meet, an internal electric field forms—the p-n junction. When absorbed photons knock electrons loose, that field forces electrons one way, creating voltage.",
+      "example": "Metal conductors on the cell collect the electrons, sending direct current (DC) through an external circuit before an inverter converts it to alternating current (AC) for the grid."
+    },
+    {
+      "type": "idea",
+      "emoji": "🧱",
+      "title": "Cells, modules and arrays",
+      "text": "A single photovoltaic cell is only 0.5 to 4 inches across and puts out just 1 or 2 watts—enough for a calculator. Wiring many cells into a weather-tight panel (module), and linking panels into an array, scales that up from a rooftop to a massive power plant.",
+      "example": "Say you're designing a small business charging station that needs 200 watts in bright sun. If each cell delivers 2 watts, you'd wire 100 cells into your panel.",
+      "examples_by_interest": {
+        "business": "Say a startup builds a 200-watt portable solar kit for outdoor vendors. At 2 watts per cell, the product needs 100 cells wired together plus an inverter if customers plug in AC gear."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🌈",
+      "title": "Why panels don't hit 100% efficiency",
+      "text": "Sunlight is a mix of wavelengths with different photon energies. In silicon, freeing an electron takes a set minimum energy (its band gap, 1.1 eV). Photons with less energy pass right through (about 19% of sunlight). Higher-energy photons, like blue light, free one electron and waste the extra energy as heat (about 33%).",
+      "example": "Commercial panels went from under 10% efficiency in the mid-1980s to nearly 25% today—close to silicon's ~32% single-junction theoretical limit. Multi-layer satellite cells reach nearly 50%.",
+      "why": {
+        "q": "Why don't we put 50%-efficient satellite solar cells on every house?",
+        "a": "Multi-junction cells are built for niche, high-value uses like space satellites; for rooftops and power plants, standard silicon wins on cost per watt."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🦆",
+      "title": "The duck curve and battery storage",
+      "text": "Solar power peaks at midday and drops to zero at sunset—right when people get home and turn on lights and appliances. On California's grid, that midday dip and steep evening climb in net demand looks like a duck. Grid operators must ramp up backup plants fast—or use batteries to shift midday solar into the evening.",
+      "example": "California's grid battery storage jumped from 0.2 gigawatts in 2018 to 4.9 gigawatts by April 2023 to flatten the duck's belly and shorten its evening neck.",
+      "why": {
+        "q": "Why can too much midday solar actually be a headache for grid operators?",
+        "a": "Supply and demand must match every second. If solar exceeds what the grid can use or store, operators have to curtail (turn down) solar output."
+      }
+    },
+    {
+      "type": "think",
+      "question": "A fixed solar panel is cheaper, while a motorized tracking panel follows the sun and makes more electricity. If you were starting a solar farm, what information would you need to decide which one is the better business bet?",
+      "nudges": [
+        "Compare the extra upfront cost and repairs against the extra electricity sold.",
+        "Does the price of electricity change by time of day—like late afternoon when the sun is lower?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "What happens when a photon with LESS energy than silicon's band gap hits a solar cell?",
+          "options": [
+            {
+              "text": "It passes through without freeing an electron",
+              "correct": true,
+              "why": "Exactly—about 19% of sunlight has too little energy to free an electron in silicon."
+            },
+            {
+              "text": "It creates twice as much electricity",
+              "correct": false,
+              "why": "It takes at least the band-gap energy (1.1 eV) to knock an electron loose."
+            },
+            {
+              "text": "It reverses the electric current",
+              "correct": false,
+              "why": "The p-n junction's electric field still only pushes freed electrons one way."
+            },
+            {
+              "text": "It turns AC power into DC power",
+              "correct": false,
+              "why": "Photons don't convert AC/DC; an inverter converts DC to AC."
+            }
+          ]
+        },
+        {
+          "q": "What happens to the extra energy when a high-energy blue photon hits a single-junction silicon cell?",
+          "options": [
+            {
+              "text": "It is lost as heat after freeing one electron",
+              "correct": true,
+              "why": "Right! Even though blue light has roughly twice the energy of red light, a single junction captures only the band-gap energy."
+            },
+            {
+              "text": "It is saved in the inverter for nighttime",
+              "correct": false,
+              "why": "Inverters convert DC to AC; they don't store excess photon energy."
+            },
+            {
+              "text": "It turns the silicon into metal",
+              "correct": false,
+              "why": "The silicon stays a semiconductor; the extra energy simply dissipates as heat."
+            },
+            {
+              "text": "It bounces back to space as a laser",
+              "correct": false,
+              "why": "Once absorbed, the excess energy above the band gap becomes heat inside the cell."
+            }
+          ]
+        },
+        {
+          "q": "How do grid-scale batteries help solve the 'duck curve'?",
+          "options": [
+            {
+              "text": "They store excess midday solar and release it during the evening peak",
+              "correct": true,
+              "why": "Yes—flattening the midday dip and easing the steep evening ramp-up."
+            },
+            {
+              "text": "They make solar panels work by moonlight",
+              "correct": false,
+              "why": "Batteries store daytime electricity; they don't change how panels absorb light."
+            },
+            {
+              "text": "They eliminate the need for inverters",
+              "correct": false,
+              "why": "Batteries also store DC power, so inverters are still needed for the AC grid."
+            },
+            {
+              "text": "They double the Shockley-Queisser limit",
+              "correct": false,
+              "why": "Storage helps grid timing, not the physics limit of a single solar cell."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Inside a silicon solar cell, sunlight creates current by…",
+        "Panels can't convert 100% of sunlight because…",
+        "Once lots of solar is on the grid, the main challenge becomes…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "UJ8XW9AgUrw",
+    "title": "How do solar cells work?",
+    "channel": "SciToons",
+    "duration_sec": 315,
+    "why": "A clear 5-minute animation from Brown University's SciToons showing n-type and p-type silicon, electron-hole pairs, and why only part of the solar spectrum is absorbed."
+  },
+  "sources": [
+    {
+      "title": "Photovoltaics and electricity",
+      "publisher": "U.S. Energy Information Administration (EIA)",
+      "url": "https://www.eia.gov/energyexplained/solar/photovoltaics-and-electricity.php",
+      "supports": "First practical PV cell developed in 1954 by Bell Telephone researchers, used on U.S. space satellites starting in the late 1950s; individual cells are 0.5–4.0 inches across and produce 1–2 watts; cells form panels (modules) and arrays; PV generates DC and inverters convert DC to AC; commercial efficiency averaged <10% in mid-1980s, ~15% by 2015, approaching 25% now; experimental/satellite cells nearly 50%; U.S. utility-scale PV grew from 6 million kWh in 2004 to ~292 billion kWh in 2025 (over 48,000x); tracking systems are expensive."
+    },
+    {
+      "title": "Shockley–Queisser limit",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shockley%E2%80%93Queisser_limit",
+      "supports": "Silicon cell has n-type (extra free electrons) and p-type (lacking electrons, 'holes') layers meeting at a p-n junction; silicon band gap is 1.1 eV with ~32% maximum single-junction efficiency; ~19% of AM 1.5 sunlight has less than 1.1 eV and passes through; excess energy above the band gap (blue light has roughly twice the energy of red light) is lost as heat (~33% of incident sunlight)."
+    },
+    {
+      "title": "As solar capacity grows, duck curves are getting deeper in California",
+      "publisher": "U.S. Energy Information Administration (EIA)",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=56880",
+      "supports": "Duck curve: midday dip in net load when solar peaks followed by a steep evening rise at sunset; grid operators must ramp conventional plants quickly and may curtail excess solar; California battery storage grew from 0.2 GW in 2018 to 4.9 GW by April 2023, flattening the midday dip and shortening the evening ramp."
+    }
+  ]
+}
