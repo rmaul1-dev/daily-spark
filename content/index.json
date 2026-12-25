@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "topics": [
   {
    "id": "history",
@@ -986,6 +986,17 @@
     "kid": "tech-solar-panels-kid"
    },
    "dinner_question": "Solar panels turn sunlight into electricity with no moving parts, but they stop making power at sunset. If your town ran mostly on solar, how would you plan for cloudy weeks and nighttime?"
+  },
+  {
+   "date": "2027-01-02",
+   "topic": "body",
+   "title": "Blood: your body's delivery river",
+   "packs": {
+    "adult": "body-blood-adult",
+    "teen": "body-blood-teen",
+    "kid": "body-blood-kid"
+   },
+   "dinner_question": "Your body makes millions of fresh red blood cells every second instead of building permanent ones that last forever. Where in everyday life is it smarter to replace things often rather than build them to last—and where is permanence better?"
   }
  ],
  "series": [
@@ -4541,6 +4552,45 @@
    "minutes": 8,
    "date_added": "2026-12-17",
    "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "body-blood-kid",
+   "topic": "body",
+   "level": "kid",
+   "title": "What Is Inside Your Blood?",
+   "emoji": "🩸",
+   "subject": "blood",
+   "summary": "Meet the four parts of blood: liquid plasma, oxygen-carrying red cells, germ-fighting white cells, and tiny platelets.",
+   "minutes": 6,
+   "date_added": "2026-12-25",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "body-blood-teen",
+   "topic": "body",
+   "level": "teen",
+   "title": "Blood: Your Body's High-Speed Supply Line",
+   "emoji": "🩸",
+   "subject": "blood",
+   "summary": "How plasma, nucleus-free red cells, platelets, and blood-type markers keep oxygen flowing and leaks sealed.",
+   "minutes": 7,
+   "date_added": "2026-12-25",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "body-blood-adult",
+   "topic": "body",
+   "level": "adult",
+   "title": "Blood: The Body's High-Turnover Logistics Network",
+   "emoji": "🩸",
+   "subject": "blood",
+   "summary": "Inside whole blood's four components, the engineering trade-offs of enucleated red cells, hemostasis, and ABO compatibility.",
+   "minutes": 8,
+   "date_added": "2026-12-25",
+   "cards": 9,
    "keys_count": 3
   },
   {

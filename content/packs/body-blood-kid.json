@@ -1,0 +1,209 @@
+{
+  "id": "body-blood-kid",
+  "topic": "body",
+  "subject": "blood",
+  "level": "kid",
+  "title": "What Is Inside Your Blood?",
+  "emoji": "🩸",
+  "summary": "Meet the four parts of blood: liquid plasma, oxygen-carrying red cells, germ-fighting white cells, and tiny platelets.",
+  "minutes": 6,
+  "date_added": "2026-12-25",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What is the main job of red blood cells?",
+      "answer": "They carry oxygen from your lungs to the rest of your body.",
+      "options": [
+        {
+          "text": "Carry oxygen from your lungs to your body",
+          "correct": true
+        },
+        {
+          "text": "Form scabs to plug up a cut"
+        },
+        {
+          "text": "Make new bones inside your arms"
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "What do platelets do when you get a cut?",
+      "answer": "They stick together at the cut and help build a clot to stop the bleeding.",
+      "options": [
+        {
+          "text": "Stick together to help stop the bleeding",
+          "correct": true
+        },
+        {
+          "text": "Carry food from your stomach to your lungs"
+        },
+        {
+          "text": "Turn blood into water so it flows faster"
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "Where does your body make new blood cells?",
+      "answer": "Inside your bones, in soft, spongy stuff called bone marrow.",
+      "options": [
+        {
+          "text": "In bone marrow, inside your bones",
+          "correct": true
+        },
+        {
+          "text": "Inside your skin right under a scab"
+        },
+        {
+          "text": "In your stomach after you eat lunch"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🩹",
+      "title": "More than red water",
+      "text": "When you scrape your knee, blood looks like plain red liquid. Look under a microscope, though, and it is a busy river! Millions of tiny parts float along inside it. Each part has a job to keep you going."
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "How much of your blood is actually clear, yellowish liquid?",
+      "options": [
+        {
+          "text": "A tiny bit, about 5%"
+        },
+        {
+          "text": "More than half, about 55%",
+          "correct": true
+        },
+        {
+          "text": "Almost all of it, about 95%"
+        }
+      ],
+      "reveal": "More than half! About 55% of your blood is a liquid called plasma. It carries all the blood cells along.",
+      "reveal_after": 1
+    },
+    {
+      "type": "idea",
+      "emoji": "🌊",
+      "title": "Plasma: the river",
+      "text": "About 55% of your blood is a liquid called plasma. It is mostly water, with salts, sugar, fats, and proteins mixed in. Plasma is the river that carries blood cells, food, and waste all around your body.",
+      "example": "Think of a lazy river at a water park. The water is plasma, and all the tubes and riders floating in it are your blood cells."
+    },
+    {
+      "type": "idea",
+      "emoji": "🔴",
+      "title": "Red blood cells: oxygen trucks",
+      "text": "Red blood cells make up about 40% to 45% of your blood. They look like tiny flat donuts with no hole. Inside them is a protein called hemoglobin. It grabs oxygen in your lungs and carries it around your body.",
+      "example": "Red blood cells are packed with hemoglobin. That protein gives blood its bright red color.",
+      "why": {
+        "q": "Why do red blood cells have no center control part?",
+        "a": "Without it, they can bend and fit through tiny blood tubes. They also have extra room for oxygen."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🛡️",
+      "title": "White cells and platelets: guards and repair crew",
+      "text": "White blood cells make up about 1% of your blood. They hunt down germs that sneak into your body. Platelets are tiny pieces of cells that rush to a cut. They stick together and help make a web called a clot to stop the bleeding.",
+      "example": "When you scrape your elbow at recess, platelets pile up fast. Soon a hard scab forms to guard the cut while new skin grows underneath.",
+      "examples_by_interest": {
+        "soccer": "Say you skid on the grass during a soccer game and scrape your knee. Platelets rush to the broken blood tubes to plug the leak, while white blood cells fight off any dirt germs that got in."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🦴",
+      "title": "Your bones make fresh blood",
+      "text": "Blood cells wear out fast. A red blood cell lives about 120 days, and a platelet lives only about 6 days. So your body never stops making new ones. They grow inside your bones, in soft, spongy bone marrow.",
+      "example": "Even while you sit and read this, your bone marrow is busy making fresh red cells, white cells, and platelets to replace the old ones."
+    },
+    {
+      "type": "think",
+      "question": "Which part of blood do you think has the hardest job: plasma, red blood cells, white blood cells, or platelets? Why?",
+      "nudges": [
+        "Think about what would happen if that one part stopped working for a day.",
+        "Some parts work every second, while others jump into action during emergencies."
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "You fall off your bike and scrape your knee. Which part of blood rushes in to help plug the leak?",
+          "options": [
+            {
+              "text": "Platelets",
+              "correct": true,
+              "why": "Yes! Platelets gather at the cut and help build a clot to stop the bleeding."
+            },
+            {
+              "text": "Red blood cells",
+              "correct": false,
+              "why": "Red blood cells carry oxygen from your lungs. Platelets are the repair crew that plug cuts."
+            },
+            {
+              "text": "Bone marrow",
+              "correct": false,
+              "why": "Bone marrow stays inside your bones making new blood cells. Platelets travel in your blood to plug cuts."
+            }
+          ]
+        },
+        {
+          "q": "About how long does one red blood cell live before your body replaces it?",
+          "options": [
+            {
+              "text": "About 6 days",
+              "correct": false,
+              "why": "That's about how long platelets live. Red blood cells last much longer."
+            },
+            {
+              "text": "About 120 days",
+              "correct": true,
+              "why": "Right! After about 120 days of squeezing through blood tubes, red blood cells wear out and bone marrow makes new ones."
+            },
+            {
+              "text": "Your whole life",
+              "correct": false,
+              "why": "Red blood cells wear out from all that travel. Your bone marrow keeps making fresh ones."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Blood looks like plain red liquid, but it actually has four main parts…",
+        "When you get a cut, tiny pieces called platelets…",
+        "Your blood cells wear out, so your body makes fresh ones inside…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "cLEdznnTT8s",
+    "title": "How Do Cuts Heal?",
+    "channel": "SciShow Kids",
+    "duration_sec": 187,
+    "why": "See how platelets and stringy fibers team up to plug a cut and build a scab while new skin grows underneath."
+  },
+  "sources": [
+    {
+      "title": "Blood Basics",
+      "publisher": "American Society of Hematology",
+      "url": "https://www.hematology.org/resources/patients/blood-basics",
+      "supports": "Four main components of blood (plasma, red blood cells, white blood cells, platelets); whole blood is about 55% plasma and 45% blood cells; plasma is water, sugar, fat, protein, and salts transporting cells, nutrients, and waste; red blood cells are 40%–45% of blood volume, shaped like a biconcave disk (like a donut with shallow indentations), contain hemoglobin to carry oxygen and give blood its red color, have no nucleus so they can change shape to fit through tiny vessels, and live an average of 120 days; white blood cells are about 1% of blood and fight infection; platelets are cell fragments that stick at an injury and form a fibrin clot."
+    },
+    {
+      "title": "Blood",
+      "publisher": "MedlinePlus (National Library of Medicine, NIH)",
+      "url": "https://medlineplus.gov/blood.html",
+      "supports": "Plasma is over half of blood; red blood cells deliver oxygen from the lungs; white blood cells fight infection; platelets help blood clot and live about 6 days; bone marrow is the spongy material inside bones that makes new blood cells; red blood cells live about 120 days."
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": "body-blood-teen",
+  "topic": "body",
+  "subject": "blood",
+  "level": "teen",
+  "title": "Blood: Your Body's High-Speed Supply Line",
+  "emoji": "🩸",
+  "summary": "How plasma, nucleus-free red cells, platelets, and blood-type markers keep oxygen flowing and leaks sealed.",
+  "minutes": 7,
+  "date_added": "2026-12-25",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "Why do human red blood cells dump their nucleus before entering the bloodstream?",
+      "answer": "It leaves maximum room for oxygen-carrying hemoglobin and makes them flexible enough to squeeze through tiny capillaries."
+    },
+    {
+      "id": "k2",
+      "prompt": "How do platelets and fibrin work together to stop bleeding?",
+      "answer": "Platelets stick to an injured vessel to form a platform, and fibrin threads build a clot that seals the wound and scaffolds new tissue."
+    },
+    {
+      "id": "k3",
+      "prompt": "Why can a mismatched blood transfusion be dangerous?",
+      "answer": "Red blood cells carry A or B surface markers (antigens); if a patient's antibodies don't recognize them, the immune system attacks and clumps the donor cells."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "⏱️",
+      "title": "60 seconds, full lap",
+      "text": "Every minute, a red blood cell makes a full loop through your body—lungs to muscles and back again. Blood makes up about 7% to 8% of your body weight, yet it isn't just red fluid. Spin a tube of blood fast enough, and it splits into a team of specialists."
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "Roughly what share of ALL the cells in the human body are red blood cells?",
+      "options": [
+        {
+          "text": "About 10%"
+        },
+        {
+          "text": "About 40%"
+        },
+        {
+          "text": "About 84%",
+          "correct": true
+        }
+      ],
+      "reveal": "About 84%! Your body holds 20 to 30 trillion red blood cells, and adult bone marrow produces roughly 2.4 million new ones every single second.",
+      "reveal_after": 2
+    },
+    {
+      "type": "idea",
+      "emoji": "🧪",
+      "title": "Four parts, one fluid",
+      "text": "Whole blood is about 55% liquid plasma and 45% cells and cell fragments. Plasma is mostly water carrying salts, sugars, fats, hormones, antibodies, and clotting proteins. Red blood cells take up 40% to 45% of blood volume—a share doctors call hematocrit—while white blood cells and platelets together make up roughly 1%.",
+      "example": "When a lab runs a Complete Blood Count (CBC), it measures those exact shares to check for infection, anemia, or clotting problems."
+    },
+    {
+      "type": "idea",
+      "emoji": "🔴",
+      "title": "Built for oxygen, built to bend",
+      "text": "About 84% of all human cells are red blood cells—20 to 30 trillion of them—and adult bone marrow makes about 2.4 million fresh ones every second. Each cell packs roughly 270 million hemoglobin molecules, an iron-containing protein that binds oxygen. Before leaving the bone marrow, red cells eject their nucleus so they can carry more hemoglobin and flex through tiny capillaries.",
+      "example": "Giving up the nucleus has a catch: without it, a red blood cell can't repair itself, so it wears out after about 120 days.",
+      "why": {
+        "q": "How does your body know when to make more red blood cells?",
+        "a": "Your kidneys release a hormone called erythropoietin (EPO), which signals your bone marrow to step up production."
+      },
+      "examples_by_interest": {
+        "business": "In this example, think of a delivery fleet that strips out the passenger seats and sleeping cab to fit more cargo and take narrow alleys—each truck hauls more per trip, even if it has to be replaced every 120 days."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🩹",
+      "title": "Defense and rapid repair",
+      "text": "White blood cells guard against infection. Neutrophils—the most common kind, at 55% to 70% of white cells—live less than a day, so bone marrow has to replace them constantly. Platelets aren't full cells at all, just tiny cell fragments. At an injury, they stick to the torn vessel and help form a fibrin clot that stops blood loss and scaffolds new tissue.",
+      "example": "Clotting is a tightrope walk: too few platelets can cause heavy bleeding, while too many can trigger unwanted clots that block vessels."
+    },
+    {
+      "type": "idea",
+      "emoji": "🏷️",
+      "title": "Surface tags: A, B, AB, and O",
+      "text": "In 1901, Austrian physician Karl Landsteiner discovered why mixing two people's blood sometimes made red cells clump together. Red cells can carry surface markers called antigens—A, B, both (AB), or neither (O). Your immune system makes antibodies against markers you don't have, so hospitals must match blood types before a transfusion.",
+      "example": "Landsteiner's discovery made safe blood transfusions possible and earned him the 1930 Nobel Prize in Physiology or Medicine.",
+      "why": {
+        "q": "Why does matching blood type matter even though everyone's red blood cells carry oxygen the same way?",
+        "a": "If donor red cells carry an A or B antigen your body doesn't recognize, your antibodies attack them and can cause a dangerous clumping reaction."
+      }
+    },
+    {
+      "type": "think",
+      "question": "Red blood cells trade away their nucleus—and a long lifespan—to carry more oxygen and bend through tiny vessels. Where else in sports, engineering, or business do you see a smart trade-off between durability and performance?",
+      "nudges": [
+        "Think about racing tires, lightweight gear, or specialized roles on a team.",
+        "When is it smarter to replace something often rather than build it to last forever?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Why do human red blood cells only last about 120 days on average?",
+          "options": [
+            {
+              "text": "They have no nucleus to repair wear and tear from squeezing through tiny blood vessels",
+              "correct": true,
+              "why": "Spot on! Ejecting the nucleus boosts flexibility and oxygen space, but limits the cell's lifespan."
+            },
+            {
+              "text": "White blood cells attack them whenever they reach the lungs",
+              "correct": false,
+              "why": "White blood cells recognize your own red cells as self; red cells wear out mechanically and are recycled."
+            },
+            {
+              "text": "Hemoglobin turns toxic after four months",
+              "correct": false,
+              "why": "Hemoglobin isn't toxic—the cell's membrane simply wears down and its energy runs out without a nucleus."
+            }
+          ]
+        },
+        {
+          "q": "Which statement about platelets is true?",
+          "options": [
+            {
+              "text": "They make up about 55% of whole blood",
+              "correct": false,
+              "why": "That's plasma! Platelets and white blood cells together make up around 1% of blood."
+            },
+            {
+              "text": "They are small cell fragments that help form a fibrin clot at an injury",
+              "correct": true,
+              "why": "Yes! Platelets aren't full cells, and they launch the clotting platform that stops bleeding and scaffolds healing."
+            },
+            {
+              "text": "They carry oxygen from the lungs using iron",
+              "correct": false,
+              "why": "That's hemoglobin inside red blood cells. Platelets handle clotting."
+            }
+          ]
+        },
+        {
+          "q": "What did Karl Landsteiner discover in 1901?",
+          "options": [
+            {
+              "text": "That bone marrow produces white blood cells",
+              "correct": false,
+              "why": "Landsteiner's Nobel-winning discovery was about why blood from different people can clump when mixed."
+            },
+            {
+              "text": "The ABO blood group system, explaining why transfusions must match",
+              "correct": true,
+              "why": "Correct! His discovery of A, B, and O blood groups transformed transfusion medicine."
+            },
+            {
+              "text": "That plasma is mostly water and salts",
+              "correct": false,
+              "why": "He discovered the ABO blood types by observing how red blood cells clumped in different people's serum."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Blood is more than half liquid plasma, with the rest made of…",
+        "Red blood cells make a clever trade-off by ditching their nucleus…",
+        "Before blood transfusions, hospitals have to match A, B, AB, and O types because…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "xfZhb6lmxjk",
+    "title": "Why do blood types matter? - Natalie S. Hodge",
+    "channel": "TED-Ed",
+    "duration_sec": 281,
+    "why": "A clear animated breakdown of how A, B, O, and Rh markers work on red blood cells—and why matching them saves lives."
+  },
+  "sources": [
+    {
+      "title": "Blood Basics",
+      "publisher": "American Society of Hematology",
+      "url": "https://www.hematology.org/resources/patients/blood-basics",
+      "supports": "Blood is about 7%–8% of body weight; whole blood is about 55% plasma and 45% cells; plasma carries water, sugar, fat, protein, salts, hormones, antibodies, and clotting proteins; RBCs are 40%–45% of volume (hematocrit), regulated by kidney hormone erythropoietin (EPO), mature in bone marrow in ~7 days, have no nucleus (more flexible but ~120-day lifespan); WBCs are ~1% of blood, neutrophils are 55%–70% of WBCs and live less than a day; platelets are cell fragments forming a fibrin clot that covers wounds and scaffolds new tissue, with too many risking clots/strokes/heart attacks and too few risking bleeding; CBC measures these levels."
+    },
+    {
+      "title": "Red blood cell",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Red_blood_cell",
+      "supports": "Approximately 84% of human body cells are the 20–30 trillion red blood cells; ~2.4 million new erythrocytes produced per second in human adults; average circulation time is about 60 seconds (one minute); ~270 million hemoglobin molecules per human red blood cell; hemoglobin is an iron-containing protein; mature mammalian RBCs expel their nucleus and organelles to maximize space for hemoglobin and flexibility."
+    },
+    {
+      "title": "ABO blood group system",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ABO_blood_group_system",
+      "supports": "A and B antigens on red blood cells and anti-A/anti-B antibodies; discovered by Karl Landsteiner in 1901 (observed agglutination in 1900; 1930 Nobel Prize in Physiology or Medicine); mismatched transfusions can cause potentially fatal reactions."
+    }
+  ]
+}

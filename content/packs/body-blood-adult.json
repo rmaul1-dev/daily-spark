@@ -1,0 +1,210 @@
+{
+  "id": "body-blood-adult",
+  "topic": "body",
+  "subject": "blood",
+  "level": "adult",
+  "title": "Blood: The Body's High-Turnover Logistics Network",
+  "emoji": "🩸",
+  "summary": "Inside whole blood's four components, the engineering trade-offs of enucleated red cells, hemostasis, and ABO compatibility.",
+  "minutes": 8,
+  "date_added": "2026-12-25",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What trade-off do mammalian red blood cells make by expelling their nucleus?",
+      "answer": "They gain hemoglobin capacity and flexibility to traverse narrow capillaries, but lose the ability to repair themselves, capping lifespan at ~120 days."
+    },
+    {
+      "id": "k2",
+      "prompt": "What is the core balancing act of platelets and coagulation?",
+      "answer": "Platelets and fibrin must seal torn vessels fast enough to stop hemorrhage, without over-clotting inside intact vessels and causing strokes or heart attacks."
+    },
+    {
+      "id": "k3",
+      "prompt": "Why does the ABO system govern transfusion safety?",
+      "answer": "People carry antibodies against whichever A or B surface antigens their own red cells lack, so mismatched donor red cells trigger immune attack and clumping."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🔄",
+      "title": "84% of your cells are disposable couriers",
+      "text": "Blood accounts for about 7% to 8% of body weight—roughly 9 pints in an average-sized woman and 12 pints in an average-sized man—completing a full circuit about once a minute. Yet by cell count, blood dominates the body: roughly 84% of all human cells are red blood cells, built to run hard and be replaced at industrial scale."
+    },
+    {
+      "type": "predict",
+      "mode": "estimate",
+      "question": "How many new red blood cells does an adult's bone marrow produce every single second (in millions)?",
+      "estimate": {
+        "min": 0,
+        "max": 5,
+        "step": 0.2,
+        "unit": "M/sec",
+        "answer": 2.4
+      },
+      "reveal": "About 2.4 million new red blood cells per second—to keep up with a fleet of 20 to 30 trillion cells that wear out every 100 to 120 days.",
+      "reveal_after": 2
+    },
+    {
+      "type": "idea",
+      "emoji": "🧪",
+      "title": "Whole blood: liquid matrix plus formed elements",
+      "text": "Whole blood is about 55% plasma and 45% cellular components. Plasma—water carrying salts, sugars, fats, hormones, antibodies, and clotting proteins—transports everything and maintains fluid balance. Red blood cells make up 40% to 45% of blood volume (measured clinically as hematocrit), while white blood cells and platelets together account for roughly 1%.",
+      "example": "Because each component serves a distinct role, blood banks separate donated whole blood so a patient who needs oxygen-carrying capacity, clotting support, or plasma proteins receives only what they require."
+    },
+    {
+      "type": "idea",
+      "emoji": "🔴",
+      "title": "The enucleated red cell: extreme specialization",
+      "text": "Human adults carry 20 to 30 trillion red blood cells—about 84% of all cells in the body—and produce roughly 2.4 million new ones per second in bone marrow, regulated by the kidney hormone erythropoietin (EPO). Each cell packs ~270 million iron-containing hemoglobin molecules. Expelling the nucleus and organelles before release maximizes hemoglobin capacity and lets the biconcave disk deform through 6–8 μm capillaries.",
+      "example": "The cost of that optimization is zero self-repair: membrane damage and energy depletion limit each cell to about 120 days before macrophages recycle its parts.",
+      "why": {
+        "q": "Why can't a mature red blood cell repair its membrane as it gets battered in narrow capillaries?",
+        "a": "It expelled its nucleus and organelles during development to maximize hemoglobin space and flexibility, leaving no cellular machinery to rebuild worn parts."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "⚖️",
+      "title": "Short-lived defenders and the clotting tightrope",
+      "text": "White blood cells (~1% of blood) split labor between rapid responders and targeted immunity: neutrophils make up 55% to 70% of white cells but live less than a day, requiring nonstop marrow output, while T and B lymphocytes coordinate attacks and make antibodies. Platelets—small cell fragments, not full cells—adhere to injured vessel walls and anchor a fibrin clot that stops bleeding and scaffolds tissue repair.",
+      "example": "Hemostasis is a classic two-sided risk: too few platelets risks extensive bleeding, while higher-than-normal counts can trigger unnecessary clots that cause strokes and heart attacks—the target of antiplatelet therapy."
+    },
+    {
+      "type": "idea",
+      "emoji": "🧬",
+      "title": "Surface identity: why transfusions failed until 1901",
+      "text": "For centuries, blood transfusions were a gamble that often killed recipients. In 1900–1901, Viennese physician Karl Landsteiner showed that mixing red cells and serum from different people could trigger clumping (agglutination), identifying the ABO blood group system (and winning the 1930 Nobel Prize). Today, the International Society of Blood Transfusions recognizes 48 human blood group systems, with ABO the most critical for transfusions.",
+      "example": "Because people naturally carry anti-A or anti-B antibodies against whichever antigens they lack, even a small ABO mismatch can trigger a rapid, potentially fatal immune reaction.",
+      "why": {
+        "q": "Why do people have anti-A or anti-B antibodies even if they have never received a blood transfusion?",
+        "a": "In the first years of life, exposure to similar molecular patterns in food, bacteria, and viruses sensitizes the immune system to make anti-A or anti-B antibodies against any marker its own red cells lack."
+      }
+    },
+    {
+      "type": "think",
+      "question": "Blood runs on extreme specialization and constant turnover—2.4 million red cells per second and neutrophils replaced daily—rather than building permanent parts. Where in organizations or engineered systems does high-turnover replacement beat building for permanence, and where does it backfire?",
+      "nudges": [
+        "Compare the cost of carrying repair machinery inside every unit versus centralizing production in a factory like bone marrow.",
+        "What happens when the central factory itself is disrupted?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "What does a patient's hematocrit directly measure?",
+          "options": [
+            {
+              "text": "The percentage of whole blood volume made up by red blood cells",
+              "correct": true,
+              "why": "Correct—normally about 40% to 45% of whole blood volume."
+            },
+            {
+              "text": "The total number of white blood cells per microliter",
+              "correct": false,
+              "why": "White blood cells are measured separately on a CBC and make up about 1% of blood."
+            },
+            {
+              "text": "The concentration of clotting proteins in plasma",
+              "correct": false,
+              "why": "Clotting proteins are evaluated with plasma clotting tests, not hematocrit."
+            },
+            {
+              "text": "The average lifespan of a circulating red blood cell",
+              "correct": false,
+              "why": "Hematocrit is a volume fraction, not a lifespan measurement."
+            }
+          ]
+        },
+        {
+          "q": "Why are neutrophil transfusions generally ineffective compared with red blood cell transfusions?",
+          "options": [
+            {
+              "text": "Neutrophils cannot travel through plasma",
+              "correct": false,
+              "why": "Neutrophils circulate normally in plasma—they make up 55% to 70% of white blood cells."
+            },
+            {
+              "text": "Each neutrophil lives less than a day, so transfused cells don't remain in the body long",
+              "correct": true,
+              "why": "Exactly. Because neutrophils turn over in less than a day, bone marrow must produce them continuously."
+            },
+            {
+              "text": "Neutrophils lack cell membranes and dissolve outside bone marrow",
+              "correct": false,
+              "why": "Neutrophils are intact white blood cells; their limitation for transfusion is their very short lifespan."
+            },
+            {
+              "text": "Only people with AB blood produce neutrophils",
+              "correct": false,
+              "why": "All healthy people produce neutrophils regardless of ABO blood type."
+            }
+          ]
+        },
+        {
+          "q": "Why do people carry anti-A or anti-B antibodies against mismatched blood types even if they have never had a transfusion?",
+          "options": [
+            {
+              "text": "Platelets manufacture those antibodies whenever a blood vessel tears",
+              "correct": false,
+              "why": "Platelets handle clotting; anti-A and anti-B antibodies are immune proteins formed early in life."
+            },
+            {
+              "text": "Early-life exposure to food, bacteria, and viruses sensitizes the immune system against whichever A or B antigens are absent on a person's own red cells",
+              "correct": true,
+              "why": "Correct! That's why an ABO mismatch triggers an immediate immune reaction on the very first transfusion."
+            },
+            {
+              "text": "Bone marrow destroys all incompatible red blood cells during fetal development",
+              "correct": false,
+              "why": "You only make your own blood type in bone marrow; anti-A/anti-B antibodies develop in the first years of life from environmental exposure."
+            },
+            {
+              "text": "Only people who have received a prior organ transplant carry anti-A or anti-B antibodies",
+              "correct": false,
+              "why": "Anti-A and anti-B antibodies are naturally present in early life without any prior transfusion or transplant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "By cell count, about 84% of the cells in your body are red blood cells…",
+        "They pull off their job by ditching their nucleus, which creates a smart trade-off…",
+        "Meanwhile, platelets walk a tightrope between bleeding and clotting, and ABO markers…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "HQWlcSp9Sls",
+    "title": "Blood, Part 1 - True Blood: Crash Course Anatomy & Physiology #29",
+    "channel": "CrashCourse",
+    "duration_sec": 599,
+    "why": "A fast, rigorous walkthrough of centrifuged blood layers, plasma solutes, hemostasis, and ABO/Rh antigens."
+  },
+  "sources": [
+    {
+      "title": "Blood Basics",
+      "publisher": "American Society of Hematology",
+      "url": "https://www.hematology.org/resources/patients/blood-basics",
+      "supports": "Blood is 7%–8% of body weight (~12 pints average man, ~9 pints average woman); whole blood is ~55% plasma and ~45% cells; RBCs are 40%–45% of volume (hematocrit), biconcave disk, regulated by erythropoietin (EPO) primarily from kidneys, no nucleus (flexible, ~120-day average lifespan); WBCs ~1%, neutrophils 55%–70% of WBCs and live less than a day (so neutrophil transfusions are generally not effective), T and B lymphocytes; platelets are cell fragments forming fibrin clots that scaffold healing, with high counts risking strokes/heart attacks (treated with antiplatelet therapy) and low counts risking bleeding; hematopoietic stem cells in bone marrow; blood banks separate donated blood."
+    },
+    {
+      "title": "Red blood cell",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Red_blood_cell",
+      "supports": "Approximately 84% of human body cells are the 20–30 trillion RBCs; ~2.4 million new erythrocytes produced per second in human adults; average circulation time ~60 seconds; ~270 million hemoglobin molecules per RBC; 6–8 μm diameter; nucleus and organelles expelled during development; recycled by macrophages after 100–120 days; crocodile icefish (Channichthyidae) are the only known vertebrates without red blood cells, living in oxygen-rich cold water with remnant hemoglobin genes."
+    },
+    {
+      "title": "ABO blood group system",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ABO_blood_group_system",
+      "supports": "A and B antigens on erythrocytes; 48 blood group systems recognized by the ISBT as of June 2025; anti-A and anti-B antibodies produced in early life via sensitization to food, bacteria, and viruses; discovered by Karl Landsteiner (agglutination observed 1900, classified 1901, 1930 Nobel Prize in Physiology or Medicine); mismatches can cause potentially fatal transfusion reactions."
+    }
+  ]
+}
