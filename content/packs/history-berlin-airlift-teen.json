@@ -1,0 +1,205 @@
+{
+  "id": "history-berlin-airlift-teen",
+  "topic": "history",
+  "subject": "berlin-airlift",
+  "level": "teen",
+  "title": "The Conveyor Belt in the Sky",
+  "emoji": "🛫",
+  "summary": "Everyone said you couldn't supply a city of two million people by airplane—until logistics turned the sky into a railway.",
+  "minutes": 7,
+  "date_added": "2026-12-26",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "Why did the Berlin Airlift look impossible on paper in June 1948?",
+      "answer": "West Berlin needed about 3,500 tons of supplies per day on severe rationing, but initial U.S. and British airlift capacity was less than one-tenth of that."
+    },
+    {
+      "id": "k2",
+      "prompt": "How did General William Tunner turn chaotic flights into a reliable sky conveyor belt?",
+      "answer": "He enforced one-way air corridors, strict spacing, a one-try landing rule, faster ground turnarounds with rolling snack bars, and smarter cargo packing."
+    },
+    {
+      "id": "k3",
+      "prompt": "What did the Berlin Airlift prove and change in aviation?",
+      "answer": "Over 277,000 flights delivered 2.3 million tons, broke the Soviet blockade without war, and laid the groundwork for modern air traffic control and air freight."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🧮",
+      "title": "An impossible math problem",
+      "text": "In June 1948, the Soviet Union sealed off every highway, railroad, and canal into West Berlin. Roughly two million people lived inside, needing about 3,500 tons of food and coal every single day just on tight rations. The U.S. Air Force in Europe could haul maybe 300 tons a day—less than one-tenth of the target. Even experts assumed the city would run dry before winter."
+    },
+    {
+      "type": "predict",
+      "mode": "estimate",
+      "question": "On the airlift's record-breaking 'Easter Parade' day in April 1949, how many supply planes landed in West Berlin in a single 24-hour stretch?",
+      "estimate": {
+        "min": 100,
+        "max": 2000,
+        "step": 50,
+        "unit": "planes",
+        "answer": 1398
+      },
+      "reveal": "1,398 airplanes landed in 24 hours—an average of one touchdown every 63 seconds across three airfields.",
+      "reveal_after": 3
+    },
+    {
+      "type": "idea",
+      "emoji": "🗺️",
+      "title": "An island 100 miles behind the line",
+      "text": "After World War II, Germany and its capital were split into American, British, French, and Soviet zones. West Berlin sat about 100 miles inside the Soviet zone. When the Western Allies introduced a new currency—the Deutsche Mark—in June 1948, the Soviets cut all land and water links on June 24. Only three 20-mile-wide air corridors, agreed on in writing in 1945, remained open.",
+      "example": "President Truman faced three tough choices: pull out, send an armed convoy down the highway and risk war, or fly everything in. He chose the airlift.",
+      "why": {
+        "q": "Why couldn't the Soviets easily shut down the air corridors the way they shut down the highways?",
+        "a": "The air corridors were protected by a written 1945 agreement, so shooting down unarmed cargo planes would have made the Soviets the clear aggressor starting a war."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "⚙️",
+      "title": "Scaling up the fleet",
+      "text": "American \"Operation Vittles\" began on June 26, alongside Britain's \"Operation Plainfare.\" Early flights relied on smaller C-47 transports, while Britain flew Dakotas, Avro Yorks, and even Short Sunderland flying boats. To multiply tonnage, the U.S. brought in 225 four-engine C-54 Skymasters—each carrying three times the load of a C-47 and loading far faster.",
+      "example": "Because the Soviets struck in June instead of November, the Allies got a crucial summer window to expand capacity by more than 1,000 percent before winter heating demand hit.",
+      "examples_by_interest": {
+        "business": "Say your delivery startup has to 10× volume in 90 days. You don't just tell drivers to drive faster—you upgrade to bigger trucks and fix every bottleneck at the loading dock."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "📡",
+      "title": "Tunner's conveyor belt",
+      "text": "In late July, Maj. Gen. William Tunner took over and ran the sky like a factory line. Planes flew in via the northern and southern corridors and out via the middle one. After bad weather caused a dangerous jam at Tempelhof, Tunner set a strict rule: every pilot got one shot to land, or flew straight back to base to rejoin the queue. On Easter 1949, 1,398 planes landed in 24 hours—one every 63 seconds.",
+      "example": "Tunner cut ground turnaround time in half by sending rolling snack bars right to the planes so pilots stayed put. Cargo planners paired light dehydrated vegetables with dense sugar, and shipped flour and yeast instead of bulky baked bread.",
+      "why": {
+        "q": "Why did shipping flour and yeast instead of baked bread matter so much?",
+        "a": "Baked bread is full of air and takes up huge cargo space. Flour and yeast packed far more calories into every flight, and Berlin bakers could bake it on the ground."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🧱",
+      "title": "Runways from rubble—and tiny parachutes",
+      "text": "Heavy landings chewed up Tempelhof and Gatow, so German crews dashed onto the tarmac between flights to patch them. Meanwhile, 17,000 Berlin volunteers built a third airport, Tegel, in about three months using 10 million bricks from war rubble. Pilot Gail Halvorsen also sparked \"Operation Little Vittles,\" wiggling his wings to drop candy on handkerchief parachutes.",
+      "example": "Three years after World War II bombing, Berliners who once feared the roar of Allied engines now cheered them—and 22 U.S. schools helped pack candy for the drops."
+    },
+    {
+      "type": "idea",
+      "emoji": "🏁",
+      "title": "Breaking the blockade without war",
+      "text": "By spring 1949, the airlift proved the West could supply Berlin indefinitely. On May 12, 1949, the Soviet Union lifted the blockade, though flights kept going until September 30 to build reserves. In all, 277,569 flights delivered 2.3 million tons—mostly coal—while 31 American and 39 British airmen, plus German civilians, died in accidents.",
+      "example": "The airlift's radar spacing, strict scheduling, and rapid cargo handling laid the foundation for modern air traffic control and today's global air freight industry."
+    },
+    {
+      "type": "think",
+      "question": "General Tunner won the airlift mostly through process improvements—one-try landings, rolling snack bars, and denser cargo packing—rather than inventing a brand-new airplane. Where in sports, school, or business do small process fixes beat raw talent or better gear?",
+      "nudges": [
+        "Think about pit stops in racing or transitions in soccer and basketball.",
+        "Think about how a bottleneck in one tiny step can slow down an entire system."
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Why did General Tunner order pilots who missed a landing to return to base instead of circling to try again?",
+          "options": [
+            {
+              "text": "Circling planes stacked up in bad weather and caused jams and crashes",
+              "correct": true,
+              "why": "Yes! One-shot landings kept the tight conveyor-belt schedule moving safely without sky traffic jams."
+            },
+            {
+              "text": "The planes did not have enough fuel to circle even once",
+              "correct": false,
+              "why": "They had enough fuel to fly all the way back to West Germany. The rule was about preventing midair congestion over the runway."
+            },
+            {
+              "text": "Soviet radar could only detect planes that flew in circles",
+              "correct": false,
+              "why": "The rule was an air-traffic safety and scheduling fix after a bad-weather stack-up at Tempelhof."
+            }
+          ]
+        },
+        {
+          "q": "How did upgrading from C-47s to C-54 Skymasters transform the airlift?",
+          "options": [
+            {
+              "text": "Each C-54 carried three times the cargo and loaded and unloaded much faster",
+              "correct": true,
+              "why": "Right! Larger capacity and faster turnaround multiplied daily tonnage without needing three times as many landing slots."
+            },
+            {
+              "text": "C-54s could land on water canals instead of runways",
+              "correct": false,
+              "why": "British Short Sunderland flying boats used water, not C-54s. C-54s were four-engine land transports."
+            },
+            {
+              "text": "C-54s flew at supersonic speeds above the weather",
+              "correct": false,
+              "why": "C-54s were sturdy four-engine propeller planes, prized for payload and reliability rather than supersonic speed."
+            }
+          ]
+        },
+        {
+          "q": "Why was the timing of the Soviet blockade in June 1948 a major miscalculation?",
+          "options": [
+            {
+              "text": "Summer weather gave the Allies months to scale up capacity before winter coal demand peaked",
+              "correct": true,
+              "why": "Yes! By striking in June instead of late autumn, the Soviets gave the Allies time to grow capacity more than 1,000 percent."
+            },
+            {
+              "text": "Airplanes in 1948 could not start their engines in winter",
+              "correct": false,
+              "why": "Airlift planes flew all winter through fog and snow; summer simply gave them time to build the system first."
+            },
+            {
+              "text": "Berliners grew all their own food in city parks during June",
+              "correct": false,
+              "why": "Berlin still needed thousands of tons of food daily, but warmer weather delayed peak heating-coal demand while the fleet scaled."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "When the Soviets cut off West Berlin in June 1948, the airlift seemed impossible because…",
+        "General William Tunner made it work like a conveyor belt by…",
+        "Besides breaking the blockade without a war, the airlift left a lasting legacy in…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "UVAaVEoxqmg",
+    "title": "History Brief: The Berlin Airlift",
+    "channel": "Reading Through History",
+    "duration_sec": 239,
+    "why": "A crisp 4-minute overview of why Berlin was divided, how the blockade started, and how Allied flights broke it."
+  },
+  "sources": [
+    {
+      "title": "The Berlin Airlift, 1948 to 1949, and why Truman chose it",
+      "publisher": "Harry S. Truman Library & Museum",
+      "url": "https://trumanlibrary.org/whistlestop/study_collections/berlin_airlift/large/",
+      "supports": "Four-zone division; Berlin ~100 miles inside Soviet zone; three 20-mile-wide written 1945 air corridors (in north/south, out middle); June 20 Deutsche Mark; June 24, 1948 blockade; Truman rejecting armed convoy and withdrawal; June 26 start; Operation Vittles and Operation Plainfare; Gen. William Tunner; Tegel built in ~3 months; coal majority of tonnage; May 12, 1949 blockade lifted, airlift through Sept 30, 1949; 31 American and 39 British airmen killed in accidents plus German civilians."
+    },
+    {
+      "title": "The Berlin Airlift — Miracle in Berlin",
+      "publisher": "Truman Library Institute",
+      "url": "https://www.trumanlibraryinstitute.org/berlin-airlift/",
+      "supports": "~2 million West Berliners needing ~3,500 tons/day on severe rationing vs ~300 tons/day initial USAF capacity (<1/10 with RAF); summer timing enabling >1,000% capacity growth; C-47 vs C-54 Skymaster (3× load, faster loading); Tunner's one-shot landing rule; rolling snack bars cutting ground time in half; cargo balancing (dehydrated vegetables + sugar, flour/yeast instead of bread); 17,000 Berlin volunteers using 10 million rubble bricks for Tegel; Easter 1949 record of 1,398 landings in 24 hours (every 63 seconds); 277,569 deliveries totaling 2.3 million tons; foundation for modern air traffic control and air freight."
+    },
+    {
+      "title": "The Candy Bomber",
+      "publisher": "Royal Air Force Museum",
+      "url": "https://www.rafmuseum.org.uk/blog/the-candy-bomber/",
+      "supports": "225 American Skymasters from Jan 1949; RAF ~100 aircraft (Dakotas, Avro Yorks, Short Sunderland flying boats) delivering nearly a quarter of Allied freight; Lt. Gail Halvorsen, Uncle Wiggly Wings, Operation Little Vittles, 22 U.S. schools."
+    }
+  ]
+}

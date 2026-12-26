@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "topics": [
   {
    "id": "history",
@@ -997,6 +997,17 @@
     "kid": "body-blood-kid"
    },
    "dinner_question": "Your body makes millions of fresh red blood cells every second instead of building permanent ones that last forever. Where in everyday life is it smarter to replace things often rather than build them to last—and where is permanence better?"
+  },
+  {
+   "date": "2027-01-03",
+   "topic": "history",
+   "title": "The Berlin Airlift: feeding a city from the sky",
+   "packs": {
+    "adult": "history-berlin-airlift-adult",
+    "teen": "history-berlin-airlift-teen",
+    "kid": "history-berlin-airlift-kid"
+   },
+   "dinner_question": "During the Berlin Airlift, giant cargo planes brought food and coal to keep a city alive, while one pilot dropped candy on tiny handkerchief parachutes. When you're trying to help someone through a hard time, what matters more—solving the big practical problem, or small gestures that show you care?"
   }
  ],
  "series": [
@@ -1656,6 +1667,45 @@
    "summary": "How an accidental 1928 observation sat dormant for a decade until Oxford biochemists, Illinois USDA researchers, and wartime U.S. chemical engineers solved industrial scale-up.",
    "minutes": 8,
    "date_added": "2026-12-19",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "history-berlin-airlift-kid",
+   "topic": "history",
+   "level": "kid",
+   "title": "The Sky Bridge to Berlin",
+   "emoji": "✈️",
+   "subject": "berlin-airlift",
+   "summary": "How pilots kept two million cut-off people fed and warm from the sky—and dropped candy on tiny parachutes.",
+   "minutes": 6,
+   "date_added": "2026-12-26",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "history-berlin-airlift-teen",
+   "topic": "history",
+   "level": "teen",
+   "title": "The Conveyor Belt in the Sky",
+   "emoji": "🛫",
+   "subject": "berlin-airlift",
+   "summary": "Everyone said you couldn't supply a city of two million people by airplane—until logistics turned the sky into a railway.",
+   "minutes": 7,
+   "date_added": "2026-12-26",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "history-berlin-airlift-adult",
+   "topic": "history",
+   "level": "adult",
+   "title": "The Berlin Airlift: Strategy by Logistics",
+   "emoji": "✈️",
+   "subject": "berlin-airlift",
+   "summary": "How Truman avoided both retreat and war in 1948—and turned industrial logistics into the decisive weapon of the first Cold War crisis.",
+   "minutes": 8,
+   "date_added": "2026-12-26",
    "cards": 10,
    "keys_count": 3
   },

@@ -1,0 +1,246 @@
+{
+  "id": "history-berlin-airlift-kid",
+  "topic": "history",
+  "subject": "berlin-airlift",
+  "level": "kid",
+  "title": "The Sky Bridge to Berlin",
+  "emoji": "✈️",
+  "summary": "How pilots kept two million cut-off people fed and warm from the sky—and dropped candy on tiny parachutes.",
+  "minutes": 6,
+  "date_added": "2026-12-26",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "How did the Allies feed West Berlin when roads, trains, and boats were blocked?",
+      "answer": "They flew food, coal, and supplies into the city by airplane every day and night.",
+      "options": [
+        {
+          "text": "They flew food and coal in by airplane",
+          "correct": true
+        },
+        {
+          "text": "They dug a subway tunnel under the border"
+        },
+        {
+          "text": "They sent supplies by giant hot-air balloons"
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "Why did one pilot wiggle his plane's wings over the fence?",
+      "answer": "Gail Halvorsen wiggled his wings so the kids below knew his plane was dropping candy.",
+      "options": [
+        {
+          "text": "So kids knew his plane was dropping candy",
+          "correct": true
+        },
+        {
+          "text": "To shake snow off the wings before landing"
+        },
+        {
+          "text": "To warn pilots that the runway was closed"
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "How did the Berlin Airlift end in May 1949?",
+      "answer": "The airlift worked so well that the Soviet Union gave up and reopened the roads and rails.",
+      "options": [
+        {
+          "text": "The Soviet Union lifted the blockade and reopened the roads",
+          "correct": true
+        },
+        {
+          "text": "The Allies ran out of planes and had to leave"
+        },
+        {
+          "text": "The city moved to a new spot by the ocean"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🍬",
+      "title": "Parachutes from the sky",
+      "text": "Imagine standing by an airport fence and watching a big plane wiggle its wings. Seconds later, tiny white parachutes float down toward you. Tied to each one is a chocolate bar! In 1948, that really happened in Berlin."
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "More than two million people lived in West Berlin when all roads and trains were cut off. On the busiest day of the airlift, about how often did a supply plane land?",
+      "options": [
+        {
+          "text": "Once every hour"
+        },
+        {
+          "text": "Once every ten minutes"
+        },
+        {
+          "text": "About once every minute",
+          "correct": true
+        }
+      ],
+      "reveal": "On the record Easter day in April 1949, 1,398 planes landed in 24 hours—an average of one every 63 seconds!",
+      "reveal_after": 3
+    },
+    {
+      "type": "idea",
+      "emoji": "🚧",
+      "title": "A city cut off",
+      "text": "After World War II, four countries shared Germany and its capital, Berlin. The United States, Britain, and France ran West Berlin. The Soviet Union ran the land all around it. On June 24, 1948, the Soviets blocked every road, train track, and canal into West Berlin.",
+      "example": "More than two million people lived in West Berlin. Without trucks or trains, the city could not get food or coal for heat.",
+      "why": {
+        "q": "Why did the Allies fly in supplies instead of driving tanks through the roadblocks?",
+        "a": "Driving armed trucks through the blockade could have started a new war. Air lanes were already agreed on in writing."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "✈️",
+      "title": "A bridge made of airplanes",
+      "text": "Two days later, American and British pilots began flying in food and coal. At first, many people thought a city was too big to feed from the sky. The planes could only carry a tiny share of what Berlin needed. Still, the pilots kept flying day and night.",
+      "example": "Say your whole school needed lunch delivered by drone every single day. At first it sounds impossible, until you build a tight plan."
+    },
+    {
+      "type": "idea",
+      "emoji": "⏱️",
+      "title": "Like a train in the sky",
+      "text": "General William Tunner turned the flights into a strict sky schedule. Planes flew in on two air lanes and flew back out on the middle lane. If a pilot missed a landing, the plane flew home and rejoined the line. On the record Easter day in 1949, 1,398 planes landed in 24 hours—one every 63 seconds.",
+      "example": "Snack trucks even brought coffee and sandwiches right to the planes so crews stayed put. That cut ground wait times in half.",
+      "examples_by_interest": {
+        "building": "Say 17,000 neighbors team up to build a new runway fast. In West Berlin, local workers really did build a third airport in about three months using 10 million bricks from rubble!"
+      },
+      "why": {
+        "q": "Why did Tunner make planes fly back to base if they missed one landing?",
+        "a": "Circling over the airport caused jams and crashes. One try kept the sky line safe and moving on time."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🍫",
+      "title": "Uncle Wiggly Wings",
+      "text": "In July 1948, pilot Gail Halvorsen met about 30 kids by a fence at the airport. He split two sticks of gum for four kids. Others tore the wrappers to smell the mint. He told them he would drop candy next time. He said he would wiggle his wings so they knew his plane.",
+      "example": "Soon kids called him \"Uncle Wiggly Wings.\" Other crews joined in. Kids in U.S. schools even packed candy and tied on tiny cloth chutes."
+    },
+    {
+      "type": "idea",
+      "emoji": "🎉",
+      "title": "The blockade ends",
+      "text": "The airlift kept West Berlin going right through a cold winter. By spring 1949, the Soviet Union saw that the blockade had failed. On May 12, 1949, the Soviets opened the roads and trains again. In all, Allied crews flew more than 270,000 flights and brought about 2.3 million tons of supplies.",
+      "example": "Most of the cargo was coal for heat and power, plus flour, sugar, and food so families could cook at home."
+    },
+    {
+      "type": "think",
+      "question": "Big planes brought food and coal to save lives. The Candy Bomber dropped small treats. Why did those tiny candy drops matter so much?",
+      "nudges": [
+        "Think about how it feels to know someone far away cares.",
+        "America and Germany had fought a war just three years before."
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "What did the Soviet Union block on June 24, 1948?",
+          "options": [
+            {
+              "text": "Roads, train tracks, and canals into West Berlin",
+              "correct": true,
+              "why": "Yes! All land and water routes into West Berlin were cut off, leaving only the air lanes."
+            },
+            {
+              "text": "Only the candy shops inside West Berlin",
+              "correct": false,
+              "why": "The blockade cut off all roads, rails, and canals so no food or coal could reach the city by land or water."
+            },
+            {
+              "text": "The airports in America and Britain",
+              "correct": false,
+              "why": "The blockade happened around West Berlin, inside the Soviet zone of Germany."
+            }
+          ]
+        },
+        {
+          "q": "Why did snack trucks bring coffee and sandwiches right to the airplanes?",
+          "options": [
+            {
+              "text": "So pilots did not have to leave their planes, cutting wait time in half",
+              "correct": true,
+              "why": "Right! Keeping crews at their planes helped the airlift turn flights around much faster."
+            },
+            {
+              "text": "Because the airport had no buildings at all",
+              "correct": false,
+              "why": "Airports had terminals, but pilots lingered inside. Rolling snack bars kept the schedule moving."
+            },
+            {
+              "text": "To pack sandwiches into the coal bags",
+              "correct": false,
+              "why": "The snacks were for the flight crews so they could unload and take off fast."
+            }
+          ]
+        },
+        {
+          "q": "How did kids in Berlin know Gail Halvorsen's plane was coming?",
+          "options": [
+            {
+              "text": "He wiggled the plane's wings as he flew over",
+              "correct": true,
+              "why": "Yes! That is how he earned the nickname \"Uncle Wiggly Wings.\""
+            },
+            {
+              "text": "He painted giant candy canes on the tail",
+              "correct": false,
+              "why": "He signaled the kids by rocking the plane's wings left and right."
+            },
+            {
+              "text": "He honked a loud horn from the cockpit",
+              "correct": false,
+              "why": "He told the kids to watch for his wings to wiggle as he came in to land."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "In 1948, West Berlin was cut off because…",
+        "The Allies solved the problem by…",
+        "One pilot named Gail Halvorsen became famous for…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "UjDyZk1P8W4",
+    "title": "The WWII Bomber Who Dropped Chocolate Over Germany",
+    "channel": "Great Big Story",
+    "duration_sec": 132,
+    "why": "Meet Gail Halvorsen himself as he tells how two sticks of gum turned into tiny candy parachutes over Berlin."
+  },
+  "sources": [
+    {
+      "title": "The Berlin Airlift, 1948 to 1949, and why Truman chose it",
+      "publisher": "Harry S. Truman Library & Museum",
+      "url": "https://trumanlibrary.org/whistlestop/study_collections/berlin_airlift/large/",
+      "supports": "Four zones of Germany and Berlin; June 24, 1948 blockade of road, rail, and canal routes; more than two million people; written 1945 air corridors (in via northern/southern, out via middle); armed convoy rejected to avoid war; June 26 start; Gen. William Tunner's railway-like schedule; Tegel built in ~3 months by Berlin workers; coal made up most tonnage; May 12, 1949 blockade lifted; more than 270,000 flights and about 2.3 million tons of cargo; Lt. Gail Halvorsen handkerchief candy parachutes."
+    },
+    {
+      "title": "The Berlin Airlift — Miracle in Berlin",
+      "publisher": "Truman Library Institute",
+      "url": "https://www.trumanlibraryinstitute.org/berlin-airlift/",
+      "supports": "Initial airlift capacity far below daily need; Tunner's one-shot landing rule; rolling snack bars cutting ground turnaround time in half; 17,000 Berlin volunteers building Tegel airfield with 10 million bricks from rubble; Easter 1949 record of 1,398 landings in 24 hours (average one every 63 seconds)."
+    },
+    {
+      "title": "The Candy Bomber",
+      "publisher": "Royal Air Force Museum",
+      "url": "https://www.rafmuseum.org.uk/blog/the-candy-bomber/",
+      "supports": "July 1948 meeting at Tempelhof barbed-wire fence with ~30 children; two sticks of Wrigley's Doublemint gum broken in half and wrappers torn to smell the mint; wiggling wings ('Uncle Wiggly Wings'); crew pooling candy rations with handkerchief parachutes; Operation Little Vittles and 22 U.S. schools packaging sweets."
+    }
+  ]
+}
