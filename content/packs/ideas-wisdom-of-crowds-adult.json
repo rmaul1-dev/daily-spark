@@ -1,0 +1,218 @@
+{
+  "id": "ideas-wisdom-of-crowds-adult",
+  "topic": "ideas",
+  "subject": "wisdom-of-crowds",
+  "level": "adult",
+  "title": "The Wisdom of Crowds—and How Herding Breaks It",
+  "emoji": "🧠",
+  "summary": "The statistical mechanics behind collective accuracy, Condorcet's boundary condition, and why even mild social influence turns independent signal into overconfident noise.",
+  "minutes": 8,
+  "date_added": "2026-12-27",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What does the Diversity Prediction Theorem say determines a group's collective error?",
+      "answer": "Collective error equals the average individual error minus the group's prediction diversity—so diversity reduces error mathematically, not merely socially."
+    },
+    {
+      "id": "k2",
+      "prompt": "What is the critical threshold in Condorcet's Jury Theorem (1785)?",
+      "answer": "If independent voters are right with probability p > 0.5, larger groups approach certainty; if p < 0.5 (systematic bias), adding voters makes the majority worse."
+    },
+    {
+      "id": "k3",
+      "prompt": "What three distortions did Lorenz et al. (2011) find when participants saw peers' estimates?",
+      "answer": "Diversity shrank without lowering collective error (social influence), the truth shifted to the edge of the group's range (range reduction), and confidence rose despite flat accuracy."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "📊",
+      "title": "Signal in the Noise—Until Everyone Talks",
+      "text": "Aristotle noted in Politics that a feast to which many contribute can surpass one funded by a single person. Two millennia later, statistics proved why: aggregate enough independent, noisy estimates and the errors cancel out. Yet markets still form bubbles and committees still blunder. What separates a wise crowd from a confident herd?"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "Under Condorcet's Jury Theorem (1785), if each independent voter has only a 45% chance of picking the right answer (p < 0.5), what happens as you make the voting group larger?",
+      "options": [
+        {
+          "text": "The majority still converges toward the right answer"
+        },
+        {
+          "text": "Accuracy stays flat at 45%"
+        },
+        {
+          "text": "The majority becomes increasingly likely to be wrong",
+          "correct": true
+        },
+        {
+          "text": "The theorem no longer applies to odd-sized groups"
+        }
+      ],
+      "reveal": "It becomes increasingly likely to be wrong! Below p = 0.5, adding voters compounds error—a single voter is actually optimal.",
+      "reveal_after": 2
+    },
+    {
+      "type": "idea",
+      "emoji": "🐂",
+      "title": "Statistical Aggregation, Not Group Magic",
+      "text": "At a 1906 Plymouth country fair, Francis Galton examined 800 weight-guessing tickets for a dressed ox. The median estimate—1,207 lb—landed within 1% of the true 1,198 lb weight. The mechanism is statistical rather than social-psychological: when individual judgments contain unbiased, idiosyncratic noise, aggregation cancels opposing errors. The Diversity Prediction Theorem formalizes this: collective error equals average individual error minus group diversity.",
+      "example": "In investing or forecasting, combining five models built on different assumptions and data sources beats tuning one model—provided their errors aren't correlated.",
+      "why": {
+        "q": "Why does the median often outperform the arithmetic mean in real-world crowd estimates?",
+        "a": "A few extreme outliers or socially skewed guesses can pull a simple mean far off center, whereas the median resists extreme tails."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "⚖️",
+      "title": "Condorcet's Boundary Condition",
+      "text": "Long before Galton, the Marquis de Condorcet (1785) formalized majority judgment for binary choices. If each independent voter has probability p > 0.5 of being correct, adding voters drives majority accuracy toward 100%. But the flip side is brutal: if p < 0.5—because the crowd shares a systematic bias or misconception—larger groups converge toward certainty on the wrong answer.",
+      "example": "Say a committee evaluates a niche technical risk where a common myth misleads most members (p < 0.5). Polling more people without correcting the shared bias just amplifies the mistake."
+    },
+    {
+      "type": "idea",
+      "emoji": "🧭",
+      "title": "When Crowds Break: Consensus and Marginalized Dissent",
+      "text": "Crowds fail when independence breaks down. Experiments at the Swiss Federal Institute of Technology found that groups trying to reach consensus often grew less accurate. Worse, organizations that rely on crowd consensus can marginalize contrarian views—so dissenters never get tested and teams stop learning. Weighting informed versus uninformed estimates matters too, and structured formats like the Good Judgment Project's prediction polls outperform markets partly by preventing premature consensus.",
+      "example": "In an investment committee, if the senior partner speaks first, junior analysts anchor on that view—turning diverse private signals into premature consensus."
+    },
+    {
+      "type": "idea",
+      "emoji": "🔬",
+      "title": "The Empirical Cost of Social Influence",
+      "text": "In a 2011 PNAS study at ETH Zürich (N = 144), Lorenz et al. tested factual estimation across five rounds with monetary incentives. Seeing peers' guesses undermined crowd wisdom three ways: diversity shrank without lowering error (social influence); the truth moved to the outer edge of the group's spread (range reduction); and convergence inflated confidence despite flat accuracy. Individuals can even tap a 'crowd within' by averaging multiple perspectives from their own reasoning.",
+      "example": "To preserve independence in team decisions, collect written estimates or pre-mortems anonymously before opening discussion—so you aggregate before social influence narrows the range.",
+      "why": {
+        "q": "Why is the 'range reduction effect' especially damaging for decision-makers relying on a panel of experts?",
+        "a": "An external observer expects the truth to sit safely inside the panel's spread; once convergence pushes the truth outside the narrowed range, the panel looks precise while missing the mark."
+      }
+    },
+    {
+      "type": "think",
+      "question": "Where in your work or investing decisions do you currently let discussion happen before independent estimates—and what would change if everyone wrote down their view first?",
+      "nudges": [
+        "Where might p < 0.5 (shared industry assumptions) make a bigger consensus more dangerous than a contrarian check?",
+        "When does deliberation genuinely add new private facts versus merely narrowing diversity?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Under the Diversity Prediction Theorem, what happens if a group's members copy one another until all estimates converge?",
+          "options": [
+            {
+              "text": "Group diversity approaches zero, so collective error rises toward average individual error",
+              "correct": true,
+              "why": "Exactly: collective error = average individual error − diversity; erasing diversity removes the crowd bonus."
+            },
+            {
+              "text": "Collective error drops to zero because variance is eliminated",
+              "correct": false,
+              "why": "Low variance around a biased estimate means high precision with poor accuracy."
+            },
+            {
+              "text": "Individual error automatically falls to match the group median",
+              "correct": false,
+              "why": "Convergence does not automatically move guesses toward the true value."
+            },
+            {
+              "text": "The theorem stops holding whenever N exceeds 100",
+              "correct": false,
+              "why": "It is an algebraic identity that holds regardless of group size."
+            }
+          ]
+        },
+        {
+          "q": "In Condorcet's Jury Theorem, when does adding more independent voters make the majority decision worse?",
+          "options": [
+            {
+              "text": "Whenever each voter's probability of being right is below 0.5",
+              "correct": true,
+              "why": "Correct. Below p = 0.5, the law of large numbers drives the majority toward the wrong choice."
+            },
+            {
+              "text": "Whenever voters come from different backgrounds",
+              "correct": false,
+              "why": "Diversity helps rather than hurts, provided individual accuracy exceeds 0.5."
+            },
+            {
+              "text": "Whenever the group size is an odd number",
+              "correct": false,
+              "why": "Odd sizes simply avoid ties; the threshold is p vs. 0.5."
+            },
+            {
+              "text": "Whenever voters cannot discuss the question beforehand",
+              "correct": false,
+              "why": "Condorcet's theorem actually assumes independent votes."
+            }
+          ]
+        },
+        {
+          "q": "Which three effects did Lorenz et al. (2011) document when participants saw peers' estimates?",
+          "options": [
+            {
+              "text": "Shrinking diversity without lower error, range reduction pushing truth to the edge, and inflated confidence",
+              "correct": true,
+              "why": "Spot on—the social influence, range reduction, and confidence effects."
+            },
+            {
+              "text": "Higher diversity, wider estimate ranges, and lower confidence",
+              "correct": false,
+              "why": "Social influence produced the exact opposite pattern."
+            },
+            {
+              "text": "Zero change in estimates because monetary incentives prevented herding",
+              "correct": false,
+              "why": "Even with financial rewards for accuracy, mild social influence caused strong convergence."
+            },
+            {
+              "text": "Complete elimination of error by the fifth round",
+              "correct": false,
+              "why": "Collective error did not improve despite convergence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Crowds beat experts mathematically because…",
+        "The two big ways a crowd goes wrong are…",
+        "In practice, the easiest fix before a group meeting is…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "XKH5ITx6AAk",
+    "title": "Refuting \"Groupthink,\" Research Proves Wisdom of Crowds Can Prevail",
+    "channel": "Annenberg School for Communication",
+    "duration_sec": 189,
+    "why": "UPenn's Damon Centola adds a key nuance: egalitarian networks where peers carry equal weight can improve accuracy, while centralized opinion leaders drag crowds astray."
+  },
+  "sources": [
+    {
+      "title": "Wisdom of the crowd",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd",
+      "supports": "Aristotle's Politics reference, Galton's 1906 Plymouth fair ox-weighing contest (800 people, median 1,207 lb vs true 1,198 lb, within 1%), and median robustness."
+    },
+    {
+      "title": "Condorcet's jury theorem",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Condorcet%27s_jury_theorem",
+      "supports": "Marquis de Condorcet (1785) binary majority theorem: convergence to 1 when independent p > 0.5, and degradation (single voter optimal) when p < 0.5."
+    },
+    {
+      "title": "How social influence can undermine the wisdom of crowd effect",
+      "publisher": "PNAS / NIH PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3107299/",
+      "supports": "Diversity Prediction Theorem, 'crowd within', and Lorenz et al. (2011) ETH Zürich experiment (N = 144, five rounds) showing social influence, range reduction, and confidence effects."
+    }
+  ]
+}

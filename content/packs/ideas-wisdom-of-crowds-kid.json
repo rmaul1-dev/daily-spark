@@ -1,0 +1,240 @@
+{
+  "id": "ideas-wisdom-of-crowds-kid",
+  "topic": "ideas",
+  "subject": "wisdom-of-crowds",
+  "level": "kid",
+  "title": "When a Crowd Beats an Expert",
+  "emoji": "🧠",
+  "summary": "How hundreds of regular people at a fair beat the experts at guessing an ox's weight—and what breaks a smart crowd.",
+  "minutes": 6,
+  "date_added": "2026-12-27",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "What is the wisdom of the crowd?",
+      "answer": "When many people guess on their own, their combined answer is often closer to the truth than one person's guess.",
+      "options": [
+        {
+          "text": "Many independent guesses combined can beat one expert",
+          "correct": true
+        },
+        {
+          "text": "The loudest person in a room is always right"
+        },
+        {
+          "text": "A big group should copy the first guess they hear"
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "Why do many guesses average out so close to the truth?",
+      "answer": "Some people guess too high and others guess too low, so the mistakes cancel each other out.",
+      "options": [
+        {
+          "text": "Too-high and too-low mistakes cancel each other out",
+          "correct": true
+        },
+        {
+          "text": "Most people in a crowd secretly know the exact answer"
+        },
+        {
+          "text": "Everyone in a big crowd makes the exact same guess"
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "What makes a crowd stop being wise?",
+      "answer": "When people see each other's guesses and copy them, their mistakes stop canceling out.",
+      "options": [
+        {
+          "text": "People copy each other instead of thinking on their own",
+          "correct": true
+        },
+        {
+          "text": "People write their guesses down in secret"
+        },
+        {
+          "text": "People come from different places with different ideas"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🍬",
+      "title": "The Giant Jar",
+      "text": "Picture a huge jar full of jellybeans at a school fair. You have to guess how many beans are inside. Your own guess might be way off. What if 100 kids all guess in secret, and you take the middle guess? Often, the group gets spooky close to the real number!"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "At a fair in 1906, 800 people tried to guess the weight of a big ox. The ox really weighed 1,198 pounds. How close was the crowd's middle guess?",
+      "options": [
+        {
+          "text": "Off by about 200 pounds"
+        },
+        {
+          "text": "Off by about 50 pounds"
+        },
+        {
+          "text": "Off by only 9 pounds",
+          "correct": true
+        }
+      ],
+      "reveal": "Off by only 9 pounds! The crowd's middle guess was 1,207 pounds—less than 1% away from 1,198.",
+      "reveal_after": 1
+    },
+    {
+      "type": "idea",
+      "emoji": "🐂",
+      "title": "The Ox at the Fair",
+      "text": "In 1906, a scientist named Francis Galton went to a country fair in Plymouth, England. About 800 people wrote down a guess for the weight of an ox. Most guesses were wrong. Yet the middle guess was 1,207 pounds, and the real weight was 1,198 pounds!",
+      "example": "Say your class guesses how many steps it takes to cross the gym. One kid guesses 40 and another guesses 100. Put all 25 guesses together, and the middle one lands close to the real count.",
+      "why": {
+        "q": "Why was Galton so surprised by the fair crowd?",
+        "a": "Most people at the fair were not farm experts, yet their combined guess beat almost every single person."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "⚖️",
+      "title": "Mistakes Cancel Out",
+      "text": "How can wrong guesses make a right answer? When lots of people guess on their own, some guess too high and some guess too low. Those mistakes pull in opposite ways. When you combine all the guesses, the high and low errors cancel out.",
+      "example": "Say the real number of marbles in a cup is 50. One kid guesses 60 (+10) and another guesses 40 (-10). Their average is 50—spot on!",
+      "examples_by_interest": {
+        "soccer": "Say 10 teammates guess how fast a soccer kick went in miles per hour. Five guess a bit too fast and five guess a bit too slow, so the average lands near the real speed.",
+        "cooking": "Say 8 family members guess how many chocolate chips are in a bowl. Half guess too high and half guess too low, so the middle guess gets very close."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🧩",
+      "title": "Four Rules for a Smart Crowd",
+      "text": "Not every crowd is smart. Writer James Surowiecki found four things a wise crowd needs. People must have different views. They must think on their own. They must use their own local clues. And there must be a fair way to combine the answers.",
+      "example": "A jury in a courtroom uses this idea. Twelve people from different walks of life hear the facts and weigh them together instead of relying on just one person."
+    },
+    {
+      "type": "idea",
+      "emoji": "🐑",
+      "title": "Copying Breaks the Magic",
+      "text": "In a 2011 study of 144 people, scientists let players see each other's guesses. Right away, people moved their guesses closer together. The group felt more sure of itself—but its answer did not get better! Copying makes everyone share the same mistake.",
+      "example": "Say you guess how many pages a thick book has. If the first kid yells out \"1,000!\" and everyone picks numbers near 1,000, the group loses its mix of fresh guesses.",
+      "why": {
+        "q": "Why is it better to write guesses down secretly before talking?",
+        "a": "Secret guesses keep people from copying the loudest voice, so high and low errors can still cancel out."
+      }
+    },
+    {
+      "type": "think",
+      "question": "Suppose your class starts a group project. Should each kid think of ideas alone first, or talk together right away?",
+      "nudges": [
+        "What happens if one kid speaks first and has a loud voice?",
+        "How could you get the best parts of both?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "In Francis Galton's 1906 fair contest, what made the crowd's guess so accurate?",
+          "options": [
+            {
+              "text": "High guesses and low guesses canceled each other out",
+              "correct": true,
+              "why": "Spot on! Independent mistakes pulled in opposite ways and balanced out."
+            },
+            {
+              "text": "Everyone at the fair was a trained ox weigher",
+              "correct": false,
+              "why": "Most people in the crowd were regular fairgoers, not experts."
+            },
+            {
+              "text": "The crowd talked together until everyone picked 1,207",
+              "correct": false,
+              "why": "Each person wrote a separate ticket without copying the group."
+            }
+          ]
+        },
+        {
+          "q": "What happened in the 2011 study when people saw each other's guesses?",
+          "options": [
+            {
+              "text": "Guesses moved closer and people felt surer, without getting more right",
+              "correct": true,
+              "why": "Yes! Seeing others' guesses shrank the mix of ideas and boosted false confidence."
+            },
+            {
+              "text": "Every single person got the exact right answer",
+              "correct": false,
+              "why": "Actually, accuracy did not improve when people copied each other."
+            },
+            {
+              "text": "People stopped making any guesses at all",
+              "correct": false,
+              "why": "They kept guessing, but their guesses bunched together too tightly."
+            }
+          ]
+        },
+        {
+          "q": "Which setup is most likely to make a wise crowd?",
+          "options": [
+            {
+              "text": "A mix of people who each write a guess on their own",
+              "correct": true,
+              "why": "Right! Different viewpoints plus independent thinking give the crowd its power."
+            },
+            {
+              "text": "A group of best friends who all copy the first guess",
+              "correct": false,
+              "why": "Copying removes independence, so one mistake can pull the whole group off."
+            },
+            {
+              "text": "One person guessing ten times in a row",
+              "correct": false,
+              "why": "One person only brings one set of clues instead of many different ones."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "At a fair in 1906, a crowd of 800 people…",
+        "The trick works because when people guess on their own…",
+        "It stops working as soon as…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "iOucwX7Z1HU",
+    "title": "BBC - The Code - The Wisdom of the Crowd",
+    "channel": "timb6",
+    "duration_sec": 288,
+    "why": "Watch math professor Marcus du Sautoy ask 160 people to guess how many jellybeans fill a jar—and see how close their average gets."
+  },
+  "sources": [
+    {
+      "title": "Wisdom of the crowd",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd",
+      "supports": "Francis Galton's 1906 Plymouth fair ox-weighing contest (800 people, median 1,207 lb vs true weight 1,198 lb, within 1%), independent errors canceling out, and trial by jury."
+    },
+    {
+      "title": "The Wisdom of Crowds",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Wisdom_of_Crowds",
+      "supports": "James Surowiecki's four requirements for a wise crowd: diversity of opinion, independence, decentralization, and aggregation."
+    },
+    {
+      "title": "How social influence can undermine the wisdom of crowd effect",
+      "publisher": "PNAS / NIH PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3107299/",
+      "supports": "Lorenz et al. (2011) experiment with 144 participants showing that seeing others' estimates narrows diversity and raises confidence without improving accuracy."
+    }
+  ]
+}

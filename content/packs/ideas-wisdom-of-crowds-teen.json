@@ -1,0 +1,204 @@
+{
+  "id": "ideas-wisdom-of-crowds-teen",
+  "topic": "ideas",
+  "subject": "wisdom-of-crowds",
+  "level": "teen",
+  "title": "The Wisdom of Crowds: When Averages Beat Experts",
+  "emoji": "🧠",
+  "summary": "Why independent guesses from a diverse group can beat lone experts—and how social influence turns smart crowds into herds.",
+  "minutes": 7,
+  "date_added": "2026-12-27",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "Why do many independent guesses often beat one expert's guess?",
+      "answer": "Each guess has some truth plus random error. Across many independent guesses, too-high and too-low errors cancel out."
+    },
+    {
+      "id": "k2",
+      "prompt": "What four things does James Surowiecki say a wise crowd needs?",
+      "answer": "Diverse views, independent thinking, local knowledge (decentralization), and a clear way to combine answers."
+    },
+    {
+      "id": "k3",
+      "prompt": "What happened in the 2011 study when people saw others' guesses?",
+      "answer": "Views grew more alike, the real answer moved to the edge of the group's range, and people felt surer without getting more accurate."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🐂",
+      "title": "800 Strangers vs. the Experts",
+      "text": "Suppose you want to estimate the exact weight of a massive ox—or forecast how many units a new product will sell. Who would you bet on: one seasoned expert, or the combined guess of 800 random people at a country fair? In 1906, a famous statistician tested that question expecting the crowd to fail—and got the shock of his career."
+    },
+    {
+      "type": "predict",
+      "mode": "estimate",
+      "question": "At a 1906 fair in Plymouth, England, 800 people guessed the dressed weight of an ox whose real weight was 1,198 pounds. What was the crowd's median guess (in pounds)?",
+      "estimate": {
+        "min": 900,
+        "max": 1500,
+        "step": 10,
+        "unit": " lb",
+        "answer": 1207
+      },
+      "reveal": "1,207 pounds—within 9 pounds (less than 1%) of the real 1,198-pound weight.",
+      "reveal_after": 1
+    },
+    {
+      "type": "idea",
+      "emoji": "📊",
+      "title": "Galton's Ox and Error Cancellation",
+      "text": "At a 1906 fair in Plymouth, England, Francis Galton studied 800 weight-guessing tickets for an ox. Most guesses were way off. Still, the middle guess was 1,207 pounds—within 1% of the real 1,198-pound weight. When errors are independent and not tilted one way, high and low mistakes cancel out.",
+      "example": "Say a startup asks 20 students to estimate how much a new phone case should cost. Some guess $8 too high and others $8 too low, so the group median lands close to the real market price.",
+      "why": {
+        "q": "Why did Galton use the median instead of just trusting the single best-looking ticket?",
+        "a": "Nobody knows in advance which single guess is lucky, while the median sits at the center of the crowd's distribution and resists wild outliers."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🏛️",
+      "title": "Four Ingredients of a Wise Crowd",
+      "text": "In his 2004 book The Wisdom of Crowds, James Surowiecki named four rules that make a crowd smart. People need diverse views, independent thinking, and local knowledge. The group also needs a fair way to combine answers, like a median, vote, or market price.",
+      "example": "Say a school wants to predict attendance at Friday's game. Asking athletes, band members, and parents separately—then averaging their numbers—captures local clues no single principal has.",
+      "examples_by_interest": {
+        "business": "Say you are launching a lawn-care service and want to estimate weekly demand in your neighborhood. Surveying 30 homeowners independently gives a far cleaner signal than asking one friend.",
+        "golf": "Say 12 players independently estimate the carry distance to a new pin before checking a rangefinder. Their median estimate usually beats any one player's eyeball guess."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "📐",
+      "title": "Why Diversity Is Math, Not Just a Slogan",
+      "text": "Math explains why diverse views matter. The Diversity Prediction Theorem says a group's total error equals the average person's error minus the group's diversity. A crowd gets smarter when people know more OR think in more diverse ways. If everyone thinks alike, diversity hits zero and the crowd loses its edge.",
+      "example": "Say three analysts all read the same single report and guess 120, 121, and 119 when the real answer is 100. Their average error stays 20 because their errors all point the same direction."
+    },
+    {
+      "type": "idea",
+      "emoji": "🐑",
+      "title": "When Social Influence Breaks the Crowd",
+      "text": "In a 2011 PNAS study of 144 people in Zurich, players could revise factual guesses after seeing others' answers. Even mild peer pressure broke the crowd in three ways. Diversity shrank without cutting error, the real answer moved to the edge of the group's range, and people felt surer even though they weren't more right.",
+      "example": "In an information cascade, the first few loud reviewers on a product page sway everyone else to imitate them—turning independent judgment into herding.",
+      "why": {
+        "q": "Why is rising confidence after a group agrees especially dangerous?",
+        "a": "People mistake agreement for proof, so the group feels certain right as its errors become locked in the same direction."
+      }
+    },
+    {
+      "type": "think",
+      "question": "Online star ratings and social-media likes let you see everyone else's score before you rate something. How does that help—and how does it break the wisdom of crowds?",
+      "nudges": [
+        "Would your rating change if you saw 50 five-star reviews first?",
+        "How could a platform redesign ratings to keep them independent?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "In the Diversity Prediction Theorem, what lowers a crowd's total error?",
+          "options": [
+            {
+              "text": "Lower individual error, higher diversity of views, or both",
+              "correct": true,
+              "why": "Exact match: collective error = average individual error minus group diversity."
+            },
+            {
+              "text": "Getting everyone to agree on the same estimate before averaging",
+              "correct": false,
+              "why": "Agreement shrinks diversity to zero, erasing the crowd's error-cancellation edge."
+            },
+            {
+              "text": "Dropping everyone except the single most confident person",
+              "correct": false,
+              "why": "Confidence does not guarantee accuracy, and one person loses error cancellation."
+            },
+            {
+              "text": "Adding more people who all copy the same source",
+              "correct": false,
+              "why": "Copies add correlated errors rather than independent information."
+            }
+          ]
+        },
+        {
+          "q": "In the 2011 study of 144 people, what happened when players saw others' guesses?",
+          "options": [
+            {
+              "text": "Diversity shrank and confidence rose, with no gain in accuracy",
+              "correct": true,
+              "why": "Right—social influence caused convergence and overconfidence rather than better answers."
+            },
+            {
+              "text": "The crowd's collective error dropped to zero by round five",
+              "correct": false,
+              "why": "Social influence did not improve collective error in the experiment."
+            },
+            {
+              "text": "Participants ignored other people's numbers completely",
+              "correct": false,
+              "why": "Even mild social influence caused estimates to converge significantly."
+            }
+          ]
+        },
+        {
+          "q": "Which scenario best illustrates an information cascade?",
+          "options": [
+            {
+              "text": "Diners pick a busy spot just because others walked in, ignoring their own clues",
+              "correct": true,
+              "why": "Yes! Sequential visible choices lead later people to copy earlier ones instead of using their own clues."
+            },
+            {
+              "text": "Twelve jurors write down secret ballots before discussing a case",
+              "correct": false,
+              "why": "Secret ballots preserve independence and prevent cascading."
+            },
+            {
+              "text": "Eight hundred fairgoers submit separate sealed weight tickets",
+              "correct": false,
+              "why": "Sealed tickets keep guesses independent, which is why Galton's crowd worked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "The wisdom of crowds works because…",
+        "It only holds when four conditions are met…",
+        "That's why seeing other people's guesses too early can…"
+      ]
+    }
+  ],
+  "video": {
+    "youtube_id": "iOucwX7Z1HU",
+    "title": "BBC - The Code - The Wisdom of the Crowd",
+    "channel": "timb6",
+    "duration_sec": 288,
+    "why": "Prof. Marcus du Sautoy tests Galton's idea with 160 people and a jar of 4,510 jellybeans, showing how wild individual errors cancel out."
+  },
+  "sources": [
+    {
+      "title": "Wisdom of the crowd",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd",
+      "supports": "Galton's 1906 Plymouth fair ox-weighing contest (800 people, median 1,207 lb vs true weight 1,198 lb, within 1%), error cancellation, and median robustness."
+    },
+    {
+      "title": "The Wisdom of Crowds",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Wisdom_of_Crowds",
+      "supports": "Surowiecki's (2004) four conditions (diversity of opinion, independence, decentralization, aggregation) and failure modes including information cascades."
+    },
+    {
+      "title": "How social influence can undermine the wisdom of crowd effect",
+      "publisher": "PNAS / NIH PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3107299/",
+      "supports": "Diversity Prediction Theorem (collective error = average individual error minus diversity) and Lorenz et al. (2011) ETH Zürich experiment (N = 144) showing social influence, range reduction, and confidence effects."
+    }
+  ]
+}

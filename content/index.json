@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "topics": [
   {
    "id": "history",
@@ -1008,6 +1008,17 @@
     "kid": "history-berlin-airlift-kid"
    },
    "dinner_question": "During the Berlin Airlift, giant cargo planes brought food and coal to keep a city alive, while one pilot dropped candy on tiny handkerchief parachutes. When you're trying to help someone through a hard time, what matters more—solving the big practical problem, or small gestures that show you care?"
+  },
+  {
+   "date": "2027-01-04",
+   "topic": "ideas",
+   "title": "The wisdom of crowds: when many guesses beat one",
+   "packs": {
+    "adult": "ideas-wisdom-of-crowds-adult",
+    "teen": "ideas-wisdom-of-crowds-teen",
+    "kid": "ideas-wisdom-of-crowds-kid"
+   },
+   "dinner_question": "If our family had to guess how many jellybeans fill a giant jar, would we get closer by talking it out first or writing our guesses secretly before averaging them—and why?"
   }
  ],
  "series": [
@@ -5114,6 +5125,45 @@
    "summary": "How asymmetric incentives drain open-access resources, why Hardin's binary choice fell short, and the institutional design principles that sustain real-world commons.",
    "minutes": 8,
    "date_added": "2026-12-18",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "ideas-wisdom-of-crowds-kid",
+   "topic": "ideas",
+   "level": "kid",
+   "title": "When a Crowd Beats an Expert",
+   "emoji": "🧠",
+   "subject": "wisdom-of-crowds",
+   "summary": "How hundreds of regular people at a fair beat the experts at guessing an ox's weight—and what breaks a smart crowd.",
+   "minutes": 6,
+   "date_added": "2026-12-27",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "ideas-wisdom-of-crowds-teen",
+   "topic": "ideas",
+   "level": "teen",
+   "title": "The Wisdom of Crowds: When Averages Beat Experts",
+   "emoji": "🧠",
+   "subject": "wisdom-of-crowds",
+   "summary": "Why independent guesses from a diverse group can beat lone experts—and how social influence turns smart crowds into herds.",
+   "minutes": 7,
+   "date_added": "2026-12-27",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "ideas-wisdom-of-crowds-adult",
+   "topic": "ideas",
+   "level": "adult",
+   "title": "The Wisdom of Crowds—and How Herding Breaks It",
+   "emoji": "🧠",
+   "subject": "wisdom-of-crowds",
+   "summary": "The statistical mechanics behind collective accuracy, Condorcet's boundary condition, and why even mild social influence turns independent signal into overconfident noise.",
+   "minutes": 8,
+   "date_added": "2026-12-27",
    "cards": 9,
    "keys_count": 3
   }
