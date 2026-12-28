@@ -1,0 +1,244 @@
+{
+ "id": "civics-redistricting-kid",
+ "topic": "civics",
+ "subject": "redistricting",
+ "level": "kid",
+ "title": "Who Draws the Map Lines?",
+ "emoji": "🗺️",
+ "summary": "After the census, states redraw voting districts. Where the lines go can change who wins.",
+ "minutes": 6,
+ "date_added": "2026-12-28",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "What does redistricting mean?",
+   "answer": "Drawing new lines for voting districts, usually after the count every 10 years.",
+   "options": [
+    {
+     "text": "Drawing new lines for voting districts",
+     "correct": true
+    },
+    {
+     "text": "Counting every person in the country",
+     "correct": false
+    },
+    {
+     "text": "Picking the president with no maps at all",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "prompt": "How are packing and cracking different?",
+   "answer": "Packing puts many voters from one group into one district. Cracking spreads them across many districts.",
+   "options": [
+    {
+     "text": "Packing bunches a group into one district; cracking spreads it out",
+     "correct": true
+    },
+    {
+     "text": "Packing and cracking both mean counting the census",
+     "correct": false
+    },
+    {
+     "text": "Cracking means every district must look like a square",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "prompt": "Where does the word gerrymander come from?",
+   "answer": "From Governor Elbridge Gerry and a district some people said looked like a salamander, in 1812.",
+   "options": [
+    {
+     "text": "Governor Gerry and a salamander-shaped district",
+     "correct": true
+    },
+    {
+     "text": "A kind of paper used to print maps",
+     "correct": false
+    },
+    {
+     "text": "The name of a Supreme Court justice",
+     "correct": false
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🗺️",
+   "title": "Same voters, different winners",
+   "text": "Say there are 50 voters. 30 like blue. 20 like yellow. They split into 5 districts. If the lines change, the winners can change, even if no voter changes a mind. How can a line on a map do that?"
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "In 1812, a strange voting district in Massachusetts was said to look like which animal?",
+   "options": [
+    {
+     "text": "A salamander",
+     "correct": true
+    },
+    {
+     "text": "An eagle"
+    },
+    {
+     "text": "A whale"
+    }
+   ],
+   "reveal": "A salamander! People joined Governor Elbridge Gerry's name to that animal. The new word was gerrymander.",
+   "reveal_after": 3
+  },
+  {
+   "type": "idea",
+   "emoji": "🔟",
+   "title": "Count first, then draw lines",
+   "text": "Every 10 years, the United States counts its people. That count is the census. The House of Representatives has 435 seats. States with more people get more seats. Then states draw district lines. Each House district picks one member.",
+   "example": "A state that grows a lot may gain a seat. A state that grows slowly may lose one. The lines inside the state may move too."
+  },
+  {
+   "type": "idea",
+   "emoji": "🧩",
+   "title": "Packing and cracking",
+   "text": "Two tricks show up again and again. Packing puts many voters from one group into one district. They win big there, but lose power in other districts. Cracking splits that group across many districts, so it is not the majority in any of them.",
+   "example": "Say 50 voters stay put: 30 blue and 20 yellow. Only the lines move. A fair split can give blue 3 districts and yellow 2. Packing blue can drop blue to 2. Cracking yellow can give blue all 5.",
+   "svg": "<svg viewBox=\"0 0 320 168\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Same 50 voters, 30 blue and 20 yellow, drawn into five districts three ways\">\n<text x=\"52\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"#334155\">Fair split</text>\n<text x=\"160\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"#334155\">Packing blue</text>\n<text x=\"268\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"#334155\">Cracking yellow</text>\n<rect x=\"8\" y=\"24\" width=\"88\" height=\"22\" fill=\"#dbeafe\" stroke=\"#64748b\"/><text x=\"52\" y=\"39\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">9 blue, 1 yel</text>\n<rect x=\"8\" y=\"46\" width=\"88\" height=\"22\" fill=\"#dbeafe\" stroke=\"#64748b\"/><text x=\"52\" y=\"61\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">9 blue, 1 yel</text>\n<rect x=\"8\" y=\"68\" width=\"88\" height=\"22\" fill=\"#dbeafe\" stroke=\"#64748b\"/><text x=\"52\" y=\"83\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">8 blue, 2 yel</text>\n<rect x=\"8\" y=\"90\" width=\"88\" height=\"22\" fill=\"#fef3c7\" stroke=\"#64748b\"/><text x=\"52\" y=\"105\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">2 blue, 8 yel</text>\n<rect x=\"8\" y=\"112\" width=\"88\" height=\"22\" fill=\"#fef3c7\" stroke=\"#64748b\"/><text x=\"52\" y=\"127\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">2 blue, 8 yel</text>\n<rect x=\"116\" y=\"24\" width=\"88\" height=\"22\" fill=\"#dbeafe\" stroke=\"#64748b\"/><text x=\"160\" y=\"39\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">10 blue</text>\n<rect x=\"116\" y=\"46\" width=\"88\" height=\"22\" fill=\"#dbeafe\" stroke=\"#64748b\"/><text x=\"160\" y=\"61\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">10 blue</text>\n<rect x=\"116\" y=\"68\" width=\"88\" height=\"22\" fill=\"#fef3c7\" stroke=\"#64748b\"/><text x=\"160\" y=\"83\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">3 blue, 7 yel</text>\n<rect x=\"116\" y=\"90\" width=\"88\" height=\"22\" fill=\"#fef3c7\" stroke=\"#64748b\"/><text x=\"160\" y=\"105\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">3 blue, 7 yel</text>\n<rect x=\"116\" y=\"112\" width=\"88\" height=\"22\" fill=\"#fef3c7\" stroke=\"#64748b\"/><text x=\"160\" y=\"127\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">4 blue, 6 yel</text>\n<rect x=\"224\" y=\"24\" width=\"88\" height=\"22\" fill=\"#dbeafe\" stroke=\"#64748b\"/><text x=\"268\" y=\"39\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">6 blue, 4 yel</text>\n<rect x=\"224\" y=\"46\" width=\"88\" height=\"22\" fill=\"#dbeafe\" stroke=\"#64748b\"/><text x=\"268\" y=\"61\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">6 blue, 4 yel</text>\n<rect x=\"224\" y=\"68\" width=\"88\" height=\"22\" fill=\"#dbeafe\" stroke=\"#64748b\"/><text x=\"268\" y=\"83\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">6 blue, 4 yel</text>\n<rect x=\"224\" y=\"90\" width=\"88\" height=\"22\" fill=\"#dbeafe\" stroke=\"#64748b\"/><text x=\"268\" y=\"105\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">6 blue, 4 yel</text>\n<rect x=\"224\" y=\"112\" width=\"88\" height=\"22\" fill=\"#dbeafe\" stroke=\"#64748b\"/><text x=\"268\" y=\"127\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">6 blue, 4 yel</text>\n<text x=\"52\" y=\"150\" font-size=\"10\" text-anchor=\"middle\" fill=\"#334155\">Blue 3, yellow 2</text>\n<text x=\"160\" y=\"150\" font-size=\"10\" text-anchor=\"middle\" fill=\"#334155\">Blue 2, yellow 3</text>\n<text x=\"268\" y=\"150\" font-size=\"10\" text-anchor=\"middle\" fill=\"#334155\">Blue 5, yellow 0</text>\n<text x=\"160\" y=\"164\" font-size=\"10\" text-anchor=\"middle\" fill=\"#475569\">Same 30 blue and 20 yellow voters. Only the lines change.</text>\n</svg>",
+   "why": {
+    "q": "Why can the same voters elect different winners?",
+    "a": "Each district elects one winner. If lines bunch a group together, or split it apart, that group can win fewer districts."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🦎",
+   "title": "A governor and a salamander",
+   "text": "In 1812, Governor Elbridge Gerry of Massachusetts signed a bill that redrew state senate districts. The new lines helped his party. One odd district was said to look like a salamander. People mixed his name with that animal. The new word was gerrymander.",
+   "example": "Gerry signed the bill, but he personally did not like the practice. The funny name still stuck."
+  },
+  {
+   "type": "idea",
+   "emoji": "⚖️",
+   "title": "Who draws, and who can check?",
+   "text": "In 25 states, the state legislature has the main job of drawing House district lines. Some states use a commission instead. House districts must have about the same number of people. In 1962, Baker v. Carr said federal courts may review district maps. Both major parties have used line-drawing to help themselves.",
+   "example": "In 2019, Rucho v. Common Cause looked at a North Carolina map that favored Republicans and a Maryland map that favored Democrats. The Court said federal courts cannot decide claims that a map is unfair to a political party.",
+   "why": {
+    "q": "Why might a state give map-drawing to a commission?",
+    "a": "Lawmakers who draw the lines may want to help their own party. A commission is meant to be less tied to that goal."
+   }
+  },
+  {
+   "type": "think",
+   "question": "If our family split the block into teams for a game, who should draw the team lines? The players, or someone who is not on a team?",
+   "nudges": [
+    "Give one reason to let the players draw the lines.",
+    "Give one reason to pick someone who is not playing.",
+    "Now try arguing for the side you did not pick first."
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "When do states usually redraw voting districts?",
+     "options": [
+      {
+       "text": "After the census, every 10 years",
+       "correct": true,
+       "why": "Right! Redistricting usually follows the census every 10 years."
+      },
+      {
+       "text": "Every single week",
+       "correct": false,
+       "why": "The usual timing is after the census, every 10 years."
+      },
+      {
+       "text": "Only when a new president is picked",
+       "correct": false,
+       "why": "District lines are tied to the census, not to picking a president."
+      }
+     ]
+    },
+    {
+     "q": "What is cracking?",
+     "options": [
+      {
+       "text": "Spreading one group's voters across many districts",
+       "correct": true,
+       "why": "Yes! Cracking splits a group so it is not the majority in any one district."
+      },
+      {
+       "text": "Putting one group's voters all into one district",
+       "correct": false,
+       "why": "That is packing, not cracking."
+      },
+      {
+       "text": "Counting people for the census",
+       "correct": false,
+       "why": "The census counts people. Cracking is about drawing lines."
+      }
+     ]
+    },
+    {
+     "q": "What did the Supreme Court say in Rucho v. Common Cause in 2019?",
+     "options": [
+      {
+       "text": "Federal courts cannot decide claims that a map is unfair to a political party",
+       "correct": true,
+       "why": "Right! Those claims were left to states and Congress, not federal courts."
+      },
+      {
+       "text": "Only one party is allowed to draw maps",
+       "correct": false,
+       "why": "The Court did not give map-drawing to only one party."
+      },
+      {
+       "text": "States must stop drawing districts forever",
+       "correct": false,
+       "why": "States still redraw districts. The case was about whether federal courts can hear partisan claims."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "Redistricting means redrawing voting district lines, usually after…",
+    "Packing and cracking can change winners because…",
+    "The word gerrymander comes from…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "WG5Mtz5XyhU",
+  "title": "Gerrymandering",
+  "channel": "icivics",
+  "duration_sec": 104,
+  "why": "A short cartoon shows how cracking and packing can muffle a group's voice, and says either party can do it."
+ },
+ "sources": [
+  {
+   "title": "Redistricting",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Redistricting",
+   "supports": "Redistricting is drawing electoral district boundaries and, for the U.S. House and state legislatures, occurs after each ten-year census. Article I, Section 2 provides for apportionment of House seats by state population. The House has 435 seats. Article I, Section 4 leaves to each state's legislature the authority to establish congressional districts, subject to judicial review. In 25 states the state legislature has primary responsibility for congressional redistricting; thirteen states use an independent or bipartisan commission. Six low-population states have one representative and elect statewide. Criteria can include equal population, compactness, contiguity, and keeping communities together. Baker v. Carr (1962): federal courts may review redistricting of state legislative districts. Wesberry v. Sanders (1964): House districts must be composed, to the extent practicable, of equal numbers. Reynolds v. Sims (1964) is listed among redistricting cases. The 1967 law requires single-member districts."
+  },
+  {
+   "title": "Gerrymandering",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gerrymandering",
+   "supports": "Gerrymandering is manipulation of electoral district boundaries to advantage a party or group. Cracking dilutes opposing supporters across many districts; packing concentrates them in one district to reduce their power elsewhere. The term joins salamander and Elbridge Gerry. In 1812, as governor of Massachusetts, Gerry signed a bill creating districts designed to enhance his party's control; he personally disapproved of the practice. The word was first used in the Boston Gazette on 26 March 1812. One contorted district was said to resemble a salamander. The party was the Democratic-Republican Party. Reynolds v. Sims (1964) established one person, one vote for state legislatures. In June 2019 the Supreme Court ruled 5–4 in Rucho v. Common Cause that federal courts lacked jurisdiction over partisan gerrymandering claims. Both major parties have pursued district-line strategies. In some states legislators from both parties draw lines to protect incumbents of both parties. Iowa uses a nonpartisan bureau and forbids considering party."
+  },
+  {
+   "title": "Rucho v. Common Cause",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rucho_v._Common_Cause",
+   "supports": "Rucho v. Common Cause, decided June 27, 2019, held that partisan gerrymandering claims present political questions beyond the reach of the federal courts. The Court said partisan gerrymandering may be \"incompatible with democratic principles\" but federal courts cannot review such allegations. The 5–4 decision left in place North Carolina's congressional districts, which favored the Republican Party, and Maryland's congressional districts, which favored the Democratic Party. Chief Justice Roberts wrote that states and Congress can enact laws to curb excessive partisan gerrymandering. Justice Kagan's dissent said the practices imperil the system of government and that free and fair elections are a foundation the Court should defend."
+  }
+ ]
+}

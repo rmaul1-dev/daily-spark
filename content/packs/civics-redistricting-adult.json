@@ -1,0 +1,220 @@
+{
+ "id": "civics-redistricting-adult",
+ "topic": "civics",
+ "subject": "redistricting",
+ "level": "adult",
+ "title": "Redistricting and Gerrymandering: Who Draws the Map",
+ "emoji": "🗺️",
+ "summary": "How House seats and district lines are redrawn after each census, how packing and cracking work, and why federal courts police some map claims but not partisan ones.",
+ "minutes": 8,
+ "date_added": "2026-12-28",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "How do apportionment and redistricting divide the work after a census?",
+   "answer": "Apportionment distributes the 435 House seats among the states by population. Redistricting then draws the district lines, usually inside each state."
+  },
+  {
+   "id": "k2",
+   "prompt": "How can packing and cracking change seats without changing votes?",
+   "answer": "Packing concentrates one group's voters so their extra votes are wasted. Cracking spreads them so they cannot form a majority in many districts."
+  },
+  {
+   "id": "k3",
+   "prompt": "What line did the Supreme Court draw between Baker v. Carr and Rucho v. Common Cause?",
+   "answer": "Baker v. Carr (1962) held that federal courts may review redistricting. Rucho v. Common Cause (2019) held that partisan gerrymandering claims are political questions beyond federal courts."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🧩",
+   "title": "A majority of votes is not a majority of seats",
+   "text": "In a single-member system, the map can separate vote share from seat share. Say 50 voters, 30 blue and 20 yellow, are split into five districts of 10. Lines that track those shares give blue 3 seats and yellow 2. Pack blue into two unanimous districts, and yellow can take 3 seats. Crack yellow across all five, and blue can take all 5. The voters never move."
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "In Rucho v. Common Cause (2019), the Court said partisan gerrymandering may be \"incompatible with democratic principles.\" What followed from that?",
+   "options": [
+    {
+     "text": "Federal courts still cannot review those claims, because they are political questions",
+     "correct": true
+    },
+    {
+     "text": "Federal courts must strike down every map that favors a party"
+    },
+    {
+     "text": "Only state courts were abolished"
+    },
+    {
+     "text": "Congress was ordered to draw every district itself"
+    }
+   ],
+   "reveal": "The criticism did not give federal courts the job. Rucho held that partisan gerrymandering claims present political questions beyond the reach of the federal courts.",
+   "reveal_after": 4
+  },
+  {
+   "type": "idea",
+   "emoji": "📜",
+   "title": "Census, apportionment, then lines",
+   "text": "The Constitution requires an enumeration every ten years, and Article I, Section 2 apportions House seats by state population. The House has 435 seats. Apportionment assigns those seats to states. Redistricting draws the boundaries. Article I, Section 4 left to each state's legislature the authority to establish congressional districts, subject to judicial review. A 1967 federal law requires single-member House districts. Six states have one representative and elect statewide.",
+   "example": "Forty-four states have more than one representative and must redraw House districts after each census to reflect population shifts and any gain or loss of seats. Federal law does not categorically forbid redistricting between censuses."
+  },
+  {
+   "type": "idea",
+   "emoji": "🦎",
+   "title": "Packing, cracking, and the 1812 name",
+   "text": "Gerrymandering means drawing district lines to advantage a party, group, or incumbents. Cracking spreads opposing voters across many districts. Packing concentrates them in one district, which can cut their power elsewhere. The term joins Elbridge Gerry and salamander. In 1812, Gerry, then governor of Massachusetts, signed a bill that drew districts to help the Democratic-Republican Party. He personally disapproved of the practice. One odd district was said to resemble a salamander.",
+   "example": "In this example, packing the larger blue group into two districts of 10 blue voters leaves the other three districts yellow-leaning, so the larger group can win fewer seats than its vote share.",
+   "svg": "<svg viewBox=\"0 0 320 168\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Same 50 voters, 30 blue and 20 yellow, drawn into five districts three ways\">\n<text x=\"52\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"#334155\">Fair split</text>\n<text x=\"160\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"#334155\">Packing blue</text>\n<text x=\"268\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"#334155\">Cracking yellow</text>\n<rect x=\"8\" y=\"24\" width=\"88\" height=\"22\" fill=\"#dbeafe\" stroke=\"#64748b\"/><text x=\"52\" y=\"39\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">9 blue, 1 yel</text>\n<rect x=\"8\" y=\"46\" width=\"88\" height=\"22\" fill=\"#dbeafe\" stroke=\"#64748b\"/><text x=\"52\" y=\"61\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">9 blue, 1 yel</text>\n<rect x=\"8\" y=\"68\" width=\"88\" height=\"22\" fill=\"#dbeafe\" stroke=\"#64748b\"/><text x=\"52\" y=\"83\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">8 blue, 2 yel</text>\n<rect x=\"8\" y=\"90\" width=\"88\" height=\"22\" fill=\"#fef3c7\" stroke=\"#64748b\"/><text x=\"52\" y=\"105\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">2 blue, 8 yel</text>\n<rect x=\"8\" y=\"112\" width=\"88\" height=\"22\" fill=\"#fef3c7\" stroke=\"#64748b\"/><text x=\"52\" y=\"127\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">2 blue, 8 yel</text>\n<rect x=\"116\" y=\"24\" width=\"88\" height=\"22\" fill=\"#dbeafe\" stroke=\"#64748b\"/><text x=\"160\" y=\"39\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">10 blue</text>\n<rect x=\"116\" y=\"46\" width=\"88\" height=\"22\" fill=\"#dbeafe\" stroke=\"#64748b\"/><text x=\"160\" y=\"61\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">10 blue</text>\n<rect x=\"116\" y=\"68\" width=\"88\" height=\"22\" fill=\"#fef3c7\" stroke=\"#64748b\"/><text x=\"160\" y=\"83\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">3 blue, 7 yel</text>\n<rect x=\"116\" y=\"90\" width=\"88\" height=\"22\" fill=\"#fef3c7\" stroke=\"#64748b\"/><text x=\"160\" y=\"105\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">3 blue, 7 yel</text>\n<rect x=\"116\" y=\"112\" width=\"88\" height=\"22\" fill=\"#fef3c7\" stroke=\"#64748b\"/><text x=\"160\" y=\"127\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">4 blue, 6 yel</text>\n<rect x=\"224\" y=\"24\" width=\"88\" height=\"22\" fill=\"#dbeafe\" stroke=\"#64748b\"/><text x=\"268\" y=\"39\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">6 blue, 4 yel</text>\n<rect x=\"224\" y=\"46\" width=\"88\" height=\"22\" fill=\"#dbeafe\" stroke=\"#64748b\"/><text x=\"268\" y=\"61\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">6 blue, 4 yel</text>\n<rect x=\"224\" y=\"68\" width=\"88\" height=\"22\" fill=\"#dbeafe\" stroke=\"#64748b\"/><text x=\"268\" y=\"83\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">6 blue, 4 yel</text>\n<rect x=\"224\" y=\"90\" width=\"88\" height=\"22\" fill=\"#dbeafe\" stroke=\"#64748b\"/><text x=\"268\" y=\"105\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">6 blue, 4 yel</text>\n<rect x=\"224\" y=\"112\" width=\"88\" height=\"22\" fill=\"#dbeafe\" stroke=\"#64748b\"/><text x=\"268\" y=\"127\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0f172a\">6 blue, 4 yel</text>\n<text x=\"52\" y=\"150\" font-size=\"10\" text-anchor=\"middle\" fill=\"#334155\">Blue 3, yellow 2</text>\n<text x=\"160\" y=\"150\" font-size=\"10\" text-anchor=\"middle\" fill=\"#334155\">Blue 2, yellow 3</text>\n<text x=\"268\" y=\"150\" font-size=\"10\" text-anchor=\"middle\" fill=\"#334155\">Blue 5, yellow 0</text>\n<text x=\"160\" y=\"164\" font-size=\"10\" text-anchor=\"middle\" fill=\"#475569\">Same 30 blue and 20 yellow voters. Only the lines change.</text>\n</svg>",
+   "why": {
+    "q": "Why is equal population not enough to make a map neutral?",
+    "a": "Equal population fixes how many people sit in each district. It does not fix which voters are grouped together, so lines can still pack or crack a group."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🏛️",
+   "title": "Legislatures, commissions, and both parties",
+   "text": "In 25 states, the state legislature has primary responsibility for congressional redistricting, often subject to the governor. Thirteen states use an independent or bipartisan commission. Criteria may include equal population, compactness, contiguity, preserving communities, and avoiding partisan advantage. The incentive is structural: whoever draws the lines can choose voters. Both major parties have used that incentive, and in some states legislators from both parties protect incumbents of both parties.",
+   "example": "Iowa's nonpartisan Legislative Services Bureau draws districts under equal-population and contiguity rules, and it is forbidden to consider incumbents, previous boundaries, or party proportions.",
+   "why": {
+    "q": "Why can a commission still produce an uneven seat result?",
+    "a": "Outcomes in single-member districts may not reflect party vote share even with independent redistricting. Equal districts do not guarantee that seats match votes."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "⚖️",
+   "title": "Justiciable maps, then a political question",
+   "text": "Baker v. Carr (1962) held that federal courts may review redistricting of state legislative districts. Wesberry v. Sanders (1964) required House districts to be about equal in population. Reynolds v. Sims (1964) applied one person, one vote to state legislatures. Rucho v. Common Cause (2019) held that partisan gerrymandering claims are political questions beyond federal courts. That 5–4 decision left a North Carolina map favoring Republicans and a Maryland map favoring Democrats.",
+   "example": "The majority did not call the practice harmless. It said partisan gerrymandering may be \"incompatible with democratic principles,\" while holding that federal courts are not the forum for those claims."
+  },
+  {
+   "type": "think",
+   "question": "If partisan map claims stay out of federal court, should the better check be state courts, Congress, independent commissions, or leaving the job with elected legislatures?",
+   "nudges": [
+    "What is the strongest argument for leaving line-drawing with elected legislatures?",
+    "What is the strongest argument for commissions or for court review?",
+    "Would your answer change if the other party controlled the map?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "Which sequence matches the usual post-census process?",
+     "options": [
+      {
+       "text": "Count the population, apportion 435 House seats among the states, then redraw district lines",
+       "correct": true,
+       "why": "Yes. The census supports apportionment, and redistricting follows at the state level."
+      },
+      {
+       "text": "Draw district lines first, then decide how many states exist",
+       "correct": false,
+       "why": "The number of states is not set by redistricting."
+      },
+      {
+       "text": "Let each state set its own number of House seats",
+       "correct": false,
+       "why": "House seats are apportioned among the states from the census, within a House of 435."
+      },
+      {
+       "text": "Skip district lines, because every state elects House members statewide",
+       "correct": false,
+       "why": "Only states with one representative elect statewide. Others use districts."
+      }
+     ]
+    },
+    {
+     "q": "Why can packing the larger voting group reduce its seats?",
+     "options": [
+      {
+       "text": "Its extra votes are piled into a few districts, so it wins those by too much and loses others",
+       "correct": true,
+       "why": "Right. Packed votes beyond what is needed to win do not help in the remaining districts."
+      },
+      {
+       "text": "Packing always adds seats to the packed group",
+       "correct": false,
+       "why": "Packing can waste a group's votes by concentrating them."
+      },
+      {
+       "text": "Packing changes the number of House seats a state receives",
+       "correct": false,
+       "why": "A state's number of seats comes from apportionment, not from packing inside the state."
+      },
+      {
+       "text": "Packing is only a census counting method",
+       "correct": false,
+       "why": "Packing is a way of drawing district lines."
+      }
+     ]
+    },
+    {
+     "q": "What is the best statement of Rucho v. Common Cause (2019)?",
+     "options": [
+      {
+       "text": "Partisan gerrymandering claims are political questions beyond federal courts, even though the practice may be incompatible with democratic principles",
+       "correct": true,
+       "why": "Correct. The Court separated disapproval of the practice from federal-court power to review it."
+      },
+      {
+       "text": "Federal courts must redraw maps whenever one party wins more seats than votes",
+       "correct": false,
+       "why": "Rucho held that federal courts cannot review partisan gerrymandering claims."
+      },
+      {
+       "text": "The ruling applied only to maps that favored one party",
+       "correct": false,
+       "why": "It left in place a North Carolina map favoring Republicans and a Maryland map favoring Democrats."
+      },
+      {
+       "text": "Baker v. Carr was overruled, so no redistricting case can reach federal court",
+       "correct": false,
+       "why": "Rucho addressed partisan claims. Baker had held that redistricting cases can be justiciable."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "After each census, House seats are apportioned among the states, and then…",
+    "Packing and cracking matter because…",
+    "Federal courts may review redistricting after Baker v. Carr, but Rucho v. Common Cause…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "WfxBuwMGTts",
+  "title": "Gerrymandering | US government and civics | US government and civics | Khan Academy",
+  "channel": "Khan Academy",
+  "duration_sec": 360,
+  "why": "Compares oddly shaped districts and notes line-drawing by a Republican legislature in one case and a Democratic legislature in another."
+ },
+ "sources": [
+  {
+   "title": "Redistricting",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Redistricting",
+   "supports": "Redistricting is drawing electoral district boundaries and, for the U.S. House and state legislatures, occurs after each ten-year census. Article I, Section 2 provides for apportionment of House seats by state population. The House has 435 seats. Article I, Section 4 leaves to each state's legislature the authority to establish congressional districts, subject to judicial review. In 25 states the state legislature has primary responsibility for congressional redistricting; thirteen states use an independent or bipartisan commission. Six low-population states have one representative and elect statewide. Criteria can include equal population, compactness, contiguity, and keeping communities together. Baker v. Carr (1962): federal courts may review redistricting of state legislative districts. Wesberry v. Sanders (1964): House districts must be composed, to the extent practicable, of equal numbers. Reynolds v. Sims (1964) is listed among redistricting cases. The 1967 law requires single-member districts."
+  },
+  {
+   "title": "Gerrymandering",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gerrymandering",
+   "supports": "Gerrymandering is manipulation of electoral district boundaries to advantage a party or group. Cracking dilutes opposing supporters across many districts; packing concentrates them in one district to reduce their power elsewhere. The term joins salamander and Elbridge Gerry. In 1812, as governor of Massachusetts, Gerry signed a bill creating districts designed to enhance his party's control; he personally disapproved of the practice. The word was first used in the Boston Gazette on 26 March 1812. One contorted district was said to resemble a salamander. The party was the Democratic-Republican Party. Reynolds v. Sims (1964) established one person, one vote for state legislatures. In June 2019 the Supreme Court ruled 5–4 in Rucho v. Common Cause that federal courts lacked jurisdiction over partisan gerrymandering claims. Both major parties have pursued district-line strategies. In some states legislators from both parties draw lines to protect incumbents of both parties. Iowa uses a nonpartisan bureau and forbids considering party."
+  },
+  {
+   "title": "Rucho v. Common Cause",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rucho_v._Common_Cause",
+   "supports": "Rucho v. Common Cause, decided June 27, 2019, held that partisan gerrymandering claims present political questions beyond the reach of the federal courts. The Court said partisan gerrymandering may be \"incompatible with democratic principles\" but federal courts cannot review such allegations. The 5–4 decision left in place North Carolina's congressional districts, which favored the Republican Party, and Maryland's congressional districts, which favored the Democratic Party. Chief Justice Roberts wrote that states and Congress can enact laws to curb excessive partisan gerrymandering. Justice Kagan's dissent said the practices imperil the system of government and that free and fair elections are a foundation the Court should defend."
+  }
+ ]
+}
