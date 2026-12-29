@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "topics": [
   {
    "id": "history",
@@ -1030,6 +1030,17 @@
     "kid": "civics-redistricting-kid"
    },
    "dinner_question": "If our family split the neighborhood into teams for a game, who should draw the team lines—the players, or someone who is not on a team—and why?"
+  },
+  {
+   "date": "2027-01-06",
+   "topic": "money",
+   "title": "Bonds: becoming the lender",
+   "packs": {
+    "adult": "money-bonds-adult",
+    "teen": "money-bonds-teen",
+    "kid": "money-bonds-kid"
+   },
+   "dinner_question": "If a friend's business needed $100 to grow, would you rather lend it to them as a bond for steady interest, or buy a piece of the business as a stock—and why?"
   }
  ],
  "series": [
@@ -3750,6 +3761,45 @@
    "summary": "Graduated U.S. brackets, why marginal and effective rates drive different decisions, bracket creep, and tax-design trade-offs.",
    "minutes": 8,
    "date_added": "2026-12-21",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "money-bonds-kid",
+   "topic": "money",
+   "level": "kid",
+   "title": "Bonds: How You Become the Lender",
+   "emoji": "🧾",
+   "subject": "bonds",
+   "summary": "When you buy a bond, you lend money to a town, a company, or the government—and get paid back with interest.",
+   "minutes": 6,
+   "date_added": "2026-12-29",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "money-bonds-teen",
+   "topic": "money",
+   "level": "teen",
+   "title": "Bonds: IOUs, Coupons, and Why Prices Move",
+   "emoji": "📜",
+   "subject": "bonds",
+   "summary": "How governments and companies borrow from everyday investors—and why rising interest rates push existing bond prices down.",
+   "minutes": 7,
+   "date_added": "2026-12-29",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "money-bonds-adult",
+   "topic": "money",
+   "level": "adult",
+   "title": "Bonds: Fixed Income, Rate Sensitivity, and Credit Risk",
+   "emoji": "📊",
+   "subject": "bonds",
+   "summary": "How fixed-income cash flows are priced, why duration magnifies rate moves, and the trade-offs across Treasurys, munis, and corporates.",
+   "minutes": 8,
+   "date_added": "2026-12-29",
    "cards": 10,
    "keys_count": 3
   },

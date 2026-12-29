@@ -1,0 +1,222 @@
+{
+ "id": "money-bonds-adult",
+ "topic": "money",
+ "subject": "bonds",
+ "level": "adult",
+ "title": "Bonds: Fixed Income, Rate Sensitivity, and Credit Risk",
+ "emoji": "📊",
+ "summary": "How fixed-income cash flows are priced, why duration magnifies rate moves, and the trade-offs across Treasurys, munis, and corporates.",
+ "minutes": 8,
+ "date_added": "2026-12-29",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "Why do existing bond prices move inversely to market interest rates?",
+   "answer": "A fixed-coupon bond's cash flows don't change when market rates move, so its price must fall to a discount (when rates rise) or rise to a premium (when rates fall) to match competing yields."
+  },
+  {
+   "id": "k2",
+   "prompt": "What does a bond's duration measure?",
+   "answer": "Duration quantifies a bond's interest-rate risk—how sensitive its market price is to changes in market yields; higher duration means larger price swings when rates move."
+  },
+  {
+   "id": "k3",
+   "prompt": "What are the two asymmetric risks of callable bonds and inflation-exposed fixed coupons?",
+   "answer": "Callable bonds cap upside when rates fall because issuers can refinance early (leaving reinvestment risk), while fixed coupons lose real purchasing power whenever inflation exceeds the yield."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "📊",
+   "title": "The 'safe' asset that can still drop sharply",
+   "text": "Bonds are often treated as the calm ballast of a portfolio, and government bonds are widely seen as safer than stocks. Yet even a top-rated 30-year bond can swing sharply in market value before maturity. Understanding why comes down to two forces: fixed contractual cash flows and changing market yields."
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "You own a bond with an 8% coupon. Market rates fall so new comparable bonds only pay 5%. How does your bond trade on the secondary market?",
+   "options": [
+    {
+     "text": "At a discount, because 5% is lower than 8%"
+    },
+    {
+     "text": "At par ($1,000), because the issuer still owes face value"
+    },
+    {
+     "text": "At a premium (above par), because buyers pay up for the 8% coupon",
+     "correct": true
+    }
+   ],
+   "reveal": "At a premium! Buyers will pay above par to capture an 8% coupon stream when newly issued bonds only offer 5%.",
+   "reveal_after": 2
+  },
+  {
+   "type": "idea",
+   "emoji": "🧾",
+   "title": "Contractual cash flows—and priority in the capital structure",
+   "text": "A bond is a debt security with defined terms between issuer (borrower) and bondholder (lender): par (face) value, a coupon rate typically paid semiannually or annually, and a maturity date when principal is repaid. Unlike stockholders, bondholders hold no equity ownership, but they rank ahead of stockholders in bankruptcy (behind secured creditors).",
+   "example": "Say a $1,000 par bond carries a 4.5% coupon paid semiannually: it pays $22.50 every six months until maturity, then returns $1,000. Zero-coupon bonds pay no periodic interest and instead sell at a steep discount to par."
+  },
+  {
+   "type": "idea",
+   "emoji": "⚖️",
+   "title": "The inverse price–rate mechanism",
+   "text": "Because an existing fixed-rate bond's coupons do not change, its secondary-market price must move inversely with market interest rates. When rates fall, older higher-coupon bonds trade at a premium (above par). When rates rise, older lower-coupon bonds fall to a discount (below par) so buyers earn a competitive yield.",
+   "example": "Say you own an 8% coupon bond and new comparable issues drop to 5%: buyers will pay a premium above par for your 8% stream. If rates instead jump to 10%, you must sell at a discount.",
+   "why": {
+    "q": "Why does a bond's price move to eliminate gaps between its coupon and current market yields?",
+    "a": "If an older bond offered a higher yield than identical new bonds at the same price, investors would immediately bid its price up until the yields aligned—eliminating arbitrage."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "📏",
+   "title": "Duration: why maturity amplifies rate risk",
+   "text": "Interest rate risk is not spread evenly across bonds. Economists quantify it with duration: longer-maturity bonds have higher duration, meaning their market prices swing much more for a given shift in yields than shorter-term bonds. Holding an individual bond to maturity recovers par (absent default), but selling early exposes you to that price swing.",
+   "example": "Say market yields jump by 1 percentage point. A short-term bond maturing next year barely budges, while a 30-year bond—locked into its old coupon for decades—drops much further in price."
+  },
+  {
+   "type": "idea",
+   "emoji": "🏛️",
+   "title": "Credit risk, ratings, and issuer trade-offs",
+   "text": "Beyond rate swings, non-Treasury bonds carry credit risk—the chance the issuer misses interest or principal. Credit rating agencies registered as NRSROs (with S&P, Moody's, and Fitch controlling roughly 95% of the market) grade creditworthiness from AAA down to D, dividing investment-grade bonds from lower-rated high-yield (junk) bonds.",
+   "example": "Municipal, corporate, and government bonds trade off safety against yield: lower-rated (high-yield) corporate bonds must offer higher coupons to compensate investors for greater default risk."
+  },
+  {
+   "type": "idea",
+   "emoji": "⚠️",
+   "title": "Hidden asymmetries: call risk and inflation risk",
+   "text": "Two subtler risks shape real-world bond returns. First, callable bonds let the issuer repay debt early on call dates (typically at par or with a call premium) when rates fall, capping your upside and creating reinvestment risk. Second, inflation erodes the real purchasing power of fixed coupons and principal.",
+   "example": "To hedge inflation directly, the U.S. Treasury issues TIPS (5-, 10-, and 30-year terms, $100 minimum): principal adjusts with inflation, semiannual interest is paid on adjusted principal, at maturity you never receive less than original principal, and interest is exempt from state and local taxes (though subject to federal tax).",
+   "why": {
+    "q": "Why do callable bonds often pay a higher coupon or include a call premium?",
+    "a": "Issuers tend to exercise the call right when interest rates drop—exactly when the bond would otherwise trade at a premium—so investors demand extra compensation for taking on that call risk."
+   }
+  },
+  {
+   "type": "think",
+   "question": "When constructing the fixed-income side of a portfolio, where is the right balance between ultra-safe Treasurys (low credit risk, potentially high duration risk) and shorter-term corporate bonds (lower duration risk, higher credit risk)?",
+   "nudges": [
+    "Consider what role bonds play for you: dry powder to rebalance during a stock downturn, or steady income?",
+    "Notice how corporate credit risk tends to flare up at the exact same time stocks fall."
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "One bond has a higher duration than another bond of the same credit quality. What does that imply if market yields rise by 1 percentage point?",
+     "options": [
+      {
+       "text": "The higher-duration bond's price will generally fall more.",
+       "correct": true,
+       "why": "Correct! Duration quantifies interest-rate sensitivity—higher duration means larger price drops when yields rise."
+      },
+      {
+       "text": "The higher-duration bond's price will fall less.",
+       "correct": false,
+       "why": "Lower duration—not higher—cushions price drops when rates rise."
+      },
+      {
+       "text": "The higher-duration bond's coupon will reset upward by 1%.",
+       "correct": false,
+       "why": "Duration measures rate sensitivity of price, not a floating coupon."
+      },
+      {
+       "text": "Both bonds will drop by the exact same dollar amount.",
+       "correct": false,
+       "why": "Price sensitivity depends directly on duration."
+      }
+     ]
+    },
+    {
+     "q": "On Standard & Poor's credit rating scale, where does the line between investment-grade and non-investment-grade bonds fall?",
+     "options": [
+      {
+       "text": "Bonds rated AA and below are non-investment grade.",
+       "correct": false,
+       "why": "AA is still very high investment grade."
+      },
+      {
+       "text": "Bonds rated BB and below are non-investment grade.",
+       "correct": true,
+       "why": "Right! S&P grades from AAA to D, and bonds rated BB or below are below investment grade (high-yield / speculative)."
+      },
+      {
+       "text": "Only bonds rated D are non-investment grade.",
+       "correct": false,
+       "why": "D is the bottom of the scale; non-investment grade starts at BB and below."
+      },
+      {
+       "text": "All corporate bonds are non-investment grade.",
+       "correct": false,
+       "why": "Many corporate bonds are rated investment grade (BBB and above)."
+      }
+     ]
+    },
+    {
+     "q": "Why is a callable bond risky for an investor when interest rates fall?",
+     "options": [
+      {
+       "text": "The bond's coupon is cut in half automatically.",
+       "correct": false,
+       "why": "The coupon doesn't shrink; the issuer can retire the entire bond early."
+      },
+      {
+       "text": "The issuer can redeem the bond early, forcing the investor to reinvest at lower prevailing rates.",
+       "correct": true,
+       "why": "Spot on! That combination of early redemption and lower available yields is call risk plus reinvestment risk."
+      },
+      {
+       "text": "Falling rates always cause bond prices to crash.",
+       "correct": false,
+       "why": "Falling rates push non-callable bond prices up—call provisions cap that gain."
+      },
+      {
+       "text": "The bond loses its priority over common stock in bankruptcy.",
+       "correct": false,
+       "why": "A call feature doesn't change bankruptcy priority."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "A bond's price moves opposite to interest rates because…",
+    "Longer duration matters because…",
+    "Beyond rate swings, bond investors weigh trade-offs like…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "I7FDx4DPapw",
+  "title": "Relationship between bond prices and interest rates | Finance & Capital Markets | Khan Academy",
+  "channel": "Khan Academy",
+  "duration_sec": 795,
+  "why": "Sal Khan works through the present-value intuition and math showing why a bond's market price drops when prevailing interest rates rise—and rises when they fall."
+ },
+ "sources": [
+  {
+   "title": "Bond (finance)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bond_(finance)",
+   "supports": "Debt security terms, semiannual coupons, zero-coupon bonds, bankruptcy priority ahead of stockholders (behind secured creditors), inverse price–yield relationship (premium/discount, no-arbitrage), duration as interest-rate risk measure, callable bonds and call premiums, municipal/corporate/government bonds, and high-yield (junk) bonds."
+  },
+  {
+   "title": "Bond credit rating",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bond_credit_rating",
+   "supports": "NRSROs, Big Three agencies (S&P, Moody's, Fitch ~95% market share), S&P AAA-to-D scale, and investment-grade vs. non-investment-grade (BB and below) boundary."
+  },
+  {
+   "title": "Treasury Inflation-Protected Securities (TIPS)",
+   "publisher": "TreasuryDirect (U.S. Department of the Treasury)",
+   "url": "https://www.treasurydirect.gov/marketable-securities/tips/",
+   "supports": "TIPS 5-, 10-, and 30-year terms, $100 minimum purchase, inflation-adjusted principal with original-principal floor at maturity, fixed semiannual interest on adjusted principal, federal taxability, and exemption from state and local taxes."
+  }
+ ]
+}

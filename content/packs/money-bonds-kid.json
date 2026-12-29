@@ -1,0 +1,245 @@
+{
+ "id": "money-bonds-kid",
+ "topic": "money",
+ "subject": "bonds",
+ "level": "kid",
+ "title": "Bonds: How You Become the Lender",
+ "emoji": "🧾",
+ "summary": "When you buy a bond, you lend money to a town, a company, or the government—and get paid back with interest.",
+ "minutes": 6,
+ "date_added": "2026-12-29",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "What happens when you buy a bond?",
+   "answer": "You lend money to a company, city, or government. They promise to pay you interest and return your money later.",
+   "options": [
+    {
+     "text": "You lend money and get paid interest until they pay you back",
+     "correct": true
+    },
+    {
+     "text": "You buy a piece of a company and become a part owner",
+     "correct": false
+    },
+    {
+     "text": "You pay a fee to a store so you get a discount later",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "prompt": "What is a bond's coupon?",
+   "answer": "It is the regular interest payment the borrower pays you, often twice a year, for letting them use your money.",
+   "options": [
+    {
+     "text": "The regular interest payment the borrower pays you",
+     "correct": true
+    },
+    {
+     "text": "A paper slip that gives you half off at a store",
+     "correct": false
+    },
+    {
+     "text": "The final day when the loan ends",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "prompt": "What happens to an old bond's price if new bonds start paying more interest?",
+   "answer": "Its price tends to drop, because buyers would rather get the higher interest from new bonds unless the old one costs less.",
+   "options": [
+    {
+     "text": "Its price tends to drop so buyers still want it",
+     "correct": true
+    },
+    {
+     "text": "Its price shoots up right away",
+     "correct": false
+    },
+    {
+     "text": "The borrower cancels the bond and keeps your cash",
+     "correct": false
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🧾",
+   "title": "Could you lend money to the U.S. government?",
+   "text": "You usually think of banks as the ones who lend money. With a bond, the tables turn! You become the lender, and a city, a big company, or even the U.S. government borrows from you."
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "What is the smallest amount of money you need to buy a U.S. savings bond?",
+   "options": [
+    {
+     "text": "$25",
+     "correct": true
+    },
+    {
+     "text": "$500"
+    },
+    {
+     "text": "$10,000"
+    }
+   ],
+   "reveal": "Just $25! You can buy a U.S. EE or I savings bond starting at $25.",
+   "reveal_after": 3
+  },
+  {
+   "type": "idea",
+   "emoji": "🤝",
+   "title": "A bond is a promise to pay you back",
+   "text": "When you buy a stock, you own a tiny slice of a company. A bond is different. It is an IOU—a loan you make to a borrower. They agree to pay you interest and return your original amount on a set day called the maturity date.",
+   "example": "Say a city wants to build a new park. It sells $1,000 bonds to people. Each buyer lends $1,000 now and gets paid back with interest over time.",
+   "why": {
+    "q": "Why would a company or city sell bonds to regular people instead of just asking one bank?",
+    "a": "Big projects cost a lot of money. Selling bonds lets a borrower split one giant loan into smaller pieces across many lenders."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "💵",
+   "title": "Interest payments are called coupons",
+   "text": "Most bonds pay a fixed rate of interest, called the coupon. Borrowers often split that yearly payment in half and pay you twice a year. When the bond reaches its maturity date, you get your final interest payment plus the original face value back.",
+   "example": "Say you buy a $1,000 bond with a 4.5% yearly coupon. That pays $45 a year, or $22.50 every six months.",
+   "examples_by_interest": {
+    "business": "Say your friend starts a bakery and sells you a $100 bond with a 6% yearly coupon. You get $3 every six months, and your $100 back when the loan ends."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🏛️",
+   "title": "Who borrows with bonds?",
+   "text": "Three main groups sell bonds: the U.S. government, states and cities, and companies. U.S. savings bonds start at just $25 and are backed by the U.S. government. Because some borrowers are safer than others, rating groups grade bonds like a report card—from AAA down to D.",
+   "example": "An EE U.S. savings bond starts at $25 and is guaranteed by the government to double in value if you hold it for 20 years."
+  },
+  {
+   "type": "idea",
+   "emoji": "⚖️",
+   "title": "Rates and bond prices work like a seesaw",
+   "text": "You do not have to hold most bonds until the end. You can sell them to someone else. When new bonds start paying higher interest, your older, lower-paying bond looks less exciting—so its price tends to fall. When new rates drop, your older bond's price tends to rise.",
+   "example": "Say your bond pays 6% interest, and new bonds only pay 4%. Buyers will pay extra for your bond because it pays more every year.",
+   "why": {
+    "q": "Why would someone pay less than $1,000 for an older $1,000 bond?",
+    "a": "If brand-new bonds pay more interest, the seller has to lower the old bond's price to make it a fair deal for a buyer."
+   }
+  },
+  {
+   "type": "think",
+   "question": "If you had $100 to invest, would you rather buy a stock (and own a piece of a company) or a bond (and lend money for steady interest)? Why?",
+   "nudges": [
+    "Think about whether you want steady payments or a chance for bigger ups and downs.",
+    "What if you needed that $100 back in two years?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "How is a bond different from a stock?",
+     "options": [
+      {
+       "text": "A bond is a loan you make; a stock makes you a part owner.",
+       "correct": true,
+       "why": "Right! Bondholders are lenders, not owners."
+      },
+      {
+       "text": "A bond makes you the boss of the company.",
+       "correct": false,
+       "why": "Bondholders lend money, but they do not own or run the company."
+      },
+      {
+       "text": "A stock always pays the exact same interest twice a year.",
+       "correct": false,
+       "why": "That describes a bond's coupon, not a stock."
+      }
+     ]
+    },
+    {
+     "q": "A $1,000 bond has a 4.5% yearly coupon paid twice a year. How much do you get each six months?",
+     "options": [
+      {
+       "text": "$45.00",
+       "correct": false,
+       "why": "$45 is the full yearly coupon. Split it in two for every six months."
+      },
+      {
+       "text": "$22.50",
+       "correct": true,
+       "why": "Spot on! 4.5% of $1,000 is $45 a year, so half is $22.50 twice a year."
+      },
+      {
+       "text": "$4.50",
+       "correct": false,
+       "why": "4.5% of $100 is $4.50, not $1,000."
+      }
+     ]
+    },
+    {
+     "q": "You hold a bond paying 5% interest. Suddenly, new bonds pay 8%. If you sell your bond today, what will likely happen to its price?",
+     "options": [
+      {
+       "text": "It will likely sell for less than face value.",
+       "correct": true,
+       "why": "Yes! Rates and bond prices move like a seesaw—when rates rise, old bond prices fall."
+      },
+      {
+       "text": "It will likely sell for more than face value.",
+       "correct": false,
+       "why": "Buyers would not pay extra for 5% when new bonds pay 8%."
+      },
+      {
+       "text": "The price can never change.",
+       "correct": false,
+       "why": "Bond prices move up and down when interest rates change."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "When you buy a bond, you are actually…",
+    "The borrower pays you regular interest called…",
+    "When interest rates go up, old bond prices…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "k9cRzTwqS4s",
+  "title": "What are Bonds? A Simple Explanation for Teens and Beginners",
+  "channel": "Easy Peasy Finance",
+  "duration_sec": 324,
+  "why": "A friendly Q&A that compares bonds to stocks, explains coupons and terms, and shares a fun story about 100-year Disney bonds."
+ },
+ "sources": [
+  {
+   "title": "Bond (finance)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bond_(finance)",
+   "supports": "Bonds as loans/IOUs vs. stock ownership, maturity date, face/par value, semiannual coupon payments, government/municipal/corporate issuers, and the inverse relationship between interest rates and bond prices (premium vs. discount)."
+  },
+  {
+   "title": "About U.S. Savings Bonds",
+   "publisher": "TreasuryDirect (U.S. Department of the Treasury)",
+   "url": "https://www.treasurydirect.gov/savings-bonds/",
+   "supports": "Lending money to the U.S. government, $25 minimum purchase for EE and I savings bonds, full faith and credit backing, and EE bonds guaranteed to double in value in 20 years."
+  },
+  {
+   "title": "Bond credit rating",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bond_credit_rating",
+   "supports": "Credit rating agencies grading bond creditworthiness from AAA down to D."
+  }
+ ]
+}

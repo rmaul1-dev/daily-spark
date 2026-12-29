@@ -1,0 +1,218 @@
+{
+ "id": "money-bonds-teen",
+ "topic": "money",
+ "subject": "bonds",
+ "level": "teen",
+ "title": "Bonds: IOUs, Coupons, and Why Prices Move",
+ "emoji": "📜",
+ "summary": "How governments and companies borrow from everyday investors—and why rising interest rates push existing bond prices down.",
+ "minutes": 7,
+ "date_added": "2026-12-29",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "How does buying a company's bond differ from buying its stock?",
+   "answer": "A stock gives you partial ownership and a share of profits; a bond makes you a lender entitled to scheduled interest and principal—and ahead of common stockholders if the company goes bankrupt."
+  },
+  {
+   "id": "k2",
+   "prompt": "Why do existing bond prices fall when market interest rates rise?",
+   "answer": "New bonds pay higher interest, so an older bond locked at a lower coupon is less attractive. To sell it, the owner must discount its price."
+  },
+  {
+   "id": "k3",
+   "prompt": "What do bond credit ratings measure?",
+   "answer": "They grade the issuer's financial strength and likelihood of paying interest and principal on time, from AAA (strongest) down to D, separating investment-grade from higher-risk bonds."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "📜",
+   "title": "Why would a $1,000 promise sell for $950?",
+   "text": "Imagine a rock-solid borrower promises to pay you $1,000 in a few years plus steady interest every six months. Yet on the open market, people will only pay $950 for that promise—or sometimes $1,050. Nothing went wrong with the borrower. So what changed?"
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "You bought a $1,000 bond paying 6% interest. Three years later, new bonds only pay 4%. If you sell your bond before it matures, will it trade at a discount, at par ($1,000), or at a premium?",
+   "options": [
+    {
+     "text": "At a discount (below $1,000)"
+    },
+    {
+     "text": "At par ($1,000)"
+    },
+    {
+     "text": "At a premium (above $1,000)",
+     "correct": true
+    }
+   ],
+   "reveal": "At a premium! Because your bond pays 6% when new ones only pay 4%, buyers are willing to pay extra for that higher coupon.",
+   "reveal_after": 3
+  },
+  {
+   "type": "idea",
+   "emoji": "🏦",
+   "title": "Debt vs. equity: lender, not owner",
+   "text": "When a business needs cash to expand, it can sell stock (giving up ownership) or issue bonds (borrowing). A bond is a debt security—an IOU with set terms: a face value (par value), a coupon rate of annual interest (usually paid twice a year), and a maturity date when principal is repaid.",
+   "example": "Say you buy a $1,000 bond with a 4.5% coupon. It pays $45 a year—$22.50 every six months—until maturity, when the borrower returns the $1,000. In bankruptcy, bondholders rank ahead of stockholders.",
+   "examples_by_interest": {
+    "business": "Say you launch a lawn-care business and need $2,000 for mowers. Selling stock means splitting future profits forever; issuing $2,000 in bonds means paying fixed interest and keeping 100% ownership once the debt is repaid."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🗺️",
+   "title": "Three big issuers—and a safety scale",
+   "text": "Bonds come from national governments (like U.S. Treasurys), states and cities (municipal bonds), and corporations. U.S. savings bonds are backed by the government's \"full faith and credit.\" Other issuers carry credit risk—the chance they miss a payment.",
+   "example": "Rating agencies like Standard & Poor's grade bonds from AAA (strongest) to D (worst). Bonds rated BB or lower are non-investment grade because of higher default risk.",
+   "why": {
+    "q": "Why do riskier companies have to offer higher coupon rates than the U.S. Treasury?",
+    "a": "Investors won't take on extra default risk for the same payout they could get from a U.S. Treasury, so riskier borrowers must pay more interest."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "📉",
+   "title": "The seesaw: bond prices vs. interest rates",
+   "text": "Bond prices move on the secondary market as interest rates change: above par is a premium, and below par is a discount. When market interest rates rise, new bonds pay more, so older lower-coupon bonds fall to a discount. When rates fall, older higher-coupon bonds rise to a premium.",
+   "example": "Say you hold a $1,000 bond with a 6% coupon and market rates drop to 4%. Your bond's higher payout makes it more valuable, so buyers will pay a premium above $1,000 for it.",
+   "why": {
+    "q": "Does holding a bond to maturity protect you from seeing its market price swing along the way?",
+    "a": "You still get the promised coupons and par value at maturity (assuming no default), but if you need to sell early, you must accept the current market price."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "⏳",
+   "title": "Maturity, inflation, and the hidden risks",
+   "text": "Bonds are usually steadier than stocks, not risk-free. Longer-term bonds are more sensitive to rate swings than shorter-term bonds. Inflation also erodes fixed payments: if prices rise faster than your coupon, your real buying power shrinks.",
+   "example": "To guard against inflation, the U.S. Treasury offers Series I savings bonds (whose rate adjusts every six months based on inflation) and inflation-indexed bonds."
+  },
+  {
+   "type": "think",
+   "question": "Suppose you run a growing tech company that needs $10 million to build a new lab. Would you rather raise it by issuing bonds or selling new shares of stock? What's the trade-off?",
+   "nudges": [
+    "With bonds, you keep ownership—but interest payments are mandatory even in a bad year.",
+    "With stock, you don't owe fixed payments—but you share every future dollar of profit."
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "A $1,000 par bond is selling on the secondary market for $950. What is that called?",
+     "options": [
+      {
+       "text": "Trading at a discount (below par).",
+       "correct": true,
+       "why": "Correct! Any price below face (par) value is a discount."
+      },
+      {
+       "text": "Trading at a premium (above par).",
+       "correct": false,
+       "why": "A premium means trading above par value, not below."
+      },
+      {
+       "text": "A 95% coupon rate.",
+       "correct": false,
+       "why": "The market price is $950, which is different from the bond's coupon rate."
+      },
+      {
+       "text": "A maturity date.",
+       "correct": false,
+       "why": "Maturity is when the bond repays principal, not its market price."
+      }
+     ]
+    },
+    {
+     "q": "If market interest rates rise and new bonds start paying higher coupons, what generally happens to existing fixed-rate bonds?",
+     "options": [
+      {
+       "text": "Their coupons automatically increase to match.",
+       "correct": false,
+       "why": "Fixed-rate bonds keep their original coupon until maturity."
+      },
+      {
+       "text": "Their secondary-market prices generally fall.",
+       "correct": true,
+       "why": "Right! Sellers must discount older lower-rate bonds so they compete with newer, higher-paying ones."
+      },
+      {
+       "text": "Their secondary-market prices generally rise.",
+       "correct": false,
+       "why": "Prices and interest rates move in opposite directions."
+      },
+      {
+       "text": "The borrower calls and cancels them right away.",
+       "correct": false,
+       "why": "Issuers tend to call callable bonds when rates fall (so they can refinance cheaper), not when rates rise."
+      }
+     ]
+    },
+    {
+     "q": "Which U.S. savings bond adjusts its interest rate every six months based on inflation?",
+     "options": [
+      {
+       "text": "Series EE savings bonds",
+       "correct": false,
+       "why": "Series EE bonds earn a fixed rate (and are guaranteed to double in 20 years)."
+      },
+      {
+       "text": "Series I savings bonds",
+       "correct": true,
+       "why": "Yes! Series I savings bonds combine a fixed rate with an inflation rate that updates every six months."
+      },
+      {
+       "text": "Zero-coupon corporate bonds",
+       "correct": false,
+       "why": "Zero-coupon bonds pay no regular interest and don't adjust for inflation."
+      },
+      {
+       "text": "High-yield corporate bonds",
+       "correct": false,
+       "why": "High-yield bonds pay higher interest for credit risk, not inflation indexing."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "Unlike a stock, a bond makes you…",
+    "Because bond prices and interest rates move in opposite directions…",
+    "Even though bonds are usually steadier than stocks, you still have to watch out for…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "Qh-M3_L4xYk",
+  "title": "Introduction to bonds | Stocks and bonds | Finance & Capital Markets | Khan Academy",
+  "channel": "Khan Academy",
+  "duration_sec": 521,
+  "why": "Sal Khan walks through how a company decides between issuing stock or bonds to build a $5 million factory, and maps out semiannual coupon payments."
+ },
+ "sources": [
+  {
+   "title": "Bond (finance)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bond_(finance)",
+   "supports": "Debt vs. equity, bankruptcy priority ahead of stockholders, par/coupon/maturity, semiannual interest, government/municipal/corporate issuers, secondary-market premium vs. discount pricing, inverse price–yield relationship, callable bonds, and inflation-indexed bonds."
+  },
+  {
+   "title": "Bond credit rating",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bond_credit_rating",
+   "supports": "Standard & Poor's AAA-to-D rating scale and the distinction between investment-grade and non-investment-grade (BB and below) bonds."
+  },
+  {
+   "title": "About U.S. Savings Bonds",
+   "publisher": "TreasuryDirect (U.S. Department of the Treasury)",
+   "url": "https://www.treasurydirect.gov/savings-bonds/",
+   "supports": "Full faith and credit backing of U.S. savings bonds, Series EE fixed rate/20-year doubling guarantee, and Series I bonds adjusting every six months based on inflation."
+  }
+ ]
+}
