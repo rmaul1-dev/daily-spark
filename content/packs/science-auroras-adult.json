@@ -1,0 +1,221 @@
+{
+ "id": "science-auroras-adult",
+ "topic": "science",
+ "subject": "auroras",
+ "level": "adult",
+ "title": "Auroras: Energy, Magnetic Fields, and the Upper Atmosphere",
+ "emoji": "🌌",
+ "summary": "Why the visible light is the last step in a chain that stores solar energy around Earth and releases it near the poles.",
+ "minutes": 8,
+ "date_added": "2026-12-30",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "Why does the aurora depend on more than the strength of the solar wind?",
+   "answer": "Energy transfer works especially well when the solar wind's magnetic field points south for hours, opposite Earth's dayside field. Earth's magnetosphere can also store energy before releasing it."
+  },
+  {
+   "id": "k2",
+   "prompt": "What information is encoded in an aurora's colors?",
+   "answer": "Colors identify the gases involved and indicate altitude. Oxygen emits green or red depending on how it is excited and where it is, while nitrogen can emit blue or pink."
+  },
+  {
+   "id": "k3",
+   "prompt": "How can the same disturbance produce both an aurora and technological problems?",
+   "answer": "Geomagnetic storms heat the upper atmosphere and disturb the ionosphere, affecting satellite drag and navigation signals. They can also induce currents in power grids and pipelines."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🌌",
+   "title": "A steady wind, an unsteady glow",
+   "text": "The solar wind streams away from the Sun continuously, but auroras brighten and fade, and strong geomagnetic storms come and go. The difference lies in how efficiently that wind transfers energy to Earth's magnetic environment, and in when the stored energy is released."
+  },
+  {
+   "type": "predict",
+   "mode": "estimate",
+   "question": "Coronal mass ejections usually take several days to reach Earth. What is the shortest observed travel time among CMEs associated with the most intense storms?",
+   "estimate": {
+    "min": 6,
+    "max": 120,
+    "step": 6,
+    "unit": "hours",
+    "answer": 18
+   },
+   "reveal": "18 hours. Most coronal mass ejections take several days, but some associated with the most intense storms have arrived in as little as 18 hours.",
+   "reveal_after": 1
+  },
+  {
+   "type": "idea",
+   "emoji": "🧲",
+   "title": "The magnetic orientation opens the door",
+   "text": "Geomagnetic storms occur when the solar wind transfers energy efficiently to Earth's magnetosphere, the region dominated by Earth's magnetic field. Hours of high-speed solar wind help, but the most important condition is a southward solar wind magnetic field, opposite Earth's on the dayside. The largest storms involve coronal mass ejections, or CMEs: about a billion tons of magnetized solar plasma.",
+   "example": "Say a satellite operator tracks a CME leaving the Sun. It will usually take several days to arrive, but some CMEs behind the most intense storms have reached Earth in just 18 hours.",
+   "why": {
+    "q": "Why can a larger amount of solar material fail to tell the whole story?",
+    "a": "The magnetic orientation controls how efficiently energy transfers into the magnetosphere. NOAA identifies a sustained southward field as the most important condition, alongside sustained high speed."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "⚡",
+   "title": "The light comes from excited gas",
+   "text": "Auroral electrons gain energy mainly in the magnetosphere's nightside tail and along magnetic field lines at lower altitudes. Following those lines toward the poles, they transfer energy to oxygen and nitrogen. The excited atoms and molecules emit light as they return to lower energy states. Protons also produce auroras, but these are usually faint and diffuse.",
+   "example": "Say a neon sign hangs in a shop window. It lights up through a similar process: energized gas releases some of its energy as light. In an aurora, that glow typically occurs 80 to 500 kilometers above the ground.",
+   "why": {
+    "q": "What shape does this process give the aurora as seen from space?",
+    "a": "The aurora forms two ovals roughly centered on the magnetic poles, because Earth's magnetic field guides electrons toward the polar regions."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🌈",
+   "title": "Color is a diagnostic signal",
+   "text": "Color reveals both composition and altitude. Oxygen excited to different energy levels emits green at roughly 100 to 200 kilometers and red above 200 kilometers. Nitrogen emits blue at similar middle altitudes and pink along lower edges, below about 100 kilometers. Overlapping emissions can make the display look purple, pink, or white.",
+   "example": "Say an observer's photo shows a mostly white arc with red above it. The white appearance need not come from a separate gas: overlapping colors can blend, while the red above points to high-altitude oxygen."
+  },
+  {
+   "type": "idea",
+   "emoji": "🔌",
+   "title": "The same energy has infrastructure costs",
+   "text": "Storms heat the thermosphere, increasing upper-atmosphere density and the drag on low-Earth-orbit satellites. Uneven ionospheric changes alter radio paths and introduce GPS errors. Induced currents can affect power grids and pipelines. Meanwhile, the auroral ovals expand, so the widest public displays can coincide with greater disruption to technology.",
+   "example": "Say an operator manages satellites in low orbit during a major storm. The widespread aurora is a striking sight, but for that operator it accompanies conditions that can increase orbital drag."
+  },
+  {
+   "type": "idea",
+   "emoji": "🔬",
+   "title": "No single instrument sees the whole system",
+   "text": "Each observing method covers part of the problem. Ground magnetometers record magnetic changes, and all-sky cameras capture broad views, though clouds can obstruct ground observations. Balloons rise above most clouds relatively cheaply. Sounding rockets sample altitudes between those reached by balloons and satellites. Spacecraft add a view from space, and reports from the public supplement professional data.",
+   "example": "Say a research team wants to measure an aurora 150 kilometers up and also track its overall shape. It could combine a sounding rocket, which samples the air along its path, with ground cameras that watch the wider display.",
+   "examples_by_interest": {
+    "business": "Say a company funds research and must allocate a fixed budget. Balloons are a relatively low-cost option above most clouds, while sounding rockets fill the altitude gap between balloons and satellites."
+   }
+  },
+  {
+   "type": "think",
+   "question": "Public forecasts of auroras and warnings about space weather rely on overlapping observations. Should a space weather agency focus mainly on informing the public or on protecting infrastructure operators?",
+   "nudges": [
+    "Consider what each audience does differently after receiving a forecast.",
+    "Could verified reports from aurora watchers improve forecasts for everyone?",
+    "Argue the strongest case for the priority you didn't choose."
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "A fast solar wind reaches Earth, but its magnetic field points north. Earlier, a fast wind with a southward field caused a major storm. What best explains the difference?",
+     "options": [
+      {
+       "text": "A southward field opposite Earth's dayside field transfers energy more efficiently",
+       "correct": true,
+       "why": "Correct. Sustained high speed helps, but NOAA identifies the southward orientation as the most important condition."
+      },
+      {
+       "text": "Northward solar wind contains no charged particles",
+       "correct": false,
+       "why": "The solar wind is a stream of charged particles. The key difference here is the direction of its magnetic field."
+      },
+      {
+       "text": "Earth's atmosphere contains less oxygen when the field points north",
+       "correct": false,
+       "why": "The relevant mechanism is energy transfer into the magnetosphere, not a loss of atmospheric oxygen."
+      },
+      {
+       "text": "Only the speed of the solar wind determines storm strength",
+       "correct": false,
+       "why": "Speed is one factor. Magnetic direction is also crucial, which is why similar speeds can produce different results."
+      }
+     ]
+    },
+    {
+     "q": "A satellite operator notices increased drag in low Earth orbit during a widespread aurora. What links the two?",
+     "options": [
+      {
+       "text": "The storm heats the upper atmosphere and increases its density",
+       "correct": true,
+       "why": "Yes. Added energy heats the thermosphere, raising density and increasing drag on satellites in low orbit."
+      },
+      {
+       "text": "Green light from the aurora pushes directly against the satellite",
+       "correct": false,
+       "why": "NOAA attributes the extra drag to a denser upper atmosphere, not to the pressure of auroral light."
+      },
+      {
+       "text": "Earth's gravity becomes stronger during magnetic storms",
+       "correct": false,
+       "why": "The documented effect is increased atmospheric drag. Gravity changes are not needed to explain it."
+      },
+      {
+       "text": "The satellite descends because GPS stops working everywhere",
+       "correct": false,
+       "why": "Storms can introduce GPS errors, but those errors don't cause the additional drag."
+      }
+     ]
+    },
+    {
+     "q": "Which measurement would help scientists fill the gap between balloon and satellite altitudes?",
+     "options": [
+      {
+       "text": "A sounding rocket carrying instruments through the aurora",
+       "correct": true,
+       "why": "Right. Sounding rockets reach heights too high for balloons and too low for satellites."
+      },
+      {
+       "text": "A second ground camera at the same location",
+       "correct": false,
+       "why": "Another camera could add imagery, but it wouldn't directly measure conditions at those altitudes."
+      },
+      {
+       "text": "A thermometer placed on the launch pad",
+       "correct": false,
+       "why": "That measures conditions on the ground, far below the altitude gap."
+      },
+      {
+       "text": "A balloon flying lower than usual",
+       "correct": false,
+       "why": "Flying lower would move the balloon farther from the high altitudes in question."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "Energy from the solar wind reaches Earth when…",
+    "The upper atmosphere glows because…",
+    "Auroras are a visible sign of processes that also…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "HJfy8acFaOg",
+  "title": "Space Weather and Earth's Aurora",
+  "channel": "NASA Video",
+  "duration_sec": 289,
+  "why": "This NASA animation traces a solar storm from magnetic activity on the Sun to auroras near Earth's poles."
+ },
+ "sources": [
+  {
+   "title": "Auroras",
+   "publisher": "NASA Science",
+   "url": "https://science.nasa.gov/sun/auroras/",
+   "supports": "How the solar wind leads to auroras, why different gases and altitudes produce different colors, auroras on other planets, and how scientists and volunteers study them."
+  },
+  {
+   "title": "Aurora",
+   "publisher": "NOAA Space Weather Prediction Center",
+   "url": "https://www.spaceweather.gov/phenomena/aurora",
+   "supports": "How electrons excite atmospheric gases, the altitude and polar ovals of auroras, their expansion during storms, and the dark, clear skies needed to see them."
+  },
+  {
+   "title": "Geomagnetic Storms",
+   "publisher": "NOAA Space Weather Prediction Center",
+   "url": "https://www.spaceweather.gov/phenomena/geomagnetic-storms",
+   "supports": "The solar wind conditions and coronal mass ejections that cause geomagnetic storms, their travel times, and their effects on satellites, GPS, and power grids."
+  }
+ ]
+}

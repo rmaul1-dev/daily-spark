@@ -1,0 +1,237 @@
+{
+ "id": "science-auroras-teen",
+ "topic": "science",
+ "subject": "auroras",
+ "level": "teen",
+ "title": "Auroras: The Science Behind the Northern Lights",
+ "emoji": "🌌",
+ "summary": "Energy stored in Earth's magnetic surroundings lights up the upper air, mostly near the poles.",
+ "minutes": 7,
+ "date_added": "2026-12-30",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "How do collisions in the upper atmosphere create an aurora?",
+   "answer": "Energetic particles excite atoms and molecules, moving them to higher energy states. When those atoms and molecules return to lower states, they release energy as light."
+  },
+  {
+   "id": "k2",
+   "prompt": "Why do auroras appear mostly in ovals around the magnetic poles?",
+   "answer": "Earth's magnetic field guides electrons toward the polar regions. During major geomagnetic storms, these ovals expand away from the poles."
+  },
+  {
+   "id": "k3",
+   "prompt": "Why isn't wind speed alone enough to predict a geomagnetic storm?",
+   "answer": "The direction of the solar wind's magnetic field matters a lot. A sustained southward field transfers energy into Earth's magnetosphere especially well."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🌌",
+   "title": "A light show from stored energy",
+   "text": "The Sun constantly sends out charged particles, yet auroras flare up and fade. Something between the Sun and Earth stores energy and then releases it. How does that turn into a glowing sky?"
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "Besides a fast solar wind, what matters most for creating a geomagnetic storm?",
+   "options": [
+    {
+     "text": "The solar wind's magnetic field points southward for hours",
+     "correct": true
+    },
+    {
+     "text": "The Moon is between Earth and the Sun"
+    },
+    {
+     "text": "Earth's upper air is unusually cold"
+    },
+    {
+     "text": "The solar wind carries no magnetic field at all"
+    }
+   ],
+   "reveal": "A sustained southward magnetic field in the solar wind, opposite to Earth's field on the dayside, is especially effective at transferring energy.",
+   "reveal_after": 3
+  },
+  {
+   "type": "idea",
+   "emoji": "⚡",
+   "title": "Collision, excitation, light",
+   "text": "Visible auroras mostly come from electrons. Near Earth, processes in the magnetosphere, the region controlled by Earth's magnetic field, speed these electrons up. They follow magnetic field lines toward the poles and collide with oxygen and nitrogen. The excited gas releases its extra energy as light, similar to a neon light.",
+   "example": "Say you watch an aurora from a cabin in Alaska. Its light typically forms 80 to 500 kilometers above Earth's surface.",
+   "why": {
+    "q": "Why is it too simple to say solar wind particles fly straight into the air?",
+    "a": "The solar wind often deposits energy in Earth's magnetic surroundings first. When that energy is released, electrons sped up near Earth collide with the atmosphere."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🌈",
+   "title": "Read the colors like data",
+   "text": "An aurora's color depends on which gas is hit and its altitude. Oxygen glows green from about 100 to 200 kilometers up and red above 200 kilometers. Nitrogen can produce blue and pink. Different colors can also mix, so an aurora may look purple or white.",
+   "example": "Say a photo shows red above green, with a pink fringe along the bottom. The red and green suggest oxygen at different heights, while the low pink fringe suggests nitrogen below 100 kilometers.",
+   "examples_by_interest": {
+    "space": "Say a spacecraft records a red aurora high up and a green aurora below it. Both colors can come from oxygen, excited to different energy levels at different altitudes.",
+    "gaming": "Say you're coding a realistic aurora for a game. You could put red oxygen light above 200 kilometers, green oxygen light from 100 to 200 kilometers, and a low pink nitrogen fringe below 100 kilometers."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🧲",
+   "title": "Magnetic direction controls the storm",
+   "text": "A geomagnetic storm is a major disturbance of Earth's magnetosphere. Storms are favored by hours of fast solar wind and, most importantly, a southward solar wind magnetic field. Big eruptions from the Sun, called coronal mass ejections, cause the largest storms. During major storms, the auroral ovals expand toward the equator.",
+   "example": "Say two solar eruptions arrive at similar speeds. The one whose magnetic field points south for several hours is more likely to drive a strong geomagnetic storm.",
+   "why": {
+    "q": "Why does a southward field make such a difference?",
+    "a": "On the side of Earth facing the Sun, a southward solar wind field points opposite to Earth's field. That arrangement transfers energy into Earth's magnetosphere efficiently."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🛰️",
+   "title": "Beautiful lights, costly side effects",
+   "text": "The same storms can disrupt technology. They heat the upper atmosphere, increasing its density and the drag on satellites in low orbit. They can also cause errors in GPS positions and induce currents in power grids. Forecasts help people prepare, even while they enjoy the view.",
+   "example": "Say you run a small drone-mapping business that relies on precise GPS. On a night with a strong aurora forecast, you might double-check position data or reschedule a job.",
+   "examples_by_interest": {
+    "business": "Say your startup operates a satellite in low Earth orbit. A geomagnetic storm could thicken the upper atmosphere and add drag, something you'd need to track.",
+    "golf": "Say you use GPS to map distances on a golf course during a major geomagnetic storm. Changes in the upper atmosphere can affect radio signals and introduce positioning errors."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🔬",
+   "title": "Several tools fill different gaps",
+   "text": "Scientists combine several ways of studying auroras. Magnetometers on the ground track changes in Earth's magnetic field. Balloons carry instruments above most clouds at low cost. Small sounding rockets reach heights too high for balloons and too low for satellites, while volunteers report sightings.",
+   "example": "Say your school team wants to measure an aurora about 150 kilometers up, too high for a balloon. A sounding rocket could carry your instruments through it.",
+   "examples_by_interest": {
+    "building": "Say you're building a cheap instrument to photograph auroras above clouds. A balloon is a low-cost way to carry it, but for much higher altitudes you'd need a sounding rocket or satellite."
+   }
+  },
+  {
+   "type": "think",
+   "question": "Imagine you run an aurora-viewing tour business. Which would matter more to your customers: a forecast of the storm or a forecast of the clouds?",
+   "nudges": [
+    "Consider what happens if only one forecast is favorable.",
+    "How early could you warn customers that a solar eruption is coming?",
+    "Could customer photos also help scientists?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "Two streams of fast solar wind reach Earth. The second causes a much stronger geomagnetic storm. Which difference best explains this?",
+     "options": [
+      {
+       "text": "The second stream's magnetic field points southward for several hours",
+       "correct": true,
+       "why": "Right. A sustained southward field transfers energy into Earth's magnetosphere especially efficiently."
+      },
+      {
+       "text": "The second stream arrives during a new moon",
+       "correct": false,
+       "why": "The phase of the Moon doesn't determine this energy transfer. The magnetic field's direction is especially important."
+      },
+      {
+       "text": "The second stream arrives when the ground below is covered in snow",
+       "correct": false,
+       "why": "These storms begin with interactions between the solar wind and Earth's magnetic environment, not conditions on the ground."
+      },
+      {
+       "text": "The second stream contains colder air from Earth's atmosphere",
+       "correct": false,
+       "why": "The solar wind comes from the Sun. Its magnetic field's direction helps determine how strongly it disturbs Earth's magnetosphere."
+      }
+     ]
+    },
+    {
+     "q": "Why might people in the middle of the United States see an aurora only occasionally?",
+     "options": [
+      {
+       "text": "Auroral ovals expand toward lower latitudes during major storms",
+       "correct": true,
+       "why": "Yes. The ovals usually sit near the magnetic poles and spread outward during major storms."
+      },
+      {
+       "text": "Oxygen exists above those states only in winter",
+       "correct": false,
+       "why": "Oxygen is part of the atmosphere everywhere. The spread of the auroral oval explains the change."
+      },
+      {
+       "text": "Auroras reflect off snow and bounce south",
+       "correct": false,
+       "why": "Auroras are light emitted by gases high in the atmosphere, not reflections from snow."
+      },
+      {
+       "text": "Earth's magnetic field disappears whenever an aurora forms",
+       "correct": false,
+       "why": "Earth's magnetic field keeps guiding the particles. It doesn't disappear."
+      }
+     ]
+    },
+    {
+     "q": "Which tool would best track changes in Earth's magnetic field from the ground during an aurora?",
+     "options": [
+      {
+       "text": "A magnetometer",
+       "correct": true,
+       "why": "Correct. Magnetometers measure changes in Earth's magnetic field."
+      },
+      {
+       "text": "A rain gauge",
+       "correct": false,
+       "why": "A rain gauge measures precipitation, not magnetic fields."
+      },
+      {
+       "text": "A thermometer",
+       "correct": false,
+       "why": "A thermometer measures temperature. You'd need a magnetometer for magnetic changes."
+      },
+      {
+       "text": "A pair of colored filters",
+       "correct": false,
+       "why": "Filters can change which light you see, but they don't measure magnetic fields."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "The Sun sends out a solar wind that…",
+    "Auroras form near the poles because…",
+    "The same storms that make auroras can also…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "WL_-Zz7JDoA",
+  "title": "ScienceCasts: Auroras Underfoot",
+  "channel": "NASA Science",
+  "duration_sec": 202,
+  "why": "NASA's 2012 report shows what auroras look like from the International Space Station and explains why their colors differ by altitude."
+ },
+ "sources": [
+  {
+   "title": "Auroras",
+   "publisher": "NASA Science",
+   "url": "https://science.nasa.gov/sun/auroras/",
+   "supports": "How the solar wind leads to auroras, why different gases and altitudes produce different colors, auroras on other planets, and how scientists and volunteers study them."
+  },
+  {
+   "title": "Aurora",
+   "publisher": "NOAA Space Weather Prediction Center",
+   "url": "https://www.spaceweather.gov/phenomena/aurora",
+   "supports": "How electrons excite atmospheric gases, the altitude and polar ovals of auroras, their expansion during storms, and the dark, clear skies needed to see them."
+  },
+  {
+   "title": "Geomagnetic Storms",
+   "publisher": "NOAA Space Weather Prediction Center",
+   "url": "https://www.spaceweather.gov/phenomena/geomagnetic-storms",
+   "supports": "The solar wind conditions and coronal mass ejections that cause geomagnetic storms, their travel times, and their effects on satellites, GPS, and power grids."
+  }
+ ]
+}

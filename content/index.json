@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "topics": [
   {
    "id": "history",
@@ -1041,6 +1041,17 @@
     "kid": "money-bonds-kid"
    },
    "dinner_question": "If a friend's business needed $100 to grow, would you rather lend it to them as a bond for steady interest, or buy a piece of the business as a stock—and why?"
+  },
+  {
+   "date": "2027-01-07",
+   "topic": "science",
+   "title": "Auroras: why the night sky glows",
+   "packs": {
+    "adult": "science-auroras-adult",
+    "teen": "science-auroras-teen",
+    "kid": "science-auroras-kid"
+   },
+   "dinner_question": "Would you rather travel far north on a cold winter night hoping to see an aurora, or watch a beautiful natural sight closer to home, and why?"
   }
  ],
  "series": [
@@ -2253,6 +2264,45 @@
    "minutes": 8,
    "date_added": "2026-12-22",
    "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "science-auroras-kid",
+   "topic": "science",
+   "level": "kid",
+   "title": "Auroras: Why the Night Sky Glows",
+   "emoji": "🌌",
+   "subject": "auroras",
+   "summary": "The Sun sends energy toward Earth, and high in the air, tiny bits of gas start to glow.",
+   "minutes": 6,
+   "date_added": "2026-12-30",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "science-auroras-teen",
+   "topic": "science",
+   "level": "teen",
+   "title": "Auroras: The Science Behind the Northern Lights",
+   "emoji": "🌌",
+   "subject": "auroras",
+   "summary": "Energy stored in Earth's magnetic surroundings lights up the upper air, mostly near the poles.",
+   "minutes": 7,
+   "date_added": "2026-12-30",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "science-auroras-adult",
+   "topic": "science",
+   "level": "adult",
+   "title": "Auroras: Energy, Magnetic Fields, and the Upper Atmosphere",
+   "emoji": "🌌",
+   "subject": "auroras",
+   "summary": "Why the visible light is the last step in a chain that stores solar energy around Earth and releases it near the poles.",
+   "minutes": 8,
+   "date_added": "2026-12-30",
+   "cards": 10,
    "keys_count": 3
   },
   {

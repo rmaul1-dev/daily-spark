@@ -1,0 +1,240 @@
+{
+ "id": "science-auroras-kid",
+ "topic": "science",
+ "subject": "auroras",
+ "level": "kid",
+ "title": "Auroras: Why the Night Sky Glows",
+ "emoji": "🌌",
+ "summary": "The Sun sends energy toward Earth, and high in the air, tiny bits of gas start to glow.",
+ "minutes": 6,
+ "date_added": "2026-12-30",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "What makes the air glow in an aurora?",
+   "answer": "Fast particles bump into gases high up and give them energy. The gases then give off that energy as light.",
+   "options": [
+    {
+     "text": "Gases high up get energy and give it off as light",
+     "correct": true
+    },
+    {
+     "text": "Clouds bounce light from cities back down",
+     "correct": false
+    },
+    {
+     "text": "Ice in the air melts and sends out light",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "prompt": "Why are auroras most common near the poles?",
+   "answer": "Earth's magnetic field guides the fast particles toward the north and south poles.",
+   "options": [
+    {
+     "text": "Earth's magnetic field guides particles toward the poles",
+     "correct": true
+    },
+    {
+     "text": "The air near the poles is colder than anywhere else",
+     "correct": false
+    },
+    {
+     "text": "The poles get more moonlight than other places",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "prompt": "What decides the color of an aurora?",
+   "answer": "The color depends on which gas is hit and how high up it is.",
+   "options": [
+    {
+     "text": "The gas that is hit and how high up it is",
+     "correct": true
+    },
+    {
+     "text": "The color of the snow on the ground below",
+     "correct": false
+    },
+    {
+     "text": "Whether the Moon is full or new",
+     "correct": false
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🌌",
+   "title": "Imagine a curtain of light",
+   "text": "Imagine you are outside on a dark night. A green curtain of light sways across the sky. What could make the air itself glow?"
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "Where do you think scientists have seen auroras?",
+   "options": [
+    {
+     "text": "Only on Earth"
+    },
+    {
+     "text": "On Earth, Jupiter, and Saturn",
+     "correct": true
+    },
+    {
+     "text": "Only on the Sun"
+    }
+   ],
+   "reveal": "Auroras have been seen on Jupiter and Saturn too. Other planets with an atmosphere can have them.",
+   "reveal_after": 4
+  },
+  {
+   "type": "idea",
+   "emoji": "☀️",
+   "title": "Gas gives off light",
+   "text": "The Sun sends a stream of tiny charged particles into space all the time. It is called the solar wind. It brings energy to the space around Earth, and some of that energy reaches our air. Particles hit gases high above us, and the gases give off light.",
+   "example": "Say you watch a glowing green curtain from a dark school field. You are seeing light made by the air itself, much like the way a neon sign glows.",
+   "why": {
+    "q": "Where does the air get the energy to glow?",
+    "a": "Fast particles bump into tiny bits of air and pass on energy. The air then gives off that energy as light."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🧭",
+   "title": "Earth's magnetism shows the way",
+   "text": "Earth has a magnetic field around it. This field guides particles toward the north and south poles. Auroras form oval shapes around the poles. During big storms in space, the ovals spread out, and more people can see the lights.",
+   "example": "Say you live far from the poles. Most nights, you won't see an aurora. After a big space storm, you might see one near your home.",
+   "why": {
+    "q": "Why would a summer trip far north be a poor time to watch an aurora?",
+    "a": "Summer nights far north can be too bright. To see an aurora, you need a dark sky with no clouds."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🎨",
+   "title": "Colors tell you what's up there",
+   "text": "Oxygen high in the air can glow green or red. It glows green lower down and red even higher up. Nitrogen can glow blue or pink. The most common color is green.",
+   "example": "Say you draw an aurora in art class with red at the top and green below. Real auroras can have red oxygen light above green oxygen light.",
+   "examples_by_interest": {
+    "nature": "Say you spot green and pink bands while camping in Alaska. The green can come from oxygen, and the pink can come from nitrogen."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🪐",
+   "title": "Other planets have auroras too",
+   "text": "Auroras have been seen on Jupiter and Saturn. They can happen on any planet with an atmosphere, which is the layer of gas around it. You can help scientists on Earth study auroras. Just report what you see to a science project called Aurorasaurus.",
+   "example": "Say your class is camping and sees a green glow. You could note the time and place and report the sighting."
+  },
+  {
+   "type": "think",
+   "question": "If you wanted to show a friend their first aurora, how would you plan the trip?",
+   "nudges": [
+    "Think about where you would go.",
+    "What kind of night sky would you need?",
+    "What could make you change your plans?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "The same gas, oxygen, can glow green or red. What helps explain the difference?",
+     "options": [
+      {
+       "text": "The oxygen is at different heights",
+       "correct": true,
+       "why": "Yes. Oxygen makes green light between about 100 and 200 kilometers up, and red light higher up."
+      },
+      {
+       "text": "The oxygen is mixed with different amounts of clouds",
+       "correct": false,
+       "why": "Clouds can block the view of an aurora. They don't change oxygen's light from green to red."
+      },
+      {
+       "text": "The oxygen glows green by day and red at night",
+       "correct": false,
+       "why": "Both colors can appear in the night sky. Height is what helps explain the difference."
+      }
+     ]
+    },
+    {
+     "q": "People far from the poles suddenly see an aurora. What likely happened?",
+     "options": [
+      {
+       "text": "A big storm in space made the aurora spread out",
+       "correct": true,
+       "why": "Right. Big magnetic storms make the auroral ovals spread away from the poles."
+      },
+      {
+       "text": "The air near their town became much colder",
+       "correct": false,
+       "why": "Cold air doesn't cause auroras. A big storm in space can make them spread farther from the poles."
+      },
+      {
+       "text": "Sunlight reflected off nearby snow at night",
+       "correct": false,
+       "why": "Auroras are light made high in the air, not sunlight bouncing off snow."
+      }
+     ]
+    },
+    {
+     "q": "Which conditions give you the best chance to see an aurora?",
+     "options": [
+      {
+       "text": "A dark night with a clear sky",
+       "correct": true,
+       "why": "Yes. You need darkness, and clouds must not block the view."
+      },
+      {
+       "text": "A bright day with no clouds",
+       "correct": false,
+       "why": "Bright sunlight hides the aurora, even when the sky is clear."
+      },
+      {
+       "text": "A dark night full of thick clouds",
+       "correct": false,
+       "why": "Darkness helps, but thick clouds can hide the lights above them."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "Auroras get their energy from…",
+    "We usually see them near the poles because…",
+    "Their colors tell us…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "PgIKsuZ3RZU",
+  "title": "What Is an Aurora?",
+  "channel": "NASA Space Place",
+  "duration_sec": 179,
+  "why": "See auroras from the ground and from space, and learn how the Sun helps create them."
+ },
+ "sources": [
+  {
+   "title": "Auroras",
+   "publisher": "NASA Science",
+   "url": "https://science.nasa.gov/sun/auroras/",
+   "supports": "How the solar wind leads to auroras, why different gases and altitudes produce different colors, auroras on other planets, and how scientists and volunteers study them."
+  },
+  {
+   "title": "Aurora",
+   "publisher": "NOAA Space Weather Prediction Center",
+   "url": "https://www.spaceweather.gov/phenomena/aurora",
+   "supports": "How electrons excite atmospheric gases, the altitude and polar ovals of auroras, their expansion during storms, and the dark, clear skies needed to see them."
+  }
+ ]
+}
