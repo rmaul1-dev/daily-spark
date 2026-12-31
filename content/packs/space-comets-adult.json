@@ -1,0 +1,218 @@
+{
+ "id": "space-comets-adult",
+ "topic": "space",
+ "subject": "comets",
+ "level": "adult",
+ "title": "Comets: Halley's Bet and the Physics of Fading",
+ "emoji": "☄️",
+ "summary": "How a falsifiable prediction made comets predictable, why tails ignore a comet's direction of travel, and why comets wear out.",
+ "minutes": 8,
+ "date_added": "2026-12-31",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "Why was Halley's prediction of the 1758 return a landmark?",
+   "answer": "He used Newton's gravitation to tie three sightings to one orbit and forecast a return; it came true, making it the first known periodic comet."
+  },
+  {
+   "id": "k2",
+   "prompt": "Why do comet tails point away from the Sun rather than trailing the comet's motion?",
+   "answer": "Sunlight pressure and the solar wind push dust and charged gas outward, so the Sun, not the comet's velocity, sets the tail's direction."
+  },
+  {
+   "id": "k3",
+   "prompt": "If comets wear out in about 1,000 orbits, why do new ones keep appearing?",
+   "answer": "Gravity occasionally nudges icy bodies from the Kuiper Belt and Oort Cloud onto orbits that bring them near the Sun."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🌀",
+   "title": "The comet paradox",
+   "text": "A Halley-sized comet loses an estimated 1 to 3 meters of surface every time it rounds the Sun, and an average periodic comet survives about 1,000 trips. The solar system is 4.6 billion years old. If comets are consumable on that timescale, why do we still see any?"
+  },
+  {
+   "type": "predict",
+   "mode": "estimate",
+   "question": "At its farthest point from the Sun, in 1948, Halley's comet moved about 2,000 mph. About how fast was it moving at its closest approach in 1986?",
+   "estimate": {
+    "min": 0,
+    "max": 200000,
+    "step": 1000,
+    "unit": "mph",
+    "answer": 122000
+   },
+   "reveal": "About 122,000 mph, roughly 61 times faster than at its farthest point.",
+   "reveal_after": 2
+  },
+  {
+   "type": "idea",
+   "emoji": "📐",
+   "title": "A prediction that could have failed",
+   "text": "Until Edmond Halley, comets were thought to make a single pass through the solar system. In 1705 he applied Newton's theories of gravitation to compute several comet orbits and noticed that the bright comets of 1531, 1607 and 1682 had similar orbits. He proposed one comet on return trips and predicted it would come back in 1758, 16 years after his death in 1742. It did, and history's first known periodic comet bears his name.",
+   "example": "The decision lesson: Halley turned a pattern in old records into a dated, checkable forecast. A miss would have sunk the idea; the hit made it hard to dispute.",
+   "why": {
+    "q": "Why does a forecast that could fail carry more weight than an explanation offered after the fact?",
+    "a": "If the comet hadn't returned near 1758, the one-comet idea would have been in trouble. Its return turned a hypothesis into a tested result."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🪐",
+   "title": "An orbit the planets keep editing",
+   "text": "Halley's period averages 76 years, but planetary gravity changes it from lap to lap: as short as 74.42 years (1835–1910) and as long as 79.25 (451–530). Its orbit runs backward relative to Earth's, is tilted 18 degrees and reaches beyond Neptune. At aphelion in 1948 it moved about 2,000 mph; at perihelion on Feb. 9, 1986, about 122,000 mph.",
+   "example": "So you can't simply add 76 to 1986. NASA expects the comet back in 2061."
+  },
+  {
+   "type": "idea",
+   "emoji": "💨",
+   "title": "Tails are set by the Sun, not by motion",
+   "text": "As a comet nears the Sun, its ices turn to gas and build a coma that can span hundreds of thousands of kilometers. Sunlight's pressure and the solar wind blow that material away from the Sun. The result is two tails: a white dust tail that traces a broad, gently curving path, and a bluish ion tail of electrically charged gas that points directly away from the Sun. On the way out, the tails lead the comet.",
+   "example": "Same physics, two outcomes: the curving dust tail and the straight ion tail often split, so a single comet can show two tails pointing in slightly different directions."
+  },
+  {
+   "type": "idea",
+   "emoji": "⏳",
+   "title": "A consumable, restocked from the deep freeze",
+   "text": "With each orbit a Halley-sized comet loses 1 to 3 meters of surface; eventually its ices are spent, its tails vanish and it ends as dark rock or dust. The supply is renewed from reservoirs. Icy bodies in the Kuiper Belt beyond Neptune, nudged by gravity, become short-period comets (orbits under 200 years). Many long-period comets fall in from the Oort Cloud, about 100,000 times Earth's distance from the Sun, on orbits of up to 30 million years.",
+   "example": "Halley has been in its present orbit for at least 16,000 years, roughly 210 laps at 76 years each, with no obvious signs of aging so far.",
+   "why": {
+    "q": "If comets wear out, why haven't they all disappeared over 4.6 billion years?",
+    "a": "Gravity occasionally pushes icy bodies out of the Kuiper Belt and Oort Cloud onto orbits that bring them near the Sun, so new comets keep arriving."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🧪",
+   "title": "Time capsules, and maybe delivery trucks",
+   "text": "Comets are leftovers from the solar system's formation about 4.6 billion years ago, mostly ice coated with dark organic material, and they may have brought water and organic compounds to the early Earth. NASA's Stardust flew within 147 miles of Comet Wild 2's nucleus in 2004 and returned particles in 2006. They held minerals formed near the Sun or other stars, a sign that inner-solar-system material had traveled out to where comets formed.",
+   "example": "Stardust's samples suggested comets may be more complex than first thought: a small direct sample tested a model built from decades of distant observation."
+  },
+  {
+   "type": "think",
+   "question": "Halley's claim could be checked only after his death. Which of your beliefs about work, money or the future could you turn into a dated, checkable prediction, and what would you change if it failed?",
+   "nudges": [
+    "Make it specific: a number, a date, a threshold.",
+    "Decide in advance what result would prove you wrong.",
+    "Who would hold you to it?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "A comet is outbound, moving away from the Sun. What best describes its tails?",
+     "options": [
+      {
+       "text": "Both point away from the Sun, so they lead the comet",
+       "correct": true,
+       "why": "Right. Sunlight and the solar wind set the direction, so on the outbound leg the tails go first."
+      },
+      {
+       "text": "Both trail behind the comet's direction of travel",
+       "correct": false,
+       "why": "That's the exhaust intuition. Tail direction tracks the Sun, not the comet's velocity."
+      },
+      {
+       "text": "The ion tail trails and the dust tail leads",
+       "correct": false,
+       "why": "The ion tail points directly away from the Sun; the dust tail curves gently but also points away."
+      },
+      {
+       "text": "The tails disappear the moment it passes the Sun",
+       "correct": false,
+       "why": "Tails shrink as the comet moves away; NASA notes they get longer as it gets closer, and shorter going out."
+      }
+     ]
+    },
+    {
+     "q": "Halley's period has ranged from 74.42 to 79.25 years. What's the best explanation?",
+     "options": [
+      {
+       "text": "Gravitational tugs from the planets alter each orbit",
+       "correct": true,
+       "why": "Yes. NASA attributes the variation to the gravitational effects of the planets."
+      },
+      {
+       "text": "The comet speeds up as it loses mass",
+       "correct": false,
+       "why": "It does lose mass, but NASA attributes the period changes to planetary gravity."
+      },
+      {
+       "text": "Older records were too inaccurate to tell",
+       "correct": false,
+       "why": "The variation is real and measured between perihelion passages, not a record-keeping error."
+      },
+      {
+       "text": "The Sun's gravity weakens over the centuries",
+       "correct": false,
+       "why": "Nothing in the record points to the Sun; the planets' pulls explain it."
+      }
+     ]
+    },
+    {
+     "q": "Why are comets prized for studying the early solar system?",
+     "options": [
+      {
+       "text": "They preserve leftover material from its formation 4.6 billion years ago",
+       "correct": true,
+       "why": "Right. NASA calls them leftovers from the dawn of the solar system, holding material from when the planets formed."
+      },
+      {
+       "text": "They are made of the same rock as Earth's crust",
+       "correct": false,
+       "why": "Comets are mostly ice with dust and organic material, not crustal rock."
+      },
+      {
+       "text": "They formed recently, so they are simpler to analyze",
+       "correct": false,
+       "why": "They're among the oldest objects around, which is the point."
+      },
+      {
+       "text": "They are easier to sample than the Moon",
+       "correct": false,
+       "why": "Sampling Wild 2 took a dedicated spacecraft. Their value is their ancient contents, not convenience."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "Halley proved comets come back by…",
+    "A comet's tails point away from the Sun because…",
+    "Comets keep appearing even though they wear out because…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "yB9HHyPpKds",
+  "title": "Comets: Crash Course Astronomy #21",
+  "channel": "CrashCourse",
+  "duration_sec": 714,
+  "why": "Phil Plait walks through how ice turns to gas, why comets grow two tails, short- versus long-period orbits, and what spacecraft found up close."
+ },
+ "sources": [
+  {
+   "title": "1P/Halley",
+   "publisher": "NASA Science",
+   "url": "https://science.nasa.gov/solar-system/comets/1p-halley/",
+   "supports": "Halley's 1705 orbit calculations with Newton's gravitation, the 1531/1607/1682 comets and 1758 prediction, his dates (1656–1742), the period range of 74.42–79.25 years due to planetary gravity, the retrograde 18-degree orbit beyond Neptune, the 2,000 mph and 122,000 mph speeds, 1 to 3 meters lost per orbit, about 1,000 trips for an average periodic comet, at least 16,000 years in its present orbit, and the 2061 return."
+  },
+  {
+   "title": "Comet Facts",
+   "publisher": "NASA Science",
+   "url": "https://science.nasa.gov/solar-system/comets/facts/",
+   "supports": "Comets as leftovers from 4.6 billion years ago, ice coated with dark organic material, possible delivery of water and organics to early Earth, Kuiper Belt and Oort Cloud origins, the 100,000 AU distance and 30-million-year orbits, the coma's size, sunlight pressure and solar wind forming tails, and the Stardust findings."
+  },
+  {
+   "title": "What Is a Comet?",
+   "publisher": "NASA Space Place",
+   "url": "https://spaceplace.nasa.gov/comets/en/",
+   "supports": "The white, gently curving dust tail and the bluish ion tail pointing directly away from the Sun, and tails getting longer as a comet nears the Sun."
+  }
+ ]
+}

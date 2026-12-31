@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "topics": [
   {
    "id": "history",
@@ -1052,6 +1052,17 @@
     "kid": "science-auroras-kid"
    },
    "dinner_question": "Would you rather travel far north on a cold winter night hoping to see an aurora, or watch a beautiful natural sight closer to home, and why?"
+  },
+  {
+   "date": "2027-01-08",
+   "topic": "space",
+   "title": "Comets: dirty snowballs that come back",
+   "packs": {
+    "adult": "space-comets-adult",
+    "teen": "space-comets-teen",
+    "kid": "space-comets-kid"
+   },
+   "dinner_question": "Halley's comet will come back in 2061. How old will each of us be then, and what do you think will be different about the world when it returns?"
   }
  ],
  "series": [
@@ -4333,6 +4344,45 @@
    "summary": "What an event horizon actually is, why a black hole's shadow looks twice its size, and the mass-gap mystery.",
    "minutes": 8,
    "date_added": "2026-12-23",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "space-comets-kid",
+   "topic": "space",
+   "level": "kid",
+   "title": "Comets: Dirty Snowballs in Space",
+   "emoji": "☄️",
+   "subject": "comets",
+   "summary": "Comets are giant balls of ice and dust that grow glowing tails when they come close to the Sun.",
+   "minutes": 6,
+   "date_added": "2026-12-31",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "space-comets-teen",
+   "topic": "space",
+   "level": "teen",
+   "title": "Comets: The Snowballs That Come Back",
+   "emoji": "☄️",
+   "subject": "comets",
+   "summary": "Where comets come from, why their tails point away from the Sun, and how Halley predicted a comet's return.",
+   "minutes": 7,
+   "date_added": "2026-12-31",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "space-comets-adult",
+   "topic": "space",
+   "level": "adult",
+   "title": "Comets: Halley's Bet and the Physics of Fading",
+   "emoji": "☄️",
+   "subject": "comets",
+   "summary": "How a falsifiable prediction made comets predictable, why tails ignore a comet's direction of travel, and why comets wear out.",
+   "minutes": 8,
+   "date_added": "2026-12-31",
    "cards": 10,
    "keys_count": 3
   },

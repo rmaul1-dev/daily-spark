@@ -1,0 +1,237 @@
+{
+ "id": "space-comets-kid",
+ "topic": "space",
+ "subject": "comets",
+ "level": "kid",
+ "title": "Comets: Dirty Snowballs in Space",
+ "emoji": "☄️",
+ "summary": "Comets are giant balls of ice and dust that grow glowing tails when they come close to the Sun.",
+ "minutes": 6,
+ "date_added": "2026-12-31",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "What is a comet mostly made of?",
+   "answer": "Ice and dust. It is like a giant dirty snowball that goes around the Sun.",
+   "options": [
+    {
+     "text": "Ice and dust, like a dirty snowball",
+     "correct": true
+    },
+    {
+     "text": "Hot melted rock, like lava",
+     "correct": false
+    },
+    {
+     "text": "Burning gas, like a tiny star",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "prompt": "Why does a comet grow a tail near the Sun?",
+   "answer": "The Sun warms its ice into gas. Sunlight and bits from the Sun push the gas and dust into a tail.",
+   "options": [
+    {
+     "text": "The Sun warms its ice into gas, and the gas gets pushed away",
+     "correct": true
+    },
+    {
+     "text": "It rubs against air in space and starts to burn",
+     "correct": false
+    },
+    {
+     "text": "The planets pull a piece off the back of it",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "prompt": "How did Edmond Halley know his comet would come back?",
+   "answer": "Comets seen years apart had matching paths. So he said it was one comet coming back again and again.",
+   "options": [
+    {
+     "text": "Comets seen years apart had matching paths",
+     "correct": true
+    },
+    {
+     "text": "He saw the same comet in the sky every year",
+     "correct": false
+    },
+    {
+     "text": "Its tail was the same size each time",
+     "correct": false
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🧊",
+   "title": "A snowball as big as a town",
+   "text": "Imagine a snowball as big as a small town, flying through space. It is made of ice and dust. When it gets close to the Sun, it grows a glowing tail. The tail can stretch for millions of miles!"
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "A comet is zooming away from the Sun. Which way do you think its tail points?",
+   "options": [
+    {
+     "text": "Behind the comet, like a kite's tail"
+    },
+    {
+     "text": "Away from the Sun, even if that is in front",
+     "correct": true
+    },
+    {
+     "text": "Down toward Earth"
+    }
+   ],
+   "reveal": "Comet tails always point away from the Sun. So when a comet heads away from the Sun, its tail goes first!",
+   "reveal_after": 2
+  },
+  {
+   "type": "idea",
+   "emoji": "❄️",
+   "title": "A dirty snowball",
+   "text": "A comet is a ball of ice and dust that goes around the Sun. Comets are very old. They are left over from when the Sun and planets formed, 4.6 billion years ago. Scientists call them frozen time capsules.",
+   "example": "Say you find an old lunchbox in the attic. What is inside tells you about the past. Comets do the same for our solar system.",
+   "why": {
+    "q": "Why would scientists want to study something so old?",
+    "a": "Comets still hold stuff from when the Sun and planets were forming. They show what our solar system was made of long ago."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "☀️",
+   "title": "How a comet gets its tail",
+   "text": "Far from the Sun, a comet is just a frozen ball. Near the Sun, it warms up, and its ice turns to gas. The gas and dust make a big, fuzzy cloud. Then sunlight and bits from the Sun push them into a tail that points away from the Sun.",
+   "example": "Say you blow on a dandelion puff. The seeds fly away from you. The Sun pushes a comet's tail away from it in a similar way.",
+   "why": {
+    "q": "Why does a comet have no tail when it is far from the Sun?",
+    "a": "Out there it is too cold, so the ice stays frozen. With no gas or dust streaming off, there is nothing to make a tail."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🔭",
+   "title": "Halley's big guess",
+   "text": "Long ago, people thought each comet came by only once. Then Edmond Halley studied comets seen in 1531, 1607 and 1682. Their paths matched, so he said they were one comet coming back. He predicted it would return in 1758, and he was right!",
+   "example": "Halley's comet comes back about every 76 years. It last came in 1986. It will return in 2061. How old will you be?"
+  },
+  {
+   "type": "idea",
+   "emoji": "🌠",
+   "title": "Comet crumbs",
+   "text": "Each time Halley's comet passes the Sun, it sprays ice and rock into space. That trail of bits causes two meteor showers each year. One is in May, and one is in October. So in a way, Halley's comet visits us every year!",
+   "example": "Say your family stays up late in October to watch the Orionids. Those streaks of light come from Halley's dusty trail."
+  },
+  {
+   "type": "think",
+   "question": "Say you could send a robot to land on a comet. What is one thing you would want it to find out?",
+   "nudges": [
+    "Think about what a comet is made of.",
+    "What might a very old snowball tell us?",
+    "What would you want the robot to take a picture of?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "Why does a comet grow a tail only when it is near the Sun?",
+     "options": [
+      {
+       "text": "The Sun warms its ice into gas",
+       "correct": true,
+       "why": "Yes. Near the Sun the ice turns to gas, and the gas and dust get pushed into a tail."
+      },
+      {
+       "text": "It goes faster and makes wind",
+       "correct": false,
+       "why": "Going fast does not make the tail. It comes from ice turning to gas near the Sun."
+      },
+      {
+       "text": "The planets pull a tail off it",
+       "correct": false,
+       "why": "The tail is not pulled off by planets. The Sun warms the comet and pushes its gas and dust away."
+      }
+     ]
+    },
+    {
+     "q": "How did Halley figure out that his comet comes back?",
+     "options": [
+      {
+       "text": "Comets seen years apart had matching paths",
+       "correct": true,
+       "why": "Right. He saw that comets from 1531, 1607 and 1682 matched, so they were one comet."
+      },
+      {
+       "text": "He saw it in the sky every single year",
+       "correct": false,
+       "why": "It comes back about every 76 years, not every year. Halley used old records of its path."
+      },
+      {
+       "text": "He followed it with a spaceship",
+       "correct": false,
+       "why": "Halley lived long before spacecraft. He used old records and math."
+      }
+     ]
+    },
+    {
+     "q": "Halley's comet was last seen in 1986. When will it come back?",
+     "options": [
+      {
+       "text": "2061",
+       "correct": true,
+       "why": "Yes. NASA says it will return in 2061, after its trip of about 76 years."
+      },
+      {
+       "text": "2026",
+       "correct": false,
+       "why": "That is too soon. Its trip around the Sun takes about 76 years."
+      },
+      {
+       "text": "2100",
+       "correct": false,
+       "why": "Close, but a little too late. NASA says it returns in 2061."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "A comet is…",
+    "It grows a tail when…",
+    "We know Halley's comet comes back because…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "_f3xzT-JPaY",
+  "title": "What's the Difference Between Asteroids, Comets, and Meteors? We Asked a NASA Expert",
+  "channel": "NASA",
+  "duration_sec": 85,
+  "why": "A NASA scientist shows how icy comets are different from rocky asteroids and shooting stars."
+ },
+ "sources": [
+  {
+   "title": "What Is a Comet?",
+   "publisher": "NASA Space Place",
+   "url": "https://spaceplace.nasa.gov/comets/en/",
+   "supports": "Comets are balls of ice and dust left over from 4.6 billion years ago and called frozen time capsules; the nucleus is about the size of a small town; ice turns to gas near the Sun; tails stretch millions of miles and point away from the Sun; comets far away are just frozen nuclei."
+  },
+  {
+   "title": "1P/Halley",
+   "publisher": "NASA Science",
+   "url": "https://science.nasa.gov/solar-system/comets/1p-halley/",
+   "supports": "Halley's study of the comets of 1531, 1607 and 1682, his correct prediction of the 1758 return, the 76-year orbit, the 1986 visit and 2061 return, and the May and October meteor showers from its debris."
+  }
+ ]
+}

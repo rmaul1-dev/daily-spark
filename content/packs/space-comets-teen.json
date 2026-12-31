@@ -1,0 +1,218 @@
+{
+ "id": "space-comets-teen",
+ "topic": "space",
+ "subject": "comets",
+ "level": "teen",
+ "title": "Comets: The Snowballs That Come Back",
+ "emoji": "☄️",
+ "summary": "Where comets come from, why their tails point away from the Sun, and how Halley predicted a comet's return.",
+ "minutes": 7,
+ "date_added": "2026-12-31",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "Why does a comet's tail point away from the Sun instead of trailing behind the comet?",
+   "answer": "Sunlight and the solar wind push the gas and dust outward from the Sun, so the tail points away from the Sun whichever way the comet moves."
+  },
+  {
+   "id": "k2",
+   "prompt": "What did Halley figure out about comets, and how did he test it?",
+   "answer": "Using Newton's gravity, he linked comets from 1531, 1607 and 1682 to one orbit and predicted its 1758 return. It came back on schedule."
+  },
+  {
+   "id": "k3",
+   "prompt": "Why can't a comet keep returning forever?",
+   "answer": "Each pass near the Sun strips away ice and dust. An average periodic comet lasts about 1,000 trips before its ices run out."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🎯",
+   "title": "A bet he'd never see",
+   "text": "Edmond Halley made a bold call: a comet would come back in 1758. Halley died in 1742, 16 years before the date. He would never know if he was right. Would the comet show up?"
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "A comet that keeps circling the Sun wears down on every pass. About how many trips does an average one survive?",
+   "options": [
+    {
+     "text": "About 10"
+    },
+    {
+     "text": "About 1,000",
+     "correct": true
+    },
+    {
+     "text": "About 1 million"
+    },
+    {
+     "text": "Forever, since the ice never runs out"
+    }
+   ],
+   "reveal": "About 1,000 trips. A Halley-sized comet loses an estimated 1 to 3 meters of surface on each orbit.",
+   "reveal_after": 4
+  },
+  {
+   "type": "idea",
+   "emoji": "🧊",
+   "title": "Dirty snowballs from the deep freeze",
+   "text": "A comet's solid core, the nucleus, is ice, frozen gases and dust, often a few miles across. Comets are leftovers from the solar system's birth about 4.6 billion years ago. Short-period comets (under 200 years per orbit) start in the Kuiper Belt beyond Neptune. Many long-period comets come from the far-off Oort Cloud, and some take up to 30 million years per lap.",
+   "example": "Gravity can nudge a comet out of its far-off home. It then falls inward on a long, stretched oval, swings around the Sun and heads back out."
+  },
+  {
+   "type": "idea",
+   "emoji": "💨",
+   "title": "Two tails, both pointing away",
+   "text": "Near the Sun, ice turns to gas and builds a cloud called the coma, which can stretch hundreds of thousands of kilometers. Sunlight and the solar wind, a stream of fast particles from the Sun, push that material into tails. A white dust tail curves gently. A bluish ion tail of charged gas points straight away from the Sun.",
+   "why": {
+    "q": "Why doesn't a comet's tail trail behind it like exhaust from a car?",
+    "a": "The tail isn't left behind by motion. Sunlight and the solar wind push gas and dust outward from the Sun, so the tail points away from the Sun even when the comet is heading out."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🔭",
+   "title": "Halley's prediction",
+   "text": "Before Halley, people thought comets passed through only once. In 1705 he used Isaac Newton's ideas about gravity to work out comet orbits. Bright comets from 1531, 1607 and 1682 had similar orbits, so he argued they were one comet. He predicted it would return in 1758, and he was right. It became the first known periodic comet and was named for him.",
+   "example": "Think like Halley: the gaps were 1607 − 1531 = 76 years and 1682 − 1607 = 75 years. The comet was last here in 1986, and NASA expects it back in 2061.",
+   "why": {
+    "q": "Why was predicting the return year stronger evidence than just spotting a comet again?",
+    "a": "A prediction could have failed. When the comet came back as forecast, it showed comets can be repeat visitors on orbits we can calculate."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "⏳",
+   "title": "Comets wear out",
+   "text": "On each orbit, a comet the size of Halley loses an estimated 1 to 3 meters of surface. Over time it dims, its ices run out and its tails disappear. Scientists estimate an average periodic comet completes about 1,000 trips around the Sun. The debris isn't wasted: Halley's leftovers cause two meteor showers a year, the Eta Aquarids in May and the Orionids in October.",
+   "example": "Say a comet circles the Sun every 76 years and lasts 1,000 trips. That's 76 × 1,000 = 76,000 years, a blink next to the solar system's 4.6 billion."
+  },
+  {
+   "type": "think",
+   "question": "Halley made a prediction he would never live to check. What prediction could you make today that someone could test in 50 years, and how would they know if you were right?",
+   "nudges": [
+    "Make it specific enough that it could turn out wrong.",
+    "What would someone need to measure?",
+    "What would it mean if you were wrong?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "A comet is moving away from the Sun. Where does its ion tail point?",
+     "options": [
+      {
+       "text": "Away from the Sun, out ahead of the comet",
+       "correct": true,
+       "why": "Right. The ion tail always points directly away from the Sun, so on the way out it leads."
+      },
+      {
+       "text": "Behind the comet, back toward the Sun",
+       "correct": false,
+       "why": "That's the car-exhaust intuition. The Sun's push sets the direction, not the comet's motion."
+      },
+      {
+       "text": "Toward the nearest planet",
+       "correct": false,
+       "why": "Planets don't steer the tail. Sunlight and the solar wind push it away from the Sun."
+      },
+      {
+       "text": "It has no tail once it passes the Sun",
+       "correct": false,
+       "why": "Tails form while the comet is near the Sun, coming or going. They point away from the Sun both ways."
+      }
+     ]
+    },
+    {
+     "q": "Halley had records of comets from 1531, 1607 and 1682. What convinced him they were one comet?",
+     "options": [
+      {
+       "text": "Similar orbits, about 75 to 76 years apart",
+       "correct": true,
+       "why": "Yes. Matching orbits at regular gaps pointed to one object coming back."
+      },
+      {
+       "text": "All three had the same tail color",
+       "correct": false,
+       "why": "Tail color wasn't his evidence. He compared their orbits using Newton's gravity."
+      },
+      {
+       "text": "All three appeared in the same month",
+       "correct": false,
+       "why": "The month wasn't the clue. Their matching orbits were."
+      },
+      {
+       "text": "Newton had already proven it",
+       "correct": false,
+       "why": "Halley used Newton's theories, but the comet link and the prediction were his."
+      }
+     ]
+    },
+    {
+     "q": "A comet orbits the Sun every 76 years and survives about 1,000 trips. About how long does it stay active?",
+     "options": [
+      {
+       "text": "76,000 years",
+       "correct": true,
+       "why": "Right: 76 × 1,000 = 76,000 years."
+      },
+      {
+       "text": "7,600 years",
+       "correct": false,
+       "why": "That's 76 × 100. Multiply by 1,000 instead."
+      },
+      {
+       "text": "760,000 years",
+       "correct": false,
+       "why": "That's 76 × 10,000, ten times too many trips."
+      },
+      {
+       "text": "1,076 years",
+       "correct": false,
+       "why": "That adds 76 and 1,000. Each trip takes 76 years, so multiply."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "Comets are…",
+    "Their tails point away from the Sun because…",
+    "Halley showed comets can come back by…"
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "vCG0omPv2CY",
+  "title": "Real World: Comets - It's Done With Math",
+  "channel": "NASA eClips - ARCHIVE",
+  "duration_sec": 301,
+  "why": "A NASA scientist explains why comets are time capsules from the early solar system, and you'll see how math reveals a comet's real size."
+ },
+ "sources": [
+  {
+   "title": "Comet Facts",
+   "publisher": "NASA Science",
+   "url": "https://science.nasa.gov/solar-system/comets/facts/",
+   "supports": "Nucleus of ice, frozen gases and dust a few miles across; leftovers from 4.6 billion years ago; Kuiper Belt short-period comets (under 200 years) and Oort Cloud long-period comets of up to 30 million years; the coma spanning hundreds of thousands of kilometers; sunlight pressure and solar wind forming tails."
+  },
+  {
+   "title": "1P/Halley",
+   "publisher": "NASA Science",
+   "url": "https://science.nasa.gov/solar-system/comets/1p-halley/",
+   "supports": "Halley's 1705 use of Newton's gravitation, the 1531, 1607 and 1682 comets, the 1758 prediction, his lifespan (1656–1742), the 1986 visit and 2061 return, loss of 1 to 3 meters per orbit, about 1,000 trips for an average periodic comet, and the Eta Aquarid and Orionid meteor showers."
+  },
+  {
+   "title": "What Is a Comet?",
+   "publisher": "NASA Space Place",
+   "url": "https://spaceplace.nasa.gov/comets/en/",
+   "supports": "Gravity pulling comets inward on stretched oval paths, the white curving dust tail and the bluish ion tail pointing directly away from the Sun."
+  }
+ ]
+}
