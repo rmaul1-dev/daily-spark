@@ -1,0 +1,228 @@
+{
+ "id": "tech-3d-printing-adult",
+ "topic": "tech",
+ "subject": "3d-printing",
+ "level": "adult",
+ "title": "3D Printing: Customization, Inventory and Quality Control",
+ "emoji": "🖨️",
+ "summary": "Additive manufacturing shifts some production from stocking physical goods to storing files, but speed and repeatability limit where it wins.",
+ "minutes": 8,
+ "date_added": "2027-01-01",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "What distinguishes additive manufacturing, and why can it reduce material waste?",
+   "answer": "It builds a part layer by layer from a digital model, placing material where needed. Cutting a part from a larger piece can remove a great deal of material as scrap."
+  },
+  {
+   "id": "k2",
+   "prompt": "Where does 3D printing have its strongest economic advantage?",
+   "answer": "In prototypes, complex parts, custom products, small batches and replacement parts made on demand. The same machine can make many different designs by changing the file."
+  },
+  {
+   "id": "k3",
+   "prompt": "Why is quality control a central barrier to wider use of 3D printing?",
+   "answer": "Printing processes can vary, producing inconsistent dimensions, surfaces and material properties. Devices and critical parts must be shown to perform reliably, which requires measurement and testing."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "⚖️",
+   "title": "Thirty pounds of scrap for one pound of part",
+   "text": "For some parts, conventional manufacturing can waste up to 30 pounds of material for every pound that ends up in the finished product, according to Oak Ridge National Lab. With some 3D printing processes, the U.S. Department of Energy reports, about 98 percent of the raw material ends up in the finished part."
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "Which statement best describes how the FDA regulates 3D printed medical devices?",
+   "options": [
+    {
+     "text": "They are exempt because each device is unique"
+    },
+    {
+     "text": "They follow the same pathways as traditional medical devices",
+     "correct": true
+    },
+    {
+     "text": "The FDA inspects and approves every individual printed device before use"
+    }
+   ],
+   "reveal": "The FDA uses the same pathways as for traditional devices, evaluating safety and effectiveness information from the manufacturer. Patient-matched devices don't automatically qualify for an exemption.",
+   "reveal_after": 4
+  },
+  {
+   "type": "idea",
+   "emoji": "🧱",
+   "title": "Building up instead of cutting down",
+   "text": "Subtractive manufacturing cuts material away from a larger piece. Additive manufacturing slices a digital model into thin layers and builds those layers in sequence. Material can be heated plastic, metal powder melted by a laser, or liquid resin hardened by light. Building upward allows complex shapes that cutting tools or molds may struggle to produce.",
+   "example": "GE used 3D printing to make jet-engine fuel nozzles that are stronger and lighter than conventional parts."
+  },
+  {
+   "type": "idea",
+   "emoji": "📦",
+   "title": "Store files instead of spare parts",
+   "text": "Because production starts from a file, the same printer can make identical copies, a one-off prototype or a customized product. NIST highlights faster time to market and just-in-time production of custom parts and replacements. For a business, that means some inventory can be held as designs and printed when demand appears, rather than manufactured ahead of time.",
+   "example": "Say a machine needs a replacement bracket every few years. Keeping a tested file lets a supplier print one when an order arrives, instead of storing brackets and risking that the design becomes obsolete.",
+   "examples_by_interest": {
+    "business": "Say your company sells equipment with hundreds of rarely needed spare parts. Printing some of them on demand could reduce warehouse stock, though you would still need to keep raw material and verify each part."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "⏱️",
+   "title": "Where printing loses",
+   "text": "The savings are not universal. DOE describes 3D printing as mostly used for small, relatively costly components, and a single print can take minutes to days. Parts also need finishing, from detaching them from the platform to removing temporary supports. Some processes require expensive machines, and material choices can be limited.",
+   "example": "Say a startup needs five prototypes to test a product: printing lets it revise the file between tests. If it later needs thousands of identical units, print time per unit becomes a much bigger cost, and conventional manufacturing may be worth comparing.",
+   "why": {
+    "q": "Why might a company use both 3D printing and conventional manufacturing for the same product?",
+    "a": "Printing is useful for early prototypes and complex custom parts, while conventional methods may suit other jobs better. The two can also complement each other: printed patterns can improve metal casting."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🩺",
+   "title": "Custom doesn't mean unregulated",
+   "text": "Traditional medical devices often come in a few discrete sizes. A 3D printed device can be matched to one patient's anatomy using medical imaging, across a continuous range of shapes. The FDA regulates these devices through the same pathways as traditional ones. Manufacturers can define limits on the range, such as minimum and maximum wall thickness, so regulators can review a family of custom devices together.",
+   "example": "Say a manufacturer designs an implant template and scales it to each patient's imaging data. It could specify the thinnest wall allowed so every version still performs as intended.",
+   "why": {
+    "q": "Why set limits on a customized device instead of allowing any shape?",
+    "a": "Changing a shape can change how the device performs. Defining acceptable dimensions keeps each patient-specific version within a range whose safety and effectiveness can be evaluated."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🔬",
+   "title": "The repeatability problem",
+   "text": "NIST lists process variability, low accuracy, poor surface quality and inconsistent material properties among the main barriers to wider adoption. It is often not enough to produce one good part; manufacturers must show that the next part will behave the same way. NIST is developing sensors and tests to monitor printing as it happens and to reduce the time and cost of qualifying parts.",
+   "example": "For a buyer choosing a supplier, a lower price per printed part is only part of the comparison. Inspection costs, rejection rates and the consequences of a part failing in service belong in the calculation too."
+  },
+  {
+   "type": "think",
+   "question": "If a company can print a product anywhere from a shared design file, how should it protect its intellectual property and remain responsible for product quality?",
+   "nudges": [
+    "Consider who is liable if a part printed by a third party fails.",
+    "Would open designs help customers repair products?",
+    "Try arguing for the opposite approach."
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "Which business case is the strongest fit for 3D printing?",
+     "options": [
+      {
+       "text": "Millions of identical, simple plastic cups where unit cost is everything",
+       "correct": false,
+       "why": "High-volume identical products make print time and finishing costs accumulate. Printing's advantages are smaller here."
+      },
+      {
+       "text": "Custom implants matched to individual patients' anatomy",
+       "correct": true,
+       "why": "Right. 3D printing can make patient-matched devices based on medical imaging, with a different shape for each patient."
+      },
+      {
+       "text": "A part whose material no available printer can process",
+       "correct": false,
+       "why": "Every printing process has material limits, so the required material can rule printing out."
+      },
+      {
+       "text": "A product that has no design and will never be tested",
+       "correct": false,
+       "why": "Production requires a digital design, and critical parts need quality checks."
+      }
+     ]
+    },
+    {
+     "q": "A supplier advertises that 3D printing uses about 98 percent of its raw material in the finished part. What is the most careful reading?",
+     "options": [
+      {
+       "text": "That figure applies to some processes; compare the specific processes and total costs",
+       "correct": true,
+       "why": "Right. DOE qualifies the figure as applying to some 3D printing processes, and finishing and equipment costs still matter."
+      },
+      {
+       "text": "Every 3D printed part wastes exactly 2 percent of its material",
+       "correct": false,
+       "why": "The source gives an approximate figure for some processes, not a rule for every print."
+      },
+      {
+       "text": "The total cost of printing is always 98 percent lower",
+       "correct": false,
+       "why": "Material use is only one cost. Time, machines, energy and finishing also affect total cost."
+      },
+      {
+       "text": "Conventional manufacturing always wastes 30 pounds per pound",
+       "correct": false,
+       "why": "DOE says conventional processes can waste up to that amount for some parts."
+      }
+     ]
+    },
+    {
+     "q": "Two printed metal parts from the same design test differently, and both look fine. What underlying issue does this suggest?",
+     "options": [
+      {
+       "text": "The digital file must have been stored in the wrong format",
+       "correct": false,
+       "why": "A different format isn't implied. The printing process itself can vary even with the same design."
+      },
+      {
+       "text": "The parts must be identical because they share a design",
+       "correct": false,
+       "why": "Sharing a design doesn't guarantee identical results. NIST identifies variable processes and inconsistent material properties as common challenges."
+      },
+      {
+       "text": "Process variability, which may require monitoring during printing and further testing",
+       "correct": true,
+       "why": "Right. NIST identifies process variability and inconsistent properties as major challenges and studies in-process monitoring."
+      },
+      {
+       "text": "The FDA exemption for custom devices",
+       "correct": false,
+       "why": "FDA regulation doesn't explain why the physical parts differ, and patient-matched devices aren't automatically exempt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "3D printing makes objects by…",
+    "It makes the most business sense when…",
+    "Its biggest drawback is…"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "How 3D Printers Work",
+   "publisher": "U.S. Department of Energy",
+   "url": "https://www.energy.gov/articles/how-3d-printers-work",
+   "supports": "Additive versus subtractive manufacturing and material savings; CAD designs split into thin layers; desktop plastic extrusion, often in 0.1 mm layers; print times from minutes to days; support structures and post-processing; other printing types and their costs; uses such as prosthetic limbs, custom shoes and musical instruments; small-batch and custom production; GE fuel nozzles."
+  },
+  {
+   "title": "Measurement Science for Additive Manufacturing Program",
+   "publisher": "National Institute of Standards and Technology",
+   "url": "https://www.nist.gov/programs-projects/measurement-science-additive-manufacturing-program",
+   "supports": "Slicing digital models; uses from prototypes to replacement parts and end-use parts; advantages such as just-in-time production and less waste; challenges including process variability, inconsistent material properties, accuracy and surface quality; monitoring and qualification."
+  },
+  {
+   "title": "Medical Applications of 3D Printing",
+   "publisher": "U.S. Food and Drug Administration",
+   "url": "https://www.fda.gov/medical-devices/3d-printing-medical-devices/medical-applications-3d-printing",
+   "supports": "Identical copies versus patient-matched devices based on medical imaging; continuous range of custom shapes versus discrete sizes, within predefined limits such as wall thickness; powder bed fusion process; regulation of 3D printed medical devices for safety and effectiveness; early-stage research on printing living organs."
+  }
+ ],
+ "video": {
+  "youtube_id": "fzBRYsiyxjI",
+  "title": "The Material Science of Metal 3D Printing",
+  "channel": "Real Engineering",
+  "duration_sec": 899,
+  "start": 161,
+  "end": 738,
+  "why": "This clip explains why metal 3D printing costs more at scale and how internal defects and grain structure affect a printed part's strength."
+ }
+}

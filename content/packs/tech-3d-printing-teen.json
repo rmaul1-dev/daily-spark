@@ -1,0 +1,215 @@
+{
+ "id": "tech-3d-printing-teen",
+ "topic": "tech",
+ "subject": "3d-printing",
+ "level": "teen",
+ "title": "3D Printing: From Digital Model to Prototype",
+ "emoji": "🖨️",
+ "summary": "How printers build objects in layers, why inventors use them to test ideas, and where the technology still struggles.",
+ "minutes": 7,
+ "date_added": "2027-01-01",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "How does a 3D printer turn a digital model into a physical object?",
+   "answer": "The model is sliced into thin layers, and the printer builds those layers in order. Common desktop printers squeeze out heated plastic that hardens and bonds to the layer below."
+  },
+  {
+   "id": "k2",
+   "prompt": "Why is 3D printing useful for a startup designing a new product?",
+   "answer": "It can quickly make prototypes, small batches and custom items from a digital file. Changing the design means editing the file and printing again."
+  },
+  {
+   "id": "k3",
+   "prompt": "Why hasn't 3D printing replaced traditional manufacturing?",
+   "answer": "Printing can take a long time, and some processes are expensive. Printed parts can also have low accuracy, poor surface quality or inconsistent material properties."
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🚀",
+   "title": "Email a wrench to space",
+   "text": "You're on the International Space Station, more than 200 miles above Earth, and you need a new tool. Shipping one up takes a rocket. In 2014, NASA sent up a different option: a 3D printer that could build tools from files."
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "A desktop printer lays down plastic in layers 0.1 millimeters thick. How many layers does it need for a solid block 2 centimeters tall?",
+   "options": [
+    {
+     "text": "20"
+    },
+    {
+     "text": "200",
+     "correct": true
+    },
+    {
+     "text": "2,000"
+    }
+   ],
+   "reveal": "200 layers. Two centimeters is 20 millimeters, and 20 ÷ 0.1 = 200.",
+   "reveal_after": 1
+  },
+  {
+   "type": "idea",
+   "emoji": "🧱",
+   "title": "Slice it, then stack it",
+   "text": "Designers usually start with computer-aided design (CAD) software to create a 3D model. The model is split into thin flat cross-sections. Most desktop printers heat plastic thread and push it through a nozzle, like a glue gun. Each layer hardens and bonds to the one below.",
+   "example": "Say you print a 20 mm block in 0.1 mm layers: that's 200 layers. A print can take anywhere from minutes to days, depending on its size and complexity."
+  },
+  {
+   "type": "idea",
+   "emoji": "🔥",
+   "title": "Different printers, different materials",
+   "text": "Other printers work with metal, resin or powder. In powder bed fusion, a heat source such as a laser or electron beam fuses layers of powder into solid material. Another type uses light to harden liquid resin into fine details. Each method has trade-offs in cost, speed, detail and material choice.",
+   "example": "GE has used 3D printing to make fuel nozzles for a jet engine. They are stronger and lighter than conventional parts.",
+   "why": {
+    "q": "Why might a designer choose 3D printing for an airplane or engine part?",
+    "a": "3D printing can create shapes that are hard to make otherwise, including lighter parts. It also tends to waste less material than cutting a part out of a larger piece."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🧪",
+   "title": "Build a first version, then improve it",
+   "text": "Engineers use 3D printing for rapid prototyping: quickly making a physical model, called a prototype, to explore a design. A small business can also print small batches or custom products. Printers are also used to make replacement parts when they are needed.",
+   "example": "Say you design a phone stand and sell it to classmates. You print one, test it, fix a weak joint in the file and print again before making ten more.",
+   "examples_by_interest": {
+    "golf": "Say you start a business making custom golf tees. You could print a few test versions, change the digital design after trying them, and then print custom sizes for customers.",
+    "soccer": "Say your startup designs markers for soccer drills. Print a prototype, test it at practice, edit the file, and print a small batch once the design works."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "⚖️",
+   "title": "Not the right tool for every job",
+   "text": "3D printing still has limits. Many prints need cleanup, such as removing temporary supports under overhanging parts. The U.S. National Institute of Standards and Technology lists problems like inconsistent material properties, poor surface quality and low accuracy. When researchers tested recycling printed plastic on the space station, some bonding problems occurred.",
+   "example": "In space, recycling could turn a used printed wrench into a new spoon. But researchers still needed to learn whether there is a limit to how many times the plastic can be reused.",
+   "why": {
+    "q": "Why does it matter if two prints from the same file come out different?",
+    "a": "Manufacturers need to make parts that behave predictably and consistently. NIST says variable processes and uneven material properties make it harder for industry to adopt 3D printing."
+   }
+  },
+  {
+   "type": "think",
+   "question": "Would every home having a 3D printer help people more, or create more problems?",
+   "nudges": [
+    "Think about repairing broken items instead of replacing them.",
+    "Who should own a design that anyone can copy and print?",
+    "Consider failed prints, time and safety."
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "Say a part is 5 mm tall and printed in 0.1 mm layers. If you keep the height and change the layers to 0.05 mm, how many layers are needed?",
+     "options": [
+      {
+       "text": "100",
+       "correct": true,
+       "why": "Right. 5 ÷ 0.05 = 100, twice as many as the 50 layers at 0.1 mm."
+      },
+      {
+       "text": "25",
+       "correct": false,
+       "why": "That's half of 50. Thinner layers mean more layers for the same height, not fewer."
+      },
+      {
+       "text": "50",
+       "correct": false,
+       "why": "That's the count for 0.1 mm layers. At half the thickness, you need twice as many."
+      },
+      {
+       "text": "0.25",
+       "correct": false,
+       "why": "Multiplying 5 by 0.05 doesn't count layers. Divide the total height by the layer thickness."
+      }
+     ]
+    },
+    {
+     "q": "Say a small business is choosing what to make with a 3D printer. Which job fits best?",
+     "options": [
+      {
+       "text": "Only products that must be carved from wood",
+       "correct": false,
+       "why": "Printing adds material; carving cuts it away."
+      },
+      {
+       "text": "Ten custom grips, each fitted to a different person",
+       "correct": true,
+       "why": "Right. Each digital file can be different, and printing works well for small batches and custom items."
+      },
+      {
+       "text": "A product nobody has designed yet",
+       "correct": false,
+       "why": "Every print starts from a digital design."
+      },
+      {
+       "text": "Removing a coating from an existing metal part",
+       "correct": false,
+       "why": "Removing material is the opposite of additive manufacturing, which builds parts by adding layers."
+      }
+     ]
+    },
+    {
+     "q": "Why did NASA test 3D printing on the space station?",
+     "options": [
+      {
+       "text": "To prove that plastic only hardens in space",
+       "correct": false,
+       "why": "Plastic printing also works on Earth. NASA found that microgravity had no significant effect on the process."
+      },
+      {
+       "text": "To avoid sending any raw material to space at all",
+       "correct": false,
+       "why": "Printers still need raw material, although recycling could reduce how much is needed."
+      },
+      {
+       "text": "So crews could make tools and parts when needed",
+       "correct": true,
+       "why": "Right. Carrying every item that might be needed takes up limited cargo space."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "A 3D printer turns a digital model into an object by…",
+    "3D printing helps people invent and sell products because…",
+    "One limit of 3D printing is…"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "How 3D Printers Work",
+   "publisher": "U.S. Department of Energy",
+   "url": "https://www.energy.gov/articles/how-3d-printers-work",
+   "supports": "Additive versus subtractive manufacturing and material savings; CAD designs split into thin layers; desktop plastic extrusion, often in 0.1 mm layers; print times from minutes to days; support structures and post-processing; other printing types and their costs; uses such as prosthetic limbs, custom shoes and musical instruments; small-batch and custom production; GE fuel nozzles."
+  },
+  {
+   "title": "3D Printing: Saving Weight and Space at Launch",
+   "publisher": "NASA",
+   "url": "https://www.nasa.gov/missions/station/iss-research/3d-printing-saving-weight-and-space-at-launch/",
+   "supports": "Making tools and parts on demand in space; the 2014 space station printer and its plastic ratchet wrench made from a design sent from Earth; comparing parts made in space and on Earth; recycling plastic and the bonding issues in that test."
+  },
+  {
+   "title": "Measurement Science for Additive Manufacturing Program",
+   "publisher": "National Institute of Standards and Technology",
+   "url": "https://www.nist.gov/programs-projects/measurement-science-additive-manufacturing-program",
+   "supports": "Slicing digital models; uses from prototypes to replacement parts and end-use parts; advantages such as just-in-time production and less waste; challenges including process variability, inconsistent material properties, accuracy and surface quality; monitoring and qualification."
+  }
+ ],
+ "video": {
+  "youtube_id": "2wGAGB5gqFc",
+  "title": "STEMonstrations: 3D Printing",
+  "channel": "Learn With NASA",
+  "duration_sec": 273,
+  "why": "Astronaut Suni Williams shows how astronauts print tools in space and how the same technology could help build future Moon and Mars habitats."
+ }
+}

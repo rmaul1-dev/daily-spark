@@ -1,0 +1,240 @@
+{
+ "id": "tech-3d-printing-kid",
+ "topic": "tech",
+ "subject": "3d-printing",
+ "level": "kid",
+ "title": "3D Printing: Building Things Layer by Layer",
+ "emoji": "🖨️",
+ "summary": "How a 3D printer turns a drawing on a computer into a real object, one thin layer at a time.",
+ "minutes": 6,
+ "date_added": "2027-01-01",
+ "keys": [
+  {
+   "id": "k1",
+   "prompt": "How does a 3D printer make an object?",
+   "answer": "It adds material one thin layer at a time. Each layer sticks to the one below it.",
+   "options": [
+    {
+     "text": "It adds material one thin layer at a time",
+     "correct": true
+    },
+    {
+     "text": "It carves the shape out of a big block",
+     "correct": false
+    },
+    {
+     "text": "It pours liquid into a mold all at once",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "prompt": "Why can 3D printing waste less material than carving?",
+   "answer": "The printer only puts material where the design needs it. Carving cuts away extra material.",
+   "options": [
+    {
+     "text": "It only adds material where it is needed",
+     "correct": true
+    },
+    {
+     "text": "It prints every object without using any supports",
+     "correct": false
+    },
+    {
+     "text": "It makes every object much smaller",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "prompt": "Why is a 3D printer useful on a space station?",
+   "answer": "Astronauts can make some tools and parts when they need them. They do not have to carry every item from Earth.",
+   "options": [
+    {
+     "text": "Astronauts can make tools and parts when needed",
+     "correct": true
+    },
+    {
+     "text": "It makes all of the station's food and water",
+     "correct": false
+    },
+    {
+     "text": "It sends heavy tools back to Earth for repairs",
+     "correct": false
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "type": "hook",
+   "emoji": "🥜",
+   "title": "A printer that makes real things",
+   "text": "Imagine your printer at home could make more than paper pages. What if it could make something you can hold and use? Real machines called 3D printers can make solid objects, such as tools and musical instruments."
+  },
+  {
+   "type": "predict",
+   "mode": "choice",
+   "question": "Could astronauts use a 3D printer to make a tool in space?",
+   "options": [
+    {
+     "text": "Yes, it can print plastic tools in space",
+     "correct": true
+    },
+    {
+     "text": "No, printers only work on Earth"
+    },
+    {
+     "text": "Only if the printer sends the job to Earth"
+    }
+   ],
+   "reveal": "Yes. A 3D printer went to the space station in 2014. It printed plastic parts, including a wrench, and could receive designs sent from Earth.",
+   "reveal_after": 4
+  },
+  {
+   "type": "idea",
+   "emoji": "🍰",
+   "title": "One thin layer at a time",
+   "text": "A 3D printer builds an object by adding layer after layer. Each layer is very thin. That is why this is also called additive manufacturing. Additive means you add things.",
+   "example": "Say you stack lots of thin paper circles to build a tall tower. A 3D printer stacks layers too, but it joins them into one solid object."
+  },
+  {
+   "type": "idea",
+   "emoji": "💻",
+   "title": "From screen to solid",
+   "text": "First, someone makes a 3D model on a computer. The design is split into thin, flat slices. The most common kind of desktop 3D printer heats a thread of plastic and pushes it out like a glue gun. The plastic hardens fast and sticks to the layer below.",
+   "example": "Say you design a name tag for your backpack. The printer draws the bottom of the tag first, then adds more plastic on top.",
+   "why": {
+    "q": "Why does a printer split the design into slices?",
+    "a": "Each slice tells the printer exactly where to put plastic for one layer. Together, all the slices make the whole object."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "🪵",
+   "title": "Adding instead of cutting away",
+   "text": "Many other methods make things by cutting material away. Those extra pieces often go to waste. A 3D printer only adds material where it is needed. When it is done, you may still need to take off extra bits that held up parts of the print.",
+   "example": "Say your name tag design has a piece that sticks out over empty air. The printer can add a helper piece underneath and you can remove it later.",
+   "why": {
+    "q": "Why would a printer add extra helper pieces?",
+    "a": "Some parts stick out with nothing under them. Temporary pieces hold those parts up during printing."
+   }
+  },
+  {
+   "type": "idea",
+   "emoji": "👩‍🚀",
+   "title": "Making things far from home",
+   "text": "In 2014, NASA sent a 3D printer to the International Space Station. It made more than a dozen parts, including a wrench. People on Earth can send a design, and astronauts can print it. This matters because a rocket can carry only so much.",
+   "example": "Say you go to camp and forget your hair clip. It would be handy to get a design and print a new clip there, instead of waiting for a package.",
+   "examples_by_interest": {
+    "space": "Say astronauts on a long trip to Mars break a tool. They could print a new one from a saved design instead of waiting for a rocket from Earth."
+   }
+  },
+  {
+   "type": "think",
+   "question": "Think of something you would like to print. What would it be, and why?",
+   "nudges": [
+    "Is something you use broken or missing?",
+    "Could it fit you or a friend better than one from a store?",
+    "Would anyone else want a copy?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "questions": [
+    {
+     "q": "What does a 3D printer need before it can start?",
+     "options": [
+      {
+       "text": "A digital design and some material",
+       "correct": true,
+       "why": "Right. The design tells it where to put the material."
+      },
+      {
+       "text": "Only a blank sheet of paper",
+       "correct": false,
+       "why": "These printers need a design to follow. Most build the object from plastic, metal or other materials on a platform."
+      },
+      {
+       "text": "A big block of wood to carve",
+       "correct": false,
+       "why": "Carving cuts material away. A 3D printer adds material."
+      }
+     ]
+    },
+    {
+     "q": "Why does a 3D printer often waste less than carving?",
+     "options": [
+      {
+       "text": "Its material is lighter than the material used for carving",
+       "correct": false,
+       "why": "The material can be plastic or metal. The savings come from adding only what is needed."
+      },
+      {
+       "text": "It puts material only where needed",
+       "correct": true,
+       "why": "Right. Carving removes extra material that may not be used."
+      },
+      {
+       "text": "It copies objects without using a design",
+       "correct": false,
+       "why": "Every 3D print follows a digital design."
+      }
+     ]
+    },
+    {
+     "q": "What might happen after a 3D printer finishes?",
+     "options": [
+      {
+       "text": "The object always melts away",
+       "correct": false,
+       "why": "The object stays solid after the plastic hardens."
+      },
+      {
+       "text": "The design turns back into paper",
+       "correct": false,
+       "why": "The design is a computer file. Printing does not turn it into paper."
+      },
+      {
+       "text": "You may remove temporary helper pieces",
+       "correct": true,
+       "why": "Right. Some prints need cleaning up or removing the pieces that supported them."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teach",
+   "prompt": "Explain this to someone at dinner in 3 sentences.",
+   "starters": [
+    "A 3D printer makes objects by…",
+    "It can waste less material because…",
+    "Astronauts use 3D printers to…"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "How 3D Printers Work",
+   "publisher": "U.S. Department of Energy",
+   "url": "https://www.energy.gov/articles/how-3d-printers-work",
+   "supports": "Additive versus subtractive manufacturing and material savings; CAD designs split into thin layers; desktop plastic extrusion, often in 0.1 mm layers; print times from minutes to days; support structures and post-processing; other printing types and their costs; uses such as prosthetic limbs, custom shoes and musical instruments; small-batch and custom production; GE fuel nozzles."
+  },
+  {
+   "title": "3D Printing: Saving Weight and Space at Launch",
+   "publisher": "NASA",
+   "url": "https://www.nasa.gov/missions/station/iss-research/3d-printing-saving-weight-and-space-at-launch/",
+   "supports": "Making tools and parts on demand in space; the 2014 space station printer and its plastic ratchet wrench made from a design sent from Earth; comparing parts made in space and on Earth; recycling plastic and the bonding issues in that test."
+  }
+ ],
+ "video": {
+  "youtube_id": "HlvK6DLwCz4",
+  "title": "How 3D Printers Work | How Things Work with Kamri Noel",
+  "channel": "Nat Geo Kids",
+  "duration_sec": 162,
+  "why": "Kamri and an engineer explain how a 3D printer turns a computer model into an object, layer by layer."
+ }
+}

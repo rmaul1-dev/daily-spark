@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "topics": [
   {
    "id": "history",
@@ -1063,6 +1063,17 @@
     "kid": "space-comets-kid"
    },
    "dinner_question": "Halley's comet will come back in 2061. How old will each of us be then, and what do you think will be different about the world when it returns?"
+  },
+  {
+   "date": "2027-01-09",
+   "topic": "tech",
+   "title": "3D printing: building things layer by layer",
+   "packs": {
+    "adult": "tech-3d-printing-adult",
+    "teen": "tech-3d-printing-teen",
+    "kid": "tech-3d-printing-kid"
+   },
+   "dinner_question": "If our family had a 3D printer at home, what is the first thing each of us would make, and would you rather print a new object or fix something we already own?"
   }
  ],
  "series": [
@@ -2782,6 +2793,45 @@
    "minutes": 8,
    "date_added": "2026-12-24",
    "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "tech-3d-printing-kid",
+   "topic": "tech",
+   "level": "kid",
+   "title": "3D Printing: Building Things Layer by Layer",
+   "emoji": "🖨️",
+   "subject": "3d-printing",
+   "summary": "How a 3D printer turns a drawing on a computer into a real object, one thin layer at a time.",
+   "minutes": 6,
+   "date_added": "2027-01-01",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "tech-3d-printing-teen",
+   "topic": "tech",
+   "level": "teen",
+   "title": "3D Printing: From Digital Model to Prototype",
+   "emoji": "🖨️",
+   "subject": "3d-printing",
+   "summary": "How printers build objects in layers, why inventors use them to test ideas, and where the technology still struggles.",
+   "minutes": 7,
+   "date_added": "2027-01-01",
+   "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "tech-3d-printing-adult",
+   "topic": "tech",
+   "level": "adult",
+   "title": "3D Printing: Customization, Inventory and Quality Control",
+   "emoji": "🖨️",
+   "subject": "3d-printing",
+   "summary": "Additive manufacturing shifts some production from stocking physical goods to storing files, but speed and repeatability limit where it wins.",
+   "minutes": 8,
+   "date_added": "2027-01-01",
+   "cards": 10,
    "keys_count": 3
   },
   {
