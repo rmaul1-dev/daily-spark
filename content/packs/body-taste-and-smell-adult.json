@@ -1,0 +1,223 @@
+{
+  "id": "body-taste-and-smell-adult",
+  "topic": "body",
+  "subject": "taste-and-smell",
+  "level": "adult",
+  "title": "Flavor: How Taste and Smell Are Combined",
+  "emoji": "👃",
+  "summary": "The combinatorial code behind smell, why taste is often confused with flavor, and how losing these senses affects daily life.",
+  "minutes": 8,
+  "date_added": "2027-01-02",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "How does the olfactory system distinguish many odors with a smaller set of receptors?",
+      "answer": "Each olfactory neuron carries one receptor type, and each receptor responds to several related molecules. The brain interprets combinations of activity as distinct odor patterns."
+    },
+    {
+      "id": "k2",
+      "prompt": "Why can someone report losing their sense of taste when their taste system is largely intact?",
+      "answer": "Flavor depends heavily on aroma reaching the nose through a channel from the throat. Loss of smell leaves food bland, and true taste loss is rare."
+    },
+    {
+      "id": "k3",
+      "prompt": "Why does losing smell or taste matter beyond the enjoyment of food?",
+      "answer": "These senses warn of spoiled food, smoke, and gas leaks. Their loss can also change eating habits, leading to weight changes or heavier use of salt and sugar."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🧩",
+      "title": "Fewer sensors, more smells",
+      "text": "Your nose encounters more smells than it has receptors, yet it can recognize and remember thousands of odors. It does this without needing a separate kind of receptor for every smell."
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "How do individual smell receptors respond to odor molecules?",
+      "options": [
+        {
+          "text": "Each receptor responds to exactly one molecule"
+        },
+        {
+          "text": "Each responds to several molecules, with different intensities",
+          "correct": true
+        },
+        {
+          "text": "Every receptor responds identically to every molecule"
+        }
+      ],
+      "reveal": "Each receptor cell responds to several related molecules, with varying intensity, and each odor molecule can activate several receptors.",
+      "reveal_after": 2
+    },
+    {
+      "type": "idea",
+      "emoji": "👅",
+      "title": "Taste is only part of the experience",
+      "text": "Taste cells in your tongue, the roof of your mouth, and your throat respond to at least five qualities: sweet, sour, bitter, salty, and umami. Flavor combines these with aroma, temperature, texture, and the common chemical sense, which registers sensations such as mint's coolness or chili's burn.",
+      "example": "Flavor tells you whether a bite is an apple or a pear. Both taste and smell are chemical senses, but most people who consult a doctor believing they have lost their taste turn out to have a smell disorder."
+    },
+    {
+      "type": "idea",
+      "emoji": "🧬",
+      "title": "A combinatorial sense",
+      "text": "High in the nose, each olfactory neuron carries one type of odor receptor. Each olfactory neuron responds to several related molecules, with varying intensity, and one molecule can activate several receptors. Activated receptors trigger a cascade through a G protein and cAMP that opens ion channels.",
+      "example": "Richard Axel and Linda B. Buck, awarded the 2004 Nobel Prize, published their fundamental paper in 1991. Neurons with the same receptor send signals to the same small region of the olfactory bulb; the brain combines these signals into patterns.",
+      "why": {
+        "q": "Why is it useful that each smell cell has only one type of receptor?",
+        "a": "It preserves the identity of each receptor's signal. Neurons with the same receptor converge on the same region of the olfactory bulb, and higher brain areas can then combine the different signals into a pattern."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🔄",
+      "title": "The route you don't notice",
+      "text": "Aromas reach smell cells through the nostrils and through a channel from the roof of the throat to the nose. Chewing sends aromas along the second route. Congestion from a cold or flu can block it, leaving food bland.",
+      "example": "Without working olfactory neurons, familiar flavors such as chocolate and oranges would be hard to distinguish. True loss of taste itself is rare; most apparent taste loss is really a loss of smell.",
+      "why": {
+        "q": "Why would a doctor need to test smell in someone complaining about taste?",
+        "a": "People often attribute bland food to a loss of taste when smell is actually the problem. Doctors can test smell by measuring the smallest detectable amount of an odor or by asking patients to identify scratch-and-sniff odors."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "📉",
+      "title": "Senses change over time",
+      "text": "At birth, you have about 10,000 taste buds, and after age 50 you may begin to lose them. Smell can also be affected by aging, infections, smoking, head injuries, and some medications. Doctors can assess smell loss through a physical exam, a health history, and a supervised smell test.",
+      "example": "Say a food company tests whether customers prefer a new seasoning. Since flavor includes aroma and texture as well as basic taste, a change in any of those could shift the result, even if the salt or sugar stayed the same."
+    },
+    {
+      "type": "idea",
+      "emoji": "🚨",
+      "title": "Pleasure, memory, and a warning system",
+      "text": "Smell warns of smoke, spoiled food, and natural gas leaks, and taste also helps detect spoiled food. Odors can trigger childhood memories or lasting aversion to a food associated with illness. When these senses fade, food becomes less enjoyable, and people may change what and how much they eat.",
+      "example": "Some people eat too little and lose weight; others eat more and gain weight. Others compensate with extra salt or sugar, which can be problematic for people with conditions such as high blood pressure or diabetes."
+    },
+    {
+      "type": "think",
+      "question": "If engineers built an artificial nose for inspecting food, what would be gained or lost by copying the human combination code rather than measuring each chemical precisely?",
+      "nudges": [
+        "Consider the number of sensors needed.",
+        "How important is it to know exactly which chemical is present?",
+        "Human smell also carries personal memories. Should a machine try to reproduce that?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "A patient says nothing tastes like anything since a bad cold. Which explanation is most consistent with the usual pattern?",
+          "options": [
+            {
+              "text": "All taste buds were likely lost permanently",
+              "correct": false,
+              "why": "True taste loss is rare, and congestion offers a more common explanation."
+            },
+            {
+              "text": "Blocked smell has removed much of the food's flavor",
+              "correct": true,
+              "why": "Right. Most people who report losing taste have a smell disorder, and congestion can keep aromas from reaching smell cells."
+            },
+            {
+              "text": "The taste zones on the tongue have rearranged",
+              "correct": false,
+              "why": "Taste cells are scattered across the tongue; there are no separate taste zones."
+            },
+            {
+              "text": "The common chemical sense has stopped detecting sugar",
+              "correct": false,
+              "why": "The common chemical sense detects things like mint cooling and irritation. Sweetness is a basic taste."
+            }
+          ]
+        },
+        {
+          "q": "Say an odor activates receptors A and C strongly and B weakly. Which description fits human smell?",
+          "options": [
+            {
+              "text": "Three separate odors must be present, one per receptor",
+              "correct": false,
+              "why": "A single molecule can activate several receptors."
+            },
+            {
+              "text": "The brain reads the combination as a pattern",
+              "correct": true,
+              "why": "Right. Combinations of receptor activity, at different intensities, form odor patterns."
+            },
+            {
+              "text": "Only receptor A matters because it responds first",
+              "correct": false,
+              "why": "The brain combines information from several receptors; combinations are what allow many odors to be distinguished."
+            },
+            {
+              "text": "Receptors A and C must be duplicate copies that can never respond to anything else",
+              "correct": false,
+              "why": "Each receptor can respond to several molecules."
+            }
+          ]
+        },
+        {
+          "q": "Which is a plausible consequence of reduced smell?",
+          "options": [
+            {
+              "text": "Basic tastes become stronger to fully replace it",
+              "correct": false,
+              "why": "Without smell, food tends to seem bland; basic taste doesn't replace the missing aroma."
+            },
+            {
+              "text": "The person begins to detect aromas through taste cells",
+              "correct": false,
+              "why": "Taste cells detect basic tastes. Aromas are detected by olfactory neurons in the nose."
+            },
+            {
+              "text": "A person may add salt to make food more enjoyable",
+              "correct": true,
+              "why": "Right. People may use more salt when food is less enjoyable, which carries health trade-offs."
+            },
+            {
+              "text": "The person can no longer detect salty or sweet at all",
+              "correct": false,
+              "why": "Taste and smell are closely related but distinct. Losing smell doesn't necessarily remove basic tastes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Flavor combines…",
+        "The nose distinguishes odors by…",
+        "These senses matter for safety because…"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Taste Disorders",
+      "publisher": "National Institute on Deafness and Other Communication Disorders, NIH",
+      "url": "https://www.nidcd.nih.gov/health/taste-disorders",
+      "supports": "Taste cells and taste buds; five basic tastes including umami; scattered taste cells rather than separate tongue regions; coolness of mint, burning of chili peppers, heat, cold and texture; how flavor combines with aroma; connection between throat and nose; most reported taste loss is actually smell loss; aging of taste buds; taste as a warning system and effects of losing it."
+    },
+    {
+      "title": "Smell (Olfactory) Disorders—Anosmia, Phantosmia & Others",
+      "publisher": "National Institute on Deafness and Other Communication Disorders, NIH",
+      "url": "https://www.nidcd.nih.gov/health/smell-disorders",
+      "supports": "Olfactory neurons and one receptor type per neuron; combinations of receptors identify smells; two pathways to the nose; bland food when smell is blocked; smell as a warning for smoke, spoiled food and gas leaks; causes and testing of smell loss; changes in eating."
+    },
+    {
+      "title": "Press release: The Nobel Prize in Physiology or Medicine 2004",
+      "publisher": "Nobel Assembly at Karolinska Institutet, NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/medicine/2004/press-release/",
+      "supports": "Richard Axel and Linda B. Buck's 1991 paper and 2004 Nobel Prize; odorant receptors; signaling from receptor to G protein, cAMP and ion channels; each receptor detecting several related molecules; combinatorial odor patterns; olfactory bulb organization; smell triggering memories; survival role of smell."
+    }
+  ],
+  "video": {
+    "youtube_id": "Wa_WfcuE1a0",
+    "title": "The Surprising Science of How We \"Taste\" Food | National Geographic",
+    "channel": "National Geographic",
+    "duration_sec": 94,
+    "why": "A short look at how the brain combines taste and smell with sight, sound, and touch to create flavor."
+  }
+}

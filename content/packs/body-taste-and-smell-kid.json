@@ -1,0 +1,234 @@
+{
+  "id": "body-taste-and-smell-kid",
+  "topic": "body",
+  "subject": "taste-and-smell",
+  "level": "kid",
+  "title": "Why Food Needs Your Nose",
+  "emoji": "👃",
+  "summary": "How your tongue, nose, and brain team up to make food taste good.",
+  "minutes": 6,
+  "date_added": "2027-01-02",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "Why can food seem bland when your nose is stuffed up?",
+      "answer": "Smells from the food can't reach the smell cells in your nose, and your brain needs those smells to make flavor.",
+      "options": [
+        {
+          "text": "Smells from the food can't reach your smell cells",
+          "correct": true
+        },
+        {
+          "text": "Your tongue stops sensing all taste"
+        },
+        {
+          "text": "The food has less sugar in it"
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": "Where on your tongue can you find different kinds of taste cells?",
+      "answer": "They are scattered all over your tongue. There is no separate zone for each taste.",
+      "options": [
+        {
+          "text": "In one small patch at the tip"
+        },
+        {
+          "text": "Scattered all over the tongue",
+          "correct": true
+        },
+        {
+          "text": "Only along the edges of the tongue"
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "prompt": "What makes up the flavor of a food?",
+      "answer": "Flavor combines tastes, smells, and how the food feels in your mouth.",
+      "options": [
+        {
+          "text": "Only the tastes your tongue picks up"
+        },
+        {
+          "text": "Only the color of the food"
+        },
+        {
+          "text": "Tastes, smells, and how the food feels",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🍓",
+      "title": "A missing piece of flavor",
+      "text": "Imagine biting into a juicy, ripe strawberry. Now imagine eating the same strawberry with a stuffy nose from a cold. The fruit hasn't changed at all. Why would it seem different to you?"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "Imagine you couldn't smell anything. What would chocolate and oranges seem like?",
+      "options": [
+        {
+          "text": "They'd still be just as easy to tell apart"
+        },
+        {
+          "text": "Their flavors would be hard to tell apart",
+          "correct": true
+        },
+        {
+          "text": "Both would taste salty"
+        }
+      ],
+      "reveal": "Without smell, flavors like chocolate and oranges would be hard to tell apart. Foods would seem bland.",
+      "reveal_after": 2
+    },
+    {
+      "type": "idea",
+      "emoji": "👅",
+      "title": "Your tongue's taste sensors",
+      "text": "When you chew or drink, food releases tiny bits called molecules. Your taste cells pick up some of these molecules and send messages to your brain. There are at least five basic tastes: sweet, sour, bitter, salty, and umami. Umami is a savory taste.",
+      "example": "Chicken broth and some cheeses contain a substance called glutamate. It gives them the savory taste of umami."
+    },
+    {
+      "type": "idea",
+      "emoji": "👃",
+      "title": "A hidden path to your nose",
+      "text": "Some smells reach your nose through your nostrils. Food smells can also travel up a passage that links your throat to your nose. That passage helps you enjoy flavors as you chew.",
+      "example": "When a cold stuffs up your nose, food smells can't reach your smell cells. Without smell, even chocolate and oranges would be hard to tell apart.",
+      "why": {
+        "q": "Why do many people think they've lost their sense of taste when they've really lost their sense of smell?",
+        "a": "Without smell, food seems bland. So people may blame their tongue when the problem is with smell."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🗺️",
+      "title": "No taste map on your tongue",
+      "text": "Some people think each kind of taste has its own spot on the tongue. That's not true. The different kinds of taste cells are scattered all over your tongue. You also have taste buds on the roof of your mouth and in your throat.",
+      "example": "Many of the little bumps on the tip of your tongue hold taste buds. Each taste bud is a group of taste cells."
+    },
+    {
+      "type": "idea",
+      "emoji": "🧩",
+      "title": "Many clues make one flavor",
+      "text": "Your brain combines tastes and smells to create flavor. It also adds how hot or cold the food is and how it feels. Other nerves report things like the coolness of mint or the burn of chili peppers.",
+      "example": "Say you eat a piece of apple and then a piece of pear. Flavor is what lets you know which fruit you're eating."
+    },
+    {
+      "type": "idea",
+      "emoji": "🚨",
+      "title": "Your nose is also a guard",
+      "text": "Smelling works when tiny molecules reach special cells high inside your nose. Those cells send messages to your brain. Smells can warn you about danger.",
+      "example": "Smoke from a fire and the smell of spoiled food are warnings. Your sense of smell can also alert you to a natural gas leak."
+    },
+    {
+      "type": "think",
+      "question": "If you could invent a new flavor of ice cream, what would it be like?",
+      "nudges": [
+        "Would it be sweet, sour, or a mix?",
+        "What would it smell like?",
+        "Would it be smooth, crunchy, or chewy?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "How do smells from food in your mouth reach your smell cells?",
+          "options": [
+            {
+              "text": "Through a passage from your throat to your nose",
+              "correct": true,
+              "why": "Right. Chewing releases smells that travel up this passage."
+            },
+            {
+              "text": "Only through the air in front of your face",
+              "correct": false,
+              "why": "Some smells enter through your nostrils, but smells from food in your mouth can also travel up from your throat."
+            },
+            {
+              "text": "Only after the food reaches your stomach",
+              "correct": false,
+              "why": "Food smells reach your nose while you chew."
+            }
+          ]
+        },
+        {
+          "q": "Which of these is mainly felt by nerves other than taste cells?",
+          "options": [
+            {
+              "text": "The sweetness of a cookie",
+              "correct": false,
+              "why": "Sweet is one of the basic tastes that taste cells detect."
+            },
+            {
+              "text": "The coolness of mint",
+              "correct": true,
+              "why": "Right. Other nerve endings report the coolness of mint and the burn of chili peppers."
+            },
+            {
+              "text": "The saltiness of crackers",
+              "correct": false,
+              "why": "Salty is one of the basic tastes."
+            }
+          ]
+        },
+        {
+          "q": "A friend says only the tip of the tongue can taste sweet things. What would you tell them?",
+          "options": [
+            {
+              "text": "That's right, each taste has its own zone",
+              "correct": false,
+              "why": "That's a common mix-up, but it isn't how human tongues work."
+            },
+            {
+              "text": "Only the roof of the mouth can taste anything",
+              "correct": false,
+              "why": "The roof of the mouth has some taste buds, but the tongue has many too."
+            },
+            {
+              "text": "Different taste cells are spread all over the tongue",
+              "correct": true,
+              "why": "Right. The different kinds of taste cells are scattered throughout the tongue."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "My tongue can detect…",
+        "My nose helps me enjoy food by…",
+        "Flavor is a mix of…"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Taste Disorders",
+      "publisher": "National Institute on Deafness and Other Communication Disorders, NIH",
+      "url": "https://www.nidcd.nih.gov/health/taste-disorders",
+      "supports": "Taste cells and taste buds; five basic tastes including umami; scattered taste cells rather than separate tongue regions; coolness of mint, burning of chili peppers, heat, cold and texture; how flavor combines with aroma; connection between throat and nose; most reported taste loss is actually smell loss; aging of taste buds; taste as a warning system and effects of losing it."
+    },
+    {
+      "title": "Smell (Olfactory) Disorders—Anosmia, Phantosmia & Others",
+      "publisher": "National Institute on Deafness and Other Communication Disorders, NIH",
+      "url": "https://www.nidcd.nih.gov/health/smell-disorders",
+      "supports": "Olfactory neurons and one receptor type per neuron; combinations of receptors identify smells; two pathways to the nose; bland food when smell is blocked; smell as a warning for smoke, spoiled food and gas leaks; causes and testing of smell loss; changes in eating."
+    }
+  ],
+  "video": {
+    "youtube_id": "C4rdqXXzPGU",
+    "title": "Your Tongue: The Taste-Maker!",
+    "channel": "SciShow Kids",
+    "duration_sec": 232,
+    "why": "Jessi explains how taste buds work and why your nose helps you enjoy the flavor of food."
+  }
+}

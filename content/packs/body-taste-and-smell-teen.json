@@ -1,0 +1,226 @@
+{
+  "id": "body-taste-and-smell-teen",
+  "topic": "body",
+  "subject": "taste-and-smell",
+  "level": "teen",
+  "title": "Flavor Is Built in Your Brain",
+  "emoji": "👃",
+  "summary": "Taste, smell, and other sensations combine into flavor, and your nose uses combinations of receptors to tell smells apart.",
+  "minutes": 7,
+  "date_added": "2027-01-02",
+  "keys": [
+    {
+      "id": "k1",
+      "prompt": "How can your nose tell apart more smells than it has types of receptors?",
+      "answer": "Each odor molecule can activate a combination of receptors. The brain reads each combination as a distinct pattern."
+    },
+    {
+      "id": "k2",
+      "prompt": "What is flavor, and why is it different from taste?",
+      "answer": "Taste is made up of basic qualities like sweet, sour, bitter, salty, and umami. Flavor combines those with smell, temperature, texture, and sensations like cooling or burning."
+    },
+    {
+      "id": "k3",
+      "prompt": "Why do most people who think they lost their sense of taste turn out to have a smell problem?",
+      "answer": "Much of a food's flavor comes from aromas reaching the nose through the throat. When smell is missing, food seems bland even if basic taste still works."
+    }
+  ],
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🍫",
+      "title": "The chemical puzzle",
+      "text": "Your nose can detect many different smells, but there are more smells in the world than it has types of receptors. Yet you can recognize chocolate, pine trees, or coffee by their smell. How can a limited set of sensors handle so much variety?"
+    },
+    {
+      "type": "predict",
+      "mode": "choice",
+      "question": "How does your nose recognize so many different odors?",
+      "options": [
+        {
+          "text": "Each odor has its own dedicated receptor"
+        },
+        {
+          "text": "Each odor activates a combination of receptors",
+          "correct": true
+        },
+        {
+          "text": "One receptor changes shape permanently for every new odor"
+        }
+      ],
+      "reveal": "Odors activate combinations of receptors. The brain combines those signals into a pattern, like a mosaic.",
+      "reveal_after": 2
+    },
+    {
+      "type": "idea",
+      "emoji": "👅",
+      "title": "Taste is a short list",
+      "text": "When you chew or drink, food releases molecules that stimulate taste cells. These cells sit in taste buds on your tongue, the roof of your mouth, and your throat. They respond to at least five basic tastes: sweet, sour, bitter, salty, and umami, a savory taste.",
+      "example": "Glutamate in chicken broth, meat extracts, and some cheeses produces umami. The cells for the different tastes are scattered across your tongue, not split into separate zones.",
+      "why": {
+        "q": "Why is the familiar tongue map, with separate zones for each taste, misleading?",
+        "a": "In humans, the different types of taste cells are scattered throughout the tongue rather than collected in separate regions."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🧬",
+      "title": "Smell uses a combination code",
+      "text": "High inside your nose are olfactory neurons, the cells that detect smells. Each one has a single type of odor receptor. Each receptor responds to several molecules, and one molecule can activate several receptors. Your brain reads the resulting pattern.",
+      "example": "Say four receptor types could each be simply on or off. That gives 16 possible patterns (2 × 2 × 2 × 2), including all off. Real patterns also vary in signal strength, because receptors respond to different molecules with different intensities.",
+      "why": {
+        "q": "What happens inside a smell cell after an odor molecule attaches?",
+        "a": "The receptor changes shape and activates a G protein. That leads to formation of a messenger called cAMP, which opens ion channels, and the cell sends an electrical signal."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🔄",
+      "title": "Two routes into the nose",
+      "text": "Smells reach your olfactory neurons in two ways: through your nostrils, or through a channel connecting the roof of your throat to your nose. Chewing releases aromas that take the second route. Most people who see a doctor about lost taste actually have a smell problem.",
+      "example": "A cold can block that channel. Without smell, food tends to seem bland, and chocolate and oranges become hard to distinguish."
+    },
+    {
+      "type": "idea",
+      "emoji": "🌶️",
+      "title": "The rest of flavor",
+      "text": "Other nerve endings detect sensations such as the cooling of mint and the burning of chili peppers. This is called the common chemical sense. Add temperature and texture to taste and aroma, and you get flavor.",
+      "example": "Say you started a business making energy bars. Changing the sugar would change sweetness, but you would also need to consider aroma, crunch, and temperature, because those help create flavor.",
+      "examples_by_interest": {
+        "cooking": "Say you're developing a soup recipe. Mint would add a cooling sensation, and chili peppers would add burn, through the common chemical sense, while chicken broth would add umami."
+      }
+    },
+    {
+      "type": "idea",
+      "emoji": "🚨",
+      "title": "Smell remembers and warns",
+      "text": "Smells can bring back memories from childhood or emotional moments. They also warn you about smoke, spoiled food, and natural gas leaks. Recognizing good food and avoiding spoiled food is useful for many living things.",
+      "example": "The smell of food that made you feel sick can leave a memory that lasts for years and keep you from eating that food again."
+    },
+    {
+      "type": "think",
+      "question": "If you were designing a machine to detect smells, would you give it a separate sensor for every chemical or use combinations of sensors?",
+      "nudges": [
+        "How many sensors would each design need?",
+        "What happens if one sensor breaks?",
+        "How would the machine need to interpret the signals?"
+      ]
+    },
+    {
+      "type": "quiz",
+      "questions": [
+        {
+          "q": "Say a simplified nose has three receptor types, and each is either on or off. How many patterns are possible, including all off?",
+          "options": [
+            {
+              "text": "3",
+              "correct": false,
+              "why": "That counts receptors, not combinations."
+            },
+            {
+              "text": "6",
+              "correct": false,
+              "why": "Each of the three receptors has two states. Multiply the possibilities together rather than multiplying two by three."
+            },
+            {
+              "text": "8",
+              "correct": true,
+              "why": "Right. 2 × 2 × 2 = 8 possible combinations."
+            },
+            {
+              "text": "9",
+              "correct": false,
+              "why": "That would be 3 × 3. Each receptor here has only two states."
+            }
+          ]
+        },
+        {
+          "q": "You eat a bite of food while your nose is stuffed up, and it's hard to tell apple from pear. Why?",
+          "options": [
+            {
+              "text": "Less aroma reaches your smell cells, so flavor is reduced",
+              "correct": true,
+              "why": "Right. Flavor, which includes aroma, lets you distinguish an apple from a pear."
+            },
+            {
+              "text": "The cold makes apple and pear change their basic tastes",
+              "correct": false,
+              "why": "The food itself hasn't changed. Less aroma is reaching your nose."
+            },
+            {
+              "text": "The basic tastes stop working immediately",
+              "correct": false,
+              "why": "Blocking smell mainly removes aroma. Sweet, sour, and other basic tastes come from taste cells."
+            },
+            {
+              "text": "Your nose normally detects saltiness",
+              "correct": false,
+              "why": "Salty is a basic taste detected by taste cells."
+            }
+          ]
+        },
+        {
+          "q": "Which sensation comes from the common chemical sense?",
+          "options": [
+            {
+              "text": "The sweetness of honey",
+              "correct": false,
+              "why": "Sweetness is a basic taste."
+            },
+            {
+              "text": "The sourness of a lemon",
+              "correct": false,
+              "why": "Sourness is a basic taste."
+            },
+            {
+              "text": "The savory taste of chicken broth",
+              "correct": false,
+              "why": "That's umami, a basic taste."
+            },
+            {
+              "text": "The burn of a chili pepper",
+              "correct": true,
+              "why": "Right. The common chemical sense produces sensations like chili burn and the coolness of mint."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "teach",
+      "prompt": "Explain this to someone at dinner in 3 sentences.",
+      "starters": [
+        "Taste and flavor are different because…",
+        "My nose can recognize many smells by…",
+        "When my nose is blocked…"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Smell (Olfactory) Disorders—Anosmia, Phantosmia & Others",
+      "publisher": "National Institute on Deafness and Other Communication Disorders, NIH",
+      "url": "https://www.nidcd.nih.gov/health/smell-disorders",
+      "supports": "Olfactory neurons and one receptor type per neuron; combinations of receptors identify smells; two pathways to the nose; bland food when smell is blocked; smell as a warning for smoke, spoiled food and gas leaks; causes and testing of smell loss; changes in eating."
+    },
+    {
+      "title": "Taste Disorders",
+      "publisher": "National Institute on Deafness and Other Communication Disorders, NIH",
+      "url": "https://www.nidcd.nih.gov/health/taste-disorders",
+      "supports": "Taste cells and taste buds; five basic tastes including umami; scattered taste cells rather than separate tongue regions; coolness of mint, burning of chili peppers, heat, cold and texture; how flavor combines with aroma; connection between throat and nose; most reported taste loss is actually smell loss; aging of taste buds; taste as a warning system and effects of losing it."
+    },
+    {
+      "title": "Press release: The Nobel Prize in Physiology or Medicine 2004",
+      "publisher": "Nobel Assembly at Karolinska Institutet, NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/medicine/2004/press-release/",
+      "supports": "Richard Axel and Linda B. Buck's 1991 paper and 2004 Nobel Prize; odorant receptors; signaling from receptor to G protein, cAMP and ion channels; each receptor detecting several related molecules; combinatorial odor patterns; olfactory bulb organization; smell triggering memories; survival role of smell."
+    }
+  ],
+  "video": {
+    "youtube_id": "3NFTa9kTVRU",
+    "title": "How Your Sense of Smell Helps You Savor Flavor | Body Stuff with Dr. Jen Gunter | TED",
+    "channel": "TED",
+    "duration_sec": 175,
+    "why": "Dr. Jen Gunter explains how smell molecules reach your nose and work with taste to create flavor."
+  }
+}

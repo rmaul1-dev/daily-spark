@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "topics": [
   {
    "id": "history",
@@ -1074,6 +1074,17 @@
     "kid": "tech-3d-printing-kid"
    },
    "dinner_question": "If our family had a 3D printer at home, what is the first thing each of us would make, and would you rather print a new object or fix something we already own?"
+  },
+  {
+   "date": "2027-01-10",
+   "topic": "body",
+   "title": "Taste and smell: how your brain builds flavor",
+   "packs": {
+    "adult": "body-taste-and-smell-adult",
+    "teen": "body-taste-and-smell-teen",
+    "kid": "body-taste-and-smell-kid"
+   },
+   "dinner_question": "What smell brings back a memory for you, and what food or meal would you miss most if you could no longer smell it?"
   }
  ],
  "series": [
@@ -4902,6 +4913,45 @@
    "minutes": 8,
    "date_added": "2026-12-25",
    "cards": 9,
+   "keys_count": 3
+  },
+  {
+   "id": "body-taste-and-smell-kid",
+   "topic": "body",
+   "level": "kid",
+   "title": "Why Food Needs Your Nose",
+   "emoji": "👃",
+   "subject": "taste-and-smell",
+   "summary": "How your tongue, nose, and brain team up to make food taste good.",
+   "minutes": 6,
+   "date_added": "2027-01-02",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "body-taste-and-smell-teen",
+   "topic": "body",
+   "level": "teen",
+   "title": "Flavor Is Built in Your Brain",
+   "emoji": "👃",
+   "subject": "taste-and-smell",
+   "summary": "Taste, smell, and other sensations combine into flavor, and your nose uses combinations of receptors to tell smells apart.",
+   "minutes": 7,
+   "date_added": "2027-01-02",
+   "cards": 10,
+   "keys_count": 3
+  },
+  {
+   "id": "body-taste-and-smell-adult",
+   "topic": "body",
+   "level": "adult",
+   "title": "Flavor: How Taste and Smell Are Combined",
+   "emoji": "👃",
+   "subject": "taste-and-smell",
+   "summary": "The combinatorial code behind smell, why taste is often confused with flavor, and how losing these senses affects daily life.",
+   "minutes": 8,
+   "date_added": "2027-01-02",
+   "cards": 10,
    "keys_count": 3
   },
   {
